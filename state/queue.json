@@ -2708,9 +2708,12 @@
     "made_at": 1795967714,
     "fresh": true,
     "hook": "Anjelica Asa did what?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17995037759859714"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_Anjelica_Asa_AnnoyingHelpfulIcecr_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_Anjelica_Asa_AnnoyingHelpfulIcecr.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "db3c30009daeeda8d53aa87e393d1d80539979f5"
   }
 ]
