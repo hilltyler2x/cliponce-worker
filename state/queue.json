@@ -2634,10 +2634,13 @@
     "made_at": 1795949598,
     "fresh": true,
     "hook": "Everybodyh8zlee can't believe this",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18193322290416525"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_everybodyh8zlee_ImpartialVastGalagoP_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_everybodyh8zlee_ImpartialVastGalagoP.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "9edf2b80f12bacf7ae3882652d59a3745dabfa37"
   },
   {
     "id": "2026-11-29_tw_everybodyh8zlee_SilkyWrongRatSaltBae",
