@@ -2981,10 +2981,13 @@
     "made_at": 1796065087,
     "fresh": true,
     "hook": "What did Xop0 just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17922573030536627"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-30/2026-11-30_tw_Xop0_SingleTawdryWolverin_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-30/2026-11-30_tw_Xop0_SingleTawdryWolverin.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "f8f698565c0588da3fc1046ad1bdb9cd400638e2"
   },
   {
     "id": "2026-11-30_tw_Xop0_NurturingSneakyJagua",
