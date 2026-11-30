@@ -2875,10 +2875,13 @@
     "made_at": 1796032835,
     "fresh": true,
     "hook": "Chloeyummyyy did what?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17876815662601921"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-30/2026-11-30_tw_Chloeyummyyy_SmellyHardCrabKappaP_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-30/2026-11-30_tw_Chloeyummyyy_SmellyHardCrabKappaP.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "22e0b132481d3d729ae9423e3e67e225cf518367"
   },
   {
     "id": "2026-11-30_tw_ironmouse_NurturingNastyOilUnc",
