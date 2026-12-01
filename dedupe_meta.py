@@ -145,8 +145,16 @@ def delete(spec):
     for plat, ids in spec.items():
         for i in ids:
             if plat == "facebook":
-                tok, _ = page_token()
+                tok, pid = page_token()
                 r = requests.delete(f"https://{FB}/{i}", params={"access_token": tok}, timeout=60)
+                if r.status_code >= 300:  # some videos can only be removed through their Page post
+                    info = requests.get(f"https://{FB}/{i}", params={"fields": "post_id,permalink_url", "access_token": tok}, timeout=30).json()
+                    print("facebook info", i, info)
+                    post = info.get("post_id")
+                    for target in ([f"{pid}_{post}", post] if post else []):
+                        r = requests.delete(f"https://{FB}/{target}", params={"access_token": tok}, timeout=60)
+                        if r.status_code < 300:
+                            break
             elif plat == "threads":
                 r = requests.delete(f"https://graph.threads.net/v1.0/{i}", params={"access_token": os.environ["THREADS_TOKEN"]}, timeout=60)
             elif plat == "instagram":
