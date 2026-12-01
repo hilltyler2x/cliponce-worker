@@ -680,5 +680,15 @@
       2739.0
     ],
     "at": "2026-12-01T17:29:57Z"
+  },
+  "27fa2052c8957f73a95003165a236aa70a7b83f5:facebook": {
+    "ref": "https://www.facebook.com/reel/4640793432861309",
+    "by": "cloud schedule",
+    "id": "2026-12-01_tw_GiantBomb_CautiousFunHeronVoHi",
+    "moment": [
+      "2946153129",
+      2739.0
+    ],
+    "at": "2026-12-01T17:30:31Z"
   }
 }
