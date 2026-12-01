@@ -3140,9 +3140,12 @@
     "made_at": 1796151602,
     "fresh": true,
     "hook": "Xop0 was NOT ready",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18135348122505248"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_Xop0_LitigiousAuspiciousS_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_Xop0_LitigiousAuspiciousS.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "a7ebe62019c2e5eb2ff7af90b6d9c95ff2d84648"
   }
 ]
