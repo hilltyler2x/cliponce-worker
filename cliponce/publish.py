@@ -74,6 +74,7 @@ def post_youtube(item, cr=None):
             if "uploadLimitExceeded" in err or "quota" in err.lower():
                 raise CapReached(err)
             raise RuntimeError(f"YouTube init {init.status_code}: {err}")
+        item["_submitted"] = True  # from here the video may exist on the channel: never retry it
         with open(f, "rb") as fh:
             up = requests.put(init.headers["Location"], headers={**h, "Content-Type": "video/mp4"}, data=fh, timeout=900)
         if up.status_code >= 300:
@@ -145,6 +146,7 @@ def post_instagram(item, cr=None):
             raise SignInProblem(f"Instagram sign-in or permission problem: {c}")
         raise RuntimeError(f"Instagram container failed: {c}")
     _meta_poll(host, c["id"], tok)
+    item["_submitted"] = True
     p = requests.post(f"https://{host}/{uid}/media_publish", data={"creation_id": c["id"], "access_token": tok}, timeout=60).json()
     if "id" not in p:
         raise RuntimeError(f"Instagram publish failed: {p}")
@@ -164,6 +166,7 @@ def post_threads(item, cr=None):
             raise SignInProblem(f"Threads sign-in problem (needs a new THREADS_TOKEN): {c}")
         raise RuntimeError(f"Threads container failed: {c}")
     _meta_poll(host, c["id"], tok, field="status")
+    item["_submitted"] = True
     p = requests.post(f"https://{host}/{uid}/threads_publish", data={"creation_id": c["id"], "access_token": tok}, timeout=60).json()
     if "id" not in p:
         raise RuntimeError(f"Threads publish failed: {p}")
@@ -199,6 +202,7 @@ def post_facebook(item, cr=None):
                        headers={"Authorization": "OAuth " + tok, "file_url": direct_url(item["url"])}, timeout=300).json()
     if not up.get("success"):
         raise RuntimeError(f"Facebook upload failed: {up}")
+    item["_submitted"] = True
     fin = requests.post(f"https://{host}/{pid}/video_reels", data={
         "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
         "description": item["caption"], "access_token": tok}, timeout=60).json()

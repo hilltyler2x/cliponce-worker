@@ -61,6 +61,21 @@ def note_block(alerts, err):
     save("alerts.json", alerts)
 
 
+def moment(item):
+    """What the clip shows: [source video, start second]. Two different files of the same moment are one post."""
+    vid = item.get("video_id") or item.get("source_url") or item.get("source")
+    start = item.get("start")
+    if not vid:
+        return None
+    if not start:  # start unknown (e.g. a Twitch clip link): only the exact same source counts as the same moment
+        return [str(item.get("source") or item.get("url") or vid).rstrip("/").lower(), 0]
+    return [str(vid).lower(), float(start or 0)]
+
+
+def same_moment(a, b):
+    return bool(a and b) and a[0] == b[0] and abs(float(a[1]) - float(b[1])) <= 60
+
+
 def post_one(item, plat, fn, ledger, by, alerts, brand=None, cr=None):
     """Post one clip to one platform of one brand, unless the ledger says this exact video is already there."""
     st = item.setdefault("posted", {})
@@ -70,9 +85,30 @@ def post_one(item, plat, fn, ledger, by, alerts, brand=None, cr=None):
         st[plat] = ledger[key].get("ref") or "posted"
         log(f"{plat}: {item['id']} is already posted there ({ledger[key].get('by')}), skipping the duplicate")
         return None
-    link = fn(item, cr)
+    mo = moment(item)
+    suffix = key.split(":", 1)[1]
+    for k, v in ledger.items():
+        if isinstance(v, dict) and k.split(":", 1)[-1] == suffix and same_moment(mo, v.get("moment")):
+            st[plat] = v.get("ref") or "posted"
+            log(f"{plat}: {item['id']} shows the same moment as {v.get('id')} already posted there, skipping the duplicate")
+            return None
+    extra = {**({"brand": brand["id"]} if brand and not brand.get("legacy") else {}), **({"moment": mo} if mo else {})}
+    item.pop("_submitted", None)
+    try:
+        link = fn(item, cr)
+    except Exception as e:
+        if not item.pop("_submitted", None):
+            raise
+        # It failed after the final publish call, so the post may be live. Record it and never retry it:
+        # a missing post beats a duplicate (2026-11-30: retries after "failed" posts that were live made duplicates).
+        st[plat] = "uncertain"
+        ledger[key] = {"ref": "uncertain: " + str(e)[:120], "by": by, "id": item["id"], **extra, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+        save("posted_ledger.json", ledger)
+        log(f"{plat}: {item['id']} failed after publishing started, not retrying ({e})")
+        return None
+    item.pop("_submitted", None)
     st[plat] = link
-    ledger[key] = {"ref": link, "by": by, "id": item["id"], **({"brand": brand["id"]} if brand and not brand.get("legacy") else {}), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    ledger[key] = {"ref": link, "by": by, "id": item["id"], **extra, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     save("posted_ledger.json", ledger)
     if plat in META and alerts.pop("meta_blocked", None):
         save("alerts.json", alerts)  # Meta posting works again
