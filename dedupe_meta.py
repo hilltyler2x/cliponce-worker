@@ -79,6 +79,11 @@ def list_all():
     try:
         h, tok = ig_host(), os.environ["IG_TOKEN"]
         uid = os.environ.get("IG_USER_ID") or "me"
+        if "graph.facebook.com" in h:  # same lookup as cliponce.publish.post_instagram
+            pg = requests.get(f"https://{h}/me/accounts", params={"fields": "instagram_business_account", "access_token": tok}, timeout=30).json()
+            igs = [x["instagram_business_account"]["id"] for x in pg.get("data", []) if x.get("instagram_business_account")]
+            if igs:
+                uid = igs[0]
         items = pages(f"https://{h}/{uid}/media", {"fields": "id,caption,media_type,media_product_type,media_url,permalink,timestamp,like_count,comments_count", "limit": 50, "access_token": tok})
         for m in items:
             if m.get("media_type") != "VIDEO":
