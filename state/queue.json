@@ -3055,10 +3055,13 @@
     "made_at": 1796103037,
     "fresh": true,
     "hook": "Fanum can't believe this",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18066046436632225"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_Fanum_UgliestAmericanTitan_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_Fanum_UgliestAmericanTitan.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "501abfc94c2755e8be316c1a2dd52d3de8e74f5a"
   },
   {
     "id": "2026-12-01_tw_lilypichu_AbnegateFlaccidVampi",
