@@ -1,0 +1,32 @@
+name: Dedupe Meta posts
+on:
+  workflow_dispatch:
+    inputs:
+      delete:
+        description: 'Empty to list. JSON of ids to delete, e.g. {"facebook":["1"],"threads":["2"]}'
+        required: false
+        default: ""
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_GRAPH_HOST: ${{ secrets.IG_GRAPH_HOST }}
+      THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+      THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      DELETE: ${{ inputs.delete }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pillow numpy && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: |
+          if [ -z "$DELETE" ]; then python dedupe_meta.py list; else python dedupe_meta.py delete "$DELETE"; fi
+      - uses: actions/upload-artifact@v4
+        with: { name: dedupe-out, path: out/ }
