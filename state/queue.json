@@ -3192,9 +3192,12 @@
     "made_at": 1796212898,
     "fresh": true,
     "hook": "ZoReee did what?",
-    "posted": {},
+    "posted": {
+      "instagram": "instagram media 18122360878988291"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-02/2026-12-02_tw_ZoReee_AmusedKindHornetSmoo_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-02/2026-12-02_tw_ZoReee_AmusedKindHornetSmoo.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "3c50132a340034dce00178745afc92bad0e0adc3"
   }
 ]
