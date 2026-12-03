@@ -1730,10 +1730,13 @@
     "made_at": 1795445597,
     "fresh": true,
     "hook": "CaseOh did what?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18135630361757058"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_caseoh__SmoggyCleverMosquito_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_caseoh__SmoggyCleverMosquito.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "9336dece0824167de8d04c28fe683329cc7cd803"
   },
   {
     "id": "2026-11-23_tw_caseoh__BlueBlitheMarjoramWo",
