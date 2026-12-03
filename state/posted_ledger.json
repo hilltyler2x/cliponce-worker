@@ -1050,5 +1050,15 @@
       6857.0
     ],
     "at": "2026-12-03T17:31:50Z"
+  },
+  "940f54496dc20c73fcd0db5c0b0c44b8d1516920:facebook": {
+    "ref": "https://www.facebook.com/reel/1712803990448433",
+    "by": "cloud schedule",
+    "id": "2026-12-02_tw_saber2080_ExuberantHonorableAr",
+    "moment": [
+      "2947033721",
+      6857.0
+    ],
+    "at": "2026-12-03T17:32:46Z"
   }
 }
