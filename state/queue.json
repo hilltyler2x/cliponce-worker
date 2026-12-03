@@ -2621,7 +2621,8 @@
     "hook": "What did ZoReee just do?",
     "posted": {
       "threads_fails": 1,
-      "threads_error": "graph.threads.net/v1.0 processing timed out"
+      "threads_error": "graph.threads.net/v1.0 processing timed out",
+      "threads": "threads post 18198967831403650"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-28/2026-11-28_tw_ZoReee_ApatheticAggressiveM_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-28/2026-11-28_tw_ZoReee_ApatheticAggressiveM.mp4",
