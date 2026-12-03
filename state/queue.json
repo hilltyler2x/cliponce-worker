@@ -2765,10 +2765,13 @@
     "made_at": 1795993004,
     "fresh": true,
     "hook": "Tminnzy was NOT ready",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18019430690967571"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_Tminnzy_CrazyAdventurousGrou_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_Tminnzy_CrazyAdventurousGrou.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "7637ae028fd7fc00ea4a360ca515745c979aa8c7"
   },
   {
     "id": "2026-11-29_tw_ohnePixel_MuddyHonorableStrawb",
