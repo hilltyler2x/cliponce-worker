@@ -2590,10 +2590,14 @@
     "made_at": 1795904501,
     "fresh": true,
     "hook": "BanksAtkin did what?",
-    "posted": {},
+    "posted": {
+      "threads_fails": 1,
+      "threads_error": "graph.threads.net/v1.0 processing timed out"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-28/2026-11-28_tw_BanksAtkin_StupidCooperativeLat_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-28/2026-11-28_tw_BanksAtkin_StupidCooperativeLat.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "8ebc888f7376d7edb08ddf64f79eb55d52db38af"
   },
   {
     "id": "2026-11-28_tw_ZoReee_ApatheticAggressiveM",
