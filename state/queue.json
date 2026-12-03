@@ -1818,10 +1818,13 @@
     "made_at": 1795460559,
     "fresh": true,
     "hook": "CohhCarnage found what?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17920936794499959"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "7c632f2015c90bfdd6890699e5cbf52c0ba4c6b5"
   },
   {
     "id": "2026-11-23_tw_LIRIK_PlainDiligentOstrich",
