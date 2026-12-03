@@ -2464,10 +2464,13 @@
     "made_at": 1795872134,
     "fresh": true,
     "hook": "AleksLeVO did what?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17975234343196313"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-28/2026-11-28_tw_AleksLeVO_DeterminedTransparen_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-28/2026-11-28_tw_AleksLeVO_DeterminedTransparen.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "0a0321a3d26d2126eb90de97a3a7f556841cc1d8"
   },
   {
     "id": "2026-11-28_tw_saber2080_IncredulousBloodyCra",
