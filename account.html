@@ -308,7 +308,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
     var rec=BR.recommended,lab=BR.labels;
     var conns=BR.platforms.map(function(p){var c=b.connections[p]||{},st,btn='';
       if(c.state==='cloud'){st='<span class="st ok">'+esc(c.handle)+' ✓ '+esc(c.note)+'</span>'}
-      else if(c.state==='connected'){st='<span class="st ok">'+esc(c.handle)+' ✓ Connected'+(p==='tiktok'?(c.settings?'. Posts visible to: '+esc(TTP[c.privacy]||c.privacy):'</span><span class="st warn">Choose your TikTok post settings before ClipOnce can post'):'')+'</span>';btn=(p==='tiktok'?'<button type="button" class="sbtn'+(c.settings?'':' go')+'" data-tt="1">Post settings</button>':'')+'<button type="button" class="sbtn" data-disc="'+p+'">Disconnect</button>'}
+      else if(c.state==='connected'){st='<span class="st ok">'+esc(c.handle)+' ✓ Connected'+(p==='tiktok'?(c.settings?'. Posts visible to: '+esc(TTP[c.privacy]||c.privacy):'</span><span class="st warn">Choose your TikTok post settings before ClipOnce can post'):'')+'</span>';btn=(p==='tiktok'?'<button type="button" class="sbtn'+(c.settings?'':' go')+'" data-tt="1">Post settings</button>':'')+'<a class="sbtn" href="/api/connect?p='+p+'&brand='+b.id+'" title="Sign in with another '+esc(lab[p])+' account for '+esc(b.name)+'">Switch account</a><button type="button" class="sbtn" data-disc="'+p+'">Disconnect</button>'}
       else if(c.state==='connect'){st='<span class="st">Not connected'+(c.note?'. '+esc(c.note):'')+'</span>';btn='<a class="sbtn go" href="/api/connect?p='+p+'&brand='+b.id+'">Connect</a>'}
       else{st='<span class="st">Not connected</span>';btn='<button type="button" class="sbtn go" data-setup="'+p+'">Connect</button>'}
       return '<div class="conn"><b>'+esc(lab[p])+'</b>'+st+btn+'</div>'}).join('');
@@ -318,6 +318,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
       '<label>Game to clip (Twitch category)<input id="bGame" maxlength="80" placeholder="Grand Theft Auto VI" value="'+esc(b.game)+'"></label>'+
       '<label>Creators to follow (Twitch names, comma separated)<input id="bCreators" maxlength="400" placeholder="kaicenat, caseoh_, your own channel" value="'+esc(b.creators)+'"></label></div>'+
       '<div class="sub">Accounts for this brand</div><div class="conns">'+conns+'</div>'+
+      '<p class="hint" style="margin:8px 2px 0;font-size:13px;color:var(--dim)">Each brand posts to its own accounts. Connect signs in with whatever account is already open in this browser, so to use a different one, sign out of that site first or open ClipOnce in a private window, then press Connect or Switch account.</p>'+
       '<div class="sub">Posts per day</div><div class="caps">'+caps+'</div>'+
       '<p class="note" id="capWarn" style="margin-top:8px"></p>'+
       '<div class="sub">Posting hours (New York time)</div><div class="bgrid"><label>From'+hrs('bStart',b.postStart)+'</label><label>Until'+hrs('bEnd',b.postEnd)+'</label>'+
