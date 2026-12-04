@@ -56,10 +56,11 @@ def run_brand(brand, seen, queue):
     legacy = brand.get("legacy")
     bid = "default" if legacy else brand["id"]
     pre = "" if legacy else bid[:8] + ":"  # seen keys per brand, so two brands can use the same moment
-    game = short_game(brand.get("game")) if not legacy else "GTA 6"
-    games = None if legacy else ([brand["game"]] if brand.get("game") else None)
+    names = [g.strip() for g in (brand.get("game") or "").split(",") if g.strip()]
+    game = (short_game(names[0]) if names else "") if not legacy else "GTA 6"
+    games = None if legacy else (names or None)
     creators = None if legacy else (brand.get("creators") or None)
-    tag = "#" + re.sub(r"[^A-Za-z0-9]", "", game)
+    tag = "#" + re.sub(r"[^A-Za-z0-9]", "", game) if game else "#Gaming"
     log(f"--- {brand['name']}: {game}{' from ' + ', '.join(creators) if creators else ''}")
     # Runs every 30 minutes. Goal: be FIRST. Only moments from the last few hours, ranked by how fast
     # viewers are piling onto them (views per hour), big creators first, a couple per run.
@@ -136,7 +137,7 @@ def run_brand(brand, seen, queue):
             quote = max((x[2] for x in cues), key=len, default="")[:90]
             pname, hook = thumb.pretty_name(who), thumb.name_hook(who, kind, cid)
             if not legacy:
-                hook = hook.replace("GTA 6", game)
+                hook = hook.replace("GTA 6", game or "the game")
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
             out = render.render(src, ass, work / (name + ".mp4"), length)
@@ -185,8 +186,9 @@ def run_vods(brand, seen, queue):
     so a backlog of old streams turns into a steady stream of posts."""
     from link_job import peaks
     bid, pre = brand["id"], brand["id"][:8] + ":"
-    game = short_game(brand.get("game"))
-    tag = "#" + re.sub(r"[^A-Za-z0-9]", "", game)
+    names = [g.strip() for g in (brand.get("game") or "").split(",") if g.strip()]
+    game = short_game(names[0]) if names else ""
+    tag = "#" + re.sub(r"[^A-Za-z0-9]", "", game) if game else "#Gaming"
     per_day = max(list((brand.get("caps") or {}).values()) + [1]) + 2
     todays = [q for q in queue if q.get("created") == today() and (q.get("brand") or "default") == bid]
     target = max(0, min(CONFIG.get("vod_per_run", 2), per_day - len(todays)))
@@ -267,7 +269,7 @@ def run_vods(brand, seen, queue):
                 continue
             kind = kind_for(title + " " + said)
             quote = max((x[2] for x in cues), key=len, default="")[:90]
-            pname, hook = thumb.pretty_name(who), thumb.name_hook(who, kind, name).replace("GTA 6", game)
+            pname, hook = thumb.pretty_name(who), thumb.name_hook(who, kind, name).replace("GTA 6", game or "the game")
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
             out = render.render(src, ass, work / (name + ".mp4"), length)
