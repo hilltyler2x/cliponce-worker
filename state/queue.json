@@ -1686,10 +1686,13 @@
     "made_at": 1795429607,
     "fresh": true,
     "hook": "What did Promised Consort Abearbis just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18114622292629207"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_Promised_Consort_Abearbi_DullCreativeZucchini_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_Promised_Consort_Abearbi_DullCreativeZucchini.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "4c239c539c7ec587d08cfa2c68a48dacbb22c1c9"
   },
   {
     "id": "2026-11-23_tw_Promised_Consort_Abearbi_ProtectiveNastyHorne",
