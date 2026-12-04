@@ -1620,10 +1620,13 @@
     "made_at": 1795411187,
     "fresh": true,
     "hook": "xQc did what?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18094089659244609"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_xQc_MoralLivelyMouseTake_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_xQc_MoralLivelyMouseTake.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "e007a7ae411670aeaa5f9919c530628cea657bf9"
   },
   {
     "id": "2026-11-23_tw_xQc_DullPrettyCaterpilla",
