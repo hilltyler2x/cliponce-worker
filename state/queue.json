@@ -1598,10 +1598,13 @@
     "made_at": 1795396755,
     "fresh": true,
     "hook": "Drupy876 was NOT ready",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18185323867427564"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_drupy876_OutstandingFairCobbl_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_drupy876_OutstandingFairCobbl.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "8761e91cd0c1ef9bf2bffd82451414a550da6ae0"
   },
   {
     "id": "2026-11-23_tw_xQc_MoralLivelyMouseTake",
