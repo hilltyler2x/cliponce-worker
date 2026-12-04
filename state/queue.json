@@ -1642,10 +1642,13 @@
     "made_at": 1795418551,
     "fresh": true,
     "hook": "What did xQc just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17968932774238861"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_xQc_DullPrettyCaterpilla_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_xQc_DullPrettyCaterpilla.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "0984683384c039dc8039e90b9d12efb084d354d3"
   },
   {
     "id": "2026-11-23_tw_eviemeowie_AlertColdCheetahEleG",
