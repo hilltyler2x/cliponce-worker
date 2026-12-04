@@ -45,6 +45,11 @@ def main():
             run_brand(brand, seen, queue)
         except Exception as e:
             log(f"{brand['name']}: autopilot failed: {e}")
+        if not brand.get("legacy") and brand.get("creators"):
+            try:
+                run_vods(brand, seen, queue)
+            except Exception as e:
+                log(f"{brand['name']}: past streams failed: {e}")
 
 
 def run_brand(brand, seen, queue):
@@ -165,6 +170,135 @@ def run_brand(brand, seen, queue):
     save("seen.json", seen)
     save("queue.json", queue)
     log(f"done: {made} new Twitch clips")
+
+
+def _secs(d):
+    """Twitch video duration like '3h2m10s' -> seconds."""
+    m = re.fullmatch(r"(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?", d or "")
+    return sum(int(x or 0) * k for x, k in zip(m.groups(), (3600, 60, 1))) if m else 0
+
+
+def run_vods(brand, seen, queue):
+    """Past streams: for each followed creator, go through their saved Twitch broadcasts (newest first),
+    find the moments viewers clipped (or, with few viewer clips, the loudest reactions in the audio),
+    and cut them from the broadcast. Fills whatever is left of the brand's daily clip budget, a few per run,
+    so a backlog of old streams turns into a steady stream of posts."""
+    from link_job import peaks
+    bid, pre = brand["id"], brand["id"][:8] + ":"
+    game = short_game(brand.get("game"))
+    tag = "#" + re.sub(r"[^A-Za-z0-9]", "", game)
+    per_day = max(list((brand.get("caps") or {}).values()) + [1]) + 2
+    todays = [q for q in queue if q.get("created") == today() and (q.get("brand") or "default") == bid]
+    target = max(0, min(CONFIG.get("vod_per_run", 2), per_day - len(todays)))
+    if not target:
+        log(f"{brand['name']}: past streams, daily budget already used")
+        return
+    pending = load("vod_moments.json", {})
+    mine = [m for m in pending.get(bid, []) if (pre + f"twvod:{m['video_id']}:{int(m['offset'] // 60)}") not in seen]
+    work = OUT / today()
+    if len(mine) < target:
+        # Scan one more broadcast we have not looked at yet.
+        users = twitch.get("/users", login=[c.lower() for c in brand["creators"]][:100])
+        for u in users:
+            vids = twitch.get("/videos", user_id=u["id"], type="archive", first=20)
+            fresh = [v for v in vids if (pre + "vodscan:" + v["id"]) not in seen and _secs(v.get("duration")) >= 300]
+            if not fresh:
+                continue
+            v = fresh[0]
+            seen[pre + "vodscan:" + v["id"]] = today()
+            dur = _secs(v.get("duration"))
+            marks = []
+            try:
+                end = (dt.datetime.strptime(v["created_at"], "%Y-%m-%dT%H:%M:%SZ") + dt.timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ")
+                for c in twitch.get("/clips", broadcaster_id=u["id"], started_at=v["created_at"], ended_at=end, first=100):
+                    if str(c.get("video_id")) == str(v["id"]) and c.get("vod_offset") is not None and not is_blocked(c.get("title")):
+                        marks.append({"offset": float(c["vod_offset"]), "len": float(c.get("duration") or 25), "title": c.get("title") or "",
+                                      "views": c.get("view_count") or 0, "why": f"{c.get('view_count')} views on a viewer clip"})
+            except Exception as e:
+                log("past stream clip lookup failed:", e)
+            if len(marks) < 3:
+                # Few viewer clips: listen for the biggest reactions (last 4 hours of the broadcast at most).
+                try:
+                    a = max(0.0, dur - 4 * 3600)
+                    aud = work / "vodaudio" / v["id"]
+                    aud.parent.mkdir(parents=True, exist_ok=True)
+                    from cliponce.common import run as sh, ytdlp_base
+                    sh(ytdlp_base() + ["-f", "audio_only/ba/worst", "-o", str(aud) + ".%(ext)s", "--download-sections", f"*{a:.0f}-{dur:.0f}",
+                                       f"https://www.twitch.tv/videos/{v['id']}"], timeout=1500)
+                    for t, _, r in peaks(sorted(aud.parent.glob(v["id"] + ".*"))[0], a)[:8]:
+                        marks.append({"offset": max(0.0, t - 12), "len": 26, "title": v.get("title") or "", "views": 0, "why": f"big reaction ({r}x louder than usual)"})
+                except Exception as e:
+                    log("past stream audio scan failed:", str(e)[-200:])
+            marks.sort(key=lambda m: -m["views"])
+            kept = []
+            for m in marks:
+                if all(abs(m["offset"] - k["offset"]) > 60 for k in kept):
+                    kept.append(m)
+            for m in kept[:10]:
+                m.update({"video_id": v["id"], "who": u.get("display_name") or u["login"], "vtitle": v.get("title") or ""})
+            mine += kept[:10]
+            log(f"{brand['name']}: past stream {v['id']} ({v.get('title', '')[:60]}): {len(kept[:10])} moments")
+            break
+    made = 0
+    for m in list(mine):
+        if made >= target:
+            break
+        mine.remove(m)
+        vodkey = pre + f"twvod:{m['video_id']}:{int(m['offset'] // 60)}"
+        if vodkey in seen:
+            continue
+        seen[vodkey] = today()
+        who, handle = m["who"], m["who"].replace(" ", "")
+        title = m["title"] or m["vtitle"]
+        name = f"{today()}_tw_{safe_name(handle, 24)}_v{m['video_id']}_{int(m['offset'])}_{bid[:6]}"
+        src_url = f"https://www.twitch.tv/videos/{m['video_id']}"
+        start = max(0.0, m["offset"] - 6)
+        end = start + min(m["len"] + 12, 58)
+        try:
+            src = render.download_section(src_url, start, end, work / "src" / name, timeout=400)
+            length = end - start
+            cues = transcribe(src)
+            said = " ".join(x[2] for x in cues)
+            if is_blocked(said) or RISKY.search(said) or RISKY.search(title):
+                log("skipped, adult or unsafe talk in the clip:", title)
+                continue
+            if not m["views"] and len(said.split()) < 4:
+                log("skipped, quiet moment:", name)
+                continue
+            kind = kind_for(title + " " + said)
+            quote = max((x[2] for x in cues), key=len, default="")[:90]
+            pname, hook = thumb.pretty_name(who), thumb.name_hook(who, kind, name).replace("GTA 6", game)
+            ass = work / (name + ".ass")
+            render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
+            out = render.render(src, ass, work / (name + ".mp4"), length)
+        except Exception as e:
+            log("past stream render failed:", str(e)[-300:])
+            continue
+        cap = "\n".join(x for x in [f"{hook} {EMOJI.get(kind, '🎮')}", f"“{quote}”" if quote else (f"“{title}”" if title else ""),
+                                   f"🎥 {pname} (twitch.tv/{handle.lower()})", f"{tag} #Twitch #Gaming"] if x)
+        meta = {"id": name, "video_id": m["video_id"], "source": src_url, "creator": who, "handle": handle,
+                "start": start, "end": end, "kind": kind, "score": m["views"], "why": ("Past stream: " + m["why"])[:160],
+                "caption": cap, "title": hook[:95], "created": today(), "made_at": int(time.time()),
+                "fresh": False, "hook": hook, "posted": {}, "brand": bid, "game": game, "past": True}
+        cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, quote, kind, f"{pname} on Twitch", length, around=6 + m["len"] / 2, hook=hook)
+        if os.environ.get("GITHUB_ACTIONS"):
+            from cliponce.publish import host
+            try:
+                if cover:
+                    meta["thumb"] = host(cover, "clips-" + today())
+                meta["url"] = host(out, "clips-" + today())
+            except Exception as e:
+                log("could not host clip:", e)
+        queue.append(meta)
+        made += 1
+        log("past stream clip ready:", name, kind, "|", title[:80])
+        save("seen.json", seen)
+        save("queue.json", queue)
+    pending[bid] = mine[:60]
+    save("vod_moments.json", pending)
+    save("seen.json", seen)
+    save("queue.json", queue)
+    log(f"{brand['name']}: {made} past stream clips")
 
 
 if __name__ == "__main__":
