@@ -1140,5 +1140,15 @@
       943.0
     ],
     "at": "2026-12-03T22:21:25Z"
+  },
+  "28dd25b441be9a67b6af554f527b66823d966ae3:instagram": {
+    "ref": "instagram media 18120561992086973",
+    "by": "cloud schedule",
+    "id": "2026-12-04_tw_PatStaresAt_SarcasticAltruisticS",
+    "moment": [
+      "https://www.twitch.tv/patstaresat/clip/sarcasticaltruisticshrimpbirb-f5wthhey638n9nyo",
+      0
+    ],
+    "at": "2026-12-04T13:02:23Z"
   }
 }

@@ -3627,9 +3627,12 @@
     "made_at": 1796359694,
     "fresh": true,
     "hook": "PatStaresAt did what?",
-    "posted": {},
+    "posted": {
+      "instagram": "instagram media 18120561992086973"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-04/2026-12-04_tw_PatStaresAt_SarcasticAltruisticS_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-04/2026-12-04_tw_PatStaresAt_SarcasticAltruisticS.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "28dd25b441be9a67b6af554f527b66823d966ae3"
   }
 ]
