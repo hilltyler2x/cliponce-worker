@@ -315,7 +315,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
     var caps=BR.platforms.map(function(p){var v=b.caps[p]||0,r=rec[p];return '<label>'+esc(lab[p])+'<input type="number" min="0" max="20" inputmode="numeric" data-cap="'+p+'" value="'+v+'"><small data-capnote="'+p+'"'+(v>r[1]?' class="warn"':'')+'>'+(v>r[1]?'Above the safe '+r[0]+' to '+r[1]+' a day':'Recommended '+r[0]+' to '+r[1]+' a day')+'</small></label>'}).join('');
     var hrs=function(id,val){return '<select id="'+id+'">'+HOURS.map(function(h){return '<option value="'+h+'"'+(h===val?' selected':'')+'>'+hourLabel(h)+'</option>'}).join('')+'</select>'};
     $('brandEdit').innerHTML='<div class="bgrid"><label>Brand name<input id="bName" maxlength="40" value="'+esc(b.name)+'"></label>'+
-      '<label>Game to clip (Twitch category)<input id="bGame" maxlength="80" placeholder="Grand Theft Auto VI" value="'+esc(b.game)+'"></label>'+
+      '<label>Games to clip (Twitch categories, comma separated, blank for any game)<input id="bGame" maxlength="200" placeholder="Grand Theft Auto VI, Fortnite" value="'+esc(b.game)+'"></label>'+
       '<label>Creators to follow (Twitch names, comma separated)<input id="bCreators" maxlength="400" placeholder="kaicenat, caseoh_, your own channel" value="'+esc(b.creators)+'"></label></div>'+
       '<div class="sub">Accounts for this brand</div><div class="conns">'+conns+'</div>'+
       '<p class="hint" style="margin:8px 2px 0;font-size:13px;color:var(--dim)">Each brand posts to its own accounts. Connect signs in with whatever account is already open in this browser, so to use a different one, sign out of that site first or open ClipOnce in a private window, then press Connect or Switch account.</p>'+
