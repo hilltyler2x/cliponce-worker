@@ -1180,5 +1180,15 @@
       14426.0
     ],
     "at": "2026-12-04T13:05:45Z"
+  },
+  "041271340e3b505571a7009bd7e1bfbd98b88d1e:facebook": {
+    "ref": "https://www.facebook.com/reel/1158936596548513",
+    "by": "cloud schedule",
+    "id": "2026-11-30_tw_Joe_Bartolozzi_CuriousVictoriousTap",
+    "moment": [
+      "2945510375",
+      13962.0
+    ],
+    "at": "2026-12-04T13:06:34Z"
   }
 }
