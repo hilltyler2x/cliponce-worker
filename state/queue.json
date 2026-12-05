@@ -1532,10 +1532,13 @@
     "made_at": 1795380792,
     "fresh": true,
     "hook": "Jerma985 did what?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18291588841293481"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Jerma985_InventiveRelievedHer_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Jerma985_InventiveRelievedHer.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "65fb8f8642676dcb77776900a7eba4400bb0e100"
   },
   {
     "id": "2026-11-22_tw_ohnePixel_JazzyNiceRadicchioHa",
