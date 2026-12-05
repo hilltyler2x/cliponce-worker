@@ -1576,10 +1576,13 @@
     "made_at": 1795387745,
     "fresh": true,
     "hook": "xQc did what?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18195850924360649"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_xQc_KathishVivaciousBadg_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_xQc_KathishVivaciousBadg.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "1565a9a8c8667f98bb244677f6f454fef3349e75"
   },
   {
     "id": "2026-11-23_tw_drupy876_OutstandingFairCobbl",
