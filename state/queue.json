@@ -3810,5 +3810,30 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-05/2026-12-05_tw_hillty1er_v2949064957_2124_3e0e2f_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-05/2026-12-05_tw_hillty1er_v2949064957_2124_3e0e2f.mp4",
     "namehook": true
+  },
+  {
+    "id": "2026-12-05_tw_hillty1er_v2949064957_7206_3e0e2f",
+    "video_id": "2949064957",
+    "source": "https://www.twitch.tv/videos/2949064957",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 7200,
+    "end": 7238,
+    "kind": "Insane moment",
+    "score": 0,
+    "why": "Past stream: big reaction (11.96x louder than usual)",
+    "caption": "Hillty1er did what? 🎮\n“Yeah, well I'd have rain this one was rain earlier again”\n🎥 Hillty1er (twitch.tv/hillty1er)\n#gta #Twitch #Gaming",
+    "title": "Hillty1er did what?",
+    "created": "2026-12-05",
+    "made_at": 1796434502,
+    "fresh": false,
+    "hook": "Hillty1er did what?",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "gta",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-05/2026-12-05_tw_hillty1er_v2949064957_7206_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-05/2026-12-05_tw_hillty1er_v2949064957_7206_3e0e2f.mp4",
+    "namehook": true
   }
 ]
