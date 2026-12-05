@@ -3854,10 +3854,13 @@
     "made_at": 1796459766,
     "fresh": true,
     "hook": "Saber2080 did what?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18113556737365064"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-05/2026-12-05_tw_saber2080_BloodyRealHamsterCei_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-05/2026-12-05_tw_saber2080_BloodyRealHamsterCei.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "6c3cd00dbaf3a9f392a75b3a766d13fe0b4a67a5"
   },
   {
     "id": "2026-12-05_tw_saber2080_HumbleGoodChamoisGra",
