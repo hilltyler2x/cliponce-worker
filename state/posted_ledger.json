@@ -1300,5 +1300,15 @@
       3868.0
     ],
     "at": "2026-12-05T13:03:06Z"
+  },
+  "1a3a1775c955d6288d4efa829b3ef7168743a0bc:facebook": {
+    "ref": "https://www.facebook.com/reel/1707472964331912",
+    "by": "cloud schedule",
+    "id": "2026-12-05_tw_saber2080_HumbleGoodChamoisGra",
+    "moment": [
+      "2949656685",
+      3868.0
+    ],
+    "at": "2026-12-05T13:03:42Z"
   }
 }
