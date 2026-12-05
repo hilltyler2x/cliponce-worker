@@ -3875,9 +3875,12 @@
     "made_at": 1796465233,
     "fresh": true,
     "hook": "Saber2080 can't believe this",
-    "posted": {},
+    "posted": {
+      "instagram": "instagram media 17936414739422500"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-05/2026-12-05_tw_saber2080_HumbleGoodChamoisGra_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-05/2026-12-05_tw_saber2080_HumbleGoodChamoisGra.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "1a3a1775c955d6288d4efa829b3ef7168743a0bc"
   }
 ]
