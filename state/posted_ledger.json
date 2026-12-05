@@ -1340,5 +1340,15 @@
       0
     ],
     "at": "2026-12-05T17:08:17Z"
+  },
+  "a4f8bc535cb5ee3713de0fcd76a0c96f3f4eb4cb:facebook": {
+    "ref": "https://www.facebook.com/reel/4305037263129135",
+    "by": "cloud schedule",
+    "id": "2026-12-05_tw_CohhCarnage_CoyTenderDelicataSal",
+    "moment": [
+      "https://www.twitch.tv/cohhcarnage/clip/coytenderdelicatasaltbae-i8lqdxredy67gr1z",
+      0
+    ],
+    "at": "2026-12-05T17:09:04Z"
   }
 }
