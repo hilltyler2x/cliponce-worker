@@ -266,7 +266,13 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
   $('mdl').addEventListener('click',function(e){if(e.target===$('mdl'))closeModal()});
   function showAlerts(){
     fetch('https://raw.githubusercontent.com/'+WORKER+'/main/state/alerts.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():{}}).then(function(a){
-      if(a&&a.meta_blocked){$('autoAlert').hidden=false;$('autoAlert').textContent=a.meta_blocked.message+' Paused since '+new Date(a.meta_blocked.since*1000).toLocaleString()+'.'}
+      var msg=[];
+      if(a&&a.meta_blocked)msg.push(a.meta_blocked.message+' Paused since '+new Date(a.meta_blocked.since*1000).toLocaleString()+'.');
+      var ab=activeBrand(),st=ab&&a&&a.brands&&a.brands[ab.id];
+      if(st&&st.platforms){var lab=(BR&&BR.labels)||{},why=Object.keys(st.platforms).map(function(p){return (lab[p]||p)+': '+st.platforms[p]+'.'});
+        var live=(st.live||[]).filter(function(p){return !st.platforms[p]});
+        if(why.length)msg.push('Why clips are waiting. '+why.join(' ')+(live.length?'':' Connect Instagram, Facebook or Threads above to start posting right away.'))}
+      if(msg.length){$('autoAlert').hidden=false;$('autoAlert').textContent=msg.join(' ')}else{$('autoAlert').hidden=true}
     }).catch(function(){});
   }
   function showAuto(){
@@ -286,7 +292,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
         hook=String(hook).replace(/[^\x20-\u2FFF]/g,'').trim();
         var poster=c.thumb?' poster="'+esc(c.thumb)+'"':'';
         var src=esc(c.url)+(c.thumb?'':'#t=2');
-        return '<div class="ac">'+(c.url?'<video src="'+src+'"'+poster+' controls playsinline preload="'+(c.thumb?'none':'metadata')+'"></video>':'')+'<b>'+esc(hook)+'</b><span>'+esc(c.kind)+' from '+esc(plainName(c.creator||c.handle))+'\u2019s stream</span><a href="'+esc(c.source)+'" target="_blank" rel="noopener">Watch the original</a><div class="tags">'+tags+'</div><div class="acts"><button type="button" data-act="edit" data-id="'+esc(c.id)+'">Edit</button><button type="button" class="go" data-act="post" data-id="'+esc(c.id)+'"'+(done.length>=3?' disabled':'')+'>Post</button></div></div>'}).join('');
+        return '<div class="ac">'+(c.url?'<video src="'+src+'"'+poster+' controls playsinline preload="'+(c.thumb?'none':'metadata')+'"></video>':'')+'<b>'+esc(c.desc&&c.title?c.title:hook)+'</b><span>'+(c.desc?esc(c.desc):esc(c.kind)+' from '+esc(plainName(c.creator||c.handle))+'\u2019s stream')+'</span><a href="'+esc(c.source)+'" target="_blank" rel="noopener">Watch the original</a><div class="tags">'+tags+'</div><div class="acts"><button type="button" data-act="edit" data-id="'+esc(c.id)+'">Edit</button><button type="button" class="go" data-act="post" data-id="'+esc(c.id)+'"'+(done.length>=3?' disabled':'')+'>Post</button></div></div>'}).join('');
     }).catch(function(){$('autoNote').textContent='The cloud autopilot is not connected yet. Once it is, its clips and where they were posted show up here.'});
   }
   // ---------- brands ----------
@@ -313,7 +319,8 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
       else if(c.state==='connect'){st='<span class="st">Not connected'+(c.note?'. '+esc(c.note):'')+'</span>';btn='<a class="sbtn go" href="/api/connect?p='+p+'&brand='+b.id+'">Connect</a>'}
       else{st='<span class="st">Not connected</span>';btn='<button type="button" class="sbtn go" data-setup="'+p+'">Connect</button>'}
       return '<div class="conn"><b>'+esc(lab[p])+'</b>'+st+btn+'</div>'}).join('');
-    var caps=BR.platforms.map(function(p){var v=b.caps[p]||0,r=rec[p];return '<label>'+esc(lab[p])+'<input type="number" min="0" max="20" inputmode="numeric" data-cap="'+p+'" value="'+v+'"><small data-capnote="'+p+'"'+(v>r[1]?' class="warn"':'')+'>'+(v>r[1]?'Above the safe '+r[0]+' to '+r[1]+' a day':'Recommended '+r[0]+' to '+r[1]+' a day')+'</small></label>'}).join('');
+    var cm=BR.capMax;
+    var caps=BR.platforms.map(function(p){var v=b.caps[p]||0,r=rec[p];return '<label>'+esc(lab[p])+'<input type="number" min="0" max="'+(cm?cm[p]:999)+'" inputmode="numeric" data-cap="'+p+'" value="'+v+'"><small data-capnote="'+p+'"'+(v>r[1]?' class="warn"':'')+'>'+(v>r[1]?'Above the safe '+r[0]+' to '+r[1]+' a day':'Recommended '+r[0]+' to '+r[1]+' a day')+'</small></label>'}).join('');
     var hrs=function(id,val){return '<select id="'+id+'">'+HOURS.map(function(h){return '<option value="'+h+'"'+(h===val?' selected':'')+'>'+hourLabel(h)+'</option>'}).join('')+'</select>'};
     $('brandEdit').innerHTML='<div class="bgrid"><label>Brand name<input id="bName" maxlength="40" value="'+esc(b.name)+'"></label>'+
       '<label>Games to clip (Twitch categories, comma separated, blank for any game)<input id="bGame" maxlength="200" placeholder="Grand Theft Auto VI, Fortnite" value="'+esc(b.game)+'"></label>'+
@@ -322,6 +329,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
       '<p class="hint" style="margin:8px 2px 0;font-size:13px;color:var(--dim)">Each brand posts to its own accounts. Connect signs in with whatever account is already open in this browser, so to use a different one, sign out of that site first or open ClipOnce in a private window, then press Connect or Switch account.</p>'+
       '<div class="sub">Posts per day</div><div class="caps">'+caps+'</div>'+
       '<p class="note" id="capWarn" style="margin-top:8px"></p>'+
+      '<p class="note" style="margin-top:4px">'+(cm?'Your plan posts up to '+BR.platforms.map(function(p){return cm[p]+' on '+esc(lab[p])}).join(', ')+' a day per brand. Bigger plans post more.':'Your own brands have no daily limit. Any number above 0 turns that platform on, and every waiting clip goes out, spaced 1 to 2 hours apart so the platforms never read it as spam.')+'</p>'+
       '<div class="sub">Posting hours (New York time)</div><div class="bgrid"><label>From'+hrs('bStart',b.postStart)+'</label><label>Until'+hrs('bEnd',b.postEnd)+'</label>'+
       '<label class="chk" style="align-self:end;padding-bottom:12px"><input type="checkbox" id="bPaused"'+(b.paused?' checked':'')+'> Pause posting for this brand</label></div>'+
       '<div class="row" style="margin-top:20px"><div class="err" id="bErr" role="alert" style="margin:0"></div><div style="display:flex;gap:10px;flex-wrap:wrap">'+
