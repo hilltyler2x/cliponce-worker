@@ -1510,5 +1510,15 @@
       13040.0
     ],
     "at": "2026-12-06T21:42:38Z"
+  },
+  "ff28a9ba860623dfe1bb4ac412d6b7912012c489:facebook": {
+    "ref": "https://www.facebook.com/reel/1192682970366372",
+    "by": "cloud schedule",
+    "id": "2026-12-06_tw_ZoReee_PoorJazzySwordRlyTho",
+    "moment": [
+      "2947515960",
+      13040.0
+    ],
+    "at": "2026-12-06T21:43:12Z"
   }
 }
