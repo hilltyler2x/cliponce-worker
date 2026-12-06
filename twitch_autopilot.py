@@ -2,7 +2,7 @@
 the streamer's own VOD, caption them and queue them. Originals only, every clip credits the streamer."""
 import datetime as dt, json, os, sys, time
 from cliponce.common import OUT, CONFIG, load, save, today, safe_name, log, is_blocked, is_secondhand, SKIP_CHANNELS
-from cliponce import render, twitch, thumb
+from cliponce import render, twitch, thumb, headline
 from cliponce.moments import kind_of, score_text, EMOJI
 import re
 RISKY = re.compile(r"\b(want the ban|get(ting)? banned|bann?able|tos|dancer|dancing for|twerk\w*|thong|bikini|boobs?|cleavage|sexy|hooker|escort|prostitut\w*)\b", re.I)
@@ -21,6 +21,14 @@ def kind_for(title):
             return label
     k = kind_of(t)
     return k if k != "Crazy detail" else "Insane moment"
+
+
+def package(cues, who, game, clip_title, stream_title, seed, queue, bid, src, length, kind):
+    """This clip's own hook, title and one-line description, written from what happens in it (free, no Claude)."""
+    h = headline.make(cues, creator=who, game=game or "GTA 6", clip_title=clip_title, stream_title=stream_title, seed=seed,
+                      recent=headline.recent_for(queue, bid), video=src, length=length, kind=kind)
+    log(f"headline ({h['by']}): {h['hook']} | {h['title']}")
+    return h
 
 
 def short_game(game):
@@ -135,9 +143,9 @@ def run_brand(brand, seen, queue):
                 continue
             kind = kind_for(title + " " + " ".join(x[2] for x in cues))
             quote = max((x[2] for x in cues), key=len, default="")[:90]
-            pname, hook = thumb.pretty_name(who), thumb.name_hook(who, kind, cid)
-            if not legacy:
-                hook = hook.replace("GTA 6", game or "the game")
+            pname = thumb.pretty_name(who)
+            pk = package(cues, who, game, title, "", cid, queue, bid, src, length, kind)
+            hook = pk["hook"]
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
             out = render.render(src, ass, work / (name + ".mp4"), length)
@@ -145,13 +153,13 @@ def run_brand(brand, seen, queue):
             log("twitch render failed:", e)
             continue
         quote = max((x[2] for x in cues), key=len, default="")[:90]
-        cap = "\n".join(x for x in [f"{hook} {EMOJI.get(kind, '🎮')}", f"“{quote}”" if quote else f"“{title}”",
+        cap = "\n".join(x for x in [f"{pk['title']} {EMOJI.get(kind, '🎮')}", pk["line"],
                                    f"🎥 Credit: {pname} (twitch.tv/{handle.lower()})", ("#GTA6 #GTAVI #Twitch #Gaming" if legacy else f"{tag} #Twitch #Gaming")] if x)
         meta = {"id": name, "video_id": c.get("video_id"), "source": src_url, "creator": who, "handle": handle,
                 "start": start, "end": end, "kind": kind, "score": c.get("view_count"),
                 "why": f"{c.get('view_count')} views in {c['_age_h']:.1f} h on the Twitch clip of this moment: {title}"[:160],
-                "caption": cap, "title": hook[:95], "created": today(), "made_at": int(time.time()),
-                "fresh": True, "hook": hook, "posted": {}, **({} if legacy else {"brand": bid, "game": game})}
+                "caption": cap, "title": pk["title"][:95], "desc": pk["line"], "headline_by": pk["by"], "namehook": True,
+                "created": today(), "made_at": int(time.time()), "fresh": True, "hook": hook, "posted": {}, **({} if legacy else {"brand": bid, "game": game})}
         cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, quote, kind, f"{pname} on Twitch",
                                 length, around=(6 + dur / 2) if c.get("video_id") else dur / 2, hook=hook)
         if os.environ.get("GITHUB_ACTIONS"):
@@ -269,19 +277,21 @@ def run_vods(brand, seen, queue):
                 continue
             kind = kind_for(title + " " + said)
             quote = max((x[2] for x in cues), key=len, default="")[:90]
-            pname, hook = thumb.pretty_name(who), thumb.name_hook(who, kind, name).replace("GTA 6", game or "the game")
+            pname = thumb.pretty_name(who)
+            pk = package(cues, who, game, m["title"] if m["views"] else "", m["vtitle"], name, queue, bid, src, length, kind)
+            hook = pk["hook"]
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
             out = render.render(src, ass, work / (name + ".mp4"), length)
         except Exception as e:
             log("past stream render failed:", str(e)[-300:])
             continue
-        cap = "\n".join(x for x in [f"{hook} {EMOJI.get(kind, '🎮')}", f"“{quote}”" if quote else (f"“{title}”" if title else ""),
+        cap = "\n".join(x for x in [f"{pk['title']} {EMOJI.get(kind, '🎮')}", pk["line"],
                                    f"🎥 {pname} (twitch.tv/{handle.lower()})", f"{tag} #Twitch #Gaming"] if x)
         meta = {"id": name, "video_id": m["video_id"], "source": src_url, "creator": who, "handle": handle,
                 "start": start, "end": end, "kind": kind, "score": m["views"], "why": ("Past stream: " + m["why"])[:160],
-                "caption": cap, "title": hook[:95], "created": today(), "made_at": int(time.time()),
-                "fresh": False, "hook": hook, "posted": {}, "brand": bid, "game": game, "past": True}
+                "caption": cap, "title": pk["title"][:95], "desc": pk["line"], "headline_by": pk["by"], "namehook": True,
+                "created": today(), "made_at": int(time.time()), "fresh": False, "hook": hook, "posted": {}, "brand": bid, "game": game, "past": True}
         cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, quote, kind, f"{pname} on Twitch", length, around=6 + m["len"] / 2, hook=hook)
         if os.environ.get("GITHUB_ACTIONS"):
             from cliponce.publish import host

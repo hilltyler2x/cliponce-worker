@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  models: read      # free GitHub Models for clip headlines (no Claude, no paid AI)
   id-token: write   # lets the worker prove to cliponce.vercel.app that it is this repo's run (brand list)
 concurrency:
   group: state
@@ -15,6 +16,7 @@ jobs:
     timeout-minutes: 40
     env:
       GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
       EXTRA_PIP: faster-whisper
       TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
       TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
@@ -35,6 +37,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: bash .github/workflows/setup.sh
       - run: python twitch_autopilot.py
+      - run: python rehead.py 3 || true
       - run: python backfill_covers.py || true
       - run: python post_queue.py
       - name: Save state

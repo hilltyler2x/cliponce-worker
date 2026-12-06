@@ -8,6 +8,7 @@ on:
 run-name: "Clip action ${{ inputs.id }}"
 permissions:
   contents: write
+  models: read      # free GitHub Models for clip headlines (no Claude, no paid AI)
   id-token: write   # lets the worker prove to cliponce.vercel.app that it is this repo's run (brand list)
 concurrency:
   group: state

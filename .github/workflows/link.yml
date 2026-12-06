@@ -8,6 +8,7 @@ on:
 run-name: "Link job ${{ inputs.job_id }}"
 permissions:
   contents: write
+  models: read      # free GitHub Models for clip headlines (no Claude, no paid AI)
 jobs:
   run:
     runs-on: ubuntu-latest

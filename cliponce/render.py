@@ -96,18 +96,102 @@ def download_section(url, start, end, dest: Path, timeout=900):
     return got[0]
 
 
-def render(src: Path, ass: Path, out: Path, length: float):
+CAM_H = 520  # facecam panel height when the stream shows the creator's face
+
+
+def detect_facecam(src, length, samples=10):
+    """Find the streamer's webcam in a landscape stream: a face that stays in the same spot across the clip
+    (in-game faces move around, a facecam does not). Returns a crop box (x, y, w, h) in source pixels, or None.
+    Free and local: OpenCV's bundled face detector, no network."""
+    try:
+        import cv2
+    except Exception:
+        return None
+    cap = cv2.VideoCapture(str(src))
+    fw, fh = cap.get(cv2.CAP_PROP_FRAME_WIDTH), cap.get(cv2.CAP_PROP_FRAME_HEIGHT)
+    if not fw or not fh or fw < fh * 1.2:
+        cap.release()
+        return None  # already vertical or square: nothing to split
+    det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    prof = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_profileface.xml")
+    hits = []
+    for i in range(samples):
+        cap.set(cv2.CAP_PROP_POS_MSEC, 1000 * length * (i + 0.5) / samples)
+        ok, fr = cap.read()
+        if not ok:
+            continue
+        g = cv2.equalizeHist(cv2.cvtColor(fr, cv2.COLOR_BGR2GRAY))
+        mn = int(fh * 0.06)
+        found = list(det.detectMultiScale(g, 1.1, 6, minSize=(mn, mn), maxSize=(int(fh * 0.45),) * 2))
+        if not found:
+            found = list(prof.detectMultiScale(g, 1.1, 6, minSize=(mn, mn), maxSize=(int(fh * 0.45),) * 2))
+        hits.append([tuple(int(v) for v in f) for f in found])
+    cap.release()
+    if len(hits) < 4:
+        return None
+    # Group face boxes by position; a facecam is one group seen in most frames.
+    groups = []
+    for fr in hits:
+        for (x, y, w, h) in fr:
+            cx, cy = x + w / 2, y + h / 2
+            for g in groups:
+                if abs(g["cx"] - cx) < fw * 0.05 and abs(g["cy"] - cy) < fh * 0.07:
+                    g["boxes"].append((x, y, w, h))
+                    break
+            else:
+                groups.append({"cx": cx, "cy": cy, "boxes": [(x, y, w, h)]})
+    best = max(groups, key=lambda g: len(g["boxes"]), default=None)
+    if not best or len(best["boxes"]) < max(3, int(len(hits) * 0.4)):
+        return None
+    bs = sorted(best["boxes"], key=lambda b: b[2])
+    x, y, w, h = bs[len(bs) // 2]
+    cx, cy = x + w / 2, y + h / 2
+    # Frame the face like a webcam shot: about 3.2 face widths wide, panel aspect 1080:CAM_H.
+    cw = min(fw, w * 3.2)
+    ch = cw * CAM_H / W
+    if ch > fh:
+        ch, cw = fh, fh * W / CAM_H
+    x0 = min(max(0, cx - cw / 2), fw - cw)
+    y0 = min(max(0, cy - ch * 0.45), fh - ch)
+    box = tuple(int(round(v)) // 2 * 2 for v in (x0, y0, cw, ch))
+    log(f"facecam found at {box} in {len(best['boxes'])}/{len(hits)} frames")
+    return box
+
+
+def render(src: Path, ass: Path, out: Path, length: float, cam="auto"):
     """Gameplay zoomed to fill the middle (no blurred bands), dark hook band on top, credit band below,
-    a thin progress bar, captions burned in."""
+    a thin progress bar, captions burned in. When the stream shows the creator's face, the facecam gets its own
+    panel above the gameplay so viewers see the reaction."""
     fontsdir = str(FONTS) if FONTS.exists() else "/usr/share/fonts"
     sub = "subtitles='" + str(ass).replace("'", r"\'").replace(":", r"\:") + "':fontsdir='" + fontsdir + "'"
     L = f"{length:.2f}"
-    fc = (f"color=c=0x0B0B10:s={W}x{H}:r=30:d={L}[bg];"
-          f"[0:v]scale={W}:{GAME_H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{GAME_H},"
-          f"eq=contrast=1.06:saturation=1.15,setsar=1,fps=30[g];"
-          f"color=c=0xFFD23D:s={W}x8:r=30:d={L}[pb];"
-          f"[bg][g]overlay=0:{TOP}:shortest=1[c];"
-          f"[c][pb]overlay=x='-w+w*t/{L}':y={TOP + GAME_H}:shortest=1,{sub}[v]")
+    if cam == "auto":
+        try:
+            cam = detect_facecam(src, length)
+        except Exception as e:
+            log("facecam check skipped:", e)
+            cam = None
+    if cam:
+        cx, cy, cw, ch = cam
+        gh = GAME_H - CAM_H
+        fc = (f"color=c=0x0B0B10:s={W}x{H}:r=30:d={L}[bg];"
+              f"[0:v]split[a][b];"
+              f"[a]crop={cw}:{ch}:{cx}:{cy},scale={W}:{CAM_H}:flags=lanczos,setsar=1,fps=30[cam];"
+              f"[b]scale={W}:{gh}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{gh},"
+              f"eq=contrast=1.06:saturation=1.15,setsar=1,fps=30[g];"
+              f"color=c=0xFFD23D:s={W}x8:r=30:d={L}[pb];"
+              f"color=c=0xFFD23D:s={W}x6:r=30:d={L}[ln];"
+              f"[bg][cam]overlay=0:{TOP}:shortest=1[c0];"
+              f"[c0][g]overlay=0:{TOP + CAM_H}:shortest=1[c1];"
+              f"[c1][ln]overlay=0:{TOP + CAM_H - 3}:shortest=1[c];"
+              f"[c][pb]overlay=x='-w+w*t/{L}':y={TOP + GAME_H}:shortest=1,{sub}[v]")
+    else:
+        fc = (f"color=c=0x0B0B10:s={W}x{H}:r=30:d={L}[bg];"
+              f"[0:v]scale={W}:{GAME_H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{GAME_H},"
+              f"eq=contrast=1.06:saturation=1.15,setsar=1,fps=30[g];"
+              f"color=c=0xFFD23D:s={W}x8:r=30:d={L}[pb];"
+              f"[bg][g]overlay=0:{TOP}:shortest=1[c];"
+              f"[c][pb]overlay=x='-w+w*t/{L}':y={TOP + GAME_H}:shortest=1,{sub}[v]")
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-t", L, "-filter_complex", fc,
          "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-t", L, out], timeout=1200)

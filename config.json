@@ -80,5 +80,16 @@
   "public_upload_approved": {
     "_note": "Flip youtube to true once Google approves the ClipOnce API project audit; until then extra brands hold YouTube uploads (they would be locked private).",
     "youtube": false
-  }
+  },
+  "owner_min_minutes_between_posts": {
+    "_note": "Tyler 2026-12-06: his own brands have no daily cap. Spacing still keeps platforms from reading it as spam.",
+    "instagram": 120,
+    "facebook": 120,
+    "threads": 60,
+    "youtube": 90,
+    "tiktok": 90,
+    "x": 45
+  },
+  "headline_ai": true,
+  "headline_model": "openai/gpt-4.1-mini"
 }
