@@ -1470,5 +1470,15 @@
       6923.0
     ],
     "at": "2026-12-06T17:12:22Z"
+  },
+  "6cfcca72bf079596270b2e8f674afecf06e98bdb:facebook": {
+    "ref": "https://www.facebook.com/reel/1535178851806960",
+    "by": "cloud schedule",
+    "id": "2026-11-30_tw_0072Gaming_BusyPlacidBeefHassan",
+    "moment": [
+      "2944234849",
+      9327.0
+    ],
+    "at": "2026-12-06T17:13:11Z"
   }
 }
