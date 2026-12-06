@@ -38,9 +38,10 @@ async function usedBy(b, p, id) {
 const taken = (res, p, who, brand) => back(res, 'That ' + NAMES[p] + ' account' + (who ? ' (' + who + ')' : '') + ' is already connected to your brand "' + brand +
   '". To use a different account, sign out of ' + NAMES[p] + ' in this browser (or open ClipOnce in a private window), then press Connect again.');
 
-async function start(res, p, state) {
+async function start(res, p, state, u) {
   const e = process.env, ready = brands.oauthReady();
   if (!ready[p]) return back(res, 'That sign-in is not switched on yet.');
+  if (p === 'tiktok' && !brands.tiktokLive() && !brands.isOwnerUser(u)) return back(res, brands.TIKTOK_SOON);
   if (p === 'youtube') return go(res, 'https://accounts.google.com/o/oauth2/v2/auth?' + new URLSearchParams({ client_id: e.GOOGLE_CLIENT_ID, redirect_uri: REDIRECT,
     response_type: 'code', access_type: 'offline', prompt: 'consent select_account', include_granted_scopes: 'true',
     scope: 'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly', state }));
@@ -156,7 +157,7 @@ module.exports = async (req, res) => {
       const b = await brands.owned(q, u, query.brand);
       if (!b) return back(res, 'Pick a brand first.');
       const state = core.sign({ uid: u.id, brand: b.id, p, n: crypto.randomBytes(8).toString('hex'), exp: Date.now() + 15 * 60e3 });
-      return start(res, p, state);
+      return start(res, p, state, u);
     }
     const st = core.verify(String(query.state || '').replace(/#_$/, ''));
     if (!st || st.uid !== u.id) return back(res, 'That sign-in link expired. Try again.');

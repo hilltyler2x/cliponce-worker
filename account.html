@@ -309,6 +309,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
     var conns=BR.platforms.map(function(p){var c=b.connections[p]||{},st,btn='';
       if(c.state==='cloud'){st='<span class="st ok">'+esc(c.handle)+' ✓ '+esc(c.note)+'</span>'}
       else if(c.state==='connected'){st='<span class="st ok">'+esc(c.handle)+' ✓ Connected'+(p==='tiktok'?(c.settings?'. Posts visible to: '+esc(TTP[c.privacy]||c.privacy):'</span><span class="st warn">Choose your TikTok post settings before ClipOnce can post'):'')+'</span>';btn=(p==='tiktok'?'<button type="button" class="sbtn'+(c.settings?'':' go')+'" data-tt="1">Post settings</button>':'')+'<a class="sbtn" href="/api/connect?p='+p+'&brand='+b.id+'" title="Sign in with another '+esc(lab[p])+' account for '+esc(b.name)+'">Switch account</a><button type="button" class="sbtn" data-disc="'+p+'">Disconnect</button>'}
+      else if(c.state==='soon'){st='<span class="st">Coming soon. '+esc(c.note)+'</span>';btn='<span class="sbtn" aria-disabled="true" style="opacity:.55;cursor:default">Coming soon</span>'}
       else if(c.state==='connect'){st='<span class="st">Not connected'+(c.note?'. '+esc(c.note):'')+'</span>';btn='<a class="sbtn go" href="/api/connect?p='+p+'&brand='+b.id+'">Connect</a>'}
       else{st='<span class="st">Not connected</span>';btn='<button type="button" class="sbtn go" data-setup="'+p+'">Connect</button>'}
       return '<div class="conn"><b>'+esc(lab[p])+'</b>'+st+btn+'</div>'}).join('');
