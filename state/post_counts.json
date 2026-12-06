@@ -5,7 +5,7 @@
     "facebook": 1
   },
   "_last": {
-    "instagram": 1796506721,
+    "instagram": 1796562146,
     "threads": 1796501891,
     "facebook": 1796506755
   },
@@ -77,5 +77,7 @@
     "threads": 5,
     "facebook": 3
   },
-  "2026-12-06": {}
+  "2026-12-06": {
+    "instagram": 1
+  }
 }

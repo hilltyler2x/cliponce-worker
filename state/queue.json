@@ -4267,10 +4267,13 @@
     "made_at": 1796526591,
     "fresh": true,
     "hook": "What did Juicy Tao just do?",
-    "posted": {},
+    "posted": {
+      "instagram": "instagram media 17959631877289253"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-06/2026-12-06_tw_Juicy_Tao_ExpensiveBoringLyreb_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-06/2026-12-06_tw_Juicy_Tao_ExpensiveBoringLyreb.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "a4d99724242d5baa84b07867c832447cc055e8d2"
   },
   {
     "id": "2026-12-06_tw_caseoh__v2949540970_3988_630ea7",
