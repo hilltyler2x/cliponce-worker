@@ -1510,10 +1510,13 @@
     "made_at": 1795377149,
     "fresh": true,
     "hook": "Jerma985 can't believe this",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18104342579550179"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Jerma985_MuddyInexpensiveLard_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Jerma985_MuddyInexpensiveLard.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "2fe2559de013d1677475c7e19cf552d6b4859636"
   },
   {
     "id": "2026-11-22_tw_Jerma985_InventiveRelievedHer",
