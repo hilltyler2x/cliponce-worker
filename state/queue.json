@@ -1312,10 +1312,13 @@
     "made_at": 1795306517,
     "fresh": true,
     "hook": "Ludwig can't believe this",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17882040525566899"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Ludwig_HeadstrongMiniatureM_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Ludwig_HeadstrongMiniatureM.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "d96aae70652844501452d26d93600b1408d10add"
   },
   {
     "id": "2026-11-22_tw_TheBurntPeanut_DistinctKitschyArtic",
