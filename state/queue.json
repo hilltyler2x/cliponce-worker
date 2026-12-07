@@ -1400,10 +1400,13 @@
     "made_at": 1795324706,
     "fresh": true,
     "hook": "What did Silky just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18086134907389973"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Silky_AbstruseBoldPassionf_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Silky_AbstruseBoldPassionf.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "6388e68b68e1d96893793e3ba169651af7f5d44a"
   },
   {
     "id": "2026-11-22_tw_Clix_ConcernedDarkMagePea",
