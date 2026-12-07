@@ -1378,10 +1378,13 @@
     "made_at": 1795323049,
     "fresh": true,
     "hook": "What did TheBurntPeanut just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18174819382461558"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_TheBurntPeanut_TubularBoxyDumplings_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_TheBurntPeanut_TubularBoxyDumplings.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "24b8fd52379ba025920ba63b9a941795538b9ccf"
   },
   {
     "id": "2026-11-22_tw_Silky_AbstruseBoldPassionf",
