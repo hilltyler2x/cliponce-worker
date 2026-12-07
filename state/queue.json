@@ -1422,10 +1422,13 @@
     "made_at": 1795326374,
     "fresh": true,
     "hook": "What did Clix just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18020917775989749"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Clix_ConcernedDarkMagePea_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Clix_ConcernedDarkMagePea.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "6474baf29e71ab4da2c2348576c178e1027e090c"
   },
   {
     "id": "2026-11-22_tw_WoolieVersus_ImpartialSeductiveOr",
