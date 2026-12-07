@@ -1356,10 +1356,13 @@
     "made_at": 1795308668,
     "fresh": true,
     "hook": "What did LIRIK just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18170403460470079"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_LIRIK_CredulousThoughtfulA_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_LIRIK_CredulousThoughtfulA.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "b565fa12f82e0ca4e1da0601ec311c38640606d7"
   },
   {
     "id": "2026-11-22_tw_TheBurntPeanut_TubularBoxyDumplings",
