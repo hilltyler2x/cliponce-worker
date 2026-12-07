@@ -1334,10 +1334,13 @@
     "made_at": 1795308520,
     "fresh": true,
     "hook": "What did TheBurntPeanut just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17886927765533757"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_TheBurntPeanut_DistinctKitschyArtic_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_TheBurntPeanut_DistinctKitschyArtic.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "57324721dcb8440e82bcfa680e51ca82a25a81df"
   },
   {
     "id": "2026-11-22_tw_LIRIK_CredulousThoughtfulA",
