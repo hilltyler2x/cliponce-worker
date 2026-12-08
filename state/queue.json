@@ -1246,10 +1246,13 @@
     "made_at": 1795295627,
     "fresh": true,
     "hook": "Quin69 can't believe this",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18106468367388455"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_Quin69_FlirtySassyNeanderth_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_Quin69_FlirtySassyNeanderth.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "90294fa8ec6365fc062eda958d2ff64b2b59780a"
   },
   {
     "id": "2026-11-21_tw_WoolieVersus_CrunchyCleanTapirBIR",
