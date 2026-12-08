@@ -87,8 +87,13 @@ def _ai(ctx, frames, recent):
         if r.status_code != 200:
             log("headline: GitHub Models said", r.status_code, r.text[:200])
             return None
-        txt = r.json()["choices"][0]["message"]["content"]
-        return json.loads(re.search(r"\{.*\}", txt, re.S).group(0))
+        try:
+            txt = r.json()["choices"][0]["message"]["content"]
+        except Exception:
+            log("headline: GitHub Models gave an unexpected answer:", r.headers.get("content-type"), r.text[:200])
+            return None
+        m = re.search(r"\{.*\}", txt or "", re.S)
+        return json.loads(m.group(0)) if m else None
     except Exception as e:
         log("headline: GitHub Models failed:", str(e)[:200])
         return None
@@ -114,6 +119,10 @@ TOPICS = [  # (words in the clip, hooks, titles, line)
      ["DID NOT SURVIVE THAT", "WASTED IN SECONDS", "THAT WAS BRUTAL", "GONE TOO SOON"],
      ["{n} did not see that coming", "The fastest death in {game}", "{game} showed {n} no mercy", "That ending was brutal"],
      "Things end badly, and fast, for {n} in {game}."),
+    (r"\b(guns?|smg|lmg|rifle|shotgun|pistol|ammo|ammu\w*|weapons?|loadout|rpg|minigun|sniper)\b",
+     ["FULLY LOADED", "NEW TOYS UNLOCKED", "THIS LOADOUT THOUGH", "ARMED AND DANGEROUS"],
+     ["{n} went shopping for guns in {game}", "This {game} loadout is ridiculous", "{n} found the best guns in {game}", "{n} is way too armed now"],
+     "{n} gears up with some serious firepower in {game}."),
     (r"\b(money|cash|bank|rob\w*|heist|steal\w*|stole|store|register|million|dollars?|bucks)\b",
      ["THE HEIST WENT WRONG", "EASY MONEY?", "WRONG STORE TO ROB", "THIS ROBBERY WAS SLOPPY"],
      ["{n}'s robbery did not go to plan", "The easiest money in {game}?", "A {game} heist gone wrong", "{n} tried to rob the wrong place"],
@@ -168,7 +177,8 @@ GENERIC = (["WATCH THE REACTION", "THIS ESCALATED FAST", "IT ONLY GOT WORSE", "N
            ["{n} had one of those moments in {game}", "This {game} moment escalated fast", "How did this even happen?",
             "{n} on a chaotic day in {game}", "Nobody saw this coming", "This went sideways quickly"],
            "A moment from {n}'s {game} stream that escalated quickly.")
-PUNCHY = re.compile(r"\b(no way|why|how|what|insane|crazy|bro|dude|oh no|look|wait|run|go|help|stop|never|again|seriously)\b", re.I)
+PUNCHY = re.compile(r"\b(no way|insane|crazy|bro|dude|oh no|oh my god|help|stop|never|seriously|are you kidding|let'?s go|what the|i'?m dead|run)\b", re.I)
+FILLER = re.compile(r"^(okay|ok|um+|uh+|so|i mean|like|and|but|yeah|now)\b", re.I)
 
 
 def _quote(cues):
@@ -177,7 +187,7 @@ def _quote(cues):
     for c in cues:
         for s in re.split(r"(?<=[.!?])\s+", c[2] or ""):
             w = re.sub(r"[^\w' ?!]", " ", s).split()
-            if 3 <= len(w) <= 7 and PUNCHY.search(s) and not re.search(r"\b(fuck|shit|bitch|nigg|fag|dick|pussy)", s, re.I):
+            if 3 <= len(w) <= 7 and PUNCHY.search(s) and not FILLER.search(s.strip()) and not re.search(r"\b(fuck|shit|bitch|nigg|fag|dick|pussy)", s, re.I):
                 cand = " ".join(w).strip()
                 if not best or len(PUNCHY.findall(cand)) > len(PUNCHY.findall(best)):
                     best = cand
@@ -216,6 +226,8 @@ def make(cues, *, creator, game="", clip_title="", stream_title="", seed="", rec
     """{hook, title, line, by} for one clip. `recent` = hooks and titles this brand used lately."""
     from .thumb import pretty_name
     n = pretty_name(creator)
+    if re.fullmatch(r"(gta|gta ?(6|vi)|grand theft auto (6|vi))", (game or "").strip(), re.I):
+        game = "GTA 6"
     recent = [r for r in recent if r]
     said = " ".join(c[2] for c in cues if c[2])
     ctx = "\n".join(x for x in [
