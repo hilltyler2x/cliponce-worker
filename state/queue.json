@@ -1180,10 +1180,13 @@
     "made_at": 1795286683,
     "fresh": true,
     "hook": "What did Jason The Ween just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18236248123332401"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_jasontheween_PreciousAuspiciousBa_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_jasontheween_PreciousAuspiciousBa.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "4145dbf457abb690b38b4d343f4519eae9bfc2c5"
   },
   {
     "id": "2026-11-21_tw_FURI_HonestBlitheGorillaO",
