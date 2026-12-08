@@ -5197,8 +5197,11 @@
     "made_at": 1796708743,
     "fresh": true,
     "hook": "CHAT WAS RIGHT",
-    "posted": {},
+    "posted": {
+      "instagram": "instagram media 18141209572641557"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-08_tw_Tminnzy_CrackyEasyCamelDatSh_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-08_tw_Tminnzy_CrackyEasyCamelDatSh.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-08_tw_Tminnzy_CrackyEasyCamelDatSh.mp4",
+    "sha1": "cbcf4795c4519153217eee8d3f771c8971ba6ff9"
   }
 ]
