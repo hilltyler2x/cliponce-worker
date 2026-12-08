@@ -76,6 +76,9 @@ def run_brand(brand, seen, queue):
     work = OUT / today()
     now = time.time()
     clips = twitch.top_clips(CONFIG.get("fresh_hours", 3) * (1 if legacy or not creators else 8), games=games, creators=creators)
+    if legacy:  # DailyGTA6Info posts GTA 6 only: keep clips whose own Twitch category is GTA 6
+        gids = set(twitch.game_ids())
+        clips = [c for c in clips if c.get("game_id") in gids]
     for c in clips:
         try:
             age_h = max(0.25, (now - dt.datetime.strptime(c["created_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc).timestamp()) / 3600)
@@ -151,7 +154,7 @@ def run_brand(brand, seen, queue):
                 "start": start, "end": end, "kind": kind, "score": c.get("view_count"),
                 "why": f"{c.get('view_count')} views in {c['_age_h']:.1f} h on the Twitch clip of this moment: {title}"[:160],
                 "caption": cap, "title": hook[:95], "created": today(), "made_at": int(time.time()),
-                "fresh": True, "hook": hook, "posted": {}, **({} if legacy else {"brand": bid, "game": game})}
+                "fresh": True, "hook": hook, "posted": {}, **({"game": "Grand Theft Auto VI"} if legacy else {"brand": bid, "game": game})}
         cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, quote, kind, f"{pname} on Twitch",
                                 length, around=(6 + dur / 2) if c.get("video_id") else dur / 2, hook=hook)
         if os.environ.get("GITHUB_ACTIONS"):

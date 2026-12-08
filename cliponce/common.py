@@ -71,3 +71,19 @@ def ytdlp_base():
     if ck and Path(ck).exists() and Path(ck).stat().st_size > 0:
         base += ["--cookies", ck]
     return base
+
+
+# DailyGTA6Info (the legacy brand) posts GTA 6 only (Tyler, 2026-12-05). Other brands choose their own games.
+GTA6_GAMES = {"grand theft auto vi", "gta 6", "gta vi", "gta6"}
+GTA6_TEXT = re.compile(r"\bgta\s*(6|vi)\b|grand theft auto\s*(6|vi)\b", re.I)
+
+
+def is_gta6_item(item):
+    """True only when a queue item is verifiably GTA 6. Twitch items of the page brand come from the GTA 6
+    category (checked again per clip since 2026-12-05); anything else needs a GTA 6 game or source title."""
+    game = (item.get("game") or "").strip().lower()
+    if game:
+        return game in GTA6_GAMES
+    if "_tw_" in str(item.get("id", "")) and not item.get("brand"):
+        return True
+    return bool(GTA6_TEXT.search(" ".join(str(item.get(k) or "") for k in ("source_title", "source"))))

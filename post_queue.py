@@ -156,6 +156,14 @@ def scheduled(queue, counts, ledger, alerts, brands):
             continue
         caps = brand.get("caps") or {}
         items = brand_items(queue, brand)
+        if brand.get("legacy"):  # DailyGTA6Info: GTA 6 only, never anything else
+            off = [q for q in items if not is_gta6_item(q) and not q.get("held")]
+            for q in off:
+                q["held"] = "not GTA 6"
+            if off:
+                log(f"{name}: held {len(off)} clips that are not GTA 6: " + ", ".join(q["id"] for q in off[:10]))
+                save("queue.json", queue)
+            items = [q for q in items if is_gta6_item(q)]
         for plat, fn, cr in brand_platforms(brand):
             ck = plat + bk
             cap = int(caps.get(plat, CONFIG.get("daily_caps", {}).get(plat, 0)) or 0)

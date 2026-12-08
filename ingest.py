@@ -4,7 +4,7 @@ meta: {"id", "creator", "handle", "kind", "source", "caption"?, "quote"?, "made_
 The PC posts TikTok, YouTube Shorts and X itself; the cloud is the only poster for Instagram, Facebook and Threads."""
 import hashlib, json, sys, tempfile, time
 from pathlib import Path
-from cliponce.common import load, save, log, run, today, safe_name
+from cliponce.common import load, save, log, run, today, safe_name, is_gta6_item
 from cliponce import thumb
 from cliponce.publish import host
 from cliponce.moments import EMOJI
@@ -12,6 +12,10 @@ from cliponce.moments import EMOJI
 
 def main(url, meta):
     m = json.loads(meta)
+    # PC clips go to DailyGTA6Info, which posts GTA 6 only.
+    if not is_gta6_item({"game": m.get("game"), "source_title": m.get("source"), "source": m.get("source_url")}):
+        log("not GTA 6, not queued:", m.get("id") or m.get("creator"), m.get("game") or m.get("source"))
+        return
     queue, seen = load("queue.json", []), load("seen.json", {})
     with tempfile.TemporaryDirectory() as d:
         v = Path(d) / "in.mp4"
@@ -34,7 +38,7 @@ def main(url, meta):
         item = {"id": cid, "creator": creator, "handle": m.get("handle") or creator, "kind": kind, "source": m.get("source", ""),
                 "caption": cap, "title": hook[:95], "hook": hook, "namehook": True, "sha1": sha, "from_pc": True,
                 "created": today(), "made_at": int(m.get("made_at") or time.time()), "why": m.get("why") or "Picked on the PC",
-                "url": host(f, tag), "posted": {"youtube": "skip"}}
+                "url": host(f, tag), "posted": {"youtube": "skip"}, **({"game": m["game"]} if m.get("game") else {})}
         cover = thumb.cover_for(f, Path(d) / (f.stem + "_cover.jpg"), "", quote, kind, f"{pname}", length, hook=hook)
         if cover:
             item["thumb"] = host(cover, tag)
