@@ -1268,10 +1268,13 @@
     "made_at": 1795304745,
     "fresh": true,
     "hook": "What did WoolieVersus just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18138262096744206"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_WoolieVersus_CrunchyCleanTapirBIR_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_WoolieVersus_CrunchyCleanTapirBIR.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "46ed7f68a87d71fdc8448471b2fa1f39eba1574d"
   },
   {
     "id": "2026-11-21_tw_Joe_Bartolozzi_MagnificentCoweringY",
