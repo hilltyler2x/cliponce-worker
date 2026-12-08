@@ -1158,10 +1158,13 @@
     "made_at": 1795284781,
     "fresh": true,
     "hook": "Quin69 did what?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18121699796011249"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_Quin69_GiftedSassyDonkeyPri_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_Quin69_GiftedSassyDonkeyPri.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "a1ed3b67e25bdc07cd46a15fc4013831d5414ada"
   },
   {
     "id": "2026-11-21_tw_jasontheween_PreciousAuspiciousBa",
