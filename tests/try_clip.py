@@ -18,6 +18,12 @@ for it in items:
     print("HEADLINE:", json.dumps(pk))
     cam = render.detect_facecam(src, e - s)
     print("FACECAM:", cam)
+    import cv2
+    cap = cv2.VideoCapture(str(src)); cap.set(cv2.CAP_PROP_POS_MSEC, 8000); ok, fr = cap.read()
+    if ok:
+        if cam:
+            x, y, w, h = cam; cv2.rectangle(fr, (x, y), (x + w, y + h), (0, 255, 255), 4)
+        cv2.imwrite(str(out / (it["id"] + "_raw.jpg")), cv2.resize(fr, (960, int(960 * fr.shape[0] / fr.shape[1]))))
     ass = out / (it["id"] + ".ass")
     render.build_ass(cues, 0, e - s, pk["hook"], thumb.pretty_name(it["creator"]) + " on Twitch", ass)
     mp4 = render.render(src, ass, out / (it["id"] + ".mp4"), e - s)

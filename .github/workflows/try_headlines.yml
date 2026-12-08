@@ -3,7 +3,7 @@ on:
   push:
     branches: [claude/project-thread-yjes52]
 permissions:
-  contents: read
+  contents: write
   models: read
 jobs:
   run:
@@ -19,6 +19,15 @@ jobs:
         with: { python-version: "3.12" }
       - run: bash .github/workflows/setup.sh
       - run: PYTHONPATH=. python tests/try_clip.py
-      - uses: actions/upload-artifact@v4
+      - name: Share stills on a scratch branch
         if: always()
-        with: { name: trial, path: "trial/*.jpg" }
+        run: |
+          git config user.name cliponce-bot && git config user.email cliponce-bot@users.noreply.github.com
+          git checkout --orphan trial-stills && git rm -rfq --cached . && git add -f trial/*.jpg && git commit -qm stills && git push -fq origin trial-stills:claude/project-thread-yjes52-trial
+      - name: Try other GitHub Models endpoints
+        if: always()
+        run: |
+          for u in https://models.github.ai/inference/chat/completions https://models.inference.ai.azure.com/chat/completions; do
+            echo "== $u"; curl -s -m 60 -X POST "$u" -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -H "Accept: application/json" \
+              -d '{"model":"openai/gpt-4.1-mini","messages":[{"role":"user","content":"Say hi"}],"max_tokens":5}' | head -c 400; echo
+          done
