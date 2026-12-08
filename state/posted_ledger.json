@@ -1770,5 +1770,15 @@
       3043.0
     ],
     "at": "2026-12-08T20:01:48Z"
+  },
+  "9edf2b80f12bacf7ae3882652d59a3745dabfa37:facebook": {
+    "ref": "https://www.facebook.com/reel/1780170359732110",
+    "by": "cloud schedule",
+    "id": "2026-11-29_tw_everybodyh8zlee_ImpartialVastGalagoP",
+    "moment": [
+      "2944145069",
+      3321.0
+    ],
+    "at": "2026-12-08T20:02:22Z"
   }
 }
