@@ -1,0 +1,24 @@
+[
+  {
+    "id": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "name": "Hillty1er",
+    "caps": {
+      "youtube": 3,
+      "tiktok": 3
+    },
+    "post_start": 8,
+    "post_end": 18,
+    "paused": false
+  },
+  {
+    "id": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "name": "caseoh_",
+    "caps": {
+      "youtube": 3,
+      "tiktok": 3
+    },
+    "post_start": 10,
+    "post_end": 22,
+    "paused": false
+  }
+]
