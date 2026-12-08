@@ -153,6 +153,28 @@ def brand_platforms(brand):
     return out
 
 
+PC_PLATFORMS = ("youtube", "tiktok")  # the owner's PC posts these through its own signed-in browser profiles
+
+
+def publish_pc_brands(brands):
+    """state/pc_brands.json: the owner's extra brands, for the PC uploader (F:\\Apps\\Clipper\\brand_feed.py).
+    Tyler 2026-12-08: every brand on his account goes to his PC automatically. Names, ids, caps and hours only, no tokens."""
+    out = [{"id": b["id"], "name": b.get("name"), "caps": {p: int((b.get("caps") or {}).get(p, 0) or 0) for p in PC_PLATFORMS},
+            "post_start": b.get("post_start", 0), "post_end": b.get("post_end", 24), "paused": bool(b.get("paused"))}
+           for b in brands if not b.get("legacy") and is_owner(b)]
+    if out != load("pc_brands.json", None):
+        save("pc_brands.json", out)
+
+
+def sync_pc_posts(queue, ledger):
+    """Show the PC's posts of brand clips on the account page: the PC records the cloud clip id in the shared ledger."""
+    by_id = {q.get("id"): q for q in queue}
+    for k, v in ledger.items():
+        if isinstance(v, dict) and v.get("by") == "pc" and v.get("id") in by_id and k.count(":") >= 2:
+            plat = k.split(":")[1]
+            by_id[v["id"]].setdefault("posted", {}).setdefault(plat, v.get("ref") or "posted")
+
+
 def is_owner(brand):
     """The ClipOnce owner's brands (plan "owner"). The site only sends the owner's brands until ALL_BRANDS_POST is on,
     so a brand list without plans is the owner's."""
@@ -306,6 +328,8 @@ def main(argv):
             counts.pop(k)
     rc = 0
     brands = load_brands()
+    publish_pc_brands(brands)
+    sync_pc_posts(queue, ledger)
     if "--id" in argv:
         i = argv.index("--id")
         edit = json.loads(argv[argv.index("--edit") + 1]) if "--edit" in argv else None
