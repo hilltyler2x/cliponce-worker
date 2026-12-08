@@ -49,6 +49,22 @@ def persist(msg):
         subprocess.run([sys.executable, "sync_state.py", msg])
 
 
+STATUS = {}  # brand id -> {platform: why it is not posting}, saved to alerts.json for the account page
+
+
+def note_status(brand, plat, why):
+    STATUS.setdefault(brand.get("site_id") or brand["id"], {"name": brand.get("name"), "platforms": {}})["platforms"][plat] = why[:200]
+
+
+def why_signin(e):
+    t = str(e)
+    if "unaudited_client" in t:
+        return "Waiting for TikTok to finish reviewing ClipOnce (until then TikTok only allows private accounts)"
+    if "API access blocked" in t or "5258005" in t:
+        return "Meta blocked API posting, retrying every 12 hours"
+    return "Sign-in problem, reconnect this account: " + t[:120]
+
+
 def blocked(alerts, plat):
     b = alerts.get("meta_blocked") if plat in META else None
     return b and time.time() - b.get("since", 0) < BLOCK_HOURS * 3600
@@ -131,9 +147,16 @@ def brand_platforms(brand):
             if plat == "youtube" and not approved.get("youtube"):
                 # Until Google audits the ClipOnce API project, its uploads are locked to private. Hold them.
                 log(f"{brand['name']} youtube: waiting for Google's API audit before public uploads")
+                note_status(brand, plat, "Waiting for Google to approve ClipOnce for public YouTube uploads")
                 continue
         out.append((plat, fn, cr))
     return out
+
+
+def is_owner(brand):
+    """The ClipOnce owner's brands (plan "owner"). The site only sends the owner's brands until ALL_BRANDS_POST is on,
+    so a brand list without plans is the owner's."""
+    return (brand.get("plan") or "owner") == "owner"
 
 
 def brand_items(queue, brand):
@@ -155,12 +178,19 @@ def scheduled(queue, counts, ledger, alerts, brands):
             log(f"{name}: outside its posting hours ({brand.get('post_start')}:00 to {brand.get('post_end')}:00 New York)")
             continue
         caps = brand.get("caps") or {}
+        owner = is_owner(brand)
         items = brand_items(queue, brand)
-        for plat, fn, cr in brand_platforms(brand):
+        plats = brand_platforms(brand)
+        if not brand.get("legacy"):
+            STATUS.setdefault(brand.get("site_id") or brand["id"], {"name": name, "platforms": {}})["live"] = \
+                [p for p, _, _ in plats if int(caps.get(p, 0) or 0) > 0]
+        for plat, fn, cr in plats:
             ck = plat + bk
             cap = int(caps.get(plat, CONFIG.get("daily_caps", {}).get(plat, 0)) or 0)
             if cap <= 0:
-                continue
+                continue  # this brand does not post here from the cloud (for the main brand the PC does)
+            if owner:
+                cap = 10 ** 6  # the owner's own brands have no daily cap; only the spacing below paces them
             if blocked(alerts, plat):
                 log(f"{name} {plat}: Meta has API posting blocked, waiting (next try {BLOCK_HOURS} h after the last block)")
                 continue
@@ -168,7 +198,7 @@ def scheduled(queue, counts, ledger, alerts, brands):
             if start and time.strftime("%Y-%m-%dT%H:%M", time.gmtime()) < start:
                 log(f"{plat}: paused until {start} UTC")
                 continue
-            g = CONFIG.get("min_minutes_between_posts", 40)
+            g = CONFIG.get("owner_min_minutes_between_posts" if owner else "min_minutes_between_posts", 40)
             gap = int((g.get(plat, 40) if isinstance(g, dict) else g) * 60)
             if time.time() - last.get(ck, 0) < gap:
                 log(f"{name} {plat}: last post was under {gap // 60} minutes ago, spacing posts out")
@@ -191,6 +221,7 @@ def scheduled(queue, counts, ledger, alerts, brands):
                         log(f"{name} {plat}: posted {item['id']} -> {link}")
                 except SignInProblem as e:
                     log(f"{name} {plat}: {e}")
+                    note_status(brand, plat, why_signin(e))
                     if "API access blocked" in str(e) or "5258005" in str(e):
                         note_block(alerts, e)
                     break
@@ -281,6 +312,8 @@ def main(argv):
         rc = manual(queue, counts, ledger, alerts, argv[i + 1], edit, brands)
     else:
         scheduled(queue, counts, ledger, alerts, brands)
+        if STATUS:
+            alerts["brands"] = {**(alerts.get("brands") or {}), **{k: {**v, "at": int(time.time())} for k, v in STATUS.items()}}
     save("alerts.json", alerts)
     save("queue.json", queue[-200:])
     save("post_counts.json", counts)

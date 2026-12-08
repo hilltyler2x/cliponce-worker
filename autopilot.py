@@ -30,16 +30,22 @@ def main():
             try:
                 src = render.download_section(full["webpage_url"], m["start"], m["end"], work / "src" / name)
                 ass = work / (name + ".ass")
-                render.build_ass(cues, m["start"], m["end"], thumb.name_hook(creator, m["kind"], name), thumb.pretty_name(creator), ass)
+                from cliponce import headline
+                mc = [(a, b, t) for a, b, t, *_ in cues if b > m["start"] and a < m["end"]]
+                pk = headline.make(mc, creator=creator, game="GTA 6", clip_title=m.get("title") or "", stream_title=full.get("title") or "",
+                                   seed=name, recent=headline.recent_for(load("queue.json", []), "default"), video=src,
+                                   length=m["end"] - m["start"], kind=m["kind"])
+                render.build_ass(cues, m["start"], m["end"], pk["hook"], thumb.pretty_name(creator), ass)
                 out = render.render(src, ass, work / (name + ".mp4"), m["end"] - m["start"])
             except Exception as e:
                 log("render failed:", e)
                 continue
             cap = moments.caption_for(m, handle, full.get("title"))
+            cap = "\n".join([pk["title"] + " " + moments.EMOJI.get(m["kind"], "🎮"), pk["line"]] + cap.split("\n")[2:])
             meta = {"id": name, "file": str(out.relative_to(OUT.parent)), "video_id": vid, "source": full["webpage_url"],
                     "creator": creator, "handle": handle, "start": m["start"], "end": m["end"], "kind": m["kind"],
                     "score": round(m["score"], 1), "why": moments.best_quote(m["text"], 160, lines=m.get("hot")), "caption": cap,
-                    "title": thumb.name_hook(creator, m["kind"], name)[:95],
+                    "title": pk["title"][:95], "hook": pk["hook"], "desc": pk["line"], "namehook": True,
                     "created": today(), "posted": {}}
             if os.environ.get("GITHUB_ACTIONS"):
                 from cliponce.publish import host
