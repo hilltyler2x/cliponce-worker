@@ -1820,5 +1820,15 @@
       11826.0
     ],
     "at": "2026-12-08T22:18:05Z"
+  },
+  "8ebc888f7376d7edb08ddf64f79eb55d52db38af:facebook": {
+    "ref": "https://www.facebook.com/reel/4507451139471852",
+    "by": "cloud schedule",
+    "id": "2026-11-28_tw_BanksAtkin_StupidCooperativeLat",
+    "moment": [
+      "2943446508",
+      9422.0
+    ],
+    "at": "2026-12-08T22:19:28Z"
   }
 }
