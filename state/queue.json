@@ -2716,7 +2716,8 @@
     "posted": {
       "threads_fails": 1,
       "threads_error": "graph.threads.net/v1.0 processing timed out",
-      "threads": "threads post 18198967831403650"
+      "threads": "threads post 18198967831403650",
+      "facebook": "https://www.facebook.com/reel/1867845984245065"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-28/2026-11-28_tw_ZoReee_ApatheticAggressiveM_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-28/2026-11-28_tw_ZoReee_ApatheticAggressiveM.mp4",
