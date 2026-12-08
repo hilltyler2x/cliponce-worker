@@ -179,7 +179,7 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto"):
         fw = int(float(run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width",
                             "-of", "csv=p=0", str(src)]).stdout.strip().split()[0]))
         left = cx + cw / 2 < fw / 2
-        gx = min(int(cx + cw * 1.05), fw // 3) if left else 0
+        gx = min(int(cx + cw * 1.15), fw // 3) if left else 0
         gw = (fw - gx) if left else max(fw * 2 // 3, int(cx - cw * 0.05))
         gx, gw = gx // 2 * 2, gw // 2 * 2
         fc = (f"color=c=0x0B0B10:s={W}x{H}:r=30:d={L}[bg];"
