@@ -17,7 +17,7 @@ POSTED = ("youtube", "instagram", "facebook", "threads", "tiktok", "x")
 def waiting(item):
     p = item.get("posted") or {}
     return (str(item.get("brand") or "").startswith(ONLY)  # Tyler 2026-12-06: only remake Hillty1er's clips
-            and not item.get("held") and not item.get("rehead") and item.get("url") and item.get("source")
+            and not item.get("held") and not item.get("rehead") and not item.get("desc") and item.get("url") and item.get("source")
             and "twitch.tv/videos/" in str(item.get("source")) and item.get("start") is not None
             and not any(p.get(k) and p.get(k) != "skip" for k in POSTED))
 
