@@ -1202,10 +1202,13 @@
     "made_at": 1795290641,
     "fresh": true,
     "hook": "What did FURI just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18112532132205832"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_FURI_HonestBlitheGorillaO_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_FURI_HonestBlitheGorillaO.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "60996eb383f604b2edcec3eec1cb7394fd331f21"
   },
   {
     "id": "2026-11-21_tw_FURI_DirtyGiftedVelocirap",
