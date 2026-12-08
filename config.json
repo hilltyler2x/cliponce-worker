@@ -90,6 +90,7 @@
     "tiktok": 90,
     "x": 45
   },
-  "headline_ai": true,
-  "headline_model": "openai/gpt-4.1-mini"
+  "headline_ai": false,
+  "headline_model": "openai/gpt-4.1-mini",
+  "_headline_note": "headline_ai uses free GitHub Models; off since its endpoint answered 'OK' with no text on 2026-12-08. Local writer is used."
 }

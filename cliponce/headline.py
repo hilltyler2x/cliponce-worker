@@ -187,7 +187,7 @@ def _quote(cues):
     for c in cues:
         for s in re.split(r"(?<=[.!?])\s+", c[2] or ""):
             w = re.sub(r"[^\w' ?!]", " ", s).split()
-            if 3 <= len(w) <= 7 and PUNCHY.search(s) and not FILLER.search(s.strip()) and not re.search(r"\b(fuck|shit|bitch|nigg|fag|dick|pussy)", s, re.I):
+            if 3 <= len(w) <= 7 and PUNCHY.search(s) and not FILLER.search(s.strip()) and not re.search(r"\b(fuck|shit|bitch|nigg|fag|dick|pussy)|\bthe f\b|\w-(\s|$)", s, re.I):
                 cand = " ".join(w).strip()
                 if not best or len(PUNCHY.findall(cand)) > len(PUNCHY.findall(best)):
                     best = cand

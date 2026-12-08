@@ -122,10 +122,11 @@ def detect_facecam(src, length, samples=10):
             continue
         g = cv2.equalizeHist(cv2.cvtColor(fr, cv2.COLOR_BGR2GRAY))
         mn = int(fh * 0.06)
-        found = list(det.detectMultiScale(g, 1.1, 6, minSize=(mn, mn), maxSize=(int(fh * 0.45),) * 2))
-        if not found:
-            found = list(prof.detectMultiScale(g, 1.1, 6, minSize=(mn, mn), maxSize=(int(fh * 0.45),) * 2))
-        hits.append([tuple(int(v) for v in f) for f in found])
+        found = list(det.detectMultiScale(g, 1.1, 5, minSize=(mn, mn), maxSize=(int(fh * 0.45),) * 2))
+        found += list(prof.detectMultiScale(g, 1.1, 5, minSize=(mn, mn), maxSize=(int(fh * 0.45),) * 2))
+        # Webcams sit along the edges of a stream layout; faces in the middle of the screen are the game's.
+        edge = lambda x, y, w, h: (x + w / 2 < fw * 0.3 or x + w / 2 > fw * 0.7 or y + h / 2 < fh * 0.25 or y + h / 2 > fh * 0.75)
+        hits.append([tuple(int(v) for v in f) for f in found if edge(*f)])
     cap.release()
     if len(hits) < 4:
         return None
@@ -174,10 +175,17 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto"):
     if cam:
         cx, cy, cw, ch = cam
         gh = GAME_H - CAM_H
+        # Gameplay without the webcam corner: drop the side the cam sits on, so the face is not shown twice.
+        fw = int(float(run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width",
+                            "-of", "csv=p=0", str(src)]).stdout.strip().split()[0]))
+        left = cx + cw / 2 < fw / 2
+        gx = min(int(cx + cw * 1.05), fw // 3) if left else 0
+        gw = (fw - gx) if left else max(fw * 2 // 3, int(cx - cw * 0.05))
+        gx, gw = gx // 2 * 2, gw // 2 * 2
         fc = (f"color=c=0x0B0B10:s={W}x{H}:r=30:d={L}[bg];"
               f"[0:v]split[a][b];"
               f"[a]crop={cw}:{ch}:{cx}:{cy},scale={W}:{CAM_H}:flags=lanczos,setsar=1,fps=30[cam];"
-              f"[b]scale={W}:{gh}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{gh},"
+              f"[b]crop={gw}:ih:{gx}:0,scale={W}:{gh}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{gh},"
               f"eq=contrast=1.06:saturation=1.15,setsar=1,fps=30[g];"
               f"color=c=0xFFD23D:s={W}x8:r=30:d={L}[pb];"
               f"color=c=0xFFD23D:s={W}x6:r=30:d={L}[ln];"
