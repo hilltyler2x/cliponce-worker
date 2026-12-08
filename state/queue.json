@@ -1224,10 +1224,13 @@
     "made_at": 1795292126,
     "fresh": true,
     "hook": "FURI was NOT ready",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18082455809750165"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_FURI_DirtyGiftedVelocirap_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_FURI_DirtyGiftedVelocirap.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "32ccc6f043fd0b2ff9baba16084f399a1e53c828"
   },
   {
     "id": "2026-11-21_tw_Quin69_FlirtySassyNeanderth",
