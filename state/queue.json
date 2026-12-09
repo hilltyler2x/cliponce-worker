@@ -1114,10 +1114,13 @@
     "made_at": 1795275887,
     "fresh": true,
     "hook": "CaseOh can't believe this",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17906475102674386"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_caseoh__CheerfulTrappedStapl_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_caseoh__CheerfulTrappedStapl.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "b270a021de2fed958a7760fb92d69586d1680249"
   },
   {
     "id": "2026-11-21_tw_ohnePixel_CarelessHeartlessDol",
