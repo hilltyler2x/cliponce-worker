@@ -5655,8 +5655,11 @@
     "made_at": 1796800564,
     "fresh": true,
     "hook": "PHYSICS LEFT THE CHAT",
-    "posted": {},
+    "posted": {
+      "instagram": "instagram media 17969550057218749"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_everybodyh8zlee_PeppyRacyMeerkatLitt_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_everybodyh8zlee_PeppyRacyMeerkatLitt.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_everybodyh8zlee_PeppyRacyMeerkatLitt.mp4",
+    "sha1": "4193706ae29a113ee702ba079bbb3a8cb3fb94b9"
   }
 ]
