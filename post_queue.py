@@ -211,8 +211,7 @@ def scheduled(queue, counts, ledger, alerts, brands):
             cap = int(caps.get(plat, CONFIG.get("daily_caps", {}).get(plat, 0)) or 0)
             if cap <= 0:
                 continue  # this brand does not post here from the cloud (for the main brand the PC does)
-            if owner:
-                cap = 10 ** 6  # the owner's own brands have no daily cap; only the spacing below paces them
+            # Tyler 2026-12-09: every brand, his own included, follows the daily caps set on the account page
             if blocked(alerts, plat):
                 log(f"{name} {plat}: Meta has API posting blocked, waiting (next try {BLOCK_HOURS} h after the last block)")
                 continue
