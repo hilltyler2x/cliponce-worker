@@ -5632,9 +5632,12 @@
     "made_at": 1796793344,
     "fresh": true,
     "hook": "THE COPS HAD NO CHANCE",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17884108518651140"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_everybodyh8zlee_AltruisticAgileTofuT_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_everybodyh8zlee_AltruisticAgileTofuT.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_everybodyh8zlee_AltruisticAgileTofuT.mp4",
+    "sha1": "ed14477fc7f6e30b7db5214f0e17e40b81b0573c"
   },
   {
     "id": "2026-12-09_tw_everybodyh8zlee_PeppyRacyMeerkatLitt",
