@@ -2181,7 +2181,7 @@
     "at": "2026-12-10T15:47:37Z"
   },
   "f21a03f90c94bf8bc6b579393e514a50d4271ea9:tiktok:630ea7df-a90e-4c28-a057-7222c094c13d": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-10_tw_caseoh__v2953496345_12905_630ea7",
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
@@ -2189,7 +2189,7 @@
       "2953496345",
       12899.0
     ],
-    "at": "2026-12-10T17:00:35Z"
+    "at": "2026-12-10T17:00:40Z"
   },
   "9c07e37f8d14b8619b8ca38a89a71726d3fef86f:tiktok:3e0e2f87-44e7-4793-8b84-90ee9b0d4698": {
     "ref": "submitted (unconfirmed)",
