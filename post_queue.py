@@ -97,23 +97,32 @@ def post_one(item, plat, fn, ledger, by, alerts, brand=None, cr=None):
     st = item.setdefault("posted", {})
     key = f"{video_sha1(item)}:{plat}{brand_key(brand) if brand else ''}"
     ledger.update(remote_json("posted_ledger.json", {}))
-    if key in ledger:
+    if key in ledger and ledger[key].get("ref") != "released":
         st[plat] = ledger[key].get("ref") or "posted"
         log(f"{plat}: {item['id']} is already posted there ({ledger[key].get('by')}), skipping the duplicate")
         return None
     mo = moment(item)
     suffix = key.split(":", 1)[1]
     for k, v in ledger.items():
-        if isinstance(v, dict) and k.split(":", 1)[-1] == suffix and same_moment(mo, v.get("moment")):
+        if isinstance(v, dict) and v.get("ref") != "released" and k.split(":", 1)[-1] == suffix and same_moment(mo, v.get("moment")):
             st[plat] = v.get("ref") or "posted"
             log(f"{plat}: {item['id']} shows the same moment as {v.get('id')} already posted there, skipping the duplicate")
             return None
     extra = {**({"brand": brand["id"]} if brand and not brand.get("legacy") else {}), **({"moment": mo} if mo else {})}
     item.pop("_submitted", None)
+    # Claim the post in the shared ledger BEFORE posting and push it. A run can be killed mid-post (2026-12-08: the
+    # 40-minute job timeout cancelled a run right after Threads published, before the ledger was saved, and the next
+    # run posted the same clip again). A claim left behind by a killed run counts as posted, so it is never repeated.
+    ledger[key] = {"ref": "pending", "by": by, "id": item["id"], **extra, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    save("posted_ledger.json", ledger)
+    persist(f"posting {plat} {item['id'][:40]}")
     try:
         link = fn(item, cr)
     except Exception as e:
         if not item.pop("_submitted", None):
+            # failed before anything was published: release the claim so it can be tried again
+            ledger[key] = {**ledger[key], "ref": "released", "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+            save("posted_ledger.json", ledger)
             raise
         # It failed after the final publish call, so the post may be live. Record it and never retry it:
         # a missing post beats a duplicate (2026-11-30: retries after "failed" posts that were live made duplicates).
