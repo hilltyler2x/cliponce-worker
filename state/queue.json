@@ -1048,10 +1048,13 @@
     "made_at": 1795250677,
     "fresh": true,
     "hook": "What did Atrioc just do?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18030723467927772"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_Atrioc_ArtisticResilientBea_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_Atrioc_ArtisticResilientBea.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "6ce74fe65c0416335e00a475241d10ccc0f6927b"
   },
   {
     "id": "2026-11-21_tw_Ludwig_DistinctReliableChow",
