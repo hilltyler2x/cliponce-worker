@@ -4248,7 +4248,9 @@
     "made_at": 1796521131,
     "fresh": false,
     "hook": "IT ONLY GOT WORSE",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "gta",
     "past": true,
@@ -4688,7 +4690,9 @@
     "made_at": 1796604353,
     "fresh": false,
     "hook": "THIS ROBBERY WAS SLOPPY",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
@@ -6104,7 +6108,9 @@
     "made_at": 1796865739,
     "fresh": false,
     "hook": "IT ONLY GOT WORSE",
-    "posted": {},
+    "posted": {
+      "tiktok": "pending"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
