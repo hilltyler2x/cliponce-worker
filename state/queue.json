@@ -5916,7 +5916,10 @@
     "made_at": 1796862313,
     "fresh": false,
     "hook": "NEVER MIND IT'S NOT OKAY",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)",
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
@@ -5973,7 +5976,9 @@
     "made_at": 1796863678,
     "fresh": false,
     "hook": "ONE OF THOSE DAYS",
-    "posted": {},
+    "posted": {
+      "tiktok": "pending"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
