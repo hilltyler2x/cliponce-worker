@@ -982,10 +982,13 @@
     "made_at": 1795221701,
     "fresh": true,
     "hook": "ohnePixel did what?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17950854843366223"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_ohnePixel_FragileTardySquidAMP_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_ohnePixel_FragileTardySquidAMP.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "5d0214033bba18ee39daa769377899715a2ebc8c"
   },
   {
     "id": "2026-11-21_tw_LVNDMARK_GoldenPlainPineapple",
@@ -4536,7 +4539,9 @@
     "made_at": 1796602450,
     "fresh": false,
     "hook": "WATCH THE REACTION",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
@@ -4662,7 +4667,9 @@
     "made_at": 1796604239,
     "fresh": false,
     "hook": "CHAT CALLED IT",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
