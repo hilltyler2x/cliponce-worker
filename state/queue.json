@@ -1004,10 +1004,13 @@
     "made_at": 1795243357,
     "fresh": true,
     "hook": "LVNDMARK found a glitch?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17932714698435365"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_LVNDMARK_GoldenPlainPineapple_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_LVNDMARK_GoldenPlainPineapple.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "bf2db01fd7fcd5af0f9064e4f7047dbaf5f12d73"
   },
   {
     "id": "2026-11-21_tw_chiblee_HonorableFriendlyDol",
