@@ -6081,7 +6081,9 @@
     "made_at": 1796865665,
     "fresh": false,
     "hook": "THIS ESCALATED FAST",
-    "posted": {},
+    "posted": {
+      "tiktok": "pending"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
