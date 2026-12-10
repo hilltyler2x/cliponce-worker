@@ -6156,5 +6156,26 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-10/2026-12-10_pc_Mr-Dalek-JD_a28d7001db_cover.jpg"
+  },
+  {
+    "id": "2026-12-10_pc_IGN_75dc3bacf8",
+    "creator": "IGN",
+    "handle": "@IGN",
+    "kind": "Easter egg",
+    "source": "GTA 6: 12 Secret Ways to Permanently Upgrade Your Stats",
+    "caption": "Rockstar hid this in GTA 6 🥚 Found by IGN 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "IGN found what?",
+    "hook": "IGN found what?",
+    "namehook": true,
+    "sha1": "75dc3bacf8bf47be78fa40914a77dbdb70a38270",
+    "from_pc": true,
+    "created": "2026-12-10",
+    "made_at": 1796915357,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-10/2026-12-10_pc_IGN_75dc3bacf8.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-10/2026-12-10_pc_IGN_75dc3bacf8_cover.jpg"
   }
 ]
