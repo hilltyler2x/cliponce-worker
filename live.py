@@ -144,7 +144,7 @@ def cut(rec, t, name, header, credit, work):
     ass = work / (name + ".ass")
     render.build_ass(cues, 0, length, header, credit, ass)
     out = work / (name + ".mp4")
-    render.render(raw, ass, out, length)
+    render.render(raw, ass, out, length, kind=header, game="GTA 6", brand="DailyGTA6Info", seed=name)
     raw.unlink(missing_ok=True)
     return out, cues
 

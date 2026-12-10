@@ -6,10 +6,10 @@ Credentials come from GitHub Actions secrets (never from the repo):
   THREADS_TOKEN, optional THREADS_USER_ID (default me)
 A platform whose secrets are missing is skipped, not failed.
 """
-import json, os, time, tempfile
+import json, os, re, time, tempfile
 from pathlib import Path
 import requests
-from .common import run, log, ROOT
+from .common import run, log, ROOT, CONFIG
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 
@@ -106,6 +106,16 @@ def _meta_poll(host, cid, token, field="status_code"):
     raise RuntimeError(f"{host} processing timed out")
 
 
+def ig_collab_for(item):
+    """The credited creator's own Instagram username, only when it is listed in config ig_collabs (checked by hand)."""
+    m = {re.sub(r"[^a-z0-9_]", "", k.lower()): v for k, v in (CONFIG.get("ig_collabs") or {}).items() if not k.startswith("_")}
+    for who in (item.get("handle"), item.get("creator")):
+        k = re.sub(r"[^a-z0-9_]", "", str(who or "").lower())
+        if k and m.get(k):
+            return m[k].lstrip("@")
+    return None
+
+
 def post_instagram(item, cr=None):
     cr = os.environ if cr is None else cr
     tok = cr["IG_TOKEN"]
@@ -125,7 +135,15 @@ def post_instagram(item, cr=None):
             raise SignInProblem("No Instagram account is linked to the Facebook Page this token manages")
     data = {"media_type": "REELS", "video_url": direct_url(item["url"]), "caption": item["caption"], "share_to_feed": "true",
             "access_token": tok, **({"cover_url": direct_url(item["thumb"])} if item.get("thumb") else {})}
-    c = requests.post(f"https://{host}/{uid}/media", data=data, timeout=60).json()
+    collab = ig_collab_for(item)
+    if collab:
+        # Invite the credited creator as a Collab (they accept or ignore it in their app). Only handles we listed by hand.
+        c = requests.post(f"https://{host}/{uid}/media", data={**data, "collaborators": json.dumps([collab])}, timeout=60).json()
+        log("instagram: collab invite for", collab, "->", "ok" if "id" in c else str(c)[:200])
+        if "id" not in c:
+            c = requests.post(f"https://{host}/{uid}/media", data=data, timeout=60).json()
+    else:
+        c = requests.post(f"https://{host}/{uid}/media", data=data, timeout=60).json()
     if "id" not in c and not cr.get("IG_GRAPH_HOST"):
         # Unified-login tokens can belong to the other Graph host; try it once.
         alt = ("graph.instagram.com" if "facebook" in host else "graph.facebook.com") + "/v21.0"

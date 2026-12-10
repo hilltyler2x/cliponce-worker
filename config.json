@@ -93,5 +93,9 @@
   },
   "headline_ai": false,
   "headline_model": "openai/gpt-4.1-mini",
-  "_headline_note": "headline_ai uses free GitHub Models; off since its endpoint answered 'OK' with no text on 2026-12-08. Local writer is used."
+  "_headline_note": "headline_ai uses free GitHub Models; off since its endpoint answered 'OK' with no text on 2026-12-08. Local writer is used.",
+  "ig_collabs": {
+    "_note": "Twitch/YouTube handle (lowercase) -> that creator's own Instagram username. Only add ones checked by hand; each post invites them as a Collab.",
+    "kaicenat": "kaicenat"
+  }
 }

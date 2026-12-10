@@ -43,7 +43,9 @@ def main(limit=3):
             pname = thumb.pretty_name(item.get("creator") or item.get("handle"))
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, pk["hook"], f"{pname} on Twitch", ass)
-            out = render.render(src, ass, work / (name + ".mp4"), length)
+            out = render.render(src, ass, work / (name + ".mp4"), length, kind=item.get("kind", ""),
+                                game=item.get("game") or ("GTA 6" if bid == "default" else "the game"),
+                                brand="DailyGTA6Info" if bid == "default" else "", context=pk.get("line", ""), seed=name)
             cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, "", item.get("kind", ""), f"{pname} on Twitch",
                                     length, around=length / 2, hook=pk["hook"])
         except Exception as e:
