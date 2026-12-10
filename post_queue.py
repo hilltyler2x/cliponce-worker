@@ -190,6 +190,19 @@ def is_owner(brand):
     return (brand.get("plan") or "owner") == "owner"
 
 
+def release_cloud_claims(ledger, brand, plat):
+    """Free 'pending' claims the cloud left on a platform the PC posts for this brand, so the PC can post those clips."""
+    suffix = f":{plat}{brand_key(brand)}"
+    n = 0
+    for k, v in ledger.items():
+        if k.endswith(suffix) and isinstance(v, dict) and v.get("ref") == "pending" and str(v.get("by", "")).startswith("cloud"):
+            ledger[k] = {**v, "ref": "released"}
+            n += 1
+    if n:
+        save("posted_ledger.json", ledger)
+        log(f"{brand['name']} {plat}: released {n} cloud claim(s); the PC posts here")
+
+
 def brand_items(queue, brand):
     bid = "default" if brand.get("legacy") else brand["id"]
     return [q for q in queue if (q.get("brand") or "default") == bid]
@@ -221,6 +234,11 @@ def scheduled(queue, counts, ledger, alerts, brands):
             if cap <= 0:
                 continue  # this brand does not post here from the cloud (for the main brand the PC does)
             # Tyler 2026-12-09: every brand, his own included, follows the daily caps set on the account page
+            if owner and not brand.get("legacy") and plat in PC_PLATFORMS and not CONFIG.get("public_upload_approved", {}).get(plat):
+                # Tyler's PC posts YouTube/TikTok for his own extra brands (state/pc_brands.json) until Google/TikTok
+                # approve ClipOnce. A cloud try here only fails (unaudited app) and its claim blocked the PC (2026-12-10).
+                release_cloud_claims(ledger, brand, plat)
+                continue
             if blocked(alerts, plat):
                 log(f"{name} {plat}: Meta has API posting blocked, waiting (next try {BLOCK_HOURS} h after the last block)")
                 continue
