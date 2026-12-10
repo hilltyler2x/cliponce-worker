@@ -1026,10 +1026,13 @@
     "made_at": 1795248677,
     "fresh": true,
     "hook": "Chiblee can't believe this",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18103028357446674"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_chiblee_HonorableFriendlyDol_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_chiblee_HonorableFriendlyDol.mp4",
-    "namehook": true
+    "namehook": true,
+    "sha1": "82f8af1bfdae6c134c87f7ee05094fdbfaa2e9ac"
   },
   {
     "id": "2026-11-21_tw_Atrioc_ArtisticResilientBea",
@@ -4498,7 +4501,9 @@
     "made_at": 1796602393,
     "fresh": false,
     "hook": "IT ONLY GOT WORSE",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
@@ -4758,7 +4763,9 @@
     "made_at": 1796606627,
     "fresh": false,
     "hook": "THE COPS HAD NO CHANCE",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
