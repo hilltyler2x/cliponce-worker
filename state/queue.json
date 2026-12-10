@@ -5939,7 +5939,9 @@
     "made_at": 1796862404,
     "fresh": false,
     "hook": "COPS SHOWED UP FAST",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
@@ -6174,7 +6176,8 @@
     "why": "Picked on the PC",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-10/2026-12-10_pc_IGN_75dc3bacf8.mp4",
     "posted": {
-      "youtube": "skip"
+      "youtube": "skip",
+      "instagram": "instagram media 17959209552309618"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-10/2026-12-10_pc_IGN_75dc3bacf8_cover.jpg"
   }
