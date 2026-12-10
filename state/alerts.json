@@ -9,15 +9,18 @@
       "live": [
         "tiktok"
       ],
-      "at": 1796914862
+      "at": 1796915869
     },
     "630ea7df-a90e-4c28-a057-7222c094c13d": {
       "name": "caseoh_",
       "platforms": {
-        "youtube": "Waiting for Google to approve ClipOnce for public YouTube uploads"
+        "youtube": "Waiting for Google to approve ClipOnce for public YouTube uploads",
+        "tiktok": "Waiting for TikTok to finish reviewing ClipOnce (until then TikTok only allows private accounts)"
       },
-      "live": [],
-      "at": 1796914862
+      "live": [
+        "tiktok"
+      ],
+      "at": 1796915869
     }
   }
 }
