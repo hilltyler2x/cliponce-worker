@@ -5485,7 +5485,9 @@
     "made_at": 1796777286,
     "fresh": false,
     "hook": "I JUST GOT TO HEAR BRO",
-    "posted": {},
+    "posted": {
+      "tiktok": "pending"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
