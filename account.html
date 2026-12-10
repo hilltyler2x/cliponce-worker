@@ -264,6 +264,16 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('mdl').hidden)closeModal()});
   $('mdl').addEventListener('click',function(e){if(e.target===$('mdl'))closeModal()});
+  // Google shows its own "unverified app" screen until Google finishes reviewing ClipOnce. Tell people first, calmly.
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="/api/connect?p=youtube"]');if(!a||a.hasAttribute('data-gok'))return;
+    e.preventDefault();
+    modal('<h4 id="mdlT">Connecting YouTube</h4>'+
+      '<p>Google is still reviewing ClipOnce, so on the next screen Google may say it <b>hasn\'t verified this app</b>. That is normal for new apps and your account is safe.</p>'+
+      '<ol style="margin:10px 0 4px 20px;padding:0;color:var(--dim);line-height:1.7"><li>Tap <b>Advanced</b></li><li>Tap <b>Go to cliponce.vercel.app</b></li><li>Allow ClipOnce to upload your clips</li></ol>'+
+      '<p style="font-size:13px;color:var(--dim)">ClipOnce can only upload the clips you choose and read your channel name. It can never see your password, and you can remove access any time with Disconnect.</p>'+
+      '<div class="row2"><button type="button" data-m="close">Cancel</button><a class="sbtn go" data-gok="1" href="'+a.getAttribute('href').replace(/"/g,'&quot;')+'">Continue to Google</a></div>');
+  });
   function showAlerts(){
     fetch('https://raw.githubusercontent.com/'+WORKER+'/main/state/alerts.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():{}}).then(function(a){
       var msg=[];
