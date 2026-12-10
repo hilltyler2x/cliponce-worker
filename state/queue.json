@@ -5593,7 +5593,9 @@
     "made_at": 1796778978,
     "fresh": false,
     "hook": "STUCK FOREVER?",
-    "posted": {},
+    "posted": {
+      "tiktok": "pending"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
@@ -5909,7 +5911,10 @@
     "made_at": 1796862223,
     "fresh": true,
     "hook": "FLIPPED IT",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)",
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-10/2026-12-10_tw_caseoh__BlitheLazyAirGuitarC_630ea7_cover.jpg",
