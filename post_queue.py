@@ -203,6 +203,14 @@ def release_cloud_claims(ledger, brand, plat):
         log(f"{brand['name']} {plat}: released {n} cloud claim(s); the PC posts here")
 
 
+def has_original_edit(item):
+    """Clips rendered before remix.py shipped are plain re-cuts; Instagram flagged those as not original (2026-12-10).
+    PC clips are handed off up to 24 h after they were made, so PC ones need a later cutoff."""
+    cut = CONFIG.get("original_edit_since") or {}
+    t = float(item.get("made_at") or 0)
+    return t >= float(cut.get("pc" if item.get("from_pc") else "cloud", 0))
+
+
 def brand_items(queue, brand):
     bid = "default" if brand.get("legacy") else brand["id"]
     return [q for q in queue if (q.get("brand") or "default") == bid]
@@ -260,6 +268,8 @@ def scheduled(queue, counts, ledger, alerts, brands):
                 held = item.get("held") or all(st.get(k) == "skip" for k in ("youtube", "instagram", "threads"))
                 if held or plat in st or not item.get("url") or st.get(plat + "_fails", 0) >= 3:
                     continue
+                if not has_original_edit(item):
+                    continue  # made before every clip got our own edit (remix.py): never post a plain re-cut again
                 try:
                     link = post_one(item, plat, fn, ledger, "cloud schedule", alerts, brand, cr)
                     if link:
