@@ -97,5 +97,10 @@
   "ig_collabs": {
     "_note": "Twitch/YouTube handle (lowercase) -> that creator's own Instagram username. Only add ones checked by hand; each post invites them as a Collab.",
     "kaicenat": "kaicenat"
+  },
+  "original_edit_since": {
+    "_note": "Unix times. Queue clips made before these are plain re-cuts and are never posted by the schedule (Instagram originality flag, 2026-12-10). PC clips can be handed off up to 24 h late.",
+    "cloud": 1796954820,
+    "pc": 1797044400
   }
 }
