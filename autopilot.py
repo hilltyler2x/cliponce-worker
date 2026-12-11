@@ -36,7 +36,8 @@ def main():
                                    seed=name, recent=headline.recent_for(load("queue.json", []), "default"), video=src,
                                    length=m["end"] - m["start"], kind=m["kind"])
                 render.build_ass(cues, m["start"], m["end"], pk["hook"], thumb.pretty_name(creator), ass)
-                out = render.render(src, ass, work / (name + ".mp4"), m["end"] - m["start"])
+                out = render.render(src, ass, work / (name + ".mp4"), m["end"] - m["start"], kind=m["kind"], game="GTA 6",
+                                    brand="DailyGTA6Info", context=pk.get("line", ""), seed=name)
             except Exception as e:
                 log("render failed:", e)
                 continue

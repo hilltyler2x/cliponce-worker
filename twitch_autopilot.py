@@ -148,7 +148,8 @@ def run_brand(brand, seen, queue):
             hook = pk["hook"]
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
-            out = render.render(src, ass, work / (name + ".mp4"), length)
+            out = render.render(src, ass, work / (name + ".mp4"), length, kind=kind, game=game or "the game",
+                                brand=brand.get("name") or "", context=pk.get("line", ""), seed=name)
         except Exception as e:
             log("twitch render failed:", e)
             continue
@@ -282,7 +283,8 @@ def run_vods(brand, seen, queue):
             hook = pk["hook"]
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
-            out = render.render(src, ass, work / (name + ".mp4"), length)
+            out = render.render(src, ass, work / (name + ".mp4"), length, kind=kind, game=game or "the game",
+                                brand=brand.get("name") or "", context=pk.get("line", ""), seed=name)
         except Exception as e:
             log("past stream render failed:", str(e)[-300:])
             continue

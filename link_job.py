@@ -212,7 +212,8 @@ def main():
                 pname, hook = thumb.pretty_name(handle), pk["hook"]
                 ass = work / (name + ".ass")
                 render.build_ass(cues, 0, end - start, hook, f"{pname} on Twitch", ass)
-                out = render.render(src, ass, work / (name + ".mp4"), end - start)
+                out = render.render(src, ass, work / (name + ".mp4"), end - start, kind=k, game="the game", brand="",
+                                    context=pk.get("line", ""), seed=name)
                 link = out.name
                 cover = thumb.cover_for(src, work / (name + "_cover.jpg"), ctitle, quote, k, f"{pname} on Twitch",
                                         end - start, around=(end - start) / 2 if kind == "clips" or kind == "clip" else min(PRE, end - start), hook=hook)

@@ -159,7 +159,8 @@ def detect_facecam(src, length, samples=10):
     return box
 
 
-def render(src: Path, ass: Path, out: Path, length: float, cam="auto"):
+def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", game="GTA 6", brand="DailyGTA6Info",
+           context="", seed=None):
     """Gameplay zoomed to fill the middle (no blurred bands), dark hook band on top, credit band below,
     a thin progress bar, captions burned in. When the stream shows the creator's face, the facecam gets its own
     panel above the gameplay so viewers see the reaction."""
@@ -203,4 +204,15 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto"):
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-t", L, "-filter_complex", fc,
          "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-t", L, out], timeout=1200)
+    # Our own edit on top (commentary cards, punch-in, replay, end card): every clip, every brand, every platform.
+    # If it fails the clip fails too, so a plain re-cut never gets posted.
+    from . import remix
+    plain = Path(str(out)).with_name(Path(str(out)).stem + "_plain.mp4")
+    Path(str(out)).replace(plain)
+    remix.remix(plain, out, kind=kind, game=game or "the game", brand=brand, seed=seed or Path(str(out)).stem,
+                context=context, bubble_y=(TOP + CAM_H + 40) if cam else (TOP + 50), fonts_dir=FONTS,
+                font="DejaVu Sans", bold_font="Anton" if (FONTS / "Anton-Regular.ttf").exists() else "DejaVu Sans",
+                encode=["-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k"],
+                log=log)
+    plain.unlink(missing_ok=True)
     return out
