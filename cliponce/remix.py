@@ -66,6 +66,12 @@ def pick_lines(kind, game="GTA 6", seed=None, take=None):
     rnd = random.Random(str(seed))
     t = topic(kind)
     g = (game or "the game").strip()
+    from .headline import non_game
+    if non_game(game if game != "the game" else ""):
+        # Not gameplay (or the game is unknown): neutral commentary that names no game and claims no gameplay.
+        pool = [x for x in TAKES["any"] + TAKES["funny"] + TAKES["scare"] if "game" not in x.lower() and "{" not in x]
+        return {"take": take or rnd.choice(pool), "sticker": rnd.choice(STICKERS["any"]), "replay": REPLAY_LINES["any"],
+                "question": rnd.choice(["What would you have done?", "Rate this 1 to 10.", "Seen anything like this?"]), "topic": "any"}
     f = lambda s: s.replace(GAME, g)
     return {"take": f(take or rnd.choice(TAKES[t] + TAKES["any"][:2])), "sticker": rnd.choice(STICKERS[t]),
             "replay": f(REPLAY_LINES[t]), "question": rnd.choice(QUESTIONS), "topic": t}

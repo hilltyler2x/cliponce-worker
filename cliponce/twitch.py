@@ -42,6 +42,22 @@ def game_ids(names=None):
     return ids
 
 
+_GAME_NAMES = {}
+
+
+def game_name(gid):
+    """The Twitch category name of a game id ("" when unknown), cached per run."""
+    if not gid:
+        return ""
+    if gid not in _GAME_NAMES:
+        try:
+            d = get("/games", id=gid)
+            _GAME_NAMES[gid] = d[0]["name"] if d else ""
+        except Exception:
+            _GAME_NAMES[gid] = ""
+    return _GAME_NAMES[gid]
+
+
 def top_clips(hours=36, first=100, games=None, creators=None):
     """Most-viewed recent clips across a game category (GTA 6 by default) and/or from named creators."""
     since = (dt.datetime.utcnow() - dt.timedelta(hours=hours)).strftime("%Y-%m-%dT%H:%M:%SZ")
