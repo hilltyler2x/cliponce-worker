@@ -25,7 +25,7 @@ def kind_for(title):
 
 def package(cues, who, game, clip_title, stream_title, seed, queue, bid, src, length, kind):
     """This clip's own hook, title and one-line description, written from what happens in it (free, no Claude)."""
-    h = headline.make(cues, creator=who, game=game or "GTA 6", clip_title=clip_title, stream_title=stream_title, seed=seed,
+    h = headline.make(cues, creator=who, game=game, clip_title=clip_title, stream_title=stream_title, seed=seed,
                       recent=headline.recent_for(queue, bid), video=src, length=length, kind=kind)
     log(f"headline ({h['by']}): {h['hook']} | {h['title']}")
     return h
@@ -33,7 +33,9 @@ def package(cues, who, game, clip_title, stream_title, seed, queue, bid, src, le
 
 def short_game(game):
     g = (game or "").strip()
-    return {"grand theft auto vi": "GTA 6", "grand theft auto v": "GTA 5"}.get(g.lower(), g) or "GTA 6"
+    # 2026-12-11: no "GTA 6" fallback. A clip whose game is unknown must not be titled as GTA 6
+    # ("How CaseOh lost the cops in GTA 6" was a Just Chatting clip of real street video).
+    return {"grand theft auto vi": "GTA 6", "grand theft auto v": "GTA 5"}.get(g.lower(), g)
 
 
 def main():
@@ -65,7 +67,8 @@ def run_brand(brand, seen, queue):
     bid = "default" if legacy else brand["id"]
     pre = "" if legacy else bid[:8] + ":"  # seen keys per brand, so two brands can use the same moment
     names = [g.strip() for g in (brand.get("game") or "").split(",") if g.strip()]
-    game = (short_game(names[0]) if names else "") if not legacy else "GTA 6"
+    # One game set on the brand: every clip is that game. Blank or several: each clip uses its own Twitch category.
+    game = (short_game(names[0]) if len(names) == 1 else "") if not legacy else "GTA 6"
     games = None if legacy else (names or None)
     creators = None if legacy else (brand.get("creators") or None)
     tag = "#" + re.sub(r"[^A-Za-z0-9]", "", game) if game else "#Gaming"
@@ -97,6 +100,9 @@ def run_brand(brand, seen, queue):
         if made >= target:
             break
         cid, who, title = c["id"], c.get("broadcaster_name") or "", c.get("title") or ""
+        # The game actually on screen: the brand's game, else this clip's own Twitch category (never a guess).
+        cgame = game or short_game(twitch.game_name(c.get("game_id")))
+        ctag = "#" + re.sub(r"[^A-Za-z0-9]", "", cgame) if cgame and not headline.non_game(cgame) else "#Gaming"
         key = pre + "tw:" + cid
         vodkey = pre + f"twvod:{c.get('video_id')}:{int((c.get('vod_offset') or 0) // 60)}"
         # Many viewers clip the same moment; while the VOD offset is not known yet, group by streamer and 3 minutes.
@@ -144,23 +150,23 @@ def run_brand(brand, seen, queue):
             kind = kind_for(title + " " + " ".join(x[2] for x in cues))
             quote = max((x[2] for x in cues), key=len, default="")[:90]
             pname = thumb.pretty_name(who)
-            pk = package(cues, who, game, title, "", cid, queue, bid, src, length, kind)
+            pk = package(cues, who, cgame, title, "", cid, queue, bid, src, length, kind)
             hook = pk["hook"]
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
-            out = render.render(src, ass, work / (name + ".mp4"), length, kind=kind, game=game or "the game",
+            out = render.render(src, ass, work / (name + ".mp4"), length, kind=kind, game=cgame or "the game",
                                 brand=brand.get("name") or "", context=pk.get("line", ""), seed=name)
         except Exception as e:
             log("twitch render failed:", e)
             continue
         quote = max((x[2] for x in cues), key=len, default="")[:90]
         cap = "\n".join(x for x in [f"{pk['title']} {EMOJI.get(kind, '🎮')}", pk["line"],
-                                   f"🎥 Credit: {pname} (twitch.tv/{handle.lower()})", ("#GTA6 #GTAVI #Twitch #Gaming" if legacy else f"{tag} #Twitch #Gaming")] if x)
+                                   f"🎥 Credit: {pname} (twitch.tv/{handle.lower()})", ("#GTA6 #GTAVI #Twitch #Gaming" if legacy else f"{ctag} #Twitch #Gaming")] if x)
         meta = {"id": name, "video_id": c.get("video_id"), "source": src_url, "creator": who, "handle": handle,
                 "start": start, "end": end, "kind": kind, "score": c.get("view_count"),
                 "why": f"{c.get('view_count')} views in {c['_age_h']:.1f} h on the Twitch clip of this moment: {title}"[:160],
                 "caption": cap, "title": pk["title"][:95], "desc": pk["line"], "headline_by": pk["by"], "namehook": True,
-                "created": today(), "made_at": int(time.time()), "fresh": True, "hook": hook, "posted": {}, **({} if legacy else {"brand": bid, "game": game})}
+                "created": today(), "made_at": int(time.time()), "fresh": True, "hook": hook, "posted": {}, **({} if legacy else {"brand": bid, "game": cgame})}
         cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, quote, kind, f"{pname} on Twitch",
                                 length, around=(6 + dur / 2) if c.get("video_id") else dur / 2, hook=hook)
         if os.environ.get("GITHUB_ACTIONS"):
@@ -196,7 +202,7 @@ def run_vods(brand, seen, queue):
     from link_job import peaks
     bid, pre = brand["id"], brand["id"][:8] + ":"
     names = [g.strip() for g in (brand.get("game") or "").split(",") if g.strip()]
-    game = short_game(names[0]) if names else ""
+    game = short_game(names[0]) if len(names) == 1 else ""  # past streams: the moment's game is unknown otherwise
     tag = "#" + re.sub(r"[^A-Za-z0-9]", "", game) if game else "#Gaming"
     per_day = max(list((brand.get("caps") or {}).values()) + [1]) + 2
     todays = [q for q in queue if q.get("created") == today() and (q.get("brand") or "default") == bid]

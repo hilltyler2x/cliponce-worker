@@ -177,6 +177,24 @@ GENERIC = (["WATCH THE REACTION", "THIS ESCALATED FAST", "IT ONLY GOT WORSE", "N
            ["{n} had one of those moments in {game}", "This {game} moment escalated fast", "How did this even happen?",
             "{n} on a chaotic day in {game}", "Nobody saw this coming", "This went sideways quickly"],
            "A moment from {n}'s {game} stream that escalated quickly.")
+# Not a game: Just Chatting, IRL, reacting to videos... Titles then never name a game or claim gameplay
+# (2026-12-11: "How CaseOh lost the cops in GTA 6" was CaseOh reacting to real street video).
+NON_GAME = re.compile(r"^(just chatting|irl|talk shows?( & podcasts)?|music|art|asmr|sports|travel( & outdoors)?|"
+                      r"food( & drink)?|pools, hot tubs,? (and|&) beaches|special events|science & technology|"
+                      r"software and game development|makers & crafting|beauty & body art|fitness & health|politics|"
+                      r"animals, aquariums,? (and|&) zoos|i'?m only sleeping)$", re.I)
+REACT_RX = ("scared", "laugh", "angry", "chat")  # topics about the streamer's reaction, true whatever is on screen
+REACT = (["WATCH THE REACTION", "NOBODY EXPECTED THIS", "HOW DID THIS HAPPEN?", "THE ENDING THOUGH", "WAIT FOR IT"],
+         ["{n} could not believe this", "{n} had to see this twice", "Chat could not believe this", "{n}'s reaction says it all",
+          "Nobody saw this coming", "{n} was not ready for this"],
+         "{n} reacts live on stream.")
+
+
+def non_game(game):
+    """True when the clip is not gameplay of a known game (unknown category or a non-game one)."""
+    return not (game or "").strip() or bool(NON_GAME.match(game.strip()))
+
+
 PUNCHY = re.compile(r"\b(no way|insane|crazy|bro|dude|oh no|oh my god|help|stop|never|seriously|are you kidding|let'?s go|what the|i'?m dead|run)\b", re.I)
 FILLER = re.compile(r"^(okay|ok|um+|uh+|so|i mean|like|and|but|yeah|now)\b", re.I)
 
@@ -203,6 +221,11 @@ def _local(text, n, game, seed, recent, cues):
             hits.append((k, hooks, titles, line))
     hits.sort(key=lambda h: -h[0])
     pools = [(h[1], h[2], h[3]) for h in hits[:2]] + [GENERIC]
+    if non_game(game):
+        # Only reaction topics, and only titles that name no game: what is on screen may not be a game at all.
+        react = [(h, [t for t in ts if "{game}" not in t], ln if "{game}" not in ln else REACT[2])
+                 for rx, h, ts, ln in TOPICS if any(w in rx for w in REACT_RX) and re.search(rx, text, re.I)]
+        pools = react[:2] + [REACT]
     fmt = lambda s: s.format(n=n, game=game or "the game")
     q = _quote(cues)
     hook = title = line = None

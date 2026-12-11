@@ -60,9 +60,11 @@ def post_youtube(item, cr=None):
         raise RuntimeError(f"YouTube token refresh failed: {tok.get('error')}")
     h = {"Authorization": "Bearer " + tok["access_token"]}
     title = (item["title"].split(" | ")[0] + " #Shorts")[:100]
-    game = item.get("game") or "GTA 6"
+    # Only the page brand is always GTA 6; other brands name a game only when the clip is that game.
+    game = item.get("game") or ("GTA 6" if (item.get("brand") or "default") == "default" else "")
+    tags = ["GTA 6", "GTA VI", "GTA 6 secrets", "Shorts"] if game == "GTA 6" else [t for t in (game, "Gaming", "Shorts") if t]
     meta = {"snippet": {"title": title, "description": item["caption"] + f"\n\nOriginal video: {item['source']}",
-                        "tags": [game, "Gaming", "Shorts"] if game != "GTA 6" else ["GTA 6", "GTA VI", "GTA 6 secrets", "Shorts"], "categoryId": "20"},
+                        "tags": tags, "categoryId": "20"},
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}}
     f = fetch(item["url"])
     try:
