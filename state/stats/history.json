@@ -401,5 +401,27 @@
       "posts": 82
     },
     "x": {}
+  },
+  "2026-12-12": {
+    "instagram": {
+      "followers": 0,
+      "posts": 98
+    },
+    "facebook": {
+      "followers": 3,
+      "likes": 3
+    },
+    "threads": {
+      "followers": 0,
+      "views_24h": 1,
+      "likes_24h": 0
+    },
+    "youtube": {},
+    "tiktok": {
+      "followers": 0,
+      "likes": 12,
+      "posts": 86
+    },
+    "x": {}
   }
 }
