@@ -4169,7 +4169,9 @@
     "made_at": 1796517732,
     "fresh": false,
     "hook": "IT ONLY GOT WORSE",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "gta",
     "past": true,
@@ -5508,7 +5510,8 @@
     "fresh": false,
     "hook": "I JUST GOT TO HEAR BRO",
     "posted": {
-      "tiktok": "pending"
+      "tiktok": "pending",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
@@ -6212,7 +6215,9 @@
     "made_at": 1796865834,
     "fresh": false,
     "hook": "CHAT CALLED IT",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
@@ -6445,7 +6450,9 @@
     "made_at": 1796948866,
     "fresh": false,
     "hook": "ONE OF THOSE DAYS",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
