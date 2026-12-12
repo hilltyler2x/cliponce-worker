@@ -4197,7 +4197,9 @@
     "made_at": 1796519530,
     "fresh": false,
     "hook": "THIS LOADOUT THOUGH",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "gta",
     "past": true,
@@ -5536,7 +5538,8 @@
     "fresh": false,
     "hook": "FULLY LOADED",
     "posted": {
-      "tiktok": "pending"
+      "tiktok": "pending",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
@@ -6090,7 +6093,8 @@
     "fresh": false,
     "hook": "IT ONLY GOT WORSE",
     "posted": {
-      "tiktok": "submitted (unconfirmed)"
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
