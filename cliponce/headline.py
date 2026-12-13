@@ -212,7 +212,10 @@ def _quote(cues):
     return best
 
 
-def _local(text, n, game, seed, recent, cues):
+STREAMY = re.compile(r"\b(stream|chat|live)\b", re.I)
+
+
+def _local(text, n, game, seed, recent, cues, stream=True):
     rnd = random.Random(seed)
     hits = []
     for rx, hooks, titles, line in TOPICS:
@@ -226,7 +229,15 @@ def _local(text, n, game, seed, recent, cues):
         react = [(h, [t for t in ts if "{game}" not in t], ln if "{game}" not in ln else REACT[2])
                  for rx, h, ts, ln in TOPICS if any(w in rx for w in REACT_RX) and re.search(rx, text, re.I)]
         pools = react[:2] + [REACT]
-    fmt = lambda s: s.format(n=n, game=game or "the game")
+    if not stream:
+        # A pasted video (not a Twitch stream): never mention a stream, chat or going live.
+        pools = [([h for h in hs if not STREAMY.search(h)], [t for t in ts if not STREAMY.search(t)],
+                  ln if not STREAMY.search(ln) else "A moment from {n} worth watching twice.") for hs, ts, ln in pools]
+    if not n:
+        # Nobody to name (a pasted file with no credit): only lines that name no one.
+        pools = [([h for h in hs if "{n}" not in h], [t for t in ts if "{n}" not in t],
+                  ln if "{n}" not in ln else "A moment worth watching twice.") for hs, ts, ln in pools]
+    fmt = lambda s: re.sub(r"(?<=s)'s\b", "'", s.format(n=n, game=game or "the game"))
     q = _quote(cues)
     hook = title = line = None
     # A real line from the clip is the most specific hook there is, when one is short and punchy.
@@ -245,7 +256,7 @@ def _local(text, n, game, seed, recent, cues):
 
 # ---------------------------------------------------------------- public
 
-def make(cues, *, creator, game="", clip_title="", stream_title="", seed="", recent=(), video=None, length=30, kind=""):
+def make(cues, *, creator, game="", clip_title="", stream_title="", seed="", recent=(), video=None, length=30, kind="", stream=True):
     """{hook, title, line, by} for one clip. `recent` = hooks and titles this brand used lately."""
     from .thumb import pretty_name
     n = pretty_name(creator)
@@ -271,7 +282,7 @@ def make(cues, *, creator, game="", clip_title="", stream_title="", seed="", rec
             return out
         recent = recent + [out["hook"], out["title"]]
     text = " ".join([said, clip_title or ""])
-    out = _local(text, n, game, seed or said[:40], recent, cues)
+    out = _local(text, n if (creator or "").strip() else "", game, seed or said[:40], recent, cues, stream=stream)
     out = {"hook": _clean(out["hook"], 34).upper(), "title": _clean(out["title"], 70), "line": _clean(out["line"], 140), "by": "local"}
     return out
 

@@ -1,10 +1,15 @@
-"""Website link job: clip the newest broadcast or video behind any Twitch link.
+"""Website link job: clip the newest broadcast or video behind a Twitch link, or any video link (YouTube, TikTok,
+Google Drive, Dropbox, Frame.io, a direct file ...) pasted for a brand on the account page.
 
 Started by the ClipOnce website (workflow_dispatch with job_id, url, count). Writes its progress and
 results to state/jobs/<job_id>.json, which the website reads back.
 Twitch channel link -> newest broadcast (the current one when live). VOD link -> that VOD. Clip link -> that clip.
 Moments come from viewer-made Twitch clips of that broadcast when Twitch keys are saved, otherwise from
-the loudest crowd / streamer reactions in the audio. Captions by Whisper, credit to the streamer."""
+the loudest crowd / streamer reactions in the audio. Captions by Whisper, credit to the streamer.
+With JOB_BRAND set (account page "Clip a video link"), the finished clips are also queued for that brand's
+accounts, with optional campaign details from JOB_EXTRA: required tags, hashtags, caption text, credit name.
+YouTube often blocks GitHub's servers: then the job waits for Tyler's PC (state/pc_link_jobs.json, read by
+F:\\Apps\\Clipper\\pc_links.py), which downloads the video and starts this job again with the file."""
 import array, json, os, re, subprocess, sys
 from cliponce.common import OUT, STATE, log, run, ytdlp_base, safe_name, today, is_blocked
 from cliponce import render, thumb, twitch
@@ -15,6 +20,13 @@ from twitch_autopilot import kind_for
 JOB = re.sub(r"[^A-Za-z0-9-]", "", os.environ.get("JOB_ID", "test"))[:40] or "test"
 URL = os.environ.get("JOB_URL", "").strip()
 COUNT = max(1, min(int(os.environ.get("JOB_COUNT", "3") or 3), 6))
+BRAND = re.sub(r"[^A-Za-z0-9-]", "", os.environ.get("JOB_BRAND", ""))[:40]
+try:
+    EXTRA = json.loads(os.environ.get("JOB_EXTRA") or "{}") or {}
+except Exception:
+    EXTRA = {}
+CAMPAIGN = bool(EXTRA.get("tags") or EXTRA.get("hashtags") or EXTRA.get("caption"))
+MAX_SOURCE = 3 * 3600
 PRE, POST, MAXLEN = 18, 14, 45
 JOBS = STATE / "jobs"
 
@@ -59,7 +71,9 @@ LIVE_SECONDS = int(os.environ.get("JOB_LIVE_SECONDS", "900"))
 def resolve(url):
     """Return (source info, kind). kind: clip, vod, live (info has local 'file') or clips (info has 'clips')."""
     if not re.search(r"(^|\.)twitch\.tv", url):
-        raise ValueError("Only Twitch links work in the cloud right now.")
+        if not BRAND:
+            raise ValueError("Only Twitch links work in the cloud right now.")
+        return any_video(url), "file"
     if "/clip/" in url or "clips.twitch.tv" in url:
         return meta(url), "clip"
     if re.search(r"/videos/\d+", url):
@@ -152,16 +166,154 @@ def peaks(f, a=0.0):
     return [(a + i, "", round(r, 2)) for r, i in out]
 
 
+class NeedPC(Exception):
+    """The site blocked GitHub's servers (YouTube's bot check): Tyler's PC downloads it instead."""
+
+
+BOT_CHECK = re.compile(r"sign in to confirm|not a bot|confirm you.re not|HTTP Error 429|403: Forbidden|login required|cookies", re.I)
+
+
+def any_video(url):
+    """Download a whole video from any link yt-dlp knows, or a direct video file. Returns info with a local 'file'."""
+    work = OUT / "jobs" / JOB
+    work.mkdir(parents=True, exist_ok=True)
+    write("running", step="Downloading the video")
+    tmpl = str(work / "source.%(ext)s")
+    r = run(ytdlp_base() + ["-J", "--skip-download", "--no-playlist", url], check=False, timeout=180)
+    info = {}
+    if r.returncode == 0:
+        try:
+            info = json.loads(r.stdout)
+        except Exception:
+            info = {}
+        if info.get("_type") == "playlist":
+            info = (info.get("entries") or [{}])[0] or {}
+        if info.get("is_live"):
+            raise RuntimeError("That video is live right now. Paste it again once the stream has ended.")
+        if float(info.get("duration") or 0) > MAX_SOURCE:
+            raise RuntimeError("That video is over 3 hours long. Paste a shorter video.")
+        d = run(ytdlp_base() + ["--no-playlist", "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/bv*[height<=1080]+ba/b[height<=1080]/b",
+                                "--merge-output-format", "mp4", "-o", tmpl, url], check=False, timeout=3600)
+        if d.returncode != 0:
+            if re.search(r"(^|\.)(youtube\.com|youtu\.be)$", host_of(url)) and BOT_CHECK.search(d.stderr or ""):
+                raise NeedPC(d.stderr[-200:])
+            raise RuntimeError("Could not download that video: " + (d.stderr or "").strip().splitlines()[-1][-200:] if (d.stderr or "").strip() else "Could not download that video.")
+    else:
+        err = (r.stderr or "")
+        if re.search(r"(^|\.)(youtube\.com|youtu\.be)$", host_of(url)) and BOT_CHECK.search(err):
+            raise NeedPC(err[-200:])
+        # Not a page yt-dlp knows: maybe a direct link to a video file (Dropbox ?dl=1, a file host, a Frame.io download link).
+        dest = work / "source.bin"
+        c = run(["curl", "-sSL", "--fail", "--max-filesize", str(6 * 1024 ** 3), "-A", "Mozilla/5.0", "-o", str(dest), url], check=False, timeout=3600)
+        if c.returncode != 0 or not dest.exists() or dest.stat().st_size < 200_000:
+            raise RuntimeError("That link is not a video ClipOnce can download. For Frame.io, open the link, press Download and "
+                               "paste that download link, or share the file from Google Drive or Dropbox.")
+        info = {"title": "", "webpage_url": url}
+    files = [f for f in sorted(work.glob("source.*")) if f.suffix not in (".part", ".json", ".ytdl")]
+    if not files:
+        raise RuntimeError("The download produced no video file.")
+    f = files[0]
+    probe = run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type", "-of", "json", str(f)], check=False)
+    try:
+        pj = json.loads(probe.stdout)
+        dur = float(pj["format"]["duration"])
+        has_video = any(st.get("codec_type") == "video" for st in pj.get("streams", []))
+    except Exception:
+        dur, has_video = 0, False
+    if not has_video or dur < 5:
+        raise RuntimeError("That link did not give a video file ClipOnce can read.")
+    if dur > MAX_SOURCE:
+        raise RuntimeError("That video is over 3 hours long. Paste a shorter video.")
+    info.update(file=str(f), duration=dur, webpage_url=info.get("webpage_url") or url)
+    return info
+
+
+def host_of(url):
+    m = re.match(r"https?://([^/:?#]+)", url or "")
+    return (m.group(1).lower() if m else "")
+
+
+def site_name(url):
+    h = host_of(url)
+    for k, v in (("youtube", "YouTube"), ("youtu.be", "YouTube"), ("tiktok", "TikTok"), ("instagram", "Instagram"),
+                 ("twitch", "Twitch"), ("kick.com", "Kick"), ("x.com", "X"), ("twitter", "X")):
+        if k in h:
+            return v
+    return ""
+
+
+def file_markers(info):
+    """Best moments in a whole downloaded video: transcript highlights, chapter starts and the loudest reactions."""
+    from cliponce import moments
+    f, dur = info["file"], float(info.get("duration") or 0)
+    marks = []
+    cues = transcribe(f) if dur <= 90 * 60 else []
+    if cues:
+        for m in moments.pick(cues, info.get("chapters") or [], dur, n=COUNT * 2, threshold=3):
+            marks.append((m["start"] + PRE, m.get("title") or "", 3.0 + m["score"] / 10))
+    for t, _, r in peaks(f):
+        if all(abs(t - x[0]) > 60 for x in marks):
+            marks.append((t, "", r))
+    if len(marks) < COUNT and dur > 60:
+        step = dur / (COUNT + 1)
+        for i in range(1, COUNT + 1):
+            t = step * i
+            if all(abs(t - x[0]) > 45 for x in marks):
+                marks.append((t, "", 1.0))
+    if not marks:
+        marks.append((PRE, "", 1.0))  # a short video: one clip from the start
+    marks.sort(key=lambda x: -x[2])
+    return marks
+
+
+def queue_for_brand(clips, info, who):
+    """Put the finished clips in the brand's posting queue (same schedule, caps and duplicate ledger as autopilot)."""
+    if not BRAND or not clips:
+        return 0
+    from cliponce.common import load, save
+    import hashlib, time
+    queue = load("queue.json", [])
+    have = {q.get("id") for q in queue}
+    n = 0
+    for c in clips:
+        cid = f"{today()}_link_{JOB[:8]}_{c['start']}"
+        if cid in have:
+            continue
+        item = {"id": cid, "url": c["url"], "thumb": c.get("thumb", ""), "creator": who, "handle": who, "kind": c["kind"],
+                "source": "" if CAMPAIGN else (EXTRA.get("source_url") or info.get("webpage_url", URL)), "caption": c["caption"], "title": c["title"][:95],
+                "desc": c.get("desc", ""), "hook": c.get("hook", ""), "namehook": True, "why": "From a link you pasted: " + (info.get("title") or URL)[:100],
+                "created": today(), "made_at": int(time.time()), "fresh": True, "posted": {}, "link_job": JOB,
+                **({"campaign": True} if CAMPAIGN else {}), **({} if BRAND == "default" else {"brand": BRAND, "game": ""})}
+        if c.get("sha1"):
+            item["sha1"] = c["sha1"]
+        queue.append(item)
+        n += 1
+    save("queue.json", queue)
+    log(f"queued {n} clip(s) for brand {BRAND}")
+    return n
+
+
+def wait_for_pc():
+    """Hand a YouTube link to Tyler's PC: it downloads the video and starts this job again with the file."""
+    from cliponce.common import load, save
+    import time
+    jobs = load("pc_link_jobs.json", [])
+    if not any(j.get("id") == JOB for j in jobs):
+        jobs.append({"id": JOB, "url": URL, "count": COUNT, "brand": BRAND, "extra": EXTRA, "at": int(time.time())})
+    save("pc_link_jobs.json", jobs[-50:])
+
+
 GTA6 = re.compile(r"gta ?(6|vi)\b|grand theft auto vi\b", re.I)
 
 
 def main():
-    write("running", step="Finding the newest broadcast")
+    write("running", step="Downloading the video" if BRAND and "twitch.tv" not in URL else "Finding the newest broadcast")
     work = OUT / "jobs" / JOB
     work.mkdir(parents=True, exist_ok=True)
     try:
         info, kind = resolve(URL)
-        who = info.get("uploader") or info.get("channel") or info.get("uploader_id") or "streamer"
+        who = (EXTRA.get("credit") or info.get("uploader") or info.get("channel") or info.get("uploader_id") or
+               ("" if kind == "file" else "streamer"))
         handle = re.sub(r"\s+", "", who)
         title = info.get("title") or ""
         if kind == "clip":
@@ -170,20 +322,23 @@ def main():
             marks = [(i, c.get("title") or "", c.get("view_count") or 0) for i, c in enumerate(info["clips"])]
         elif kind == "live":
             marks = peaks(info["file"])
+        elif kind == "file":
+            write("running", step=f"Finding the best moments in “{(title or 'your video')[:60]}”", source=info.get("webpage_url"), creator=who)
+            marks = file_markers(info)
         else:
             write("running", step=f"Finding the best moments in “{title[:60]}”", source=info.get("webpage_url"), creator=who)
             marks = clip_markers(info)
             if len(marks) < COUNT:
                 marks += [m for m in loud_markers(info, work) if all(abs(m[0] - x[0]) > 60 for x in marks)]
         if not marks:
-            raise RuntimeError("No standout moments found in that broadcast.")
+            raise RuntimeError("No standout moments found in that " + ("video." if kind == "file" else "broadcast."))
         clips, tried = [], 0
         for t, ctitle, strength in marks:
             if len(clips) >= COUNT or tried >= COUNT * 3:
                 break
             tried += 1
             write("running", step=f"Cutting clip {len(clips) + 1} of {COUNT}", source=info.get("webpage_url"), creator=who, clips=clips)
-            src_url = info["webpage_url"]
+            src_url = info.get("webpage_url") or URL
             if kind == "clip":
                 start, end = 0.0, min(float(info.get("duration") or 30), MAXLEN)
             elif kind == "clips":
@@ -192,11 +347,11 @@ def main():
             else:
                 start = max(0.0, t - PRE)
                 end = min(start + PRE + POST, float(info.get("duration") or 1e9))
-            name = f"{JOB[:8]}_{safe_name(handle, 20)}_{int(start)}"
+            name = f"{JOB[:8]}_{safe_name(handle or 'video', 20)}_{int(start)}"
             try:
                 if kind == "clips":
                     name = f"{JOB[:8]}_{safe_name(handle, 20)}_c{int(t)}"
-                src = (cut_local(info["file"], start, end, work / "src" / name) if kind == "live"
+                src = (cut_local(info["file"], start, end, work / "src" / name) if kind in ("live", "file")
                        else render.download_section(src_url, start, end, work / "src" / name))
                 cues = transcribe(src)
                 words = " ".join(c[2] for c in cues)
@@ -208,14 +363,17 @@ def main():
                 from cliponce import headline
                 pk = headline.make(cues, creator=handle, game="", clip_title=ctitle, stream_title=title, seed=name,
                                    recent=[c.get("hook") for c in clips] + [c.get("title") for c in clips], video=src,
-                                   length=end - start, kind=k)
-                pname, hook = thumb.pretty_name(handle), pk["hook"]
+                                   length=end - start, kind=k, stream=kind != "file")
+                pname, hook = (thumb.pretty_name(handle) if handle else ""), pk["hook"]
+                where = "Twitch" if kind != "file" else site_name(src_url)
+                credit = (f"{pname} on {where}" if pname and where else pname or where or "")
                 ass = work / (name + ".ass")
-                render.build_ass(cues, 0, end - start, hook, f"{pname} on Twitch", ass)
-                out = render.render(src, ass, work / (name + ".mp4"), end - start, kind=k, game="the game", brand="",
-                                    context=pk.get("line", ""), seed=name)
+                render.build_ass(cues, 0, end - start, hook, credit, ass)
+                # Campaign clips carry no end card of ours or the brand's (campaigns forbid other logos and watermarks).
+                out = render.render(src, ass, work / (name + ".mp4"), end - start, kind=k, game="the game",
+                                    brand="" if CAMPAIGN else EXTRA.get("brand_name", ""), context=pk.get("line", ""), seed=name)
                 link = out.name
-                cover = thumb.cover_for(src, work / (name + "_cover.jpg"), ctitle, quote, k, f"{pname} on Twitch",
+                cover = thumb.cover_for(src, work / (name + "_cover.jpg"), ctitle, quote, k, credit,
                                         end - start, around=(end - start) / 2 if kind == "clips" or kind == "clip" else min(PRE, end - start), hook=hook)
                 poster = cover.name if cover else ""
                 if os.environ.get("GITHUB_ACTIONS"):
@@ -223,16 +381,35 @@ def main():
                     link = host(out, "jobs-" + today())
                     if cover:
                         poster = host(cover, "jobs-" + today())
-                cap = "\n".join(x for x in [f"{pk['title']} {EMOJI.get(k, '🎮')}", pk["line"],
-                                           f"🎥 Credit: {pname} (twitch.tv/{handle.lower()})", "#Twitch #Clips" + (" #GTA6" if GTA6.search(title) else "")] if x)
+                if CAMPAIGN:
+                    # Only what the campaign asks for: no hashtags or tags of our own.
+                    cap = "\n".join(x for x in [pk["title"], pk["line"], EXTRA.get("caption", ""),
+                                               " ".join((EXTRA.get("tags") or []) + (EXTRA.get("hashtags") or []))] if x)
+                elif kind == "file":
+                    cap = "\n".join(x for x in [f"{pk['title']} {EMOJI.get(k, '🎬')}", pk["line"],
+                                               f"🎥 Credit: {pname}" if pname else "", "#Clips"] if x)
+                else:
+                    cap = "\n".join(x for x in [f"{pk['title']} {EMOJI.get(k, '🎮')}", pk["line"],
+                                               f"🎥 Credit: {pname} (twitch.tv/{handle.lower()})", "#Twitch #Clips" + (" #GTA6" if GTA6.search(title) else "")] if x)
+                why = (f"From the chapter “{ctitle}”" if ctitle else
+                       f"Biggest reaction: “{quote}”" if quote else "Biggest reaction in the video") if kind == "file" else None
                 clips.append({"url": link, "thumb": poster, "kind": k, "hook": hook, "title": pk["title"], "desc": pk["line"], "start": round(start), "end": round(end), "caption": cap,
-                              "why": (f"Viewers clipped this moment: “{ctitle}”" if ctitle else
+                              "why": why or (f"Viewers clipped this moment: “{ctitle}”" if ctitle else
                                       f"Biggest reaction in the stream: “{quote}”" if quote else "Biggest reaction in the stream")[:140]})
             except Exception as e:
                 log("clip failed:", e)
         if not clips:
-            raise RuntimeError("Could not cut any clips from that broadcast.")
-        write("done", source=info.get("webpage_url"), creator=who, title=title, clips=clips)
+            raise RuntimeError("Could not cut any clips from that " + ("video." if kind == "file" else "broadcast."))
+        # Job file first (its commit pulls the newest state), then the brand queue, saved by sync_state.py (SYNC_ONLY).
+        write("done", source=info.get("webpage_url"), creator=who, title=title, clips=clips, queued=len(clips) if BRAND else 0)
+        try:
+            queue_for_brand(clips, info, who)
+        except Exception as e:
+            log("queueing for the brand failed:", e)
+    except NeedPC as e:
+        log("cloud download blocked, handing to the PC:", e)
+        write("running", step="YouTube blocked the cloud download, so your PC is fetching the video (it must be on). Clipping starts as soon as it has it")
+        wait_for_pc()
     except Exception as e:
         log("job failed:", e)
         write("failed", error=str(e)[:300])
