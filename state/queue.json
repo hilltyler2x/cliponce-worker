@@ -7314,7 +7314,7 @@
       "youtube": "https://youtube.com/shorts/lQwd-W7nApQ",
       "tiktok": "https://www.tiktok.com/@heytyclips/video/7718585336820960543",
       "instagram": "instagram media 18657534202023706",
-      "threads_fails": 1,
+      "threads_fails": 2,
       "threads_error": "Threads container failed: {'error': {'message': 'This action requires the threads_basic permission. You must submit for app review, or your user must be in the list of Threads testers.', 'type': 'THApiException', 'code': 100, 'error_subcode': 10, 'fbtrace_id': 'ADXNn7mnGG1nXTWvJNDvVQ3'}}",
       "facebook": "https://www.facebook.com/reel/1469729625347515",
       "threads": "skip"

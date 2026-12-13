@@ -2906,7 +2906,7 @@
     "at": "2026-12-13T01:21:37Z"
   },
   "f0a43e0068d48b1e2f34d6cf85f52ac3a893a7ab:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-13_campaign_tb1_kitchen",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -2914,7 +2914,7 @@
       "https://www.youtube.com/watch?v=3ktt5gajoag",
       685.4
     ],
-    "at": "2026-12-13T01:29:43Z"
+    "at": "2026-12-13T01:29:46Z"
   },
   "f0a43e0068d48b1e2f34d6cf85f52ac3a893a7ab:facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
     "ref": "https://www.facebook.com/reel/1469729625347515",
