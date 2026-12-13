@@ -7643,5 +7643,32 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-13/2026-12-13_tw_caseoh__v2954414925_11780_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-13/2026-12-13_tw_caseoh__v2954414925_11780_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-13_tw_hillty1er_v2955698150_2071_3e0e2f",
+    "video_id": "2955698150",
+    "source": "https://www.twitch.tv/videos/2955698150",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 2065.0,
+    "end": 2103.0,
+    "kind": "Funny moment",
+    "score": 0,
+    "why": "Past stream: big reaction (3.83x louder than usual)",
+    "caption": "This went sideways quickly 😂\nHillty1er reacts live on stream\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
+    "title": "This went sideways quickly",
+    "desc": "Hillty1er reacts live on stream",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-13",
+    "made_at": 1797126917,
+    "fresh": false,
+    "hook": "CHAT LOST IT",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-13/2026-12-13_tw_hillty1er_v2955698150_2071_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-13/2026-12-13_tw_hillty1er_v2955698150_2071_3e0e2f.mp4"
   }
 ]
