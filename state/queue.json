@@ -7312,11 +7312,13 @@
     "posted": {
       "x": "skip",
       "youtube": "https://youtube.com/shorts/lQwd-W7nApQ",
-      "tiktok": "https://www.tiktok.com/@heytyclips/video/7718585336820960543"
+      "tiktok": "https://www.tiktok.com/@heytyclips/video/7718585336820960543",
+      "instagram": "instagram media 18657534202023706"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb1_kitchen.mp4",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb1_kitchen_cover.jpg",
-    "namehook": true
+    "namehook": true,
+    "sha1": "f0a43e0068d48b1e2f34d6cf85f52ac3a893a7ab"
   },
   {
     "id": "2026-12-13_campaign_tb2_flamethrower",
