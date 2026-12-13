@@ -7316,7 +7316,8 @@
       "instagram": "instagram media 18657534202023706",
       "threads_fails": 1,
       "threads_error": "Threads container failed: {'error': {'message': 'This action requires the threads_basic permission. You must submit for app review, or your user must be in the list of Threads testers.', 'type': 'THApiException', 'code': 100, 'error_subcode': 10, 'fbtrace_id': 'ADXNn7mnGG1nXTWvJNDvVQ3'}}",
-      "facebook": "https://www.facebook.com/reel/1469729625347515"
+      "facebook": "https://www.facebook.com/reel/1469729625347515",
+      "threads": "skip"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb1_kitchen.mp4",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb1_kitchen_cover.jpg",
@@ -7344,7 +7345,8 @@
     "posted": {
       "x": "skip",
       "youtube": "skip",
-      "tiktok": "skip"
+      "tiktok": "skip",
+      "threads": "skip"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb2_flamethrower.mp4",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb2_flamethrower_cover.jpg",
@@ -7371,7 +7373,8 @@
     "posted": {
       "x": "skip",
       "youtube": "skip",
-      "tiktok": "skip"
+      "tiktok": "skip",
+      "threads": "skip"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb3_sword.mp4",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb3_sword_cover.jpg",
@@ -7398,7 +7401,8 @@
     "posted": {
       "x": "skip",
       "youtube": "skip",
-      "tiktok": "skip"
+      "tiktok": "skip",
+      "threads": "skip"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb4_airrack.mp4",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb4_airrack_cover.jpg",
@@ -7425,7 +7429,8 @@
     "posted": {
       "x": "skip",
       "youtube": "skip",
-      "tiktok": "skip"
+      "tiktok": "skip",
+      "threads": "skip"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb5_mcdonalds.mp4",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb5_mcdonalds_cover.jpg",
