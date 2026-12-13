@@ -1,0 +1,17 @@
+name: Check brand sign-ins
+# Prints which account each brand posts to (names only, never tokens). Posts nothing.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write   # proves to cliponce.vercel.app that this is this repo's run (brand list)
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - run: python check_links.py
