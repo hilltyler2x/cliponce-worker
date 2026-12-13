@@ -182,6 +182,20 @@ def sync_pc_posts(queue, ledger):
         if isinstance(v, dict) and v.get("by") == "pc" and v.get("id") in by_id and k.count(":") >= 2:
             plat = k.split(":")[1]
             by_id[v["id"]].setdefault("posted", {}).setdefault(plat, v.get("ref") or "posted")
+    # Clips the PC queued itself (no cloud id in the ledger) still match by the video's sha1, so the cloud's
+    # platforms can follow right after (Tyler 2026-12-13: a clip goes out on every platform together).
+    # "skip" on a PC platform only meant "the PC posts this one", so a real PC post replaces it.
+    by_sha = {(q.get("sha1"), q.get("brand") or ""): q for q in queue if q.get("sha1")}
+    for k, v in ledger.items():
+        parts = k.split(":")
+        if not (isinstance(v, dict) and v.get("by") == "pc" and len(parts) == 3):
+            continue
+        q = by_sha.get((parts[0], parts[2]))
+        ref = str(v.get("ref") or "posted")
+        if q and not ref.startswith(("released", "pending")):
+            st = q.setdefault("posted", {})
+            if st.get(parts[1]) in (None, "skip"):
+                st[parts[1]] = ref
 
 
 def is_owner(brand):
