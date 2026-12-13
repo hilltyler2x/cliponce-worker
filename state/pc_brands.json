@@ -20,5 +20,16 @@
     "post_start": 10,
     "post_end": 22,
     "paused": false
+  },
+  {
+    "id": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "name": "HeyTyClips",
+    "caps": {
+      "youtube": 3,
+      "tiktok": 3
+    },
+    "post_start": 10,
+    "post_end": 22,
+    "paused": false
   }
 ]
