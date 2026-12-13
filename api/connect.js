@@ -38,6 +38,77 @@ async function usedBy(b, p, id) {
 const taken = (res, p, who, brand) => back(res, 'That ' + NAMES[p] + ' account' + (who ? ' (' + who + ')' : '') + ' is already connected to your brand "' + brand +
   '". To use a different account, sign out of ' + NAMES[p] + ' in this browser (or open ClipOnce in a private window), then press Connect again.');
 
+// ---------- Facebook Page / Instagram choice ----------
+const META_FIELDS = 'id,name,access_token,instagram_business_account{id,username},connected_instagram_account{id,username}';
+async function metaPages(userToken) {
+  const out = [];
+  let url = G + '/me/accounts?' + new URLSearchParams({ fields: META_FIELDS, limit: '100', access_token: userToken });
+  for (let i = 0; i < 5 && url; i++) {
+    const r = await getJ(url);
+    out.push(...(r.data || []));
+    url = r.paging && r.paging.next;
+  }
+  return out;
+}
+const igOf = pg => pg.instagram_business_account || pg.connected_instagram_account || null;
+function metaCookie(v) { return 'co_meta=' + v + '; Path=/api/connect; HttpOnly; Secure; SameSite=Lax; Max-Age=' + (v ? 1200 : 0); }
+function readMeta(req, u) {
+  const m = String(req.headers.cookie || '').split(/;\s*/).find(c => c.startsWith('co_meta='));
+  const st = m ? core.verify(m.slice(8)) : null;
+  return st && st.uid === u.id ? st : null;
+}
+async function pageUsedBy(b, pg) {
+  const ig = igOf(pg);
+  return (await usedBy(b, 'facebook', { page_id: pg.id })) ||
+    (ig ? await usedBy(b, 'instagram', { ig_user_id: ig.id, handle: ig.username ? '@' + ig.username : '' }) : null);
+}
+async function savePage(res, p, b, page, redirect) {
+  const used = await pageUsedBy(b, page);
+  const fail = msg => redirect ? back(res, msg) : { error: msg };
+  if (used) return fail('The Facebook Page "' + page.name + '" is already connected to your brand "' + used +
+    '". Press Connect again and, when Facebook asks which Pages to share, tick the Page for this brand.');
+  const ig = igOf(page);
+  if (p === 'instagram' && !ig) return fail('The Page "' + page.name + '" has no Instagram professional account linked, so nothing was changed. ' +
+    'Link your Instagram to this Page (Instagram app: Settings, Account type and tools, then connect a Facebook Page), then press Connect again.');
+  const done = ['Facebook'];
+  await brands.saveLink(q, b.id, 'facebook', { handle: page.name, token: page.access_token, meta: { page_id: page.id } });
+  if (ig) {
+    await brands.saveLink(q, b.id, 'instagram', { handle: ig.username ? '@' + ig.username : 'Instagram', token: page.access_token, meta: { ig_user_id: ig.id, page_id: page.id } });
+    done.push('Instagram');
+  }
+  const label = done.join(' and ') + ' (' + page.name + (ig && ig.username ? ', @' + ig.username : '') + ')';
+  return redirect ? back(res, label, true) : { ok: true, connected: label };
+}
+function sendJ(res, status, body, cookie) {
+  res.statusCode = status; res.setHeader('Content-Type', 'application/json'); res.setHeader('Cache-Control', 'no-store');
+  if (cookie) res.setHeader('Set-Cookie', cookie);
+  res.end(JSON.stringify(body));
+}
+async function metaChoice(req, res, u, action) {
+  const st = readMeta(req, u);
+  if (!st) return sendJ(res, 400, { error: 'That Facebook sign-in expired. Press Connect again.' });
+  const b = await brands.owned(q, u, st.brand);
+  if (!b) return sendJ(res, 404, { error: 'Brand not found.' });
+  const user = brands.dec(st.t);
+  const pages = await metaPages(user);
+  if (action === 'meta_pages') {
+    const list = [];
+    for (const pg of pages) {
+      const ig = igOf(pg);
+      list.push({ id: pg.id, name: pg.name, ig: ig && ig.username ? '@' + ig.username : '', usedBy: await pageUsedBy(b, pg) || '' });
+    }
+    return sendJ(res, 200, { brand: b.name, platform: st.p, pages: list });
+  }
+  const origin = req.headers.origin || '';
+  if (origin) { let h = ''; try { h = new URL(origin).host; } catch (e) {} if (h !== req.headers.host) return sendJ(res, 403, { error: 'Bad origin' }); }
+  const body = typeof req.body === 'object' && req.body ? req.body : {};
+  const page = pages.find(pg => pg.id === String(body.page_id || ''));
+  if (!page) return sendJ(res, 400, { error: 'That Page is no longer shared with ClipOnce. Press Connect again.' });
+  const r = await savePage(res, st.p, b, page, false);
+  if (r.error) return sendJ(res, 400, { error: r.error });
+  return sendJ(res, 200, r, metaCookie(''));
+}
+
 async function start(res, p, state, u) {
   const e = process.env, ready = brands.oauthReady();
   if (!ready[p]) return back(res, 'That sign-in is not switched on yet.');
@@ -90,31 +161,15 @@ async function finish(req, res, p, b, code) {
     if (!t.access_token) return back(res, 'Meta did not accept the sign-in. Try again.');
     const ll = await getJ(G + '/oauth/access_token?' + new URLSearchParams({ grant_type: 'fb_exchange_token', client_id: brands.META_APP_ID, client_secret: e.META_APP_SECRET, fb_exchange_token: t.access_token }));
     const user = ll.access_token || t.access_token;
-    const pages = (await getJ(G + '/me/accounts?' + new URLSearchParams({ fields: 'id,name,access_token,instagram_business_account{id,username}', access_token: user }))).data || [];
-    if (!pages.length) return back(res, 'No Facebook Page was shared with ClipOnce. Connect again and pick your Page.');
-    // Skip Pages that another brand of this login already posts to, so a second brand gets its own Page.
-    const free = [];
-    let firstUsed = null;
-    for (const pg of pages) {
-      const ig = pg.instagram_business_account;
-      const u1 = await usedBy(b, 'facebook', { page_id: pg.id });
-      const u2 = ig ? await usedBy(b, 'instagram', { ig_user_id: ig.id, handle: ig.username ? '@' + ig.username : '' }) : null;
-      if (u1 || u2) { if (!firstUsed) firstUsed = { name: pg.name, brand: u1 || u2 }; } else free.push(pg);
+    const pages = await metaPages(user);
+    if (!pages.length) return back(res, 'No Facebook Page was shared with ClipOnce. Connect again and, when Facebook asks which Pages to share, tick the Page for this brand.');
+    // Several Pages on one Facebook profile (for example a personal Page plus a clip Page): let the user pick
+    // which Page (and the Instagram linked to it) this brand posts to, instead of guessing.
+    if (pages.length > 1) {
+      const pick = core.sign({ uid: b.user_id, brand: b.id, p, t: brands.enc(user), exp: Date.now() + 20 * 60e3 });
+      return go(res, '/account.html?meta_pick=' + encodeURIComponent(p), metaCookie(pick));
     }
-    if (!free.length) return back(res, 'The Facebook Page "' + firstUsed.name + '" is already connected to your brand "' + firstUsed.brand +
-      '". Press Connect again and, when Facebook asks which Pages to share, tick the Page for this brand (or sign in as the Facebook profile that runs it).');
-    const page = free.find(x => x.instagram_business_account) || free[0];
-    const done = [];
-    await brands.saveLink(q, b.id, 'facebook', { handle: page.name, token: page.access_token, meta: { page_id: page.id } });
-    done.push('Facebook');
-    if (page.instagram_business_account) {
-      const ig = page.instagram_business_account;
-      await brands.saveLink(q, b.id, 'instagram', { handle: ig.username ? '@' + ig.username : 'Instagram', token: page.access_token, meta: { ig_user_id: ig.id, page_id: page.id } });
-      done.push('Instagram');
-    } else if (p === 'instagram') {
-      return back(res, 'Facebook is connected, but the Page "' + page.name + '" has no Instagram professional account linked. Link one in Instagram settings, then connect again.');
-    }
-    return back(res, done.join(' and '), true);
+    return savePage(res, p, b, pages[0], true);
   }
   if (p === 'threads') {
     const t = await form('https://graph.threads.net/oauth/access_token', { client_id: brands.THREADS_APP_ID, client_secret: e.THREADS_APP_SECRET, grant_type: 'authorization_code', redirect_uri: REDIRECT, code });
@@ -151,6 +206,7 @@ module.exports = async (req, res) => {
     if (!u) return go(res, '/account.html');
     await brands.migrate(q);
     const query = req.query || {};
+    if (query.action === 'meta_pages' || query.action === 'meta_pick') return metaChoice(req, res, u, query.action);
     if (!query.code && !query.error && !query.error_description) {
       const p = String(query.p || '');
       if (!brands.PLATFORMS.includes(p)) return back(res, 'Unknown platform.');

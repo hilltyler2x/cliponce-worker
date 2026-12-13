@@ -4,6 +4,7 @@
 const crypto = require('crypto');
 const q = require('../lib/db');
 const core = require('../lib/core');
+const brands = require('../lib/brands');
 
 const REPO = process.env.WORKER_REPO || 'hilltyler2x/cliponce-worker';
 const TWITCH = /^https:\/\/(www\.|m\.|clips\.)?twitch\.tv\/[A-Za-z0-9_\/?=&.-]{1,200}$/;
@@ -62,6 +63,48 @@ module.exports = async (req, res) => {
       return send(res, 200, { id, clips, cost });
     }
 
+    if (req.method === 'POST' && action === 'brand_link') {
+      // Paste any video link on the account page: the cloud worker downloads it, cuts the best moments with our
+      // own edit, and queues them for the chosen brand's connected accounts (same schedule, caps and duplicate
+      // ledger as autopilot clips). Optional campaign details (required tags, hashtags, caption text) go on every clip.
+      const origin = req.headers.origin || '';
+      if (origin) { let h = ''; try { h = new URL(origin).host; } catch (e) {} if (h !== req.headers.host) return send(res, 403, { error: 'Bad origin' }); }
+      if (!process.env.GH_DISPATCH_TOKEN) return send(res, 503, { error: 'Cloud link clipping is being switched on. Try again soon.' });
+      const b = typeof req.body === 'object' && req.body ? req.body : {};
+      const brand = await brands.owned(q, u, b.brand);
+      if (!brand) return send(res, 404, { error: 'Pick a brand first.' });
+      let url = String(b.url || '').trim().replace(/^http:\/\//i, 'https://');
+      if (!/^https:\/\//i.test(url)) url = 'https://' + url;
+      let host = '';
+      try { host = new URL(url).hostname.toLowerCase(); } catch (e) {}
+      if (!host || url.length > 600 || /^(localhost|\d+\.\d+\.\d+\.\d+|\[.*\])$/.test(host) || !host.includes('.'))
+        return send(res, 400, { error: 'Paste a full video link, like a YouTube, Twitch, TikTok, Google Drive, Dropbox or Frame.io link.' });
+      const clips = Math.max(1, Math.min(parseInt(b.count, 10) || 3, 6));
+      const cost = u.plan === 'owner' ? 0 : clips;
+      if (cost && u.credits_min < cost) return send(res, 402, { error: `This needs ${cost} minutes and you have ${u.credits_min}. Upgrade or wait for your monthly reset.` });
+      const recent = await q("select count(*)::int n from co_jobs where user_id = $1 and created_at > now() - interval '10 minutes'", [u.id]);
+      if (recent[0].n >= 3 && u.plan !== 'owner') return send(res, 429, { error: 'You have a few jobs running already. Give them a few minutes.' });
+      const clean = (v, n) => String(v || '').replace(/[\u0000-\u0008\u000b-\u001f]/g, '').trim().slice(0, n);
+      const words = (v, re) => clean(v, 400).split(/[\s,]+/).map(w => w.trim()).filter(Boolean).map(w => w.replace(re.strip, '')).filter(w => re.ok.test(w)).slice(0, 10);
+      const extra = {
+        tags: words(b.tags, { strip: /^@+/, ok: /^[A-Za-z0-9._]{1,40}$/ }).map(w => '@' + w),
+        hashtags: words(b.hashtags, { strip: /^#+/, ok: /^[\p{L}\p{N}_]{1,60}$/u }).map(w => '#' + w),
+        caption: clean(b.caption, 600),
+        credit: clean(b.credit, 60),
+        brand_name: brand.name,
+      };
+      const id = crypto.randomUUID();
+      const r = await gh('/actions/workflows/link.yml/dispatches', { method: 'POST',
+        body: JSON.stringify({ ref: 'main', inputs: { job_id: id, url, count: String(clips), brand: brand.legacy ? 'default' : brand.id, extra: JSON.stringify(extra) } }) });
+      if (r.status !== 204) { console.error('dispatch failed', r.status, (await r.text()).slice(0, 200)); return send(res, 502, { error: 'The cloud clipper did not answer. Try again in a minute.' }); }
+      await q('insert into co_jobs (id, user_id, url, clips, cost) values ($1, $2, $3, $4, $5)', [id, u.id, url, clips, cost]);
+      if (cost) {
+        await q('update co_users set credits_min = credits_min - $2 where id = $1', [u.id, cost]);
+        await q('insert into co_credit_log (user_id, delta_min, reason) values ($1, $2, $3)', [u.id, -cost, 'link clips ' + id]);
+      }
+      return send(res, 200, { id, clips, cost });
+    }
+
     if (req.method === 'POST' && action === 'autopost') {
       // Edit or Post button on an autopilot clip (account page). The worker posts through the same
       // duplicate-proof ledger as the schedule, so a clip can never go out twice.
@@ -97,7 +140,7 @@ module.exports = async (req, res) => {
       const r = await gh('/contents/state/jobs/' + id + '.json?ref=main', { headers: { Accept: 'application/vnd.github.raw+json' } });
       if (r.status === 404) {
         const age = (Date.now() - new Date(job.created_at)) / 1000;
-        return send(res, 200, { status: age > 900 ? 'failed' : 'queued', step: 'Starting a cloud machine', error: age > 900 ? 'The job never started.' : undefined });
+        return send(res, 200, { status: age > 1800 ? 'failed' : 'queued', step: 'Starting a cloud machine', error: age > 1800 ? 'The job never started.' : undefined });
       }
       if (!r.ok) return send(res, 200, { status: 'running', step: 'Working' });
       const d = await r.json();
@@ -110,7 +153,7 @@ module.exports = async (req, res) => {
       }
       const clean = (d.clips || []).map(c => ({ url: String(c.url || ''), kind: c.kind, start: c.start, end: c.end, caption: c.caption, why: c.why }))
         .filter(c => c.url.startsWith('https://github.com/' + REPO + '/releases/download/'));
-      return send(res, 200, { status: d.status, step: d.step, title: d.title, creator: d.creator, source: d.source, error: d.error, clips: clean });
+      return send(res, 200, { status: d.status, step: d.step, title: d.title, creator: d.creator, source: d.source, error: d.error, queued: d.queued || 0, clips: clean });
     }
     return send(res, 404, { error: 'Unknown action' });
   } catch (e) {

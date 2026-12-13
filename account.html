@@ -100,6 +100,14 @@ input:focus{border-color:var(--sun1)}
 .ckgrp.sub{padding-left:24px}
 .mdl label.ck{display:flex;gap:10px;align-items:flex-start;font:500 13.5px var(--body);color:var(--text);text-transform:none;letter-spacing:0;margin:6px 0}
 .mdl label.ck input{width:auto;margin-top:3px;flex:none}
+.pglist{display:grid;gap:8px;margin:14px 0 4px}
+.lnk{border:1px solid var(--hair);border-radius:14px;padding:14px;background:rgba(255,255,255,.02)}
+.camp{margin-top:10px}.camp summary{cursor:pointer;font:500 13px var(--body);color:var(--dim)}
+.camp .bgrid{margin-top:10px}
+.pgpick{display:grid;gap:3px;text-align:left;padding:12px 14px;border-radius:12px;border:1px solid var(--hair2);background:#0c0c12;color:var(--text);font:600 14.5px var(--body);cursor:pointer}
+.pgpick small{font:500 12.5px var(--body);color:var(--dim)}
+.pgpick.go:hover{border-color:var(--sun3)}
+.pgpick:disabled{opacity:.5;cursor:default}
 .mdl label.consent{margin-top:14px}
 .mdl label.ck a{color:var(--sun2)}
 .mdl select{width:100%}
@@ -337,6 +345,16 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
       '<label>Creators to follow (Twitch names, comma separated)<input id="bCreators" maxlength="400" placeholder="kaicenat, caseoh_, your own channel" value="'+esc(b.creators)+'"></label></div>'+
       '<div class="sub">Accounts for this brand</div><div class="conns">'+conns+'</div>'+
       '<p class="hint" style="margin:8px 2px 0;font-size:13px;color:var(--dim)">Each brand posts to its own accounts. Connect signs in with whatever account is already open in this browser, so to use a different one, sign out of that site first or open ClipOnce in a private window, then press Connect or Switch account.</p>'+
+      '<div class="sub">Clip a video link for this brand</div>'+
+      '<div class="lnk"><div class="bgrid"><label style="grid-column:1/-1">Video link (YouTube, Twitch, TikTok, Google Drive, Dropbox, Frame.io or a direct video file)<input id="lUrl" maxlength="600" placeholder="https://..." inputmode="url"></label>'+
+      '<label>Clips to make<select id="lCount">'+[1,2,3,4,5,6].map(function(n){return '<option'+(n===3?' selected':'')+'>'+n+'</option>'}).join('')+'</select></label>'+
+      '<label>Original creator, for credit (optional)<input id="lCredit" maxlength="60" placeholder="Tastebuds"></label></div>'+
+      '<details class="camp"><summary>Campaign details (optional): tags, hashtags and caption text every clip must carry</summary><div class="bgrid">'+
+      '<label>Accounts to tag<input id="lTags" maxlength="400" placeholder="@tastebuds"></label>'+
+      '<label>Hashtags<input id="lHash" maxlength="400" placeholder="#mrbeastpartner"></label>'+
+      '<label style="grid-column:1/-1">Caption text to add<input id="lCap" maxlength="600" placeholder="Anything the campaign asks you to say"></label></div>'+
+      '<p class="note" style="margin-top:6px">With campaign details filled in, captions carry only the clip title plus these, with no extra hashtags and no ClipOnce or brand end card, so they follow campaign rules.</p></details>'+
+      '<div class="row" style="margin-top:12px"><div class="note" id="lStat" role="status" style="margin:0"></div><button type="button" class="sbtn go" data-lgo="1">Clip and queue</button></div></div>'+
       '<div class="sub">Posts per day</div><div class="caps">'+caps+'</div>'+
       '<p class="note" id="capWarn" style="margin-top:8px"></p>'+
       '<p class="note" style="margin-top:4px">'+(cm?'Your plan posts up to '+BR.platforms.map(function(p){return cm[p]+' on '+esc(lab[p])}).join(', ')+' a day per brand. Bigger plans post more.':'Your own brands have no daily limit. Any number above 0 turns that platform on, and every waiting clip goes out, spaced 1 to 2 hours apart so the platforms never read it as spam.')+'</p>'+
@@ -409,6 +427,47 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
     if(t.getAttribute('data-m')==='bdel2')return bapi('delete',{id:b.id}).then(function(j){BR=j;closeModal();drawBrands();showAuto()}).catch(function(err){modal('<h4>Could not delete</h4><p>'+esc(err.message)+'</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')});
     if(t.hasAttribute('data-disc'))return bapi('disconnect',{id:b.id,platform:t.getAttribute('data-disc')}).then(function(j){var a=BR.active;BR=j;BR.active=a;drawBrands()});
   });
+  // ---------- Clip a pasted video link for the active brand ----------
+  var LJOB=null;
+  function lstat(t,bad){var el=$('lStat');if(el){el.textContent=t;el.style.color=bad?'var(--bad)':''}}
+  function pollLink(){if(!LJOB)return;
+    fetch('/api/clip?action=status&id='+LJOB.id,{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(j){
+      if(j.status==='done'){var n=j.queued||(j.clips||[]).length;lstat(n+' clip'+(n===1?'':'s')+' made and queued for '+LJOB.brand+'. They post on this brand\'s schedule and show under Autopilot clips.');LJOB=null;if(USER&&USER.plan==='owner')showAuto();return}
+      if(j.status==='failed'){lstat('Could not clip that link: '+(j.error||'unknown problem'),true);LJOB=null;return}
+      lstat((j.step||'Working')+'. You can leave this page, the cloud keeps going.');setTimeout(pollLink,15000)}).catch(function(){setTimeout(pollLink,20000)})}
+  document.addEventListener('click',function(e){var t=e.target.closest('[data-lgo]');if(!t)return;var b=activeBrand();if(!b)return;
+    var url=$('lUrl').value.trim();if(!url){lstat('Paste a video link first.',true);return}
+    t.disabled=true;lstat('Sending to the cloud clipper...');
+    fetch('/api/clip?action=brand_link',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'same-origin',
+      body:JSON.stringify({brand:b.id,url:url,count:$('lCount').value,credit:$('lCredit').value,tags:$('lTags').value,hashtags:$('lHash').value,caption:$('lCap').value})})
+      .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'Something went wrong.');return j})})
+      .then(function(j){t.disabled=false;$('lUrl').value='';LJOB={id:j.id,brand:b.name};lstat('Started. Downloading and finding the best moments takes 5 to 20 minutes.');setTimeout(pollLink,20000)})
+      .catch(function(err){t.disabled=false;lstat(err.message,true)});
+  });
+  // ---------- Facebook Page / Instagram picker (one Facebook profile can run several Pages) ----------
+  function capi(action,body){
+    return fetch('/api/connect?action='+action,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined,credentials:'same-origin'})
+      .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'Something went wrong.');return j})});
+  }
+  function metaPicker(){
+    modal('<h4 id="mdlT">Loading your Facebook Pages</h4><p>One moment.</p>');
+    capi('meta_pages').then(function(j){
+      var rows=j.pages.map(function(pg){var off=!!pg.usedBy||(j.platform==='instagram'&&!pg.ig);
+        return '<button type="button" class="pgpick'+(off?'':' go')+'" data-pg="'+esc(pg.id)+'"'+(off?' disabled':'')+'><b>'+esc(pg.name)+'</b><small>'+
+          (pg.ig?'Instagram '+esc(pg.ig):'No Instagram linked to this Page')+(pg.usedBy?'. Already used by your brand "'+esc(pg.usedBy)+'"':'')+'</small></button>'}).join('');
+      modal('<h4 id="mdlT">Which Page is '+esc(j.brand)+'?</h4><p>Your Facebook profile runs more than one Page. Pick the Page this brand posts to. Its linked Instagram account is connected with it.</p>'+
+        '<div class="pglist">'+rows+'</div><div class="err" id="pgErr" role="alert"></div>'+
+        '<p class="note" style="margin-top:10px">Page missing? Press Connect again and tick it when Facebook asks which Pages to share. Instagram under the wrong Page? In the Instagram app open Settings, Account type and tools, and connect it to the right Facebook Page, then connect again here.</p>'+
+        '<div class="row2"><button type="button" data-m="close">Cancel</button></div>');
+    }).catch(function(e){modal('<h4>Could not load your Pages</h4><p>'+esc(e.message)+'</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')});
+  }
+  document.addEventListener('click',function(e){var t=e.target.closest('[data-pg]');if(!t||t.disabled)return;
+    document.querySelectorAll('[data-pg]').forEach(function(x){x.disabled=true});
+    capi('meta_pick',{page_id:t.getAttribute('data-pg')}).then(function(j){loadBrands();modal('<h4>'+esc(j.connected)+' connected</h4><p>This brand can now post there from the cloud.</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')})
+      .catch(function(err){$('pgErr').textContent=err.message;document.querySelectorAll('[data-pg]').forEach(function(x){x.disabled=false})});
+  });
+  (function(){var u=new URLSearchParams(location.search),mp=u.get('meta_pick');if(!mp)return;history.replaceState(null,'','/account.html');
+    var w=setInterval(function(){if(BR){clearInterval(w);metaPicker()}},300)})();
   (function(){var u=new URLSearchParams(location.search),c=u.get('connected'),er=u.get('connect_error'),ad=u.get('brand_added');
     if(c==='TikTok'){history.replaceState(null,'','/account.html');var w=setInterval(function(){if(BR){clearInterval(w);ttModal()}},300);return}
     if(c||er||ad){history.replaceState(null,'','/account.html');setTimeout(function(){modal(c?'<h4>'+esc(c)+' connected</h4><p>This brand can now post there from the cloud.</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>':ad?'<h4>Brand slot added</h4><p>Thanks. Tap "+ Add brand" to set up your new brand.</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>':'<h4>Could not connect</h4><p>'+esc(er)+'</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')},400)}})();
