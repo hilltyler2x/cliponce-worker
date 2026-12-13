@@ -137,6 +137,9 @@ def post_instagram(item, cr=None):
             raise SignInProblem("No Instagram account is linked to the Facebook Page this token manages")
     data = {"media_type": "REELS", "video_url": direct_url(item["url"]), "caption": item["caption"], "share_to_feed": "true",
             "access_token": tok, **({"cover_url": direct_url(item["thumb"])} if item.get("thumb") else {})}
+    tags = [u.lstrip("@") for u in item.get("ig_user_tags") or [] if u]
+    if tags:  # campaign posts must TAG the brand account (a caption @mention is not enough for Vyro)
+        data["user_tags"] = json.dumps([{"username": u} for u in tags])
     collab = ig_collab_for(item)
     if collab:
         # Invite the credited creator as a Collab (they accept or ignore it in their app). Only handles we listed by hand.
@@ -145,6 +148,11 @@ def post_instagram(item, cr=None):
         if "id" not in c:
             c = requests.post(f"https://{host}/{uid}/media", data=data, timeout=60).json()
     else:
+        c = requests.post(f"https://{host}/{uid}/media", data=data, timeout=60).json()
+    if "id" not in c and tags:
+        log("instagram: user tag refused, posting without it (tag it by hand in the app):", str(c)[:200])
+        data.pop("user_tags", None)
+        item["ig_tag_missing"] = True
         c = requests.post(f"https://{host}/{uid}/media", data=data, timeout=60).json()
     if "id" not in c and not cr.get("IG_GRAPH_HOST"):
         # Unified-login tokens can belong to the other Graph host; try it once.
