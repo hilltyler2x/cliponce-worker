@@ -7317,7 +7317,9 @@
       "tiktok": "skip"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb1_kitchen.mp4",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb1_kitchen_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb1_kitchen_cover.jpg",
+    "held": true,
+    "hold_why": "HeyTyClips Instagram/Facebook connected to the wrong account (FyeKicks); hold until fixed"
   },
   {
     "id": "2026-12-13_campaign_tb2_flamethrower",
@@ -7345,7 +7347,9 @@
       "tiktok": "skip"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb2_flamethrower.mp4",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb2_flamethrower_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb2_flamethrower_cover.jpg",
+    "held": true,
+    "hold_why": "HeyTyClips Instagram/Facebook connected to the wrong account (FyeKicks); hold until fixed"
   },
   {
     "id": "2026-12-13_campaign_tb3_sword",
@@ -7373,7 +7377,9 @@
       "tiktok": "skip"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb3_sword.mp4",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb3_sword_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb3_sword_cover.jpg",
+    "held": true,
+    "hold_why": "HeyTyClips Instagram/Facebook connected to the wrong account (FyeKicks); hold until fixed"
   },
   {
     "id": "2026-12-13_campaign_tb4_airrack",
@@ -7401,7 +7407,9 @@
       "tiktok": "skip"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb4_airrack.mp4",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb4_airrack_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb4_airrack_cover.jpg",
+    "held": true,
+    "hold_why": "HeyTyClips Instagram/Facebook connected to the wrong account (FyeKicks); hold until fixed"
   },
   {
     "id": "2026-12-13_campaign_tb5_mcdonalds",
@@ -7429,6 +7437,8 @@
       "tiktok": "skip"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb5_mcdonalds.mp4",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb5_mcdonalds_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb5_mcdonalds_cover.jpg",
+    "held": true,
+    "hold_why": "HeyTyClips Instagram/Facebook connected to the wrong account (FyeKicks); hold until fixed"
   }
 ]
