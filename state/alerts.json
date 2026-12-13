@@ -18,13 +18,18 @@
       "live": [
         "tiktok"
       ],
-      "at": 1797120029
+      "at": 1797123867
     },
     "fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
       "name": "HeyTyClips",
-      "platforms": {},
-      "live": [],
-      "at": 1797120029
+      "platforms": {
+        "youtube": "Waiting for Google to approve ClipOnce for public YouTube uploads"
+      },
+      "live": [
+        "tiktok",
+        "threads"
+      ],
+      "at": 1797123867
     }
   }
 }
