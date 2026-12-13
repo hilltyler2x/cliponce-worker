@@ -43,6 +43,9 @@ def merge(name, mine, theirs):
                 by[i] = q
                 order.append(i)
         return [by[i] for i in order][-300:]
+    if name == "pc_link_jobs.json":
+        ids = {j.get("id") for j in mine}
+        return ([j for j in theirs if j.get("id") not in ids] + mine)[-50:]
     if name == "post_counts.json":
         out = dict(theirs)
         for d, plats in mine.items():
@@ -63,7 +66,10 @@ def main():
     msg = sys.argv[1] if len(sys.argv) > 1 else "state"
     sh('git config user.name "cliponce-bot" && git config user.email "cliponce-bot@users.noreply.github.com"')
     mine = {}
+    only = {x.strip() for x in os.environ.get("SYNC_ONLY", "").split(",") if x.strip()}
     for p in STATE.rglob("*.json"):
+        if only and p.name not in only:
+            continue  # long jobs save just the files they changed, never their stale copies of the rest
         try:
             mine[str(p)] = json.loads(p.read_text(encoding="utf-8"))
         except Exception:
