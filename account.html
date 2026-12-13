@@ -455,9 +455,10 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
       var rows=j.pages.map(function(pg){var off=!!pg.usedBy||(j.platform==='instagram'&&!pg.ig);
         return '<button type="button" class="pgpick'+(off?'':' go')+'" data-pg="'+esc(pg.id)+'"'+(off?' disabled':'')+'><b>'+esc(pg.name)+'</b><small>'+
           (pg.ig?'Instagram '+esc(pg.ig):'No Instagram linked to this Page')+(pg.usedBy?'. Already used by your brand "'+esc(pg.usedBy)+'"':'')+'</small></button>'}).join('');
-      modal('<h4 id="mdlT">Which Page is '+esc(j.brand)+'?</h4><p>Your Facebook profile runs more than one Page. Pick the Page this brand posts to. Its linked Instagram account is connected with it.</p>'+
+      var one=j.pages.length===1;
+      modal('<h4 id="mdlT">Which Page is '+esc(j.brand)+'?</h4><p>'+(one?'Facebook shared only this Page with ClipOnce. If it is not the Page for '+esc(j.brand)+', follow the steps below.':'Pick the Page this brand posts to. Its linked Instagram account is connected with it.')+'</p>'+
         '<div class="pglist">'+rows+'</div><div class="err" id="pgErr" role="alert"></div>'+
-        '<p class="note" style="margin-top:10px">Page missing? Press Connect again and tick it when Facebook asks which Pages to share. Instagram under the wrong Page? In the Instagram app open Settings, Account type and tools, and connect it to the right Facebook Page, then connect again here.</p>'+
+        '<div class="note" style="margin-top:10px"><b>Your Page is not listed?</b> Facebook remembers which Pages you shared last time and skips the question. To choose again: open <a href="https://www.facebook.com/settings/?tab=business_tools" target="_blank" rel="noopener">Facebook Settings, Business integrations</a>, remove ClipOnce, then press Connect here again and tick the right Page (and its Instagram) when Facebook asks.<br><br><b>Instagram under the wrong Page?</b> In the Instagram app open Settings, Account type and tools, and connect it to the right Facebook Page, then connect again here.</div>'+
         '<div class="row2"><button type="button" data-m="close">Cancel</button></div>');
     }).catch(function(e){modal('<h4>Could not load your Pages</h4><p>'+esc(e.message)+'</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')});
   }

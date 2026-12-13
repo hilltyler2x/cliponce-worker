@@ -163,13 +163,11 @@ async function finish(req, res, p, b, code) {
     const user = ll.access_token || t.access_token;
     const pages = await metaPages(user);
     if (!pages.length) return back(res, 'No Facebook Page was shared with ClipOnce. Connect again and, when Facebook asks which Pages to share, tick the Page for this brand.');
-    // Several Pages on one Facebook profile (for example a personal Page plus a clip Page): let the user pick
-    // which Page (and the Instagram linked to it) this brand posts to, instead of guessing.
-    if (pages.length > 1) {
-      const pick = core.sign({ uid: b.user_id, brand: b.id, p, t: brands.enc(user), exp: Date.now() + 20 * 60e3 });
-      return go(res, '/account.html?meta_pick=' + encodeURIComponent(p), metaCookie(pick));
-    }
-    return savePage(res, p, b, pages[0], true);
+    // Always let the user pick the Page (and the Instagram linked to it) this brand posts to, even when only one
+    // was shared: Facebook remembers last time's Page choice, so one shared Page is often the wrong one
+    // (Tyler 2026-12-13: HeyTyClips kept getting his FyeKicks Page).
+    const pick = core.sign({ uid: b.user_id, brand: b.id, p, t: brands.enc(user), exp: Date.now() + 20 * 60e3 });
+    return go(res, '/account.html?meta_pick=' + encodeURIComponent(p), metaCookie(pick));
   }
   if (p === 'threads') {
     const t = await form('https://graph.threads.net/oauth/access_token', { client_id: brands.THREADS_APP_ID, client_secret: e.THREADS_APP_SECRET, grant_type: 'authorization_code', redirect_uri: REDIRECT, code });
