@@ -211,6 +211,23 @@ def has_original_edit(item):
     return t >= float(cut.get("pc" if item.get("from_pc") else "cloud", 0))
 
 
+NOT_A_POST = ("skip", "pending", "released", "uncertain")
+
+
+def posted_elsewhere(st, plat):
+    """True when this clip is already live on another platform of the same brand."""
+    return any(k != plat and not k.endswith(("_fails", "_error")) and isinstance(v, str) and v
+               and not v.startswith(NOT_A_POST) for k, v in st.items())
+
+
+def postable(item, plat):
+    st = item.get("posted") or {}
+    held = item.get("held") or all(st.get(k) == "skip" for k in ("youtube", "instagram", "threads"))
+    if held or plat in st or not item.get("url") or st.get(plat + "_fails", 0) >= 3:
+        return False
+    return has_original_edit(item)  # made before every clip got our own edit (remix.py): never a plain re-cut
+
+
 def brand_items(queue, brand):
     bid = "default" if brand.get("legacy") else brand["id"]
     return [q for q in queue if (q.get("brand") or "default") == bid]
@@ -256,20 +273,22 @@ def scheduled(queue, counts, ledger, alerts, brands):
                 continue
             g = CONFIG.get("owner_min_minutes_between_posts" if owner else "min_minutes_between_posts", 40)
             gap = int((g.get(plat, 40) if isinstance(g, dict) else g) * 60)
-            if time.time() - last.get(ck, 0) < gap:
+            # Tyler 2026-12-13: once a clip is up on one platform, the brand's other platforms post that same clip
+            # right after (no spacing wait); the spacing only applies before the NEXT new clip.
+            follow = [i for i in items if postable(i, plat) and posted_elsewhere(i.get("posted") or {}, plat)]
+            if not follow and time.time() - last.get(ck, 0) < gap:
                 log(f"{name} {plat}: last post was under {gap // 60} minutes ago, spacing posts out")
                 continue
             done = 0
-            # Freshest first: a moment is worth most before anyone else posts it.
-            for item in sorted(items, key=lambda q: (q.get("made_at") or 0, q.get("created") or ""), reverse=True):
+            # Clips already live elsewhere first (oldest first), then freshest first: a moment is worth most early.
+            order = sorted(follow, key=lambda q: q.get("made_at") or 0) or \
+                sorted(items, key=lambda q: (q.get("made_at") or 0, q.get("created") or ""), reverse=True)
+            for item in order:
                 if done >= per_run or day.get(ck, 0) >= cap:
                     break
                 st = item.setdefault("posted", {})
-                held = item.get("held") or all(st.get(k) == "skip" for k in ("youtube", "instagram", "threads"))
-                if held or plat in st or not item.get("url") or st.get(plat + "_fails", 0) >= 3:
+                if not postable(item, plat):
                     continue
-                if not has_original_edit(item):
-                    continue  # made before every clip got our own edit (remix.py): never post a plain re-cut again
                 try:
                     link = post_one(item, plat, fn, ledger, "cloud schedule", alerts, brand, cr)
                     if link:
