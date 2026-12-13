@@ -8,10 +8,10 @@
  },
  {
   "id": "tb2_flamethrower",
-  "start": 771.3,
+  "start": 771.7,
   "end": 797.5,
   "hook": "They let MrBeast cook salmon with a flamethrower in his kitchen",
-  "reply": "Somehow the smoke alarm never went off"
+  "reply": "He asked how to turn it off AFTER lighting it"
  },
  {
   "id": "tb3_sword",
@@ -24,8 +24,8 @@
   "id": "tb4_airrack",
   "start": 137.7,
   "end": 160.4,
-  "hook": "Airrack gave his brutally honest review of their pizza",
-  "reply": "\"Random handsome guys that showed up at my front door\" is a crazy first impression"
+  "hook": "Airrack gave his brutally honest review of their cooking",
+  "reply": "\"Random handsome guys that showed up in my front door\" is a crazy first impression"
  },
  {
   "id": "tb5_mcdonalds",
