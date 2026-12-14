@@ -6520,7 +6520,9 @@
     "made_at": 1796952067,
     "fresh": false,
     "hook": "NOBODY EXPECTED THIS",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
