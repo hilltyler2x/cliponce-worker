@@ -1,28 +1,5 @@
 [
   {
-    "id": "2026-11-19_tw_Lacy_CredulousKawaiiTrian",
-    "video_id": "2932194507",
-    "source": "https://www.twitch.tv/videos/2932194507",
-    "creator": "Lacy",
-    "handle": "Lacy",
-    "start": 6843.0,
-    "end": 6901.0,
-    "kind": "Insane moment",
-    "score": 18495,
-    "why": "18495 views on the Twitch clip of this moment: wtf",
-    "caption": "What did Lacy just do? 🎮\n“I'm walking live. You're gonna make it this realistic at least make it so I can turn the s”\n🎥 Credit: Lacy (twitch.tv/lacy)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did Lacy just do?",
-    "created": "2026-11-19",
-    "posted": {
-      "threads_fails": 3,
-      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
-    },
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_Lacy_CredulousKawaiiTrian.mp4",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_Lacy_CredulousKawaiiTrian_cover.jpg",
-    "hook": "What did Lacy just do?",
-    "namehook": true
-  },
-  {
     "id": "2026-11-19_tw_KaiCenat_TubularAwkwardFrogPa",
     "video_id": "2858049515",
     "source": "https://www.twitch.tv/videos/2858049515",
@@ -8007,5 +7984,32 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__v2954414925_8007_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__v2954414925_8007_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-14_tw_hillty1er_v2956719922_3887_3e0e2f",
+    "video_id": "2956719922",
+    "source": "https://www.twitch.tv/videos/2956719922",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 3881.0,
+    "end": 3919.0,
+    "kind": "Insane moment",
+    "score": 0,
+    "why": "Past stream: big reaction (2.97x louder than usual)",
+    "caption": "Hillty1er had one of those moments in the game 🎮\nHillty1er reacts live on stream\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
+    "title": "Hillty1er had one of those moments in the game",
+    "desc": "Hillty1er reacts live on stream",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-14",
+    "made_at": 1797213568,
+    "fresh": false,
+    "hook": "HOW DID THIS HAPPEN?",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_hillty1er_v2956719922_3887_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_hillty1er_v2956719922_3887_3e0e2f.mp4"
   }
 ]
