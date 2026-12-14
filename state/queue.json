@@ -5279,7 +5279,8 @@
     "fresh": true,
     "hook": "IT ONLY GOT WORSE",
     "posted": {
-      "tiktok": "pending"
+      "tiktok": "pending",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
@@ -6332,7 +6333,9 @@
     "made_at": 1796948682,
     "fresh": true,
     "hook": "DON'T TURN AROUND",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-11/2026-12-11_tw_caseoh__TangibleTubularGarag_630ea7_cover.jpg",
@@ -6359,7 +6362,8 @@
     "fresh": false,
     "hook": "LOST THEM SOMEHOW",
     "posted": {
-      "tiktok": "submitted (unconfirmed)"
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
