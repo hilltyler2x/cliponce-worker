@@ -6,7 +6,7 @@
   },
   "_last": {
     "instagram": 1797271816,
-    "threads": 1797179526,
+    "threads": 1797271856,
     "facebook": 1797179571,
     "instagram:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 1797215346,
     "facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 1797215379
@@ -120,6 +120,7 @@
   "2026-12-14": {
     "instagram:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 2,
     "facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 2,
-    "instagram": 1
+    "instagram": 1,
+    "threads": 1
   }
 }
