@@ -1,51 +1,5 @@
 [
   {
-    "id": "2026-11-19_tw_KaiCenat_UnusualConsiderateLi",
-    "video_id": "2932305259",
-    "source": "https://www.twitch.tv/videos/2932305259",
-    "creator": "KaiCenat",
-    "handle": "KaiCenat",
-    "start": 10402.0,
-    "end": 10460.0,
-    "kind": "Funny moment",
-    "score": 8026,
-    "why": "8026 views on the Twitch clip of this moment: kai cenat argues with his new girlfriend",
-    "caption": "Kai Cenat was NOT ready 😂\n“Nooo! Nooooo! Nowhere you go, enough. Leave these shit can right here.”\n🎥 Credit: Kai Cenat (twitch.tv/kaicenat)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Kai Cenat was NOT ready",
-    "created": "2026-11-19",
-    "posted": {
-      "threads_fails": 3,
-      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
-    },
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_KaiCenat_UnusualConsiderateLi.mp4",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_KaiCenat_UnusualConsiderateLi_cover.jpg",
-    "hook": "Kai Cenat was NOT ready",
-    "namehook": true
-  },
-  {
-    "id": "2026-11-19_tw_ohnePixel_PeacefulGlutenFreeVu",
-    "video_id": "2932275268",
-    "source": "https://www.twitch.tv/videos/2932275268",
-    "creator": "ohnePixel",
-    "handle": "ohnePixel",
-    "start": 21267.0,
-    "end": 21325.0,
-    "kind": "Funny moment",
-    "score": 428880,
-    "why": "428880 views on the Twitch clip of this moment: ohnePixel tries out the strip club's private dance in GTA 6",
-    "caption": "Funny moment in GTA 6 😂\n“I got a pop a coke zero, bro. I got a pop a coke zero. Cheers”\n🎥 Credit: @ohnePixel on Twitch\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Funny moment in GTA 6 | ohnePixel tries out the strip club's private dance in GTA 6",
-    "created": "2026-11-19",
-    "posted": {
-      "youtube": "skip",
-      "instagram": "skip",
-      "threads": "skip",
-      "facebook": "skip"
-    },
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_ohnePixel_PeacefulGlutenFreeVu.mp4",
-    "held": true
-  },
-  {
     "id": "2026-11-19_tw_ohnePixel_AggressiveTardyDrago",
     "video_id": "2933599748",
     "source": "https://www.twitch.tv/ohnepixel/clip/AggressiveTardyDragonHotPokket--9_zAHpPX48qQTS-",
@@ -8018,5 +7972,49 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-14/2026-12-14_pc_Millzaa-Dailys_d98d761bcd_cover.jpg"
+  },
+  {
+    "id": "2026-11-19_tw_KaiCenat_TubularAwkwardFrogPa",
+    "video_id": "2858049515",
+    "source": "https://www.twitch.tv/videos/2858049515",
+    "creator": "KaiCenat",
+    "handle": "KaiCenat",
+    "start": 2280.0,
+    "end": 2322.0,
+    "kind": "Funny moment",
+    "score": 8326,
+    "why": "8326 views on the Twitch clip of this moment: wtf is gta bro",
+    "caption": "Kai Cenat was NOT ready 😂\n“wtf is gta bro”\n🎥 Credit: Kai Cenat (twitch.tv/kaicenat)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Kai Cenat was NOT ready",
+    "created": "2026-11-19",
+    "posted": {
+      "threads_fails": 3,
+      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
+    },
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_KaiCenat_TubularAwkwardFrogPa.mp4",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_KaiCenat_TubularAwkwardFrogPa_cover.jpg",
+    "hook": "Kai Cenat was NOT ready",
+    "namehook": true
+  },
+  {
+    "id": "2026-12-14_pc_Dattrax_05903ba1b7",
+    "creator": "Dattrax",
+    "handle": "@Dattraxplays",
+    "kind": "Hack / trick",
+    "source": "I Busted 69 Myths in GTA 6!",
+    "caption": "Do this in GTA 6 right now 💡 Found by Dattrax 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Dattrax did what?",
+    "hook": "Dattrax did what?",
+    "namehook": true,
+    "sha1": "05903ba1b7f007282051bfe4ec1c1d4f3f18fa0d",
+    "from_pc": true,
+    "created": "2026-12-14",
+    "made_at": 1797270067,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-14/2026-12-14_pc_Dattrax_05903ba1b7.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-14/2026-12-14_pc_Dattrax_05903ba1b7_cover.jpg"
   }
 ]
