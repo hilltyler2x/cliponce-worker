@@ -1,27 +1,5 @@
 [
   {
-    "id": "2026-11-21_tw_ZoReee_PatientJazzyGarageTr",
-    "video_id": "2934327274",
-    "source": "https://www.twitch.tv/videos/2934327274",
-    "creator": "ZoReee",
-    "handle": "ZoReee",
-    "start": 13995.0,
-    "end": 14021.8,
-    "kind": "Funny moment",
-    "score": 3261,
-    "why": "3261 views in 3.1 h on the Twitch clip of this moment: Craziest Gas Station Glitch",
-    "caption": "What did ZoReee just do? 😂\n“I guess I found my first glitch.”\n🎥 Credit: ZoReee (twitch.tv/zoreee)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did ZoReee just do?",
-    "created": "2026-11-21",
-    "made_at": 1795220127,
-    "fresh": true,
-    "hook": "What did ZoReee just do?",
-    "posted": {},
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_ZoReee_PatientJazzyGarageTr_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_ZoReee_PatientJazzyGarageTr.mp4",
-    "namehook": true
-  },
-  {
     "id": "2026-11-21_tw_ohnePixel_FragileTardySquidAMP",
     "video_id": "2934862154",
     "source": "https://www.twitch.tv/videos/2934862154",
@@ -8080,5 +8058,26 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_fuslie_OutstandingLazyBasen_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_fuslie_OutstandingLazyBasen.mp4",
     "sha1": "18c9b36eb0e4f320cecd42afc0d3661bbdeb1e93"
+  },
+  {
+    "id": "2026-12-15_pc_TJRH_87a0779370",
+    "creator": "TJRH",
+    "handle": "@TJRH",
+    "kind": "Easter egg",
+    "source": "5 RARE Clothing Items You Can PERMANENTLY Miss in GTA 6!",
+    "caption": "Rockstar hid this in GTA 6 🥚 Found by TJRH 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "TJRH found what?",
+    "hook": "TJRH found what?",
+    "namehook": true,
+    "sha1": "87a0779370553f36a093671e0baa538e1f426c0d",
+    "from_pc": true,
+    "created": "2026-12-15",
+    "made_at": 1797346004,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-15/2026-12-15_pc_TJRH_87a0779370.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-15/2026-12-15_pc_TJRH_87a0779370_cover.jpg"
   }
 ]
