@@ -225,7 +225,18 @@ def any_video(url):
     if dur > MAX_SOURCE:
         raise RuntimeError("That video is over 3 hours long. Paste a shorter video.")
     info.update(file=str(f), duration=dur, webpage_url=info.get("webpage_url") or url)
+    drop_pc_upload(url)
     return info
+
+
+def drop_pc_upload(url):
+    """The PC uploads blocked YouTube videos to a release of this PUBLIC repo only so this job can fetch them.
+    Delete that copy as soon as we have it, so nobody else can download the full source video."""
+    m = re.match(r"https://github\.com/hilltyler2x/cliponce-worker/releases/download/(pclinks-[\w-]+)/([^/?#]+)$", url or "")
+    if not m or not os.environ.get("GITHUB_ACTIONS"):
+        return
+    r = run(["gh", "release", "delete-asset", m.group(1), m.group(2), "-y"], check=False, timeout=120)
+    log("removed the PC's source upload" if r.returncode == 0 else f"could not remove the PC's source upload: {(r.stderr or '')[-200:]}")
 
 
 def host_of(url):
