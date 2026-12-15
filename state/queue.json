@@ -4881,7 +4881,8 @@
     "fresh": false,
     "hook": "WRONG STORE TO ROB",
     "posted": {
-      "tiktok": "pending"
+      "tiktok": "pending",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
@@ -8071,7 +8072,8 @@
     "posted": {
       "youtube": "skip",
       "threads": "threads post 18149060233581810",
-      "facebook": "https://www.facebook.com/reel/1878638670046837"
+      "facebook": "https://www.facebook.com/reel/1878638670046837",
+      "instagram": "instagram media 18037597961880489"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-15/2026-12-15_pc_Khrazegaming_d357988bb9_cover.jpg"
   }
