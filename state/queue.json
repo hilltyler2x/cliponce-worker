@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-11-21_tw_chiblee_HonorableFriendlyDol",
-    "video_id": "2935316352",
-    "source": "https://www.twitch.tv/videos/2935316352",
-    "creator": "chiblee",
-    "handle": "chiblee",
-    "start": 39034.0,
-    "end": 39062.5,
-    "kind": "Insane moment",
-    "score": 328,
-    "why": "328 views in 0.8 h on the Twitch clip of this moment: I think the game is working",
-    "caption": "Chiblee can't believe this 🎮\n“But game is be like I mean literally my internal one along I just had but I was too afraid”\n🎥 Credit: Chiblee (twitch.tv/chiblee)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Chiblee can't believe this",
-    "created": "2026-11-21",
-    "made_at": 1795248677,
-    "fresh": true,
-    "hook": "Chiblee can't believe this",
-    "posted": {
-      "threads": "threads post 18103028357446674"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_chiblee_HonorableFriendlyDol_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_chiblee_HonorableFriendlyDol.mp4",
-    "namehook": true,
-    "sha1": "82f8af1bfdae6c134c87f7ee05094fdbfaa2e9ac"
-  },
-  {
     "id": "2026-11-21_tw_Atrioc_ArtisticResilientBea",
     "video_id": "2935648632",
     "source": "https://www.twitch.tv/videos/2935648632",
@@ -8089,5 +8064,35 @@
       "instagram": "instagram media 18037597961880489"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-15/2026-12-15_pc_Khrazegaming_d357988bb9_cover.jpg"
+  },
+  {
+    "id": "2026-12-15_tw_chiblee_PiliableDistinctMoch",
+    "video_id": "2959752070",
+    "source": "https://www.twitch.tv/videos/2959752070",
+    "creator": "chiblee",
+    "handle": "chiblee",
+    "start": 5448.0,
+    "end": 5474.0,
+    "kind": "Insane moment",
+    "score": 200,
+    "why": "Insane moment: said “bro”; 200 views on the viewer clip (0.7 h old)",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "said “bro”; 200 views on the viewer clip",
+      "score": 3
+    },
+    "caption": "Chiblee had to see this twice 🤯\nChiblee reacts to something nobody expected\n🎥 Credit: Chiblee (twitch.tv/chiblee)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Chiblee had to see this twice",
+    "desc": "Chiblee reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-15",
+    "made_at": 1797375944,
+    "fresh": true,
+    "hook": "NO WAY",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_chiblee_PiliableDistinctMoch_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_chiblee_PiliableDistinctMoch.mp4"
   }
 ]
