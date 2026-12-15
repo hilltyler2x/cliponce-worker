@@ -5564,7 +5564,9 @@
     "made_at": 1796950495,
     "fresh": false,
     "hook": "THAT SCARED ME TOO",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
@@ -5646,7 +5648,8 @@
     "fresh": false,
     "hook": "NOBODY EXPECTED THIS",
     "posted": {
-      "tiktok": "submitted (unconfirmed)"
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
