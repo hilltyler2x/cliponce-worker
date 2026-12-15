@@ -177,8 +177,9 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", 
         cx, cy, cw, ch = cam
         gh = GAME_H - CAM_H
         # Gameplay without the webcam corner: drop the side the cam sits on, so the face is not shown twice.
-        fw = int(float(run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width",
-                            "-of", "csv=p=0", str(src)]).stdout.strip().split()[0]))
+        # ffprobe can print "1920," (trailing field separator), which float() rejects: take the first number.
+        fw = int(re.search(r"\d+", run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width",
+                                         "-of", "csv=p=0", str(src)]).stdout).group(0))
         left = cx + cw / 2 < fw / 2
         gx = min(int(cx + cw * 1.15), fw // 3) if left else 0
         gw = (fw - gx) if left else max(fw * 2 // 3, int(cx - cw * 0.05))

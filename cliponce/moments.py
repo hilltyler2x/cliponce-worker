@@ -21,7 +21,8 @@ KIND_WORDS = [
     ("laugh", "Funny moment"), ("funny", "Funny moment"),
 ]
 EMOJI = {"Easter egg": "🥚", "Hidden secret": "🤫", "Hidden detail": "👀", "Glitch": "🐛", "Trick": "🧠",
-         "Hack": "🧠", "Crazy detail": "🤯", "Rare find": "💎", "Funny moment": "😂"}
+         "Hack": "🧠", "Crazy detail": "🤯", "Rare find": "💎", "Funny moment": "😂",
+         "Jump scare": "😱", "Fail": "💀", "Clutch play": "🔥", "Rage moment": "😤", "Insane moment": "🤯"}
 
 
 def parse_vtt(text):

@@ -286,6 +286,8 @@ def queue_for_brand(clips, info, who):
                 **({"campaign": True} if CAMPAIGN else {}), **({} if BRAND == "default" else {"brand": BRAND, "game": ""})}
         if c.get("sha1"):
             item["sha1"] = c["sha1"]
+        if c.get("reason"):
+            item["reason"] = c["reason"]
         queue.append(item)
         n += 1
     save("queue.json", queue)
@@ -355,15 +357,19 @@ def main():
                        else render.download_section(src_url, start, end, work / "src" / name))
                 cues = transcribe(src)
                 words = " ".join(c[2] for c in cues)
-                if kind in ("vod", "live") and not ctitle and strength and strength < 2.2 and score_text(words) < 2:
-                    log("weak moment, skipping", start)
+                from cliponce import reason as payoff
+                pay = payoff.find(cues, ctitle, title, views=strength if kind == "clips" else 0,
+                                  loud=strength if (kind in ("vod", "live") and not ctitle) else 0)
+                if kind in ("vod", "live") and not pay:
+                    # 2026-12-14 (Tyler): every clip needs a reason. A loud spike with no payoff in it is skipped.
+                    log("no clear payoff, skipping", start)
                     continue
-                k = kind_for(ctitle + " " + words + " " + title)
+                k = pay["kind"] if pay else kind_for(ctitle + " " + words + " " + title)
                 quote = thumb._dedupe(max((c[2] for c in cues), key=len, default=""))[:90]
                 from cliponce import headline
                 pk = headline.make(cues, creator=handle, game="", clip_title=ctitle, stream_title=title, seed=name,
                                    recent=[c.get("hook") for c in clips] + [c.get("title") for c in clips], video=src,
-                                   length=end - start, kind=k, stream=kind != "file")
+                                   length=end - start, kind=k, stream=kind != "file", reason=pay)
                 pname, hook = (thumb.pretty_name(handle) if handle else ""), pk["hook"]
                 where = "Twitch" if kind != "file" else site_name(src_url)
                 credit = (f"{pname} on {where}" if pname and where else pname or where or "")
@@ -393,8 +399,8 @@ def main():
                                                f"🎥 Credit: {pname} (twitch.tv/{handle.lower()})", "#Twitch #Clips" + (" #GTA6" if GTA6.search(title) else "")] if x)
                 why = (f"From the chapter “{ctitle}”" if ctitle else
                        f"Biggest reaction: “{quote}”" if quote else "Biggest reaction in the video") if kind == "file" else None
-                clips.append({"url": link, "thumb": poster, "kind": k, "hook": hook, "title": pk["title"], "desc": pk["line"], "start": round(start), "end": round(end), "caption": cap,
-                              "why": why or (f"Viewers clipped this moment: “{ctitle}”" if ctitle else
+                clips.append({"url": link, "thumb": poster, "kind": k, "reason": pay, "hook": hook, "title": pk["title"], "desc": pk["line"], "start": round(start), "end": round(end), "caption": cap,
+                              "why": why or (f"{pay['kind']}: {pay['proof']}" if pay else None) or (f"Viewers clipped this moment: “{ctitle}”" if ctitle else
                                       f"Biggest reaction in the stream: “{quote}”" if quote else "Biggest reaction in the stream")[:140]})
             except Exception as e:
                 log("clip failed:", e)
