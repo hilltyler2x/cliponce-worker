@@ -7242,7 +7242,6 @@
     "handle": "tastebuds",
     "kind": "Funny moment",
     "source": "https://www.youtube.com/watch?v=3KTT5gaJoag",
-    "start": 797.9,
     "end": 821.6,
     "caption": "They tried to cut a giant salmon with a sword. It did not go well\nClip from Tastebuds: I Asked MrBeast To Cook In His Kitchen\n@tastebuds #mrbeastpartner #AD",
     "title": "They tried to cut a giant salmon with a sword. It did not go well",
@@ -7258,9 +7257,7 @@
       "x": "skip",
       "youtube": "submitted (unconfirmed)",
       "tiktok": "submitted (unconfirmed)",
-      "threads": "skip",
-      "instagram": "instagram media 17961925872314844",
-      "facebook": "https://www.facebook.com/reel/1206924691676092"
+      "threads": "skip"
     },
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb3_sword.mp4",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/campaign-tastebuds/2026-12-13_campaign_tb3_sword_cover.jpg",
@@ -7268,7 +7265,8 @@
     "sha1": "fc596385b3a5e7d8ccf2b5b5d4cd3435b77df52a",
     "ig_user_tags": [
       "tastebuds"
-    ]
+    ],
+    "moment_start": 797.9
   },
   {
     "id": "2026-12-13_campaign_tb4_airrack",
