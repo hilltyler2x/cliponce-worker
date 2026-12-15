@@ -2,7 +2,7 @@
 the streamer's own VOD, caption them and queue them. Originals only, every clip credits the streamer."""
 import datetime as dt, json, os, sys, time
 from cliponce.common import OUT, CONFIG, load, save, today, safe_name, log, is_blocked, is_secondhand, SKIP_CHANNELS
-from cliponce import render, twitch, thumb, headline
+from cliponce import render, twitch, thumb, headline, reason as payoff
 from cliponce.moments import kind_of, score_text, EMOJI
 import re
 RISKY = re.compile(r"\b(want the ban|get(ting)? banned|bann?able|tos|dancer|dancing for|twerk\w*|thong|bikini|boobs?|cleavage|sexy|hooker|escort|prostitut\w*)\b", re.I)
@@ -23,10 +23,11 @@ def kind_for(title):
     return k if k != "Crazy detail" else "Insane moment"
 
 
-def package(cues, who, game, clip_title, stream_title, seed, queue, bid, src, length, kind):
-    """This clip's own hook, title and one-line description, written from what happens in it (free, no Claude)."""
+def package(cues, who, game, clip_title, stream_title, seed, queue, bid, src, length, kind, why=None):
+    """This clip's own hook, title and one-line description, written from what happens in it (free, no Claude).
+    `why` is the clip's payoff (cliponce/reason.py): the title is built on it."""
     h = headline.make(cues, creator=who, game=game, clip_title=clip_title, stream_title=stream_title, seed=seed,
-                      recent=headline.recent_for(queue, bid), video=src, length=length, kind=kind)
+                      recent=headline.recent_for(queue, bid), video=src, length=length, kind=kind, reason=why)
     log(f"headline ({h['by']}): {h['hook']} | {h['title']}")
     return h
 
@@ -147,10 +148,16 @@ def run_brand(brand, seen, queue):
             if is_blocked(said) or RISKY.search(said):
                 log("skipped, adult or unsafe talk in the clip:", title)
                 continue
-            kind = kind_for(title + " " + " ".join(x[2] for x in cues))
+            # 2026-12-14 (Tyler): every clip needs a reason. No payoff we can name in the moment, no clip.
+            why = payoff.find(cues, title, "", views=c.get("view_count") or 0, vph=c["_vph"],
+                              strong_views=min_views * 4, strong_vph=min_vph * 4)
+            if not why:
+                log("skipped, no clear payoff in the moment:", who, "|", title[:60])
+                continue
+            kind = why["kind"]
             quote = max((x[2] for x in cues), key=len, default="")[:90]
             pname = thumb.pretty_name(who)
-            pk = package(cues, who, cgame, title, "", cid, queue, bid, src, length, kind)
+            pk = package(cues, who, cgame, title, "", cid, queue, bid, src, length, kind, why)
             hook = pk["hook"]
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
@@ -164,7 +171,7 @@ def run_brand(brand, seen, queue):
                                    f"🎥 Credit: {pname} (twitch.tv/{handle.lower()})", ("#GTA6 #GTAVI #Twitch #Gaming" if legacy else f"{ctag} #Twitch #Gaming")] if x)
         meta = {"id": name, "video_id": c.get("video_id"), "source": src_url, "creator": who, "handle": handle,
                 "start": start, "end": end, "kind": kind, "score": c.get("view_count"),
-                "why": f"{c.get('view_count')} views in {c['_age_h']:.1f} h on the Twitch clip of this moment: {title}"[:160],
+                "why": f"{why['kind']}: {why['proof']} ({c['_age_h']:.1f} h old)"[:160], "reason": why,
                 "caption": cap, "title": pk["title"][:95], "desc": pk["line"], "headline_by": pk["by"], "namehook": True,
                 "created": today(), "made_at": int(time.time()), "fresh": True, "hook": hook, "posted": {}, **({} if legacy else {"brand": bid, "game": cgame})}
         cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, quote, kind, f"{pname} on Twitch",
@@ -243,7 +250,7 @@ def run_vods(brand, seen, queue):
                     sh(ytdlp_base() + ["-f", "audio_only/ba/worst", "-o", str(aud) + ".%(ext)s", "--download-sections", f"*{a:.0f}-{dur:.0f}",
                                        f"https://www.twitch.tv/videos/{v['id']}"], timeout=1500)
                     for t, _, r in peaks(sorted(aud.parent.glob(v["id"] + ".*"))[0], a)[:8]:
-                        marks.append({"offset": max(0.0, t - 12), "len": 26, "title": v.get("title") or "", "views": 0, "why": f"big reaction ({r}x louder than usual)"})
+                        marks.append({"offset": max(0.0, t - 12), "len": 26, "title": v.get("title") or "", "views": 0, "loud": r, "why": f"big reaction ({r}x louder than usual)"})
                 except Exception as e:
                     log("past stream audio scan failed:", str(e)[-200:])
             marks.sort(key=lambda m: -m["views"])
@@ -282,10 +289,16 @@ def run_vods(brand, seen, queue):
             if not m["views"] and len(said.split()) < 4:
                 log("skipped, quiet moment:", name)
                 continue
-            kind = kind_for(title + " " + said)
+            # A loud spike or a viewer clip only backs up a payoff; the moment itself has to have one.
+            why = payoff.find(cues, m["title"] if m["views"] else "", m["vtitle"], views=m["views"], loud=m.get("loud") or 0,
+                              strong_views=CONFIG.get("twitch_min_views", 80) * 2)
+            if not why:
+                log("skipped, no clear payoff in the moment:", name, "|", (m["title"] or "")[:60])
+                continue
+            kind = why["kind"]
             quote = max((x[2] for x in cues), key=len, default="")[:90]
             pname = thumb.pretty_name(who)
-            pk = package(cues, who, game, m["title"] if m["views"] else "", m["vtitle"], name, queue, bid, src, length, kind)
+            pk = package(cues, who, game, m["title"] if m["views"] else "", m["vtitle"], name, queue, bid, src, length, kind, why)
             hook = pk["hook"]
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
@@ -297,7 +310,7 @@ def run_vods(brand, seen, queue):
         cap = "\n".join(x for x in [f"{pk['title']} {EMOJI.get(kind, '🎮')}", pk["line"],
                                    f"🎥 {pname} (twitch.tv/{handle.lower()})", f"{tag} #Twitch #Gaming"] if x)
         meta = {"id": name, "video_id": m["video_id"], "source": src_url, "creator": who, "handle": handle,
-                "start": start, "end": end, "kind": kind, "score": m["views"], "why": ("Past stream: " + m["why"])[:160],
+                "start": start, "end": end, "kind": kind, "score": m["views"], "why": f"Past stream, {why['kind']}: {why['proof']}"[:160], "reason": why,
                 "caption": cap, "title": pk["title"][:95], "desc": pk["line"], "headline_by": pk["by"], "namehook": True,
                 "created": today(), "made_at": int(time.time()), "fresh": False, "hook": hook, "posted": {}, "brand": bid, "game": game, "past": True}
         cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, quote, kind, f"{pname} on Twitch", length, around=6 + m["len"] / 2, hook=hook)

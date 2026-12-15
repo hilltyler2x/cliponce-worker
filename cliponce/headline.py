@@ -215,7 +215,42 @@ def _quote(cues):
 STREAMY = re.compile(r"\b(stream|chat|live)\b", re.I)
 
 
-def _local(text, n, game, seed, recent, cues, stream=True):
+# The clip's payoff (cliponce/reason.py) -> the topic whose titles say that payoff.
+REASON_TOPIC = {"funny": "laugh", "scare": "scared", "fail": "crash", "clutch": "clutch", "glitch": "glitch",
+                "secret": "secret", "tip": "secret", "rage": "angry"}
+# Titles that say the payoff itself and name no game (true whatever is on screen). Used first when the reason is known.
+REASON_POOL = {
+    "funny": (["COULDN'T STOP LAUGHING", "I'M CRYING", "TOO FUNNY", "THIS KILLED ME"],
+              ["{n} could not stop laughing", "This had {n} crying laughing", "{n} lost it at this", "The funniest part of {n}'s stream"],
+              "Something sends {n} into a laughing fit."),
+    "scare": (["GENUINELY SCARED", "THAT JUMP SCARE", "WHAT WAS THAT?", "NOPE"],
+              ["{n} got genuinely scared", "That jump scare got {n} good", "{n} was not ready for that scare", "{n} jumped out of the chair"],
+              "Something catches {n} completely off guard."),
+    "fail": (["IT ALL WENT WRONG", "OH NO", "THAT DID NOT GO WELL", "RIP"],
+             ["Everything went wrong for {n} at once", "{n} watched it all fall apart", "This went wrong so fast for {n}", "{n} did not survive this one"],
+             "It goes wrong for {n}, fast."),
+    "clutch": (["ACTUALLY DID IT", "FIRST TRY?", "CLUTCH", "NO WAY THAT WORKED"],
+               ["{n} actually pulled it off", "Nobody thought {n} would make this", "{n} did it first try", "That should not have worked for {n}"],
+               "{n} pulls off something that should not have worked."),
+    "glitch": (["THE GAME BROKE", "THIS SHOULDN'T WORK", "PHYSICS GAVE UP", "BROKEN"],
+               ["{n} broke the game", "This glitch makes no sense", "The game completely gave up on {n}", "{n} found a glitch nobody expected"],
+               "The game does something it definitely should not do."),
+    "secret": (["NOBODY NOTICED THIS", "HIDDEN IN PLAIN SIGHT", "LOOK CLOSER", "MOST PEOPLE MISS THIS"],
+               ["{n} found something most people miss", "Nobody noticed this until {n}", "{n} spotted a hidden detail", "{n} found a secret"],
+               "{n} finds something most people never see."),
+    "tip": (["REMEMBER THIS", "SMART TRICK", "WISH I KNEW THIS", "TRY THIS"],
+            ["{n} shows a trick most people miss", "This trick is worth knowing", "{n} found the smart way to do it", "Save this trick from {n}"],
+            "{n} shows a trick worth remembering."),
+    "rage": (["SO MAD RIGHT NOW", "ARE YOU SERIOUS?", "RAGE MODE", "LOST IT"],
+             ["{n} completely lost it", "This made {n} so mad", "{n} could not believe it", "The moment {n} ran out of patience"],
+             "{n} is pushed right to the edge."),
+    "shock": (["WAIT FOR IT", "NO WAY", "DID THAT HAPPEN?", "WATCH THE REACTION"],
+              ["{n} could not believe what just happened", "{n}'s reaction says it all", "Nobody on stream saw this coming", "{n} had to see this twice"],
+              "{n} reacts to something nobody expected."),
+}
+
+
+def _local(text, n, game, seed, recent, cues, stream=True, reason=""):
     rnd = random.Random(seed)
     hits = []
     for rx, hooks, titles, line in TOPICS:
@@ -223,12 +258,21 @@ def _local(text, n, game, seed, recent, cues, stream=True):
         if k:
             hits.append((k, hooks, titles, line))
     hits.sort(key=lambda h: -h[0])
+    key = REASON_TOPIC.get(reason or "")
+    if key:
+        # The reason this moment was clipped leads the title, so the title says what the payoff is.
+        top = [(99, h, t, ln) for rx, h, t, ln in TOPICS if key in rx]
+        hits = top[:1] + [h for h in hits if not top or h[1] is not top[0][1]]
     pools = [(h[1], h[2], h[3]) for h in hits[:2]] + [GENERIC]
     if non_game(game):
         # Only reaction topics, and only titles that name no game: what is on screen may not be a game at all.
         react = [(h, [t for t in ts if "{game}" not in t], ln if "{game}" not in ln else REACT[2])
-                 for rx, h, ts, ln in TOPICS if any(w in rx for w in REACT_RX) and re.search(rx, text, re.I)]
+                 for rx, h, ts, ln in TOPICS if any(w in rx for w in REACT_RX) and (re.search(rx, text, re.I) or (key and key in rx))]
+        react.sort(key=lambda p: 0 if key and p[0] is next((h for rx, h, _, _ in TOPICS if key in rx), None) else 1)
         pools = react[:2] + [REACT]
+    if reason in REASON_POOL:
+        # The payoff this clip was cut for leads: the title says what happens, not a generic line.
+        pools = [REASON_POOL[reason]] + pools
     if not stream:
         # A pasted video (not a Twitch stream): never mention a stream, chat or going live.
         pools = [([h for h in hs if not STREAMY.search(h)], [t for t in ts if not STREAMY.search(t)],
@@ -256,7 +300,7 @@ def _local(text, n, game, seed, recent, cues, stream=True):
 
 # ---------------------------------------------------------------- public
 
-def make(cues, *, creator, game="", clip_title="", stream_title="", seed="", recent=(), video=None, length=30, kind="", stream=True):
+def make(cues, *, creator, game="", clip_title="", stream_title="", seed="", recent=(), video=None, length=30, kind="", stream=True, reason=None):
     """{hook, title, line, by} for one clip. `recent` = hooks and titles this brand used lately."""
     from .thumb import pretty_name
     n = pretty_name(creator)
@@ -269,6 +313,7 @@ def make(cues, *, creator, game="", clip_title="", stream_title="", seed="", rec
         f"Viewer clip title: {clip_title}" if clip_title and clip_title != stream_title else "",
         f"Stream title (context only, not about this moment): {stream_title}" if stream_title else "",
         f"Moment type guess: {kind}" if kind else "",
+        f"Why it was clipped (the payoff, build the title on it): {reason.get('kind')}, {reason.get('proof')}" if reason else "",
         "What was said:\n" + (said[:1800] or "(nobody talks, judge from the frames)")] if x)
     for _ in range(2):
         r = _ai(ctx, _frames(video, length), recent)
@@ -282,7 +327,8 @@ def make(cues, *, creator, game="", clip_title="", stream_title="", seed="", rec
             return out
         recent = recent + [out["hook"], out["title"]]
     text = " ".join([said, clip_title or ""])
-    out = _local(text, n if (creator or "").strip() else "", game, seed or said[:40], recent, cues, stream=stream)
+    out = _local(text, n if (creator or "").strip() else "", game, seed or said[:40], recent, cues, stream=stream,
+                 reason=(reason or {}).get("type", ""))
     out = {"hook": _clean(out["hook"], 34).upper(), "title": _clean(out["title"], 70), "line": _clean(out["line"], 140), "by": "local"}
     return out
 
