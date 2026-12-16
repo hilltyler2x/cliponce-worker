@@ -7622,9 +7622,12 @@
     "made_at": 1797375944,
     "fresh": true,
     "hook": "NO WAY",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18125499239048820"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_chiblee_PiliableDistinctMoch_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_chiblee_PiliableDistinctMoch.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_chiblee_PiliableDistinctMoch.mp4",
+    "sha1": "ee8fd838c16eae8b36c1524c238511b699012f17"
   },
   {
     "id": "2026-12-16_tw_caseoh__OnerousToughAirGuita_630ea7",
