@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-11-22_tw_LIRIK_CredulousThoughtfulA",
-    "video_id": "2936297170",
-    "source": "https://www.twitch.tv/videos/2936297170",
-    "creator": "LIRIK",
-    "handle": "LIRIK",
-    "start": 20060.0,
-    "end": 20102.0,
-    "kind": "Insane moment",
-    "score": 268,
-    "why": "268 views in 2.1 h on the Twitch clip of this moment: cj??",
-    "caption": "What did LIRIK just do? 🎮\n“You must restaurant is this real? Can I go in here?”\n🎥 Credit: LIRIK (twitch.tv/lirik)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did LIRIK just do?",
-    "created": "2026-11-22",
-    "made_at": 1795308668,
-    "fresh": true,
-    "hook": "What did LIRIK just do?",
-    "posted": {
-      "threads": "threads post 18170403460470079"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_LIRIK_CredulousThoughtfulA_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_LIRIK_CredulousThoughtfulA.mp4",
-    "namehook": true,
-    "sha1": "b565fa12f82e0ca4e1da0601ec311c38640606d7"
-  },
-  {
     "id": "2026-11-22_tw_TheBurntPeanut_TubularBoxyDumplings",
     "video_id": "2936706130",
     "source": "https://www.twitch.tv/theburntpeanut/clip/TubularBoxyDumplingsBabyRage-tnXrWQ4-tF5ZipDe",
@@ -8204,5 +8179,35 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_hillty1er_v2938637190_12508_3e0e2f_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_hillty1er_v2938637190_12508_3e0e2f.mp4"
+  },
+  {
+    "id": "2026-12-16_tw_Tminnzy_BlindingProtectiveOk",
+    "video_id": "2958962495",
+    "source": "https://www.twitch.tv/videos/2958962495",
+    "creator": "Tminnzy",
+    "handle": "Tminnzy",
+    "start": 13494.0,
+    "end": 13552.0,
+    "kind": "Insane moment",
+    "score": 1179,
+    "why": "Insane moment: viewers titled it “I WAS NOT READY FOR GTA 6'S ENDING 🫨”; 1179 views on the viewer clip (2.5 h old)",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "viewers titled it “I WAS NOT READY FOR GTA 6'S ENDING 🫨”; 1179 views on the viewer clip",
+      "score": 2
+    },
+    "caption": "Nobody on stream saw this coming 🤯\nTminnzy reacts to something nobody expected\n🎥 Credit: Tminnzy (twitch.tv/tminnzy)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Nobody on stream saw this coming",
+    "desc": "Tminnzy reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-16",
+    "made_at": 1797406741,
+    "fresh": true,
+    "hook": "WAIT FOR IT",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_Tminnzy_BlindingProtectiveOk_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_Tminnzy_BlindingProtectiveOk.mp4"
   }
 ]
