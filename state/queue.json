@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-11-22_tw_TheBurntPeanut_TubularBoxyDumplings",
-    "video_id": "2936706130",
-    "source": "https://www.twitch.tv/theburntpeanut/clip/TubularBoxyDumplingsBabyRage-tnXrWQ4-tF5ZipDe",
-    "creator": "TheBurntPeanut",
-    "handle": "TheBurntPeanut",
-    "start": 0,
-    "end": 15.4,
-    "kind": "Funny moment",
-    "score": 263,
-    "why": "263 views in 0.3 h on the Twitch clip of this moment: lmaooo",
-    "caption": "What did TheBurntPeanut just do? 😂\n“and if you know you want to call them a mean name or something to make them look”\n🎥 Credit: TheBurntPeanut (twitch.tv/theburntpeanut)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did TheBurntPeanut just do?",
-    "created": "2026-11-22",
-    "made_at": 1795323049,
-    "fresh": true,
-    "hook": "What did TheBurntPeanut just do?",
-    "posted": {
-      "threads": "threads post 18174819382461558"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_TheBurntPeanut_TubularBoxyDumplings_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_TheBurntPeanut_TubularBoxyDumplings.mp4",
-    "namehook": true,
-    "sha1": "24b8fd52379ba025920ba63b9a941795538b9ccf"
-  },
-  {
     "id": "2026-11-22_tw_Silky_AbstruseBoldPassionf",
     "video_id": "2936828440",
     "source": "https://www.twitch.tv/videos/2936828440",
@@ -8209,5 +8184,35 @@
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_Tminnzy_BlindingProtectiveOk_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_Tminnzy_BlindingProtectiveOk.mp4"
+  },
+  {
+    "id": "2026-12-16_tw_zwebackhd_WittyLivelyScallionK",
+    "video_id": "2959929272",
+    "source": "https://www.twitch.tv/videos/2959929272",
+    "creator": "zwebackhd",
+    "handle": "zwebackhd",
+    "start": 27728.0,
+    "end": 27770.0,
+    "kind": "Rage moment",
+    "score": 157,
+    "why": "Rage moment: said “are you kidding me”; 157 views on the viewer clip (1.4 h old)",
+    "reason": {
+      "type": "rage",
+      "kind": "Rage moment",
+      "proof": "said “are you kidding me”; 157 views on the viewer clip",
+      "score": 3
+    },
+    "caption": "The moment Zwebackhd ran out of patience 😤\nZwebackhd is pushed right to the edge\n🎥 Credit: Zwebackhd (twitch.tv/zwebackhd)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "The moment Zwebackhd ran out of patience",
+    "desc": "Zwebackhd is pushed right to the edge",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-16",
+    "made_at": 1797413901,
+    "fresh": true,
+    "hook": "LOST IT",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_zwebackhd_WittyLivelyScallionK_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_zwebackhd_WittyLivelyScallionK.mp4"
   }
 ]
