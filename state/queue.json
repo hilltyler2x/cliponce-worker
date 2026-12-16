@@ -4562,7 +4562,8 @@
     "fresh": false,
     "hook": "THIS ESCALATED FAST",
     "posted": {
-      "tiktok": "pending"
+      "tiktok": "pending",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
@@ -5312,7 +5313,8 @@
     "fresh": true,
     "hook": "WAIT FOR IT",
     "posted": {
-      "tiktok": "submitted (unconfirmed)"
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "Just Chatting",
@@ -8219,7 +8221,8 @@
     "posted": {
       "youtube": "skip",
       "threads": "threads post 17925569790530532",
-      "facebook": "https://www.facebook.com/reel/4749879681892433"
+      "facebook": "https://www.facebook.com/reel/4749879681892433",
+      "instagram": "instagram media 18440241979151378"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-16/2026-12-16_pc_Mr-Dalek-JD_d366477eee_cover.jpg"
   }
