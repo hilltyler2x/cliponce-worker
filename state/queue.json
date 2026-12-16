@@ -5311,7 +5311,9 @@
     "made_at": 1797035487,
     "fresh": true,
     "hook": "WAIT FOR IT",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "Just Chatting",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-12/2026-12-12_tw_caseoh__RelentlessCalmRaccoo_630ea7_cover.jpg",
@@ -5338,7 +5340,8 @@
     "fresh": false,
     "hook": "GENUINELY SCARED",
     "posted": {
-      "tiktok": "submitted (unconfirmed)"
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
@@ -8214,7 +8217,8 @@
     "why": "Picked on the PC",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-16/2026-12-16_pc_Mr-Dalek-JD_d366477eee.mp4",
     "posted": {
-      "youtube": "skip"
+      "youtube": "skip",
+      "threads": "threads post 17925569790530532"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-16/2026-12-16_pc_Mr-Dalek-JD_d366477eee_cover.jpg"
   }
