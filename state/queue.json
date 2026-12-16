@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-11-22_tw_TheBurntPeanut_DistinctKitschyArtic",
-    "video_id": "2936706130",
-    "source": "https://www.twitch.tv/theburntpeanut/clip/DistinctKitschyArtichokeTF2John-q_CmjSjZL71EzPgK",
-    "creator": "TheBurntPeanut",
-    "handle": "TheBurntPeanut",
-    "start": 0,
-    "end": 30.0,
-    "kind": "Insane moment",
-    "score": 318,
-    "why": "318 views in 0.8 h on the Twitch clip of this moment: Peanut Escalates a Situation",
-    "caption": "What did TheBurntPeanut just do? 🎮\n“Uh, okay, look. I think we've heard enough. Just do what you're gonna do, Shaina.”\n🎥 Credit: TheBurntPeanut (twitch.tv/theburntpeanut)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did TheBurntPeanut just do?",
-    "created": "2026-11-22",
-    "made_at": 1795308520,
-    "fresh": true,
-    "hook": "What did TheBurntPeanut just do?",
-    "posted": {
-      "threads": "threads post 17886927765533757"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_TheBurntPeanut_DistinctKitschyArtic_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_TheBurntPeanut_DistinctKitschyArtic.mp4",
-    "namehook": true,
-    "sha1": "57324721dcb8440e82bcfa680e51ca82a25a81df"
-  },
-  {
     "id": "2026-11-22_tw_LIRIK_CredulousThoughtfulA",
     "video_id": "2936297170",
     "source": "https://www.twitch.tv/videos/2936297170",
@@ -8196,5 +8171,38 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2951684585_4539_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2951684585_4539_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-16_tw_hillty1er_v2938637190_12508_3e0e2f",
+    "video_id": "2938637190",
+    "source": "https://www.twitch.tv/videos/2938637190",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 12502.0,
+    "end": 12540.0,
+    "kind": "Jump scare",
+    "score": 0,
+    "why": "Past stream, Jump scare: said “creepy”; 5.02x louder than usual",
+    "reason": {
+      "type": "scare",
+      "kind": "Jump scare",
+      "proof": "said “creepy”; 5.02x louder than usual",
+      "score": 3
+    },
+    "caption": "That jump scare got Hillty1er good 😱\nSomething catches Hillty1er completely off guard\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
+    "title": "That jump scare got Hillty1er good",
+    "desc": "Something catches Hillty1er completely off guard",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-16",
+    "made_at": 1797386864,
+    "fresh": false,
+    "hook": "WHAT WAS THAT?",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_hillty1er_v2938637190_12508_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_hillty1er_v2938637190_12508_3e0e2f.mp4"
   }
 ]
