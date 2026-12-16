@@ -8182,9 +8182,12 @@
     "made_at": 1797406741,
     "fresh": true,
     "hook": "WAIT FOR IT",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18362460577170163"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_Tminnzy_BlindingProtectiveOk_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_Tminnzy_BlindingProtectiveOk.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_Tminnzy_BlindingProtectiveOk.mp4",
+    "sha1": "ee45aa5c53dbe9cf361a514bb8bf63b042ea0a5b"
   },
   {
     "id": "2026-12-16_tw_zwebackhd_WittyLivelyScallionK",
