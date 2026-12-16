@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-11-22_tw_Silky_AbstruseBoldPassionf",
-    "video_id": "2936828440",
-    "source": "https://www.twitch.tv/videos/2936828440",
-    "creator": "Silky",
-    "handle": "Silky",
-    "start": 8787.0,
-    "end": 8832.2,
-    "kind": "Funny moment",
-    "score": 278,
-    "why": "278 views in 1.2 h on the Twitch clip of this moment: NO KILL",
-    "caption": "What did Silky just do? 😂\n“bro I was not trying to weak you where you going work you tell oh my oh my oh my”\n🎥 Credit: Silky (twitch.tv/silky)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did Silky just do?",
-    "created": "2026-11-22",
-    "made_at": 1795324706,
-    "fresh": true,
-    "hook": "What did Silky just do?",
-    "posted": {
-      "threads": "threads post 18086134907389973"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Silky_AbstruseBoldPassionf_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Silky_AbstruseBoldPassionf.mp4",
-    "namehook": true,
-    "sha1": "6388e68b68e1d96893793e3ba169651af7f5d44a"
-  },
-  {
     "id": "2026-11-22_tw_Clix_ConcernedDarkMagePea",
     "video_id": "2936385310",
     "source": "https://www.twitch.tv/videos/2936385310",
@@ -8224,5 +8199,26 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_zwebackhd_WittyLivelyScallionK_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_zwebackhd_WittyLivelyScallionK.mp4",
     "sha1": "b4a554b25e161c5f7a780317ebb565a5fba5edee"
+  },
+  {
+    "id": "2026-12-16_pc_The-Xclusive-Ace_33259d98d6",
+    "creator": "The Xclusive Ace",
+    "handle": "@TheXclusiveAce",
+    "kind": "Hack / trick",
+    "source": "Are You Using FOCUS Wrong in GTA 6?!",
+    "caption": "Do this in GTA 6 right now 💡 Found by The Xclusive Ace 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "The Xclusive Ace did what?",
+    "hook": "The Xclusive Ace did what?",
+    "namehook": true,
+    "sha1": "33259d98d62f6a208194a1346a98effc47b6b2ca",
+    "from_pc": true,
+    "created": "2026-12-16",
+    "made_at": 1797430539,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-16/2026-12-16_pc_The-Xclusive-Ace_33259d98d6.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-16/2026-12-16_pc_The-Xclusive-Ace_33259d98d6_cover.jpg"
   }
 ]
