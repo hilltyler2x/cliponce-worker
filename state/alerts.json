@@ -8,7 +8,7 @@
       "live": [
         "tiktok"
       ],
-      "at": 1797535932
+      "at": 1797536439
     },
     "630ea7df-a90e-4c28-a057-7222c094c13d": {
       "name": "caseoh_",
@@ -18,12 +18,13 @@
       "live": [
         "tiktok"
       ],
-      "at": 1797535932
+      "at": 1797536439
     },
     "fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
       "name": "HeyTyClips",
       "platforms": {
-        "youtube": "Waiting for Google to approve ClipOnce for public YouTube uploads"
+        "youtube": "Waiting for Google to approve ClipOnce for public YouTube uploads",
+        "threads": "Sign-in problem, reconnect this account: Threads sign-in problem (needs a new THREADS_TOKEN): {'error': {'message': 'Error validating access token: Session has e"
       },
       "live": [
         "tiktok",
@@ -31,7 +32,7 @@
         "threads",
         "facebook"
       ],
-      "at": 1797535932
+      "at": 1797536439
     }
   }
 }
