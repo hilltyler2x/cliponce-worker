@@ -4957,7 +4957,8 @@
     "fresh": false,
     "hook": "NOBODY EXPECTED THIS",
     "posted": {
-      "tiktok": "submitted (unconfirmed)"
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
@@ -8363,7 +8364,8 @@
     "posted": {
       "youtube": "skip",
       "threads": "threads post 18131106103990722",
-      "facebook": "https://www.facebook.com/reel/1248982414138541"
+      "facebook": "https://www.facebook.com/reel/1248982414138541",
+      "instagram": "instagram media 17960656491320983"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-17/2026-12-17_pc_gamespot_6990f93ad5_cover.jpg"
   }
