@@ -1,55 +1,5 @@
 [
   {
-    "id": "2026-11-23_tw_LIRIK_PlainDiligentOstrich",
-    "video_id": "2938489614",
-    "source": "https://www.twitch.tv/lirik/clip/PlainDiligentOstrichPartyTime-PnISl-0Z9sTNCexW",
-    "creator": "LIRIK",
-    "handle": "LIRIK",
-    "start": 0,
-    "end": 37.0,
-    "kind": "Funny moment",
-    "score": 483,
-    "why": "483 views in 0.7 h on the Twitch clip of this moment: perfectly timed npc dialogue",
-    "caption": "LIRIK did what? 😂\n“I can look like a bum, fuck you bro, this is a fuckin' Louis Vuitton shirt buddy.”\n🎥 Credit: LIRIK (twitch.tv/lirik)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "LIRIK did what?",
-    "created": "2026-11-23",
-    "made_at": 1795463870,
-    "fresh": true,
-    "hook": "LIRIK did what?",
-    "posted": {
-      "threads": "threads post 18345637615258411"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_LIRIK_PlainDiligentOstrich_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_LIRIK_PlainDiligentOstrich.mp4",
-    "namehook": true,
-    "sha1": "0b54d0677fcde416ce84bb5cf4069dee5177cf79"
-  },
-  {
-    "id": "2026-11-23_tw_AvoidingThePuddle_EmpathicLitigiousTur",
-    "video_id": "2938781725",
-    "source": "https://www.twitch.tv/videos/2938781725",
-    "creator": "AvoidingThePuddle",
-    "handle": "AvoidingThePuddle",
-    "start": 3732.0,
-    "end": 3757.4,
-    "kind": "Insane moment",
-    "score": 278,
-    "why": "278 views in 0.4 h on the Twitch clip of this moment: god damnnn",
-    "caption": "What did AvoidingThePuddle just do? 🎮\n“She shits out that dude. I can't control the camera. Okay. There we go”\n🎥 Credit: AvoidingThePuddle (twitch.tv/avoidingthepuddle)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did AvoidingThePuddle just do?",
-    "created": "2026-11-23",
-    "made_at": 1795477969,
-    "fresh": true,
-    "hook": "What did AvoidingThePuddle just do?",
-    "posted": {
-      "threads": "threads post 17916245721475743"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_AvoidingThePuddle_EmpathicLitigiousTur_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_AvoidingThePuddle_EmpathicLitigiousTur.mp4",
-    "namehook": true,
-    "sha1": "14ed77b6eeab0a84923416e0648e8e1314fe4a75"
-  },
-  {
     "id": "2026-11-23_tw_raw_phil_SullenHelplessSamosa",
     "video_id": "2938595088",
     "source": "https://www.twitch.tv/videos/2938595088",
@@ -8363,5 +8313,51 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-17/2026-12-17_pc_Mr-Boss-FTW_14271c8efd_cover.jpg"
+  },
+  {
+    "id": "2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe",
+    "video_id": "2938310833",
+    "source": "https://www.twitch.tv/cohhcarnage/clip/ArtsyGenerousAniseDendiFace-NxwfD1GOBiYOHbfx",
+    "creator": "CohhCarnage",
+    "handle": "CohhCarnage",
+    "start": 0,
+    "end": 58,
+    "kind": "Easter egg",
+    "score": 787,
+    "why": "787 views in 1.0 h on the Twitch clip of this moment: Cohh realized something about the UFO Easter Egg he found in GTA 6",
+    "caption": "CohhCarnage found what? 🥚\n“She's too heavy for the aliens to suck into the ship.”\n🎥 Credit: CohhCarnage (twitch.tv/cohhcarnage)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "CohhCarnage found what?",
+    "created": "2026-11-23",
+    "made_at": 1795460559,
+    "fresh": true,
+    "hook": "CohhCarnage found what?",
+    "posted": {
+      "threads": "threads post 17920936794499959"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe.mp4",
+    "namehook": true,
+    "sha1": "7c632f2015c90bfdd6890699e5cbf52c0ba4c6b5"
+  },
+  {
+    "id": "2026-12-17_pc_gamespot_6990f93ad5",
+    "creator": "gamespot",
+    "handle": "@gamespot",
+    "kind": "Easter egg",
+    "source": "50 Things You Still Didn�t Know In Grand Theft Auto 6",
+    "caption": "Rockstar hid this in GTA 6 🥚 Found by gamespot 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Gamespot spotted this in GTA 6",
+    "hook": "Gamespot spotted this in GTA 6",
+    "namehook": true,
+    "sha1": "6990f93ad5e06d935f80f2a99815e5b437997345",
+    "from_pc": true,
+    "created": "2026-12-17",
+    "made_at": 1797517943,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-17/2026-12-17_pc_gamespot_6990f93ad5.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-17/2026-12-17_pc_gamespot_6990f93ad5_cover.jpg"
   }
 ]
