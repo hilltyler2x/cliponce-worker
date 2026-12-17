@@ -3822,13 +3822,13 @@
     "at": "2026-12-17T13:14:08Z"
   },
   "0d292d59f7e6a81fcaf339a5b12f436ce3d54b59:facebook": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/1537332504879135",
     "by": "cloud schedule",
     "id": "2026-12-17_tw_Jerma985_TsundereBoringEagleK",
     "moment": [
       "2960443448",
       23492.0
     ],
-    "at": "2026-12-17T13:15:03Z"
+    "at": "2026-12-17T13:15:50Z"
   }
 }
