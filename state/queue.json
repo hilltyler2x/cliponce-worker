@@ -4394,7 +4394,10 @@
     "made_at": 1797122154,
     "fresh": false,
     "hook": "I NEED HELP BUT ONLY FROM CHRIS",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
