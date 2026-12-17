@@ -2,7 +2,7 @@
 the streamer's own VOD, caption them and queue them. Originals only, every clip credits the streamer."""
 import datetime as dt, json, os, sys, time
 from cliponce.common import OUT, CONFIG, load, save, today, safe_name, log, is_blocked, is_secondhand, SKIP_CHANNELS
-from cliponce import render, twitch, thumb, headline, reason as payoff
+from cliponce import render, twitch, thumb, headline, reason as payoff, viral
 from cliponce.moments import kind_of, score_text, EMOJI
 import re
 RISKY = re.compile(r"\b(want the ban|get(ting)? banned|bann?able|tos|dancer|dancing for|twerk\w*|thong|bikini|boobs?|cleavage|sexy|hooker|escort|prostitut\w*)\b", re.I)
@@ -154,6 +154,13 @@ def run_brand(brand, seen, queue):
             if not why:
                 log("skipped, no clear payoff in the moment:", who, "|", title[:60])
                 continue
+            # 2026-12-17 (Tyler): only the moments that can go viral, cut down to their best part.
+            vs, vnote = viral.score(cues, why, views=c.get("view_count") or 0, vph=c["_vph"])
+            if not viral.good_enough(vs):
+                log(f"skipped, viral score {vs} too low ({vnote}):", who, "|", title[:60])
+                continue
+            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why)
+            start, end = start + cut_off, start + cut_off + length
             kind = why["kind"]
             quote = max((x[2] for x in cues), key=len, default="")[:90]
             pname = thumb.pretty_name(who)
@@ -171,11 +178,11 @@ def run_brand(brand, seen, queue):
                                    f"🎥 Credit: {pname} (twitch.tv/{handle.lower()})", ("#GTA6 #GTAVI #Twitch #Gaming" if legacy else f"{ctag} #Twitch #Gaming")] if x)
         meta = {"id": name, "video_id": c.get("video_id"), "source": src_url, "creator": who, "handle": handle,
                 "start": start, "end": end, "kind": kind, "score": c.get("view_count"),
-                "why": f"{why['kind']}: {why['proof']} ({c['_age_h']:.1f} h old)"[:160], "reason": why,
+                "why": f"{why['kind']}: {why['proof']} ({c['_age_h']:.1f} h old)"[:160], "reason": why, "viral": vs, "viral_why": vnote,
                 "caption": cap, "title": pk["title"][:95], "desc": pk["line"], "headline_by": pk["by"], "namehook": True,
                 "created": today(), "made_at": int(time.time()), "fresh": True, "hook": hook, "posted": {}, **({} if legacy else {"brand": bid, "game": cgame})}
         cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, quote, kind, f"{pname} on Twitch",
-                                length, around=(6 + dur / 2) if c.get("video_id") else dur / 2, hook=hook)
+                                length, around=at, hook=hook)
         if os.environ.get("GITHUB_ACTIONS"):
             from cliponce.publish import host
             try:
@@ -295,6 +302,12 @@ def run_vods(brand, seen, queue):
             if not why:
                 log("skipped, no clear payoff in the moment:", name, "|", (m["title"] or "")[:60])
                 continue
+            vs, vnote = viral.score(cues, why, views=m["views"], loud=m.get("loud") or 0)
+            if not viral.good_enough(vs):
+                log(f"skipped, viral score {vs} too low ({vnote}):", name, "|", (m["title"] or "")[:60])
+                continue
+            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why)
+            start, end = start + cut_off, start + cut_off + length
             kind = why["kind"]
             quote = max((x[2] for x in cues), key=len, default="")[:90]
             pname = thumb.pretty_name(who)
@@ -310,10 +323,10 @@ def run_vods(brand, seen, queue):
         cap = "\n".join(x for x in [f"{pk['title']} {EMOJI.get(kind, '🎮')}", pk["line"],
                                    f"🎥 {pname} (twitch.tv/{handle.lower()})", f"{tag} #Twitch #Gaming"] if x)
         meta = {"id": name, "video_id": m["video_id"], "source": src_url, "creator": who, "handle": handle,
-                "start": start, "end": end, "kind": kind, "score": m["views"], "why": f"Past stream, {why['kind']}: {why['proof']}"[:160], "reason": why,
+                "start": start, "end": end, "kind": kind, "score": m["views"], "why": f"Past stream, {why['kind']}: {why['proof']}"[:160], "reason": why, "viral": vs, "viral_why": vnote,
                 "caption": cap, "title": pk["title"][:95], "desc": pk["line"], "headline_by": pk["by"], "namehook": True,
                 "created": today(), "made_at": int(time.time()), "fresh": False, "hook": hook, "posted": {}, "brand": bid, "game": game, "past": True}
-        cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, quote, kind, f"{pname} on Twitch", length, around=6 + m["len"] / 2, hook=hook)
+        cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, quote, kind, f"{pname} on Twitch", length, around=at, hook=hook)
         if os.environ.get("GITHUB_ACTIONS"):
             from cliponce.publish import host
             try:
