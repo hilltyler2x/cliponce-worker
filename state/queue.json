@@ -8153,9 +8153,12 @@
     "made_at": 1797468085,
     "fresh": true,
     "hook": "ARE YOU SERIOUS?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18298041850292377"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_TsundereBoringEagleK_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_TsundereBoringEagleK.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_TsundereBoringEagleK.mp4",
+    "sha1": "0d292d59f7e6a81fcaf339a5b12f436ce3d54b59"
   },
   {
     "id": "2026-12-17_tw_hillty1er_v2960463375_1127_3e0e2f",

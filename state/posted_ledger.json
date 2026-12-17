@@ -3766,13 +3766,13 @@
     "at": "2026-12-17T13:01:57Z"
   },
   "0d292d59f7e6a81fcaf339a5b12f436ce3d54b59:threads": {
-    "ref": "pending",
+    "ref": "threads post 18298041850292377",
     "by": "cloud schedule",
     "id": "2026-12-17_tw_Jerma985_TsundereBoringEagleK",
     "moment": [
       "2960443448",
       23492.0
     ],
-    "at": "2026-12-17T13:01:59Z"
+    "at": "2026-12-17T13:02:58Z"
   }
 }
