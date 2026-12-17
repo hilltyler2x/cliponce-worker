@@ -7867,9 +7867,12 @@
     "made_at": 1797466188,
     "fresh": true,
     "hook": "DID THAT HAPPEN?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18137265040765197"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_DelightfulPreciousWe_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_DelightfulPreciousWe.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_DelightfulPreciousWe.mp4",
+    "sha1": "1ca7518a57b1a490fe6e91f10baee8023f871bc0"
   },
   {
     "id": "2026-12-17_tw_hillty1er_BelovedAlluringPassi_3e0e2f",
