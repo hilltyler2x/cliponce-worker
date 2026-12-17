@@ -77,20 +77,29 @@ def _loudest(src):
         return None
 
 
-def anchor(cues, why, src=None):
-    """Second (in the source) where the payoff happens: the line that holds the payoff phrase, else the loudest second."""
+def anchor(cues, why, src=None, near=None):
+    """Second (in the source) where the payoff happens. Of every spot where the payoff phrase or a real reaction
+    is said, the one closest to the loudest second (the biggest reaction), else the loudest second itself.
+    `near` is where the viewers' own clip of the moment sits, when known: the loud peak is looked for there."""
+    loud = _loudest(src) if src else None
+    ref = loud if loud is not None else near
     word = _said_word(why)
-    if word and cues:
-        for c in cues:
-            if word in (c[2] or "").lower():
-                for w in (c[3] if len(c) > 3 else []) or []:
-                    if word.split()[0] in w[2].lower():
-                        return float(w[0])
-                return float(c[0])
-    hot = [c for c in cues or [] if REACT.search(c[2] or "")]
-    if hot:
-        return float(hot[0][0])
-    return _loudest(src) if src else None
+    spots = []
+    for c in cues or []:
+        txt = (c[2] or "").lower()
+        if word and word in txt:
+            ws = [w for w in ((c[3] if len(c) > 3 else []) or []) if word.split()[0] in w[2].lower()]
+            spots += [float(w[0]) for w in ws] or [float(c[0])]
+        elif REACT.search(txt):
+            spots.append(float(c[0]))
+    if near is not None:
+        # Never anchor before the moment viewers clipped.
+        spots = [t for t in spots if t >= near - 2] or spots
+    if spots and ref is not None:
+        return min(spots, key=lambda t: abs(t - ref))
+    if spots:
+        return spots[0]
+    return ref
 
 
 def window(cues, length, at):
@@ -129,10 +138,10 @@ def shift(cues, s, e):
     return out
 
 
-def tighten(src, cues, length, why):
+def tighten(src, cues, length, why, near=None):
     """Cut `src` down to its best part. Returns (src, cues, length, offset, at) where offset is how far into the old
     source the new one starts and `at` is the payoff second in the new one. Unchanged when the clip is already short."""
-    at = anchor(cues, why, src)
+    at = anchor(cues, why, src, near)
     s, e = window(cues, length, at)
     if s <= 0.05 and e >= length - 0.05:
         return src, cues, length, 0.0, (at if at is not None else length / 2)

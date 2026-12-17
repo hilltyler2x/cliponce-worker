@@ -159,7 +159,7 @@ def run_brand(brand, seen, queue):
             if not viral.good_enough(vs):
                 log(f"skipped, viral score {vs} too low ({vnote}):", who, "|", title[:60])
                 continue
-            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why)
+            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why, near=(float(c["vod_offset"]) - start) if src_url != c["url"] else None)
             start, end = start + cut_off, start + cut_off + length
             kind = why["kind"]
             quote = max((x[2] for x in cues), key=len, default="")[:90]
@@ -306,7 +306,7 @@ def run_vods(brand, seen, queue):
             if not viral.good_enough(vs):
                 log(f"skipped, viral score {vs} too low ({vnote}):", name, "|", (m["title"] or "")[:60])
                 continue
-            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why)
+            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why, near=m["offset"] - start)
             start, end = start + cut_off, start + cut_off + length
             kind = why["kind"]
             quote = max((x[2] for x in cues), key=len, default="")[:90]
