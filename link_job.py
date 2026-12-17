@@ -376,6 +376,12 @@ def main():
                     log("no clear payoff, skipping", start)
                     continue
                 k = pay["kind"] if pay else kind_for(ctitle + " " + words + " " + title)
+                at = None
+                if pay:
+                    # 2026-12-17 (Tyler): keep only the best part of the moment, so it hits fast and holds viewers.
+                    from cliponce import viral
+                    src, cues, L, off, at = viral.tighten(src, cues, end - start, pay)
+                    start, end = start + off, start + off + L
                 quote = thumb._dedupe(max((c[2] for c in cues), key=len, default=""))[:90]
                 from cliponce import headline
                 pk = headline.make(cues, creator=handle, game="", clip_title=ctitle, stream_title=title, seed=name,
@@ -391,7 +397,7 @@ def main():
                                     brand="" if CAMPAIGN else EXTRA.get("brand_name", ""), context=pk.get("line", ""), seed=name)
                 link = out.name
                 cover = thumb.cover_for(src, work / (name + "_cover.jpg"), ctitle, quote, k, credit,
-                                        end - start, around=(end - start) / 2 if kind == "clips" or kind == "clip" else min(PRE, end - start), hook=hook)
+                                        end - start, around=at if at is not None else ((end - start) / 2 if kind == "clips" or kind == "clip" else min(PRE, end - start)), hook=hook)
                 poster = cover.name if cover else ""
                 if os.environ.get("GITHUB_ACTIONS"):
                     from cliponce.publish import host
