@@ -26,6 +26,14 @@ try:
 except Exception:
     EXTRA = {}
 CAMPAIGN = bool(EXTRA.get("tags") or EXTRA.get("hashtags") or EXTRA.get("caption"))
+
+
+def campaign_tags():
+    """The campaign's own @tags and #hashtags, plus #AD: Vyro and the FTC require the ad disclosure on every post."""
+    words = [w for w in " ".join((EXTRA.get("tags") or []) + (EXTRA.get("hashtags") or [])).split() if w]
+    if not any(w.lower() in ("#ad", "#ads", "#sponsored") for w in words + str(EXTRA.get("caption", "")).split()):
+        words.append("#AD")
+    return words
 MAX_SOURCE = 3 * 3600
 PRE, POST, MAXLEN = 18, 14, 45
 JOBS = STATE / "jobs"
@@ -294,7 +302,15 @@ def queue_for_brand(clips, info, who):
                 "source": "" if CAMPAIGN else (EXTRA.get("source_url") or info.get("webpage_url", URL)), "caption": c["caption"], "title": c["title"][:95],
                 "desc": c.get("desc", ""), "hook": c.get("hook", ""), "namehook": True, "why": "From a link you pasted: " + (info.get("title") or URL)[:100],
                 "created": today(), "made_at": int(time.time()), "fresh": True, "posted": {}, "link_job": JOB,
-                **({"campaign": True} if CAMPAIGN else {}), **({} if BRAND == "default" else {"brand": BRAND, "game": ""})}
+                **({} if BRAND == "default" else {"brand": BRAND, "game": ""})}
+        if CAMPAIGN:
+            # Paid campaign (e.g. Vyro): name it so Tyler's PC can list the live posts to submit, tag the campaign's
+            # accounts for real (Instagram user tags, YouTube @mentions) and post only where campaigns pay.
+            words = campaign_tags()
+            item.update(campaign=(EXTRA.get("campaign") or EXTRA.get("source_title") or info.get("title") or URL)[:120],
+                        campaign_source=EXTRA.get("source_url") or info.get("webpage_url", URL),
+                        campaign_tags=words, ig_user_tags=[w[1:] for w in words if w.startswith("@") and len(w) > 1])
+            item["posted"].update(x="skip", threads="skip")
         if c.get("sha1"):
             item["sha1"] = c["sha1"]
         if c.get("reason"):
@@ -406,8 +422,7 @@ def main():
                         poster = host(cover, "jobs-" + today())
                 if CAMPAIGN:
                     # Only what the campaign asks for: no hashtags or tags of our own.
-                    cap = "\n".join(x for x in [pk["title"], pk["line"], EXTRA.get("caption", ""),
-                                               " ".join((EXTRA.get("tags") or []) + (EXTRA.get("hashtags") or []))] if x)
+                    cap = "\n".join(x for x in [pk["title"], pk["line"], EXTRA.get("caption", ""), " ".join(campaign_tags())] if x)
                 elif kind == "file":
                     cap = "\n".join(x for x in [f"{pk['title']} {EMOJI.get(k, '🎬')}", pk["line"],
                                                f"🎥 Credit: {pname}" if pname else "", "#Clips"] if x)
