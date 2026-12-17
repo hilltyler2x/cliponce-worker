@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe",
-    "video_id": "2938310833",
-    "source": "https://www.twitch.tv/cohhcarnage/clip/ArtsyGenerousAniseDendiFace-NxwfD1GOBiYOHbfx",
-    "creator": "CohhCarnage",
-    "handle": "CohhCarnage",
-    "start": 0,
-    "end": 58,
-    "kind": "Easter egg",
-    "score": 787,
-    "why": "787 views in 1.0 h on the Twitch clip of this moment: Cohh realized something about the UFO Easter Egg he found in GTA 6",
-    "caption": "CohhCarnage found what? 🥚\n“She's too heavy for the aliens to suck into the ship.”\n🎥 Credit: CohhCarnage (twitch.tv/cohhcarnage)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "CohhCarnage found what?",
-    "created": "2026-11-23",
-    "made_at": 1795460559,
-    "fresh": true,
-    "hook": "CohhCarnage found what?",
-    "posted": {
-      "threads": "threads post 17920936794499959"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe.mp4",
-    "namehook": true,
-    "sha1": "7c632f2015c90bfdd6890699e5cbf52c0ba4c6b5"
-  },
-  {
     "id": "2026-11-23_tw_LIRIK_PlainDiligentOstrich",
     "video_id": "2938489614",
     "source": "https://www.twitch.tv/lirik/clip/PlainDiligentOstrichPartyTime-PnISl-0Z9sTNCexW",
@@ -8367,5 +8342,26 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2960051141_10995_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2960051141_10995_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-17_pc_Mr-Boss-FTW_14271c8efd",
+    "creator": "Mr Boss FTW",
+    "handle": "@MrBossFTW",
+    "kind": "Easter egg",
+    "source": "If You Save BOTH Tootsie And Kyle In GTA 6 Something AWESOME Will Happen! (SECRET Ending)",
+    "caption": "Rockstar hid this in GTA 6 🥚 Found by Mr Boss FTW 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Mr Boss FTW spotted this in GTA 6",
+    "hook": "Mr Boss FTW spotted this in GTA 6",
+    "namehook": true,
+    "sha1": "14271c8efd3c37a7a72eb838c14ea3fc32b4c850",
+    "from_pc": true,
+    "created": "2026-12-17",
+    "made_at": 1797517835,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-17/2026-12-17_pc_Mr-Boss-FTW_14271c8efd.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-17/2026-12-17_pc_Mr-Boss-FTW_14271c8efd_cover.jpg"
   }
 ]
