@@ -4010,7 +4010,7 @@
     "at": "2026-12-17T16:34:49Z"
   },
   "f6145a9f245aa3f2eba3f33053bccb4b7d092d4f:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "released",
+    "ref": "pending",
     "by": "cloud schedule",
     "id": "2026-12-17_tw_Lacy_TiredHelplessCardFra_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -4018,7 +4018,7 @@
       "2960663854",
       5561.0
     ],
-    "at": "2026-12-17T23:00:59Z"
+    "at": "2026-12-17T23:11:38Z"
   },
   "ea397093afc82df5f7fc7d781f59ab8faed92297:youtube:3e0e2f87-44e7-4793-8b84-90ee9b0d4698": {
     "ref": "submitted (unconfirmed)",
