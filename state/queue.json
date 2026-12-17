@@ -7456,13 +7456,18 @@
     "made_at": 1797522298,
     "fresh": true,
     "hook": "NO WAY",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)",
+      "tiktok": "submitted (unconfirmed)",
+      "instagram": "instagram media 18124765813756737"
+    },
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
     "game": "Just Chatting",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_stableronaldo_VastCleanLettuceOSko_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_stableronaldo_VastCleanLettuceOSko_fd5a88.mp4",
     "viral": 27,
-    "viral_why": "views +20, payoff +12, speed +11"
+    "viral_why": "views +20, payoff +12, speed +11",
+    "sha1": "70dbb374554d3b4c0f3a9520e0e158b854018b71"
   },
   {
     "id": "2026-12-17_tw_Jynxzi_DarlingEntertainingT_fd5a88",
