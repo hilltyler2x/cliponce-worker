@@ -6918,9 +6918,12 @@
     "made_at": 1797559160,
     "fresh": true,
     "hook": "NO WAY THAT WORKED",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18137000725881717"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_Juicy_Tao_ImpartialBumblingApe_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_Juicy_Tao_ImpartialBumblingApe.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_Juicy_Tao_ImpartialBumblingApe.mp4",
+    "sha1": "05d3d68bbd03c5c6cad90b39f751b20d2b38c46f"
   },
   {
     "id": "2026-12-18_tw_stableronaldo_TenderRenownedRuffOS_fd5a88",
