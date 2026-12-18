@@ -138,7 +138,9 @@
     "made_at": 1796953965,
     "fresh": false,
     "hook": "HOW DID THIS HAPPEN?",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
@@ -1062,7 +1064,10 @@
     "made_at": 1797123856,
     "fresh": false,
     "hook": "ONE OF THOSE DAYS",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
@@ -5131,12 +5136,17 @@
     "made_at": 1797554752,
     "fresh": false,
     "hook": "TRY THIS",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)",
+      "tiktok": "submitted (unconfirmed)",
+      "instagram": "instagram media 17936468427163151"
+    },
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
     "game": "",
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_KaiCenat_v2959980078_1002_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_KaiCenat_v2959980078_1002_fd5a88.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_KaiCenat_v2959980078_1002_fd5a88.mp4",
+    "sha1": "25816610d0ece386adeb102fa54643ac613fa979"
   },
   {
     "id": "2026-12-18_tw_KaiCenat_v2959980078_12945_fd5a88",
