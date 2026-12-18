@@ -4529,7 +4529,7 @@
     "at": "2026-12-18T15:32:40Z"
   },
   "74900e6e6ca9e85970234005e8921e8f151cfe12:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-18_tw_stableronaldo_TenderRenownedRuffOS_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -4537,7 +4537,7 @@
       "2961593268",
       12929.0
     ],
-    "at": "2026-12-18T16:01:16Z"
+    "at": "2026-12-18T16:01:18Z"
   },
   "b84860f438d078eaaaf944593873bf6c8591e904:tiktok:630ea7df-a90e-4c28-a057-7222c094c13d": {
     "ref": "submitted (unconfirmed)",
