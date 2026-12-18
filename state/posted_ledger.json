@@ -4768,13 +4768,13 @@
     "at": "2026-12-18T19:48:46Z"
   },
   "60bb8f96a2769c5230cbb205268777cc9c69e2d1:facebook": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/1199910975720551",
     "by": "cloud schedule",
     "id": "2026-12-18_tw_Samwitch_SweetArtisticClintmu",
     "moment": [
       "2960710207",
       5146.0
     ],
-    "at": "2026-12-18T19:48:47Z"
+    "at": "2026-12-18T19:49:19Z"
   }
 }
