@@ -4426,13 +4426,13 @@
     "at": "2026-12-18T13:14:15Z"
   },
   "05d3d68bbd03c5c6cad90b39f751b20d2b38c46f:facebook": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/4713214875601807",
     "by": "cloud schedule",
     "id": "2026-12-18_tw_Juicy_Tao_ImpartialBumblingApe",
     "moment": [
       "2961439675",
       14226.51
     ],
-    "at": "2026-12-18T13:15:21Z"
+    "at": "2026-12-18T13:15:56Z"
   }
 }
