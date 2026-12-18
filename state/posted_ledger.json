@@ -4476,7 +4476,7 @@
     "at": "2026-12-18T15:01:53Z"
   },
   "c53ba1b7a1367046b425c38c22901e78b548a471:facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/1736337131390463",
     "by": "cloud schedule",
     "id": "2026-12-18_tw_stableronaldo_CooperativeLaconicAr_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -4484,6 +4484,6 @@
       "2960709275",
       8916.0
     ],
-    "at": "2026-12-18T15:01:55Z"
+    "at": "2026-12-18T15:02:36Z"
   }
 }
