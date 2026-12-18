@@ -1,35 +1,5 @@
 [
   {
-    "id": "2026-12-11_tw_caseoh__v2953496345_5456_630ea7",
-    "video_id": "2953496345",
-    "source": "https://www.twitch.tv/videos/2953496345",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 5450.0,
-    "end": 5508.0,
-    "kind": "Funny moment",
-    "score": 64,
-    "why": "Past stream: 64 views on a viewer clip",
-    "caption": "Something in GTA 6 spooked CaseOh 😂\nSomething catches CaseOh completely off guard in GTA 6\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "Something in GTA 6 spooked CaseOh",
-    "desc": "Something catches CaseOh completely off guard in GTA 6",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-11",
-    "made_at": 1796950495,
-    "fresh": false,
-    "hook": "THAT SCARED ME TOO",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-11/2026-12-11_tw_caseoh__v2953496345_5456_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-11/2026-12-11_tw_caseoh__v2953496345_5456_630ea7.mp4"
-  },
-  {
     "id": "2026-12-11_tw_hillty1er_v2953915125_9307_3e0e2f",
     "video_id": "2953915125",
     "source": "https://www.twitch.tv/videos/2953915125",
@@ -8660,5 +8630,37 @@
       "facebook": "https://www.facebook.com/reel/1680004897217602"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-18/2026-12-18_pc_Mr-Dalek-JD_d27e91851f_cover.jpg"
+  },
+  {
+    "id": "2026-12-18_tw_Samwitch_SweetArtisticClintmu",
+    "video_id": "2960710207",
+    "source": "https://www.twitch.tv/videos/2960710207",
+    "creator": "Samwitch",
+    "handle": "Samwitch",
+    "start": 5146.0,
+    "end": 5161.0,
+    "kind": "Clutch play",
+    "score": 150,
+    "why": "Clutch play: said “First try”; 150 views on the viewer clip (1.4 h old)",
+    "reason": {
+      "type": "clutch",
+      "kind": "Clutch play",
+      "proof": "said “First try”; 150 views on the viewer clip",
+      "score": 3
+    },
+    "viral": 35,
+    "viral_why": "views +13, payoff +12, speed +10",
+    "caption": "That should not have worked for Samwitch 🔥\nSamwitch pulls off something that should not have worked\n🎥 Credit: Samwitch (twitch.tv/samwitch)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "That should not have worked for Samwitch",
+    "desc": "Samwitch pulls off something that should not have worked",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-18",
+    "made_at": 1797623221,
+    "fresh": true,
+    "hook": "FIRST TRY?",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_Samwitch_SweetArtisticClintmu_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_Samwitch_SweetArtisticClintmu.mp4"
   }
 ]
