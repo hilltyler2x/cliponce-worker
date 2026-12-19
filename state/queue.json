@@ -1,27 +1,5 @@
 [
   {
-    "id": "2026-11-19_pc_Lacy_ff9342d34b",
-    "creator": "Lacy",
-    "handle": "@lacy",
-    "kind": "Clip it",
-    "source": "Lacy (live) 2026-11-19 16:02",
-    "caption": "Chat couldn't believe what Lacy did 🎥 Lacy #GTA6 #GTAVI",
-    "title": "Lacy did what?",
-    "hook": "Lacy did what?",
-    "namehook": true,
-    "sha1": "ff9342d34bf29b4572faa786d7dae830a72652ba",
-    "from_pc": true,
-    "created": "2026-11-19",
-    "made_at": 1795122840,
-    "why": "Picked on the PC",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-11-19/2026-11-19_pc_Lacy_ff9342d34b.mp4",
-    "posted": {
-      "youtube": "skip",
-      "threads": "threads post 18039019769899748"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-11-19/2026-11-19_pc_Lacy_ff9342d34b_cover.jpg"
-  },
-  {
     "id": "2026-11-19_tw_TheBurntPeanut_CovertVainNoodleOMGS",
     "video_id": "2934030540",
     "source": "https://www.twitch.tv/theburntpeanut/clip/CovertVainNoodleOMGScoots-RIIREObUlkrw-aZz",
@@ -8843,5 +8821,26 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_zackrawrr_JazzyOptimisticMacar_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_zackrawrr_JazzyOptimisticMacar.mp4",
     "namehook": true
+  },
+  {
+    "id": "2026-12-19_pc_Jev_462043d7f3",
+    "creator": "Jev",
+    "handle": "@Jev",
+    "kind": "Glitch",
+    "source": "GTA 6 glitches make the game better",
+    "caption": "This GTA 6 glitch shouldn't be possible 🤯 Found by Jev 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "What happened to Jev?",
+    "hook": "What happened to Jev?",
+    "namehook": true,
+    "sha1": "462043d7f39a7eac2d9c69035059e7f2fed8bbf0",
+    "from_pc": true,
+    "created": "2026-12-19",
+    "made_at": 1797699391,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-19/2026-12-19_pc_Jev_462043d7f3.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-19/2026-12-19_pc_Jev_462043d7f3_cover.jpg"
   }
 ]
