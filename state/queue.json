@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-11-20_tw_PENTA_SuperOilyTeaRickroll",
-    "video_id": "2932677749",
-    "source": "https://www.twitch.tv/videos/2932677749",
-    "creator": "PENTA",
-    "handle": "PENTA",
-    "start": 20271.0,
-    "end": 20308.6,
-    "kind": "Insane moment",
-    "score": 302,
-    "why": "302 views in 0.7 h on the Twitch clip of this moment: Penta Channels MoonMoon",
-    "caption": "What did PENTA just do? 🎮\n“Okay, it's fine. Just let me fucking take my bills to fucking calm down”\n🎥 Credit: PENTA (twitch.tv/penta)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did PENTA just do?",
-    "created": "2026-11-20",
-    "made_at": 1795134992,
-    "fresh": true,
-    "hook": "What did PENTA just do?",
-    "posted": {
-      "threads_fails": 3,
-      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_PENTA_SuperOilyTeaRickroll_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_PENTA_SuperOilyTeaRickroll.mp4",
-    "namehook": true
-  },
-  {
     "id": "2026-11-20_tw_TenzinNiznet_ScrumptiousRoundAste",
     "video_id": "2932777883",
     "source": "https://www.twitch.tv/videos/2932777883",
@@ -8864,8 +8839,35 @@
     "made_at": 1797711193,
     "fresh": true,
     "hook": "DID THAT HAPPEN?",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18092876309289276"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_VainSeductiveKangaro_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_VainSeductiveKangaro.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_VainSeductiveKangaro.mp4",
+    "sha1": "c1f8fbe412a815ed523a7df061a35edea5b75b41"
+  },
+  {
+    "id": "2026-11-20_tw_Ludwig_BeautifulDaintyMomTw",
+    "video_id": "2934132437",
+    "source": "https://www.twitch.tv/videos/2934132437",
+    "creator": "Ludwig",
+    "handle": "Ludwig",
+    "start": 6839.0,
+    "end": 6883.2,
+    "kind": "Insane moment",
+    "score": 381,
+    "why": "381 views in 1.6 h on the Twitch clip of this moment: And they call the game woke",
+    "caption": "What did Ludwig just do? 🎮\n“American made what happened to that concept nowadays? Everything's being made overseas. Th”\n🎥 Credit: Ludwig (twitch.tv/ludwig)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "What did Ludwig just do?",
+    "created": "2026-11-20",
+    "made_at": 1795133586,
+    "fresh": true,
+    "hook": "What did Ludwig just do?",
+    "posted": {
+      "threads": "threads post 17930609304435539"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_Ludwig_BeautifulDaintyMomTw_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_Ludwig_BeautifulDaintyMomTw.mp4",
+    "namehook": true
   }
 ]
