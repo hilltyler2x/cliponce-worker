@@ -7463,7 +7463,9 @@
     "made_at": 1797644550,
     "fresh": false,
     "hook": "BRO THAT WAS CRAZY",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
@@ -7571,7 +7573,8 @@
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
     "game": "Just Chatting",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_Jynxzi_PeppyRealChimpanzeeT_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_Jynxzi_PeppyRealChimpanzeeT_fd5a88.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_Jynxzi_PeppyRealChimpanzeeT_fd5a88.mp4",
+    "sha1": "e697b68cfc212748382e48835a13ea0cd1f4ecb3"
   },
   {
     "id": "2026-12-19_tw_Lacy_v2961604334_5953_fd5a88",
