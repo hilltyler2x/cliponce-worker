@@ -8,7 +8,7 @@
     "instagram": 1797623281,
     "threads": 1797623326,
     "facebook": 1797623359,
-    "instagram:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 1797622791,
+    "instagram:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 1797638508,
     "facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 1797622836
   },
   "2026-11-20": {
@@ -149,5 +149,8 @@
     "instagram": 4,
     "threads": 3,
     "facebook": 4
+  },
+  "2026-12-19": {
+    "instagram:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 1
   }
 }
