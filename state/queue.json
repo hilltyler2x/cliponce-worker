@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-11-20_tw_SIXDADON87_ArborealAdorableMink",
-    "video_id": "2934342500",
-    "source": "https://www.twitch.tv/sixdadon87/clip/ArborealAdorableMinkPMSTwin-4FEKsoSt6NumMxyO",
-    "creator": "SIXDADON87",
-    "handle": "SIXDADON87",
-    "start": 0,
-    "end": 30.0,
-    "kind": "Insane moment",
-    "score": 2400,
-    "why": "2400 views in 1.3 h on the Twitch clip of this moment: 6DADON ON GTA6 🤘",
-    "caption": "What did SIXDADON87 just do? 🎮\n“Oh, it's lit right now.”\n🎥 Credit: SIXDADON87 (twitch.tv/sixdadon87)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did SIXDADON87 just do?",
-    "created": "2026-11-20",
-    "made_at": 1795142596,
-    "fresh": true,
-    "hook": "What did SIXDADON87 just do?",
-    "posted": {
-      "threads_fails": 3,
-      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_SIXDADON87_ArborealAdorableMink_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_SIXDADON87_ArborealAdorableMink.mp4",
-    "namehook": true
-  },
-  {
     "id": "2026-11-20_tw_Sweet_Anita_GrotesqueYummyAlliga",
     "video_id": "2934180634",
     "source": "https://www.twitch.tv/videos/2934180634",
@@ -8869,5 +8844,37 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_PENTA_SuperOilyTeaRickroll_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_PENTA_SuperOilyTeaRickroll.mp4",
     "namehook": true
+  },
+  {
+    "id": "2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi",
+    "video_id": "2956071729",
+    "source": "https://www.twitch.tv/videos/2956071729",
+    "creator": "ZoReee",
+    "handle": "ZoReee",
+    "start": 9750.05,
+    "end": 9769.3,
+    "kind": "Trick",
+    "score": 583,
+    "why": "Trick: viewers titled it “Scooter Trick Jumps”; said “trick”; 583 views on the viewer clip (0.5 h old)",
+    "reason": {
+      "type": "tip",
+      "kind": "Trick",
+      "proof": "viewers titled it “Scooter Trick Jumps”; said “trick”; 583 views on the viewer clip",
+      "score": 4
+    },
+    "viral": 58,
+    "viral_why": "views +17, payoff +16, speed +15",
+    "caption": "This trick is worth knowing 🧠\nZoReee shows a trick worth remembering\n🎥 Credit: ZoReee (twitch.tv/zoreee)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "This trick is worth knowing",
+    "desc": "ZoReee shows a trick worth remembering",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-19",
+    "made_at": 1797713599,
+    "fresh": true,
+    "hook": "REMEMBER THIS",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi.mp4"
   }
 ]
