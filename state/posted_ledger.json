@@ -4982,7 +4982,7 @@
     "at": "2026-12-19T15:36:21Z"
   },
   "e697b68cfc212748382e48835a13ea0cd1f4ecb3:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-19_tw_Jynxzi_PeppyRealChimpanzeeT_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -4990,7 +4990,7 @@
       "2962373907",
       1478.7
     ],
-    "at": "2026-12-19T15:49:40Z"
+    "at": "2026-12-19T15:49:42Z"
   },
   "f33df70b3f8b01dd3ac6f2480a008879900b4c38:youtube:630ea7df-a90e-4c28-a057-7222c094c13d": {
     "ref": "submitted (unconfirmed)",
