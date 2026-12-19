@@ -1,29 +1,5 @@
 [
   {
-    "id": "2026-11-20_tw_Ludwig_BeautifulDaintyMomTw",
-    "video_id": "2934132437",
-    "source": "https://www.twitch.tv/videos/2934132437",
-    "creator": "Ludwig",
-    "handle": "Ludwig",
-    "start": 6839.0,
-    "end": 6883.2,
-    "kind": "Insane moment",
-    "score": 381,
-    "why": "381 views in 1.6 h on the Twitch clip of this moment: And they call the game woke",
-    "caption": "What did Ludwig just do? 🎮\n“American made what happened to that concept nowadays? Everything's being made overseas. Th”\n🎥 Credit: Ludwig (twitch.tv/ludwig)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did Ludwig just do?",
-    "created": "2026-11-20",
-    "made_at": 1795133586,
-    "fresh": true,
-    "hook": "What did Ludwig just do?",
-    "posted": {
-      "threads": "threads post 17930609304435539"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_Ludwig_BeautifulDaintyMomTw_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_Ludwig_BeautifulDaintyMomTw.mp4",
-    "namehook": true
-  },
-  {
     "id": "2026-11-20_tw_PENTA_SuperOilyTeaRickroll",
     "video_id": "2932677749",
     "source": "https://www.twitch.tv/videos/2932677749",
@@ -8859,5 +8835,37 @@
       "facebook": "https://www.facebook.com/reel/1163677413230944"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-19/2026-12-19_pc_IGN_23500a4936_cover.jpg"
+  },
+  {
+    "id": "2026-12-19_tw_ZoReee_VainSeductiveKangaro",
+    "video_id": "2956071729",
+    "source": "https://www.twitch.tv/videos/2956071729",
+    "creator": "ZoReee",
+    "handle": "ZoReee",
+    "start": 7065.0,
+    "end": 7080.0,
+    "kind": "Insane moment",
+    "score": 412,
+    "why": "Insane moment: viewers titled it “I FOUND MY BABY”; 412 views on the viewer clip (0.4 h old)",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "viewers titled it “I FOUND MY BABY”; 412 views on the viewer clip",
+      "score": 2
+    },
+    "viral": 49,
+    "viral_why": "views +16, speed +15, viewer title +10",
+    "caption": "ZoReee's reaction says it all 🤯\nZoReee reacts to something nobody expected\n🎥 Credit: ZoReee (twitch.tv/zoreee)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "ZoReee's reaction says it all",
+    "desc": "ZoReee reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-19",
+    "made_at": 1797711193,
+    "fresh": true,
+    "hook": "DID THAT HAPPEN?",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_VainSeductiveKangaro_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_VainSeductiveKangaro.mp4"
   }
 ]
