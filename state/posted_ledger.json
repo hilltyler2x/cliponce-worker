@@ -4877,7 +4877,7 @@
     "at": "2026-12-19T00:01:48Z"
   },
   "28aef0f8c1b464446456036a17aef2b8a04640b9:facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/1573326974599913",
     "by": "cloud schedule",
     "id": "2026-12-18_tw_Lacy_AgileDependableWhale_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -4885,6 +4885,6 @@
       "2961604334",
       1453.0
     ],
-    "at": "2026-12-19T00:01:52Z"
+    "at": "2026-12-19T00:02:22Z"
   }
 }
