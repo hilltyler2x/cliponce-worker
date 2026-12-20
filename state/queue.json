@@ -1,38 +1,5 @@
 [
   {
-    "id": "2026-12-16_tw_caseoh__v2951684585_4539_630ea7",
-    "video_id": "2951684585",
-    "source": "https://www.twitch.tv/videos/2951684585",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 4533.0,
-    "end": 4585.2,
-    "kind": "Fail",
-    "score": 1431,
-    "why": "Past stream, Fail: said “it's over”; 1431 views on the viewer clip",
-    "reason": {
-      "type": "fail",
-      "kind": "Fail",
-      "proof": "said “it's over”; 1431 views on the viewer clip",
-      "score": 5
-    },
-    "caption": "CaseOh watched it all fall apart 💀\nIt goes wrong for CaseOh, fast\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh watched it all fall apart",
-    "desc": "It goes wrong for CaseOh, fast",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-16",
-    "made_at": 1797385737,
-    "fresh": false,
-    "hook": "IT ALL WENT WRONG",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2951684585_4539_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2951684585_4539_630ea7.mp4"
-  },
-  {
     "id": "2026-12-16_tw_hillty1er_v2938637190_12508_3e0e2f",
     "video_id": "2938637190",
     "source": "https://www.twitch.tv/videos/2938637190",
@@ -8972,5 +8939,26 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__v2944963551_10709_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__v2944963551_10709_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-20_pc_HJDoogan_e86902b5d9",
+    "creator": "HJDoogan",
+    "handle": "@HJDoogan",
+    "kind": "Easter egg",
+    "source": "I Took Out The Secret Service Base UNDETECTED in GTA 6...",
+    "caption": "Rockstar hid this in GTA 6 🥚 Found by HJDoogan 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "HJDoogan spotted this in GTA 6",
+    "hook": "HJDoogan spotted this in GTA 6",
+    "namehook": true,
+    "sha1": "e86902b5d90db421b8dd5b2bcc04017053c1f3ce",
+    "from_pc": true,
+    "created": "2026-12-20",
+    "made_at": 1797779171,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-20/2026-12-20_pc_HJDoogan_e86902b5d9.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-20/2026-12-20_pc_HJDoogan_e86902b5d9_cover.jpg"
   }
 ]
