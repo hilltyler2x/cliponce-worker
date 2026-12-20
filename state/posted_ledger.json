@@ -5574,5 +5574,16 @@
       0
     ],
     "at": "2026-12-20T15:55:11Z"
+  },
+  "7ab3c6f5ffe6f8142bc2fdc22f95a98948ada130:facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
+    "ref": "pending",
+    "by": "cloud schedule",
+    "id": "2026-12-19_tw_KaiCenat_BashfulBigGoblinDxAb_fd5a88",
+    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "moment": [
+      "https://www.twitch.tv/kaicenat/clip/bashfulbiggoblindxabomb-almotqfqp5bp0fs9",
+      0
+    ],
+    "at": "2026-12-20T15:55:13Z"
   }
 }
