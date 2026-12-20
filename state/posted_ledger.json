@@ -5404,7 +5404,7 @@
     "at": "2026-12-20T02:16:43Z"
   },
   "fd1c646383ddad3132c3e0f4094c398073dd4427:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-20_tw_Lacy_BovineHelpfulWrenchS_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -5412,7 +5412,7 @@
       "2963425120",
       601.27
     ],
-    "at": "2026-12-20T17:55:12Z"
+    "at": "2026-12-20T17:55:14Z"
   },
   "c47ead9e3431554253e129b5873084d41ac07a19:tiktok:3e0e2f87-44e7-4793-8b84-90ee9b0d4698": {
     "ref": "submitted (unconfirmed)",
