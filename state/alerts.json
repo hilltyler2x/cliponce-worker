@@ -18,13 +18,12 @@
       "live": [
         "tiktok"
       ],
-      "at": 1797724938
+      "at": 1797727132
     },
     "fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
       "name": "HeyTyClips",
       "platforms": {
-        "youtube": "Waiting for Google to approve ClipOnce for public YouTube uploads",
-        "threads": "Sign-in problem, reconnect this account: Threads sign-in problem (needs a new THREADS_TOKEN): {'error': {'message': 'Error validating access token: Session has e"
+        "youtube": "Waiting for Google to approve ClipOnce for public YouTube uploads"
       },
       "live": [
         "tiktok",
@@ -32,7 +31,7 @@
         "threads",
         "facebook"
       ],
-      "at": 1797724938
+      "at": 1797727132
     }
   }
 }
