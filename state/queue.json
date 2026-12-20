@@ -7438,7 +7438,10 @@
     "made_at": 1797208535,
     "fresh": true,
     "hook": "GONE TOO SOON",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "GTA 6",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__VastCheerfulDragonOh_630ea7_cover.jpg",
