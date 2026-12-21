@@ -4832,7 +4832,9 @@
     "made_at": 1797123453,
     "fresh": false,
     "hook": "CHAT WAS RIGHT",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
