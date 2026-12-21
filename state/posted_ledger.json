@@ -6106,7 +6106,7 @@
     "at": "2026-12-21T20:40:08Z"
   },
   "e1f277a37c4622cf07e1b4329e93b9a0d4c65f7d:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-20_tw_KaiCenat_v2956017265_4026_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -6114,7 +6114,7 @@
       "2956017265",
       4024.3
     ],
-    "at": "2026-12-21T22:01:02Z"
+    "at": "2026-12-21T22:01:04Z"
   },
   "0bf41afa3b7e97048514fffce8b44d671a5b40fd:tiktok:630ea7df-a90e-4c28-a057-7222c094c13d": {
     "ref": "submitted (unconfirmed)",
