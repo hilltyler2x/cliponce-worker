@@ -4450,7 +4450,9 @@
     "made_at": 1797121528,
     "fresh": false,
     "hook": "THIS ESCALATED FAST",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
@@ -8976,7 +8978,8 @@
     "posted": {
       "youtube": "skip",
       "threads": "threads post 18117978434177372",
-      "facebook": "https://www.facebook.com/reel/1913123213371133"
+      "facebook": "https://www.facebook.com/reel/1913123213371133",
+      "instagram": "instagram media 18120600992608257"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-21/2026-12-21_pc_Saintsfan_f1f8296868_cover.jpg"
   },
