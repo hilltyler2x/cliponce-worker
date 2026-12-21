@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-12-01_tw_lilypichu_AbnegateFlaccidVampi",
-    "video_id": "2945720127",
-    "source": "https://www.twitch.tv/videos/2945720127",
-    "creator": "lilypichu",
-    "handle": "lilypichu",
-    "start": 16735.0,
-    "end": 16787.8,
-    "kind": "Insane moment",
-    "score": 396,
-    "why": "396 views in 1.0 h on the Twitch clip of this moment: Lily let her guard down at the worst moment",
-    "caption": "What did Lilypichu just do? 🎮\n“I, I, I, I, I, I, I, I took optical pee. I think I almost pissed myself. Sorry. I'll be ri”\n🎥 Credit: Lilypichu (twitch.tv/lilypichu)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did Lilypichu just do?",
-    "created": "2026-12-01",
-    "made_at": 1796104757,
-    "fresh": true,
-    "hook": "What did Lilypichu just do?",
-    "posted": {
-      "instagram": "instagram media 18078902555781328",
-      "threads": "threads post 18123127384754784",
-      "facebook": "https://www.facebook.com/reel/1189430303765303"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_lilypichu_AbnegateFlaccidVampi_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_lilypichu_AbnegateFlaccidVampi.mp4",
-    "namehook": true,
-    "sha1": "1fb54cc58dd0e7e9af4a5430792d877493f3371b"
-  },
-  {
     "id": "2026-12-01_tw_GiantBomb_CautiousFunHeronVoHi",
     "video_id": "2946153129",
     "source": "https://www.twitch.tv/videos/2946153129",
@@ -4697,7 +4670,9 @@
     "made_at": 1797123349,
     "fresh": false,
     "hook": "ARE YOU SERIOUS?",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
@@ -9059,5 +9034,32 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-30/2026-11-30_tw_Joe_Bartolozzi_CuriousVictoriousTap.mp4",
     "namehook": true,
     "sha1": "041271340e3b505571a7009bd7e1bfbd98b88d1e"
+  },
+  {
+    "id": "2026-12-01_tw_Fanum_UgliestAmericanTitan",
+    "video_id": "2945882550",
+    "source": "https://www.twitch.tv/videos/2945882550",
+    "creator": "Fanum",
+    "handle": "Fanum",
+    "start": 943.0,
+    "end": 985.0,
+    "kind": "Insane moment",
+    "score": 286,
+    "why": "286 views in 1.6 h on the Twitch clip of this moment: Fanum · Grand Theft Auto VI",
+    "caption": "Fanum can't believe this 🎮\n“Oh my god, I don't know if it's me or if it's the last thing, but lucky it's out, that mig”\n🎥 Credit: Fanum (twitch.tv/fanum)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Fanum can't believe this",
+    "created": "2026-12-01",
+    "made_at": 1796103037,
+    "fresh": true,
+    "hook": "Fanum can't believe this",
+    "posted": {
+      "threads": "threads post 18066046436632225",
+      "instagram": "instagram media 18197503666405697",
+      "facebook": "https://www.facebook.com/reel/1721904262783893"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_Fanum_UgliestAmericanTitan_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_Fanum_UgliestAmericanTitan.mp4",
+    "namehook": true,
+    "sha1": "501abfc94c2755e8be316c1a2dd52d3de8e74f5a"
   }
 ]
