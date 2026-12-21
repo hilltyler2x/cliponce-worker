@@ -5371,7 +5371,7 @@
     "at": "2026-12-20T02:16:07Z"
   },
   "dcbba62f989b833f50f436147e5039bb030ab68c:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-20_tw_KaiCenat_v2956017265_6914_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -5379,7 +5379,7 @@
       "2956017265",
       6908.0
     ],
-    "at": "2026-12-21T19:00:59Z"
+    "at": "2026-12-20T01:03:33Z"
   },
   "d50493ffb8b864eaf6332fb81b66d5931f6049db:instagram:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
     "ref": "instagram media 17913143295599274",
@@ -6012,7 +6012,7 @@
     "at": "2026-12-21T18:53:31Z"
   },
   "dcbba62f989b833f50f436147e5039bb030ab68c:instagram:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "instagram media 17970215118250035",
+    "ref": "pending",
     "by": "cloud schedule",
     "id": "2026-12-20_tw_KaiCenat_v2956017265_6914_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -6020,7 +6020,7 @@
       "2956017265",
       6908.0
     ],
-    "at": "2026-12-21T19:00:57Z"
+    "at": "2026-12-21T18:59:38Z"
   },
   "dcbba62f989b833f50f436147e5039bb030ab68c:tiktok:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
     "ref": "submitted (unconfirmed)",
