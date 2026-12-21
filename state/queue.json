@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-11-30_tw_Xop0_SingleTawdryWolverin",
-    "video_id": "2945387751",
-    "source": "https://www.twitch.tv/videos/2945387751",
-    "creator": "Xop0",
-    "handle": "Xop0",
-    "start": 3915.0,
-    "end": 3957.0,
-    "kind": "Insane moment",
-    "score": 306,
-    "why": "306 views in 0.4 h on the Twitch clip of this moment: slapslapslap",
-    "caption": "What did Xop0 just do? 🎮\n“Chet, I don't have money on talks, you know, such a sucker.”\n🎥 Credit: Xop0 (twitch.tv/xop0)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did Xop0 just do?",
-    "created": "2026-11-30",
-    "made_at": 1796065087,
-    "fresh": true,
-    "hook": "What did Xop0 just do?",
-    "posted": {
-      "threads": "threads post 17922573030536627",
-      "facebook": "https://www.facebook.com/reel/1469814101238804",
-      "instagram": "instagram media 18122943187788013"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-30/2026-11-30_tw_Xop0_SingleTawdryWolverin_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-30/2026-11-30_tw_Xop0_SingleTawdryWolverin.mp4",
-    "namehook": true,
-    "sha1": "f8f698565c0588da3fc1046ad1bdb9cd400638e2"
-  },
-  {
     "id": "2026-11-30_tw_Xop0_NurturingSneakyJagua",
     "video_id": "2945387751",
     "source": "https://www.twitch.tv/videos/2945387751",
@@ -9049,5 +9022,37 @@
       "facebook": "https://www.facebook.com/reel/29621655777485447"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-21/2026-12-21_pc_TGG_24187401d2_cover.jpg"
+  },
+  {
+    "id": "2026-12-21_tw_dragonboba_vt_TrappedCulturedDelic",
+    "video_id": "2965135124",
+    "source": "https://www.twitch.tv/videos/2965135124",
+    "creator": "dragonboba_vt",
+    "handle": "dragonboba_vt",
+    "start": 860.84,
+    "end": 881.12,
+    "kind": "Insane moment",
+    "score": 195,
+    "why": "Insane moment: said “bro”; 195 views on the viewer clip (0.3 h old)",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "said “bro”; 195 views on the viewer clip",
+      "score": 3
+    },
+    "viral": 25,
+    "viral_why": "speed +14, views +14, payoff +12",
+    "caption": "Dragonboba Vt's reaction says it all 🤯\nDragonboba Vt reacts to something nobody expected\n🎥 Credit: Dragonboba Vt (twitch.tv/dragonboba_vt)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Dragonboba Vt's reaction says it all",
+    "desc": "Dragonboba Vt reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-21",
+    "made_at": 1797881511,
+    "fresh": true,
+    "hook": "WATCH THE REACTION",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_dragonboba_vt_TrappedCulturedDelic_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_dragonboba_vt_TrappedCulturedDelic.mp4"
   }
 ]
