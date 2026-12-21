@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-11-30_tw_Chloeyummyyy_SmellyHardCrabKappaP",
-    "video_id": "2945048882",
-    "source": "https://www.twitch.tv/videos/2945048882",
-    "creator": "Chloeyummyyy",
-    "handle": "Chloeyummyyy",
-    "start": 6923.0,
-    "end": 6981.0,
-    "kind": "Insane moment",
-    "score": 286,
-    "why": "286 views in 2.3 h on the Twitch clip of this moment: Chloe a Victim of GTA! LUL",
-    "caption": "Chloeyummyyy did what? 🎮\n“tried to hit him. I got- there's nothing I can do. Oh my god. No, no, no, no, no. Oh my go”\n🎥 Credit: Chloeyummyyy (twitch.tv/chloeyummyyy)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Chloeyummyyy did what?",
-    "created": "2026-11-30",
-    "made_at": 1796032835,
-    "fresh": true,
-    "hook": "Chloeyummyyy did what?",
-    "posted": {
-      "threads": "threads post 17876815662601921",
-      "facebook": "https://www.facebook.com/reel/1526203689324663",
-      "instagram": "instagram media 18116769827332034"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-30/2026-11-30_tw_Chloeyummyyy_SmellyHardCrabKappaP_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-30/2026-11-30_tw_Chloeyummyyy_SmellyHardCrabKappaP.mp4",
-    "namehook": true,
-    "sha1": "22e0b132481d3d729ae9423e3e67e225cf518367"
-  },
-  {
     "id": "2026-11-30_tw_ironmouse_NurturingNastyOilUnc",
     "video_id": "2945058027",
     "source": "https://www.twitch.tv/videos/2945058027",
@@ -9013,5 +8986,40 @@
     "game": "Just Chatting",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_KaiCenat_OutstandingEmpathicB_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_KaiCenat_OutstandingEmpathicB_fd5a88.mp4"
+  },
+  {
+    "id": "2026-12-21_tw_caseoh__v2938655753_10121_630ea7",
+    "video_id": "2938655753",
+    "source": "https://www.twitch.tv/videos/2938655753",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 10132.08,
+    "end": 10150.26,
+    "kind": "Insane moment",
+    "score": 6747,
+    "why": "Past stream, Insane moment: said “no way”; 6747 views on the viewer clip",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "said “no way”; 6747 views on the viewer clip",
+      "score": 6
+    },
+    "viral": 50,
+    "viral_why": "payoff +24, views +23, reaction +3",
+    "caption": "“Oh my god” 🤯\nCaseOh reacts to something nobody expected\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "“Oh my god”",
+    "desc": "CaseOh reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-21",
+    "made_at": 1797820133,
+    "fresh": false,
+    "hook": "OH MY GOD",
+    "posted": {},
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2938655753_10121_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2938655753_10121_630ea7.mp4"
   }
 ]
