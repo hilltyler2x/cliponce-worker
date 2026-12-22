@@ -131,7 +131,7 @@ def clip_markers(info):
         out = []
         for c in twitch.get("/clips", broadcaster_id=users[0]["id"], first=100):
             if str(c.get("video_id")) == vid and c.get("vod_offset") is not None and not is_blocked(c.get("title")):
-                out.append((float(c["vod_offset"]) + float(c.get("duration") or 20) * 0.6, c.get("title") or "", c.get("view_count") or 0))
+                out.append((float(c["vod_offset"]) - float(c.get("duration") or 20) * 0.4, c.get("title") or "", c.get("view_count") or 0))
         return sorted(out, key=lambda x: -x[2])
     except Exception as e:
         log("twitch clip lookup failed:", e)

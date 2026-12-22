@@ -59,7 +59,7 @@ def frames(video, length, n=10, width=512, a=0.0, b=None):
     return out
 
 
-def ask(content, schema, max_tokens=500):
+def ask(content, schema, max_tokens=800):
     r = requests.post(f"http://127.0.0.1:{PORT}/v1/chat/completions", timeout=900, json={
         "messages": [{"role": "user", "content": content}], "temperature": 0, "max_tokens": max_tokens,
         "response_format": {"type": "json_schema", "json_schema": {"name": "a", "strict": True, "schema": schema}}})
@@ -140,7 +140,7 @@ def skim(cues, n=14, span=120):
 
 Would any line here make a stranger laugh out loud or gasp? Look for: sudden panic, dying or crashing, being caught off guard, real laughing, a roast, a wild claim, a very funny line.
 Normal talk, greetings, thanking viewers, reading chat, music lyrics and explaining the game are strength 0 to 2. 7 or more is rare.
-best_line: copy the single best line with its [second]. why: a few words. strength: 0 to 10."""}], SKIM, 160)
+best_line: copy the single best line with its [second]. why: a few words. strength: 0 to 10."""}], SKIM, 300)
         except Exception as e:
             log("skim:", str(e)[-150:])
             continue
@@ -173,7 +173,7 @@ what_the_frames_show: one sentence.
 really_happens: true only when you can see or hear the claimed thing yourself.
 interesting_to_strangers: true only when it is funny, shocking or impressive to someone who does not know him. An ordinary fight, drive, talk or story scene is false.
 first_second and last_second: where a clip has to start and end so the lead-up and the reaction are both in it."""})
-    c = ask(content, CONFIRM, 260)
+    c = ask(content, CONFIRM, 500)
     c["ok"] = c["really_happens"] and c["interesting_to_strangers"]
     return c
 
@@ -181,14 +181,14 @@ first_second and last_second: where a clip has to start and end so the lead-up a
 TITLE = _obj(event=S, screen_title=S, post_title=S, description=S)
 CHECK = _obj(what_is_wrong=S, title_is_true=B, stranger_understands_it=B)
 BANNED = re.compile(r"\b(chat (called|lost|was right|went)|went wild|wait for it|you won'?t believe|did what|goes wrong|gone wrong|insane|crazy|epic|"
-                    r"gta|grand theft|vice city)\b", re.I)
+                    r"gta|grand theft|vice city|character|streamer|video game|npc)\b", re.I)
 
 
 def _tidy(t, n):
     t = re.sub(r"\s*[\u2012-\u2015\u2212]\s*", ", ", str(t or ""))
     t = re.sub(r"[@#\"“”*]|[^\u0000-\u2FFF]", "", t)
     t = re.sub(r"\s+", " ", t).strip(" ,.-")
-    return t if len(t) <= n else ""
+    return t[:1].upper() + t[1:] if len(t) <= n else ""
 
 
 def title(video, length, cues, verdict, name, recent=(), viewer_title=""):
@@ -201,13 +201,16 @@ def title(video, length, cues, verdict, name, recent=(), viewer_title=""):
     for _ in range(3):
         a = ask(pics + [{"type": "text", "text": f"""These frames are from one short clip of the streamer {name}.
 {facts}
-Write its title. Name the actual thing that happens, in simple words a 12 year old says out loud. Only what is in the clip.
+Write its title. It is posted on his own channel, so write as him: "I" and "my" are fine for what he does.
+Say it like you would tell a friend what happened, in simple words. Never describe the picture like a camera ("character", "streamer", "video game", "a man enters").
+Good: "She just watched me get beat up". "I stole the wrong car". "He pulled a bat on me". "The door was a trap".
+Bad: "Woman attacks man" (a caption, no feeling). "Knife kill in kitchen" (flat). "This was wild" (says nothing).
 event: the thing that happens, in one plain sentence.
-screen_title: 3 to 7 words shown on the video, under 34 letters. It makes people want to see the payoff without giving it all away.
-post_title: under 60 letters, for YouTube and TikTok. Do not start with the streamer's name every time.
-description: one plain sentence.
+screen_title: 3 to 7 words shown on the video, under 34 letters. It makes people want to see the payoff.
+post_title: the same moment told a little fuller, under 60 letters, a full sentence with a capital first letter.
+description: one plain sentence, as him.
 No emoji, no hashtags, no dashes, no game name, no swearing. Never vague hype like "this went wrong" or "chat went wild".
-Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}"""}], TITLE, 300)
+Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}"""}], TITLE, 500)
         hook, post, line = _tidy(a["screen_title"], 38), _tidy(a["post_title"], 70), _tidy(a["description"], 160)
         tried += [a["screen_title"], a["post_title"]]
         if len(hook.split()) < 2 or len(post) < 8 or BANNED.search(hook) or BANNED.search(post):
@@ -218,7 +221,7 @@ Title on the video: {hook}
 Title of the post: {post}
 what_is_wrong: anything either title claims that the frames and words do not show, or "nothing".
 title_is_true: true only when both titles say what really happens.
-stranger_understands_it: true when someone who never watched him gets what it means."""}], CHECK, 200)
+stranger_understands_it: true when someone who never watched him gets what it means."""}], CHECK, 400)
         if c["title_is_true"] and c["stranger_understands_it"]:
             return {"hook": hook.upper(), "title": post, "line": line, "by": "judge"}
         log("title turned down:", hook, "|", post, "|", c["what_is_wrong"][:150])

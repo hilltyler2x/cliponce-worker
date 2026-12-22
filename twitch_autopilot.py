@@ -149,8 +149,10 @@ def run_brand(brand, seen, queue):
         try:
             src = None
             if c.get("video_id") and c.get("vod_offset") is not None:
-                start = max(0, float(c["vod_offset"]) - 6)
-                end = start + min(dur + 12, 58)
+                # vod_offset is where the viewer's clip ENDS in the broadcast, not where it starts (checked by matching
+                # the sound of 13 clips, 2026-12-22). Before that every cut began right after the moment.
+                start = max(0, float(c["vod_offset"]) - dur - 6)
+                end = start + min(dur + 12, 66)
                 src_url = f"https://www.twitch.tv/videos/{c['video_id']}"
                 try:
                     # A VOD of a stream that is still live can be very slow; don't let one clip stall the run.
@@ -177,7 +179,7 @@ def run_brand(brand, seen, queue):
             if not viral.good_enough(vs):
                 log(f"skipped, viral score {vs} too low ({vnote}):", who, "|", title[:60])
                 continue
-            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why, near=(float(c["vod_offset"]) - start) if src_url != c["url"] else None)
+            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why, near=max(0.0, float(c["vod_offset"]) - dur - start) if src_url != c["url"] else None)
             start, end = start + cut_off, start + cut_off + length
             kind = why["kind"]
             quote = max((x[2] for x in cues), key=len, default="")[:90]
@@ -244,6 +246,9 @@ def run_vods(brand, seen, queue):
         return
     pending = load("vod_moments.json", {})
     mine = [m for m in pending.get(bid, []) if (pre + f"twvod:{m['video_id']}:{int(m['offset'] // 60)}") not in seen]
+    for m in mine:  # saved before 2026-12-22 with the clip's end as its offset
+        if m.get("views") and not m.get("from_start"):
+            m["offset"], m["from_start"] = max(0.0, m["offset"] - m["len"]), True
     work = OUT / today()
     if len(mine) < target:
         # Scan one more broadcast we have not looked at yet.
@@ -261,7 +266,7 @@ def run_vods(brand, seen, queue):
                 end = (dt.datetime.strptime(v["created_at"], "%Y-%m-%dT%H:%M:%SZ") + dt.timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ")
                 for c in twitch.get("/clips", broadcaster_id=u["id"], started_at=v["created_at"], ended_at=end, first=100):
                     if str(c.get("video_id")) == str(v["id"]) and c.get("vod_offset") is not None and not is_blocked(c.get("title")):
-                        marks.append({"offset": float(c["vod_offset"]), "len": float(c.get("duration") or 25), "title": c.get("title") or "",
+                        marks.append({"offset": max(0.0, float(c["vod_offset"]) - float(c.get("duration") or 25)), "from_start": True, "len": float(c.get("duration") or 25), "title": c.get("title") or "",
                                       "views": c.get("view_count") or 0, "why": f"{c.get('view_count')} views on a viewer clip"})
             except Exception as e:
                 log("past stream clip lookup failed:", e)
@@ -302,7 +307,7 @@ def run_vods(brand, seen, queue):
         name = f"{today()}_tw_{safe_name(handle, 24)}_v{m['video_id']}_{int(m['offset'])}_{bid[:6]}"
         src_url = f"https://www.twitch.tv/videos/{m['video_id']}"
         start = max(0.0, m["offset"] - 6)
-        end = start + min(m["len"] + 12, 58)
+        end = start + min(m["len"] + 12, 66)
         try:
             src = render.download_section(src_url, start, end, work / "src" / name, timeout=400)
             length = end - start
