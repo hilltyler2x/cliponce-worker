@@ -84,6 +84,13 @@ def trim(c, cues, v, look):
     return round(s, 2), round(min(e, s + 38), 2)
 
 
+def free_mem():
+    try:
+        return f"{int(open('/proc/meminfo').read().split('MemAvailable:')[1].split()[0]) / 1e6:.1f} GB free"
+    except Exception:
+        return "?"
+
+
 def scan(brand, user, vod, queue, report):
     bid, who, vid = brand["id"], user["display_name"], vod["id"]
     work = OUT / today() / "own"
@@ -108,7 +115,7 @@ def scan(brand, user, vod, queue, report):
             except Exception as e:
                 log("second look failed", tag, str(e)[-200:])
             log("second look:", look)
-        log(f"judge {v['score']} {tag} {c['viewer']!r}: {v['what_happens'][:160]} | payoff: {v['payoff'][:100]}")
+        log(f"judge {v['score']} {tag} {c['viewer']!r}: {v['what_happens'][:160]} | payoff: {v['payoff'][:100]} | {free_mem()}")
         report.append({"vod": vid, "at": int(c["at"]), "start": int(c["start"]), "score": v["score"], "viewer": c["viewer"], "what": v["what_happens"][:200], "payoff": v["payoff"][:120], "second_look": bool(look and look["ok"]), "why_not": (look or {}).get("why_not", ""), "at_time": int(time.time())})
         if look and look["ok"]:
             good.append((v["score"], c, cues, v, look))

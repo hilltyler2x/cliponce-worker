@@ -25,7 +25,10 @@ def start():
     if not exe:
         raise RuntimeError("judge: model server is not installed")
     _proc = subprocess.Popen([str(exe), "-m", str(d / "judge.gguf"), "--mmproj", str(d / "judge-mmproj.gguf"), "-c", "8192",
-                              "-t", str(os.cpu_count() or 4), "-np", "1", "--port", str(PORT), "--host", "127.0.0.1", "--no-webui"],
+                              "-t", str(os.cpu_count() or 4), "-np", "1",
+                              # The server keeps up to 8 GB of old prompts by default. With the model that is more than the runner
+                              # has, and it killed long runs after about 1.5 hours. No prompt here is ever used twice.
+                              "--cache-ram", "0", "--ctx-checkpoints", "0", "--port", str(PORT), "--host", "127.0.0.1", "--no-webui"],
                              stdout=subprocess.DEVNULL, stderr=open(d / "server.log", "w"),
                              env={**os.environ, "LD_LIBRARY_PATH": str(exe.parent)})
     for _ in range(180):
