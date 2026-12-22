@@ -40,6 +40,7 @@
   "fresh_hours": 3,
   "fresh_per_run": 2,
   "twitch_min_views_per_hour": 60,
+  "page_picker_paused": true,
   "twitch_languages": [
     "en"
   ],
