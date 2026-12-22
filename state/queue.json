@@ -998,7 +998,8 @@
     "fresh": false,
     "hook": "NOBODY EXPECTED THIS",
     "posted": {
-      "tiktok": "submitted (unconfirmed)"
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
@@ -1303,7 +1304,9 @@
     "made_at": 1797380194,
     "fresh": false,
     "hook": "THAT JUMP SCARE",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
@@ -9125,8 +9128,11 @@
     "made_at": 1797959568,
     "fresh": true,
     "hook": "TRUCK HITS PLAYER ON GROUND",
-    "posted": {},
+    "posted": {
+      "instagram": "instagram media 18199417669405016"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_Stormfall33_ProudHomelyPuddingTh_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_Stormfall33_ProudHomelyPuddingTh_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_Stormfall33_ProudHomelyPuddingTh_out.mp4",
+    "sha1": "e95eb3f2906b5b08f0b423892b762a1a0a139354"
   }
 ]
