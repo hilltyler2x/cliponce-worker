@@ -1,0 +1,93 @@
+"""The clean look for a streamer's own channel (Tyler, 2026-12-21): no subtitles or cards popping up, and a title
+people can read.
+
+YouTube and TikTok cover the top 220 px (tabs, search) and the bottom and right side (name, buttons) of a Short, which
+hid the old title. Here the title sits on a solid band between the face cam and the gameplay, where no app puts
+anything. Face cam and gameplay fill the rest of the screen, and nothing else is drawn on the video."""
+import re
+from pathlib import Path
+
+from .common import FONTS, log, run
+from .render import H, W, _noemoji, detect_facecam, esc
+
+CAM_H, BAND_H = 700, 210                # face cam 0-700, title 700-910, gameplay 910-1920
+SOLO_TOP, SOLO_H = 230, 1260            # no face cam: title just under the app's own buttons
+
+
+def title_lines(text, width=20):
+    """One line when it is short, else two balanced lines."""
+    w = _noemoji(text).upper().split()
+    if len(" ".join(w)) <= width or len(w) < 2:
+        return [" ".join(w)]
+    cut = min(range(1, len(w)), key=lambda i: max(len(" ".join(w[:i])), len(" ".join(w[i:]))))
+    return [" ".join(w[:cut]), " ".join(w[cut:])]
+
+
+def build_ass(title, length, band_top, path):
+    lines = title_lines(title)
+    longest = max(len(x) for x in lines)
+    size = max(56, min(104 if len(lines) > 1 else 132, int(2150 / max(1, longest))))
+    m, s = divmod(length, 60)
+    body = "\\N".join(esc(x) for x in lines)
+    Path(path).write_text(f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {W}
+PlayResY: {H}
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Anton,{size},&H00101010,&H00101010,&H00101010,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,30,30,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:{int(m):02d}:{s:05.2f},Title,,0,0,0,,{{\\pos({W // 2},{band_top + BAND_H // 2})}}{body}
+""", encoding="utf-8")
+
+
+def _size(src):
+    r = run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(src)])
+    return [int(x) for x in re.findall(r"\d+", r.stdout)[:2]]
+
+
+def render(src, out, title, length, cam="auto"):
+    """1080x1920 clip: the streamer's face, the title, the gameplay. Nothing pops up."""
+    fw, fh = _size(src)
+    if cam == "auto":
+        try:
+            cam = detect_facecam(src, length)
+        except Exception as e:
+            log("facecam check skipped:", e)
+            cam = None
+    ass = Path(str(out)).with_suffix(".ass")
+    band = CAM_H if cam else SOLO_TOP
+    build_ass(title, length, band, ass)
+    fonts = str(FONTS) if FONTS.exists() else "/usr/share/fonts"
+    sub = "subtitles='" + str(ass).replace("'", r"\'").replace(":", r"\:") + "':fontsdir='" + fonts + "'"
+    L = f"{length:.2f}"
+    even = lambda v: int(v) // 2 * 2
+    if cam:
+        x, y, w, h = cam
+        # Same centre as the detected webcam, cut to the panel's shape without leaving the picture.
+        cw = min(w, fw, fh * W / CAM_H)
+        ch = cw * CAM_H / W
+        cx, cy = min(max(0, x + w / 2 - cw / 2), fw - cw), min(max(0, y + h / 2 - ch / 2), fh - ch)
+        gh = H - CAM_H - BAND_H
+        gw = min(fw, fh * W / gh)
+        # Gameplay from the middle of the screen, moved away from the webcam corner so the face is not shown twice.
+        gx = (fw - gw) / 2
+        gx = max(gx, min(x + w, fw - gw)) if x + w / 2 < fw / 2 else min(gx, max(0, x - gw))
+        fc = (f"[0:v]split[a][b];"
+              f"[a]crop={even(cw)}:{even(ch)}:{even(cx)}:{even(cy)},scale={W}:{CAM_H}:flags=lanczos,setsar=1,fps=30[cam];"
+              f"[b]crop={even(gw)}:{even(fh)}:{even(gx)}:0,scale={W}:{gh}:flags=lanczos,setsar=1,fps=30[g];"
+              f"color=c=0xFFD23D:s={W}x{BAND_H}:r=30:d={L}[band];"
+              f"[cam][band][g]vstack=inputs=3:shortest=1,{sub},format=yuv420p[v]")
+    else:
+        fc = (f"color=c=0x0B0B10:s={W}x{H}:r=30:d={L}[bg];color=c=0xFFD23D:s={W}x{BAND_H}:r=30:d={L}[band];"
+              f"[0:v]scale={W}:{SOLO_H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{SOLO_H},setsar=1,fps=30[g];"
+              f"[bg][band]overlay=0:{SOLO_TOP}[c0];[c0][g]overlay=0:{SOLO_TOP + BAND_H}:shortest=1,{sub},format=yuv420p[v]")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-t", L, "-filter_complex", fc, "-map", "[v]", "-map", "0:a?",
+         "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-t", L, out],
+        timeout=1200)
+    ass.unlink(missing_ok=True)
+    return out

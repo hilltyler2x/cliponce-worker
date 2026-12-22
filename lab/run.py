@@ -13,7 +13,9 @@ for c in twitch.get("/clips", broadcaster_id=u["id"], first=100):
         jobs.append(("viewer", c["video_id"], max(0, c["vod_offset"] - 6), c["duration"] + 10, c["title"], None))
 jobs += [("bad", "2954824254", 3249, 38, "", None), ("bad", "2949064957", 11414, 38, "", None),
          ("bad", "2936532118", 18259, 38, "", None), ("bad", "2960463375", 1127, 38, "", None)]
-for vid in ("2960463375", "2953915125", "2947282479"):
+SH = int(os.environ["SHARD"])
+if SH: jobs = []
+for vid in ("2960463375", "2953915125", "2947282479")[SH-1:SH] if SH else ():
     t0 = time.time()
     run(ytdlp_base() + ["-f", "audio_only/Audio_Only/ba/worst", "-o", str(W / (vid + ".%(ext)s")), f"https://www.twitch.tv/videos/{vid}"], timeout=2400)
     f = next(W.glob(vid + ".*")); t1 = time.time()
@@ -34,5 +36,5 @@ for k, (src, vid, a, L, title, m) in enumerate(jobs):
         r = {"n": n, "viewer": title, "error": str(e)[-400:]}
     out.append(r); print("RES", json.dumps(r), flush=True)
 (W / "res.json").write_text(json.dumps(out))
-sh("cd out/lab && tar cf ../lab.tar *.mp4 res.json")
-print(sh("gh release create lab-hillty --draft --title lab --notes lab out/lab.tar -R hilltyler2x/cliponce-worker"))
+sh("cd out/lab && tar cf ../lab$SHARD.tar *.mp4 res.json")
+print(sh("gh release create lab-hillty$SHARD --draft --title lab$SHARD --notes lab out/lab$SHARD.tar -R hilltyler2x/cliponce-worker"))
