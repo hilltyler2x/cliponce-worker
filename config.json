@@ -40,12 +40,6 @@
   "fresh_hours": 3,
   "fresh_per_run": 2,
   "twitch_min_views_per_hour": 60,
-  "proven_hours": 72,
-  "proven_min_views": 500,
-  "proven_stock": 3,
-  "proven_tries": 5,
-  "proven_viral_min": 34,
-  "_proven_note": "Main page only: when fewer than proven_stock clips are waiting, also use moments from the last proven_hours that got at least proven_min_views views.",
   "twitch_languages": [
     "en"
   ],

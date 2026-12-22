@@ -5,7 +5,7 @@ from cliponce.common import OUT, CONFIG, load, save, today, safe_name, log, is_b
 from cliponce import render, twitch, thumb, headline, reason as payoff, viral
 from cliponce.moments import kind_of, score_text, EMOJI
 import re
-RISKY = re.compile(r"\b(want the ban|get(ting)? banned|bann?able|tos|dancer|dancing for|twerk\w*|thong|bikini|boobs?|cleavage|sexy|hooker|escort|prostitut\w*|tatas|titt(y|ies)|steamy|nsfw|clothes off)\b|\b18\+", re.I)
+RISKY = re.compile(r"\b(want the ban|get(ting)? banned|bann?able|tos|dancer|dancing for|twerk\w*|thong|bikini|boobs?|cleavage|sexy|hooker|escort|prostitut\w*)\b", re.I)
 from live import transcribe
 
 HYPE_KIND = [("😂", "Funny moment"), ("🤣", "Funny moment"), ("💀", "Funny moment"), ("lmao", "Funny moment"), ("yap", "Funny moment"), ("lol", "Funny moment"), ("funny", "Funny moment"), ("bro", "Funny moment"), ("dead", "Funny moment"),
@@ -37,44 +37,6 @@ def short_game(game):
     # 2026-12-11: no "GTA 6" fallback. A clip whose game is unknown must not be titled as GTA 6
     # ("How CaseOh lost the cops in GTA 6" was a Just Chatting clip of real street video).
     return {"grand theft auto vi": "GTA 6", "grand theft auto v": "GTA 5"}.get(g.lower(), g)
-
-
-STOCK_TITLE = re.compile(r"[|\[\]🔴🚨]|(^|\s)!\w+|\bday \d+\b|^highlight from\b", re.I)
-
-
-def proven_clips(fresh):
-    """Moments from the last few days that viewers already proved: many views on the viewer clip, most viewed first.
-
-    2026-12-22: a month after launch, a 3-hour-old GTA 6 clip almost never has 150 views yet, so the "be first" pass
-    found nothing on most runs (Dec 20: 0 clips from 52 runs) while clips with 500 to 50,000 views went unused.
-    The bar here is higher than for fresh ones, and every clip still has to pass the same payoff, viral and safety checks."""
-    clips = [c for c in twitch.top_clips(CONFIG.get("proven_hours", 72)) if (c.get("view_count") or 0) >= CONFIG.get("proven_min_views", 500)]
-    have = {c["id"] for c in fresh}
-    titles = [(c.get("broadcaster_id"), c.get("title")) for c in clips]
-    out = []
-    for c in clips:
-        if c["id"] in have:
-            continue
-        t = c.get("title") or ""
-        # Twitch fills in the stream's own title when the viewer writes none: it says nothing about the moment.
-        if STOCK_TITLE.search(t) or titles.count((c.get("broadcaster_id"), t)) > 1:
-            if is_blocked(t) or RISKY.search(t):
-                continue
-            t = ""
-        out.append({**c, "title": t, "_proven": True})
-    return out
-
-
-def waiting(queue, bid):
-    """Clips of this brand that are ready and not posted anywhere yet."""
-    from post_queue import postable
-    return sum(1 for q in queue if (q.get("brand") or "default") == bid and not posted_somewhere(q)
-               and any(postable(q, p) for p in ("instagram", "facebook", "threads")))
-
-
-def posted_somewhere(q):
-    from post_queue import posted_elsewhere
-    return posted_elsewhere(q.get("posted") or {}, "")
 
 
 def main():
@@ -126,12 +88,6 @@ def run_brand(brand, seen, queue):
     work = OUT / today()
     now = time.time()
     clips = twitch.top_clips(CONFIG.get("fresh_hours", 3) * (1 if legacy or not creators else 8), games=games, creators=creators)
-    stock = CONFIG.get("proven_stock", 3) if legacy else 0
-    if stock and waiting(queue, bid) < stock:
-        try:
-            clips += proven_clips(clips)
-        except Exception as e:
-            log("twitch: proven moments lookup failed:", e)
     for c in clips:
         try:
             age_h = max(0.25, (now - dt.datetime.strptime(c["created_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc).timestamp()) / 3600)
@@ -139,8 +95,7 @@ def run_brand(brand, seen, queue):
             age_h = 3
         c["_age_h"], c["_vph"] = age_h, (c.get("view_count") or 0) / age_h
     prio = [x.lower() for x in (CONFIG.get("twitch_priority", []) if legacy else (creators or []))]
-    clips.sort(key=lambda c: (1 if c.get("_proven") else 0, 0 if (c.get("broadcaster_name") or "").lower().replace(" ", "") in prio else 1, -(c.get("view_count") or 0) if c.get("_proven") else -c["_vph"]))
-    tries = 0
+    clips.sort(key=lambda c: (0 if (c.get("broadcaster_name") or "").lower().replace(" ", "") in prio else 1, -c["_vph"]))
     log(f"twitch: {len(clips)} {game} clips from the last {CONFIG.get('fresh_hours', 3)} h, making up to {target}")
     for c in clips:
         if made >= target:
@@ -156,7 +111,7 @@ def run_brand(brand, seen, queue):
         if key in seen or vodkey in seen or momkey in seen:
             continue
         if not (creators and (c.get("broadcaster_name") or "").lower().replace(" ", "") in prio) and \
-                not c.get("_proven") and ((c.get("view_count") or 0) < min_views or c["_vph"] < min_vph):
+                ((c.get("view_count") or 0) < min_views or c["_vph"] < min_vph):
             continue
         langs = CONFIG.get("twitch_languages", ["en"])
         if langs and (c.get("language") or "en").split("-")[0] not in langs:
@@ -169,11 +124,6 @@ def run_brand(brand, seen, queue):
             continue
         if used.get(who, 0) >= per_streamer:
             continue
-        if c.get("_proven"):
-            # Only top up the waiting stock, and look at a few per run so the job never runs into its time limit.
-            if waiting(queue, bid) >= stock or tries >= CONFIG.get("proven_tries", 5):
-                break
-            tries += 1
         seen[key] = seen[vodkey] = seen[momkey] = today()
         handle = who.replace(" ", "")
         dur = float(c.get("duration") or 30)
@@ -181,10 +131,8 @@ def run_brand(brand, seen, queue):
         try:
             src = None
             if c.get("video_id") and c.get("vod_offset") is not None:
-                # vod_offset is where the viewer's clip ENDS in the broadcast, not where it starts (checked by matching
-                # the sound of 13 clips, 2026-12-22). Before that every cut began right after the moment.
-                start = max(0, float(c["vod_offset"]) - dur - 6)
-                end = start + min(dur + 12, 66)
+                start = max(0, float(c["vod_offset"]) - 6)
+                end = start + min(dur + 12, 58)
                 src_url = f"https://www.twitch.tv/videos/{c['video_id']}"
                 try:
                     # A VOD of a stream that is still live can be very slow; don't let one clip stall the run.
@@ -208,12 +156,10 @@ def run_brand(brand, seen, queue):
                 continue
             # 2026-12-17 (Tyler): only the moments that can go viral, cut down to their best part.
             vs, vnote = viral.score(cues, why, views=c.get("view_count") or 0, vph=c["_vph"])
-            # Older moments all have many views, so the views alone must not carry one over the line: a filler word
-            # ("missed", "crazy") plus views is not a payoff the title can honestly name.
-            if not viral.good_enough(vs) or (c.get("_proven") and vs < CONFIG.get("proven_viral_min", 34)):
+            if not viral.good_enough(vs):
                 log(f"skipped, viral score {vs} too low ({vnote}):", who, "|", title[:60])
                 continue
-            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why, near=max(0.0, float(c["vod_offset"]) - dur - start) if src_url != c["url"] else None)
+            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why, near=(float(c["vod_offset"]) - start) if src_url != c["url"] else None)
             start, end = start + cut_off, start + cut_off + length
             kind = why["kind"]
             quote = max((x[2] for x in cues), key=len, default="")[:90]
@@ -234,7 +180,7 @@ def run_brand(brand, seen, queue):
                 "start": start, "end": end, "kind": kind, "score": c.get("view_count"),
                 "why": f"{why['kind']}: {why['proof']} ({c['_age_h']:.1f} h old)"[:160], "reason": why, "viral": vs, "viral_why": vnote,
                 "caption": cap, "title": pk["title"][:95], "desc": pk["line"], "headline_by": pk["by"], "namehook": True,
-                "created": today(), "made_at": int(time.time()), "fresh": not c.get("_proven"), "hook": hook, "posted": {}, **({} if legacy else {"brand": bid, "game": cgame})}
+                "created": today(), "made_at": int(time.time()), "fresh": True, "hook": hook, "posted": {}, **({} if legacy else {"brand": bid, "game": cgame})}
         cover = thumb.cover_for(src, work / (name + "_cover.jpg"), title, quote, kind, f"{pname} on Twitch",
                                 length, around=at, hook=hook)
         if os.environ.get("GITHUB_ACTIONS"):
