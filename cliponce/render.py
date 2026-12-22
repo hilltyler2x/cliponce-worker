@@ -160,10 +160,11 @@ def detect_facecam(src, length, samples=10):
 
 
 def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", game="GTA 6", brand="DailyGTA6Info",
-           context="", seed=None):
+           context="", seed=None, lines=None, peak=None):
     """Gameplay zoomed to fill the middle (no blurred bands), dark hook band on top, credit band below,
     a thin progress bar, captions burned in. When the stream shows the creator's face, the facecam gets its own
-    panel above the gameplay so viewers see the reaction."""
+    panel above the gameplay so viewers see the reaction. `lines` and `peak`: comments written for this very clip and the
+    second its payoff happens (cliponce/page_judge.py), instead of stock lines at the loudest second."""
     fontsdir = str(FONTS) if FONTS.exists() else "/usr/share/fonts"
     sub = "subtitles='" + str(ass).replace("'", r"\'").replace(":", r"\:") + "':fontsdir='" + fontsdir + "'"
     L = f"{length:.2f}"
@@ -214,6 +215,6 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", 
                 context=context, bubble_y=(TOP + CAM_H + 40) if cam else (TOP + 50), fonts_dir=FONTS,
                 font="DejaVu Sans", bold_font="Anton" if (FONTS / "Anton-Regular.ttf").exists() else "DejaVu Sans",
                 encode=["-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k"],
-                log=log)
+                log=log, own=lines, peak=peak)
     plain.unlink(missing_ok=True)
     return out

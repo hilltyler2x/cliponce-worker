@@ -1,0 +1,31 @@
+name: Page clips
+# Watches every clip for the DailyGTA6Info page before it may post, and picks new ones from Twitch. Free, no Claude.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: page-clips
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      EXTRA_PIP: faster-whisper numpy
+      TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+      TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: bash .github/workflows/setup.sh
+      - run: bash .github/workflows/judge_setup.sh
+      - run: python page_clips.py
+      - name: Save state
+        if: always()
+        env:
+          SYNC_ONLY: queue.json,seen.json,page_moments.json
+        run: python sync_state.py "page clips $(date -u +%F)"

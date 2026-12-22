@@ -237,6 +237,8 @@ def posted_elsewhere(st, plat):
 def postable(item, plat):
     st = item.get("posted") or {}
     held = item.get("held") or all(st.get(k) == "skip" for k in ("youtube", "instagram", "threads"))
+    if item.get("needs_watch"):
+        return False  # waiting for page_clips.py to watch it (Tyler 2026-12-22: no clip posts that nothing happens in)
     if held or plat in st or not item.get("url") or st.get(plat + "_fails", 0) >= 3:
         return False
     return has_original_edit(item)  # made before every clip got our own edit (remix.py): never a plain re-cut

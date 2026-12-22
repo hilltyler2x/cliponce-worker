@@ -4,6 +4,7 @@ import json, os, subprocess, sys, time
 from pathlib import Path
 
 STATE = Path("state")
+WATCHED = ("needs_watch", "held", "picked_by", "title", "desc", "caption", "why")
 
 
 def sh(cmd, check=True):
@@ -38,6 +39,9 @@ def merge(name, mine, theirs):
             if i in by:
                 m = {**by[i], **q}
                 m["posted"] = merge_posted(by[i].get("posted"), q.get("posted"))
+                # A run that started before page_clips.py watched this clip must not put its old words or its wait back.
+                if by[i].get("watch_checked") and not q.get("watch_checked"):
+                    m.update({k: by[i][k] for k in WATCHED if k in by[i]})
                 by[i] = m
             else:
                 by[i] = q

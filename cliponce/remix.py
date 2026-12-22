@@ -141,7 +141,7 @@ def build_ass(path, D, peak, rlen, lines, brand, bubble_y, font, bold_font):
            f"Dialogue: 2,{_t(4.9)},{_t(min(peak - 0.4, 10.0))},Bubble,,0,0,0,,{{\\an8\\pos({cx},{bubble_y + 44})}}{pop}{_wrap(_esc(lines['context']))}"]
           if lines.get("context") and min(peak - 0.4, 10.0) - 4.9 >= 2.0 else []),
         # 2. sticker at the peak
-        f"Dialogue: 3,{_t(peak - 0.1)},{_t(min(D, peak + 1.6))},Sticker,,0,0,0,,{{\\pos({cx},{bubble_y + 60})\\frz4}}{pop}{_esc(lines['sticker'])}",
+        *[f"Dialogue: 3,{_t(peak - 0.1)},{_t(min(D, peak + 1.6))},Sticker,,0,0,0,,{{\\pos({cx},{bubble_y + 60})\\frz4}}{pop}{_esc(lines['sticker'])}" for _ in [0] if lines["sticker"]],
         # 3. replay
         f"Dialogue: 3,{_t(D)},{_t(D + rlen)},Badge,,0,0,0,,{{\\pos({cx},{bubble_y})\\fad(100,100)}} LOOK AGAIN  {int(REPLAY_SPEED * 100)}% ",
         f"Dialogue: 2,{_t(D + 0.2)},{_t(D + rlen)},Bubble,,0,0,0,,{{\\an8\\pos({cx},{bubble_y + 44})}}{pop}{_wrap(_esc(lines['replay']))}",
@@ -173,7 +173,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def remix(src, out, kind="", game="GTA 6", brand="", seed=None, take=None, context="", bubble_y=560, fonts_dir=None,
-          font="DejaVu Sans", bold_font="Anton", ffmpeg=None, ffprobe=None, encode=None, log=print):
+          font="DejaVu Sans", bold_font="Anton", ffmpeg=None, ffprobe=None, encode=None, log=print, own=None, peak=None):
     """Turn a finished 1080x1920 clip into our edit. Returns the lines used (for the caption and logs)."""
     ffmpeg = _ff(ffmpeg)
     ffprobe = ffprobe or (shutil.which("ffprobe") or str(Path(ffmpeg).with_name(Path(ffmpeg).name.replace("ffmpeg", "ffprobe"))))
@@ -183,7 +183,11 @@ def remix(src, out, kind="", game="GTA 6", brand="", seed=None, take=None, conte
     D = round(D - 0.05, 2)
     lines = pick_lines(kind, game, seed if seed is not None else Path(str(src)).stem, take)
     lines["context"] = re.sub(r"\s*[\u2012-\u2015\u2212]\s*", ", ", context or "")[:120]
-    peak = find_peak(src, D, ffmpeg, lo=min(5.2, D * 0.4))
+    if own:  # comments written for this clip: no stock sticker or second card on top of them
+        lines.update({"sticker": "", "context": "", **own})
+    if peak is None:
+        peak = find_peak(src, D, ffmpeg, lo=min(5.2, D * 0.4))
+    peak = min(max(1.5, peak), D - 1.5)
     r0, r1 = max(0.5, peak - 1.4), min(D - 0.1, peak + 1.4)
     rlen = round((r1 - r0) / REPLAY_SPEED, 2)
     T = D + rlen + OUTRO
