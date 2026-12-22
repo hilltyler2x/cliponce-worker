@@ -1,34 +1,5 @@
 [
   {
-    "id": "2026-12-14_tw_caseoh__HyperPlainPrariedogB_630ea7",
-    "video_id": "2955323009",
-    "source": "https://www.twitch.tv/videos/2955323009",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 11096.0,
-    "end": 11154.0,
-    "kind": "Insane moment",
-    "score": 29,
-    "why": "29 views in 20.6 h on the Twitch clip of this moment: pizza",
-    "caption": "CaseOh tried to rob the wrong place 🎮\nCaseOh goes after some quick cash in Games + Demos\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#GamesDemos #Twitch #Gaming",
-    "title": "CaseOh tried to rob the wrong place",
-    "desc": "CaseOh goes after some quick cash in Games + Demos",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-14",
-    "made_at": 1797208648,
-    "fresh": true,
-    "hook": "THIS ROBBERY WAS SLOPPY",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "Games + Demos",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__HyperPlainPrariedogB_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__HyperPlainPrariedogB_630ea7.mp4"
-  },
-  {
     "id": "2026-12-14_tw_caseoh__v2954414925_10130_630ea7",
     "video_id": "2954414925",
     "source": "https://www.twitch.tv/videos/2954414925",
@@ -9103,5 +9074,34 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_hillty1er_v2956719922_137_3e0e2f.mp4",
     "own_checked": true,
     "held": true
+  },
+  {
+    "id": "2026-12-14_tw_caseoh__VastCheerfulDragonOh_630ea7",
+    "video_id": "2937666104",
+    "source": "https://www.twitch.tv/videos/2937666104",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 13377.0,
+    "end": 13419.0,
+    "kind": "Insane moment",
+    "score": 48,
+    "why": "48 views in 23.4 h on the Twitch clip of this moment: “Well, I’m Glad I Had My Helmet On”",
+    "caption": "CaseOh did not see that coming 🎮\nThings end badly, and fast, for CaseOh in GTA 6\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#GTA6 #Twitch #Gaming",
+    "title": "CaseOh did not see that coming",
+    "desc": "Things end badly, and fast, for CaseOh in GTA 6",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-14",
+    "made_at": 1797208535,
+    "fresh": true,
+    "hook": "GONE TOO SOON",
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "GTA 6",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__VastCheerfulDragonOh_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__VastCheerfulDragonOh_630ea7.mp4"
   }
 ]
