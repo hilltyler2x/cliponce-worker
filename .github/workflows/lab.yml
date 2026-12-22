@@ -20,4 +20,5 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: bash .github/workflows/setup.sh
+      - run: bash .github/workflows/judge_setup.sh
       - run: python lab/run.py

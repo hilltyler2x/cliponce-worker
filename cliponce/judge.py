@@ -1,0 +1,114 @@
+"""Watch a moment and decide whether it deserves to be a clip. No Claude, no paid AI, no chat needed.
+
+A small open vision model (Qwen3-VL, run with llama.cpp on the GitHub runner) gets what a viewer gets: frames in order
+(face cam and gameplay), what was said, and where laughing or shouting was heard. It first writes down what happens,
+then scores it, and writes a title from that. Most moments of a stream are not clips, so "no" is the normal answer."""
+import base64, json, os, re, subprocess, tempfile, time, urllib.request
+from pathlib import Path
+
+import requests
+
+from .common import CONFIG, ROOT, log
+
+PORT = 8099
+_proc = None
+
+
+def start():
+    """Start the local model server (files are fetched by .github/workflows/judge_setup.sh)."""
+    global _proc
+    if _proc and _proc.poll() is None:
+        return
+    d = ROOT / "models"
+    exe = next(iter(sorted(d.glob("llama/**/llama-server"))), None)
+    if not exe:
+        raise RuntimeError("judge: model server is not installed")
+    _proc = subprocess.Popen([str(exe), "-m", str(d / "judge.gguf"), "--mmproj", str(d / "judge-mmproj.gguf"), "-c", "8192",
+                              "-t", str(os.cpu_count() or 4), "-np", "1", "--port", str(PORT), "--host", "127.0.0.1", "--no-webui"],
+                             stdout=subprocess.DEVNULL, stderr=open(d / "server.log", "w"),
+                             env={**os.environ, "LD_LIBRARY_PATH": str(exe.parent)})
+    for _ in range(180):
+        if _proc.poll() is not None:
+            raise RuntimeError("judge: server stopped: " + (d / "server.log").read_text()[-600:])
+        try:
+            if requests.get(f"http://127.0.0.1:{PORT}/health", timeout=3).status_code == 200:
+                return
+        except requests.RequestException:
+            pass
+        time.sleep(2)
+    raise RuntimeError("judge: server did not start")
+
+
+def stop():
+    global _proc
+    if _proc:
+        _proc.terminate()
+        _proc = None
+
+
+def frames(video, length, n=8, width=640):
+    out = []
+    with tempfile.TemporaryDirectory() as d:
+        for i in range(n):
+            p, t = Path(d) / f"{i}.jpg", length * (i + .5) / n
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1",
+                            "-vf", f"scale={width}:-2", "-q:v", "4", str(p)])
+            if p.exists():
+                out.append((t, base64.b64encode(p.read_bytes()).decode()))
+    return out
+
+
+def ask(content, schema, max_tokens=500):
+    r = requests.post(f"http://127.0.0.1:{PORT}/v1/chat/completions", timeout=900, json={
+        "messages": [{"role": "user", "content": content}], "temperature": 0, "max_tokens": max_tokens,
+        "response_format": {"type": "json_schema", "json_schema": {"name": "a", "strict": True, "schema": schema}}})
+    r.raise_for_status()
+    return json.loads(r.json()["choices"][0]["message"]["content"])
+
+
+def _obj(**props):
+    return {"type": "object", "properties": props, "required": list(props), "additionalProperties": False}
+
+
+S, B = {"type": "string"}, {"type": "boolean"}
+N = {"type": "integer", "minimum": 0, "maximum": 10}
+VERDICT = _obj(what_happens=S, payoff=S, payoff_second={"type": "integer", "minimum": 0, "maximum": 90},
+               just_talking_or_walking=B, streamer_reaction=N, payoff_strength=N, stranger_would_share=N)
+
+RULES = """You pick clips for a gaming streamer's Shorts page. Strangers who never heard of him must stop scrolling and watch to the end.
+Most moments are NOT clips. Calm talking, chatting with viewers, reading chat, walking, driving normally, cutscenes, menus and shopping are not clips, even when he sounds friendly.
+A clip needs ONE clear payoff you can point to: something goes badly wrong, a crash or a death that surprises him, a big laugh, a scare, a wild glitch, a great play, or a line so funny people repeat it.
+Look at the frames in order, his face cam, and the words. The words come from speech recognition and mix him with game characters.
+Fill in:
+what_happens: two plain sentences, only what you can really see or hear.
+payoff: the one thing people would share, or "none".
+payoff_second: the second it happens.
+just_talking_or_walking: true when nothing really happens.
+streamer_reaction 0-10: 0 blank face and calm voice, 5 amused, 10 screaming or crying with laughter.
+payoff_strength 0-10: 0 nothing happens, 5 mildly amusing, 8 really funny or shocking.
+stranger_would_share 0-10: be strict, 7 or more is rare."""
+
+
+def transcript(cues):
+    return "\n".join(f"[{c[0]:.0f}s] {c[2]}" for c in cues if c[2])[:2500] or "(nobody talks)"
+
+
+def _heard(sec):
+    big = [s for s in sec or [] if max(s["laugh"], s["shout"]) >= .25]
+    return ", ".join(f"{'laughing' if s['laugh'] >= s['shout'] else 'shouting'} at {s['t']:.0f}s" for s in big[:12]) or "no laughing or shouting heard"
+
+
+def watch(video, length, cues, sec=None, viewer_title=""):
+    """The model's verdict on one moment, plus `score` 0-10."""
+    start()
+    content = [{"type": "text", "text": RULES}]
+    for t, b in frames(video, length):
+        content += [{"type": "text", "text": f"Frame at {t:.0f}s:"}, {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + b}}]
+    content.append({"type": "text", "text": f"Sound: {_heard(sec)}.\nWords:\n{transcript(cues)}" +
+                    (f"\nA regular viewer saved this moment and called it: {viewer_title}" if viewer_title else "")})
+    v = ask(content, VERDICT)
+    s = (v["streamer_reaction"] + 2 * v["payoff_strength"] + 2 * v["stranger_would_share"]) / 5
+    if v["just_talking_or_walking"] or v["payoff"].strip().lower() in ("", "none"):
+        s = min(s, 2.0)
+    v["score"] = round(s, 1)
+    return v
