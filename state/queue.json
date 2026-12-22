@@ -7476,7 +7476,9 @@
     "made_at": 1797379890,
     "fresh": true,
     "hook": "DID THAT HAPPEN?",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "Just Chatting",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__CoyHumbleBeaverSMOrc_630ea7_cover.jpg",
@@ -8925,7 +8927,8 @@
     "hook": "MAN FALLS INTO TIPPED TOILET",
     "posted": {
       "threads": "threads post 18133232939316982",
-      "facebook": "https://www.facebook.com/reel/1991761175134423"
+      "facebook": "https://www.facebook.com/reel/1991761175134423",
+      "instagram": "instagram media 18125796001965506"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_AdrianaChechik__CrackyDarlingVelocir_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_AdrianaChechik__CrackyDarlingVelocir_out.mp4",
