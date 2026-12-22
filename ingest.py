@@ -2,12 +2,20 @@
 Usage (GitHub Actions): python ingest.py <video_url> '<meta json>'
 meta: {"id", "creator", "handle", "kind", "source", "caption"?, "quote"?, "made_at"?}
 The PC posts TikTok, YouTube Shorts and X itself; the cloud is the only poster for Instagram, Facebook and Threads."""
-import hashlib, json, sys, tempfile, time
+import hashlib, json, os, subprocess, sys, tempfile, time
 from pathlib import Path
 from cliponce.common import load, save, log, run, today, safe_name
 from cliponce import thumb
 from cliponce.publish import host
 from cliponce.moments import EMOJI
+
+
+def latest_state():
+    """Queue and seen list as they are on main right now. Clips are taken in side by side with the posting runs,
+    so what was checked out at the start may be minutes old."""
+    if os.environ.get("GITHUB_ACTIONS"):
+        subprocess.run("git fetch -q origin main && git checkout -q origin/main -- state", shell=True, check=True)
+    return load("queue.json", []), load("seen.json", {})
 
 
 def main(url, meta):
@@ -38,6 +46,7 @@ def main(url, meta):
         cover = thumb.cover_for(f, Path(d) / (f.stem + "_cover.jpg"), "", quote, kind, f"{pname}", length, hook=hook)
         if cover:
             item["thumb"] = host(cover, tag)
+    queue, seen = latest_state()
     queue.append(item)
     seen[f"pc:{sha}"] = today()
     save("queue.json", queue)

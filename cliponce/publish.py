@@ -18,7 +18,9 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "")
 def ensure_release(tag):
     r = run(["gh", "release", "view", tag], check=False)
     if r.returncode != 0:
-        run(["gh", "release", "create", tag, "--title", tag, "--notes", "ClipOnce autopilot clips (credited to their creators)."])
+        r = run(["gh", "release", "create", tag, "--title", tag, "--notes", "ClipOnce autopilot clips (credited to their creators)."], check=False)
+        if r.returncode != 0:  # another run may have created it a second ago
+            run(["gh", "release", "view", tag])
 
 
 def host(file: Path, tag):
