@@ -1,35 +1,5 @@
 [
   {
-    "id": "2026-12-14_tw_caseoh__v2954414925_1137_630ea7",
-    "video_id": "2954414925",
-    "source": "https://www.twitch.tv/videos/2954414925",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 1131.0,
-    "end": 1156.6,
-    "kind": "Funny moment",
-    "score": 450,
-    "why": "Past stream: 450 views on a viewer clip",
-    "caption": "CaseOh on a chaotic day in the game 😂\nCaseOh reacts live on stream\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh on a chaotic day in the game",
-    "desc": "CaseOh reacts live on stream",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-14",
-    "made_at": 1797208824,
-    "fresh": false,
-    "hook": "THE ENDING THOUGH",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__v2954414925_1137_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__v2954414925_1137_630ea7.mp4"
-  },
-  {
     "id": "2026-12-14_tw_hillty1er_v2956719922_920_3e0e2f",
     "video_id": "2956719922",
     "source": "https://www.twitch.tv/videos/2956719922",
@@ -9126,5 +9096,37 @@
     "game": "Games + Demos",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__HyperPlainPrariedogB_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__HyperPlainPrariedogB_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-22_tw_Stormfall33_ProudHomelyPuddingTh",
+    "video_id": "2964254141",
+    "source": "https://www.twitch.tv/videos/2964254141",
+    "creator": "Stormfall33",
+    "handle": "Stormfall33",
+    "start": 12517.0,
+    "end": 12529.0,
+    "kind": "Highlight",
+    "score": 2738,
+    "why": "The player character is knocked down by a truck while trying to help Lucia into the car. (7.0/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A player character opens a car door for a woman named Lucia. The woman then gets into the car, but the player character is suddenly knocked down by a ",
+      "score": 7.0
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "caption": "A truck hits the player character while they're on the ground\nTruck didn't see the player on the ground\n🎥 Credit: Stormfall33 (twitch.tv/stormfall33)\n#GTA6 #GTAVI #Gaming",
+    "title": "A truck hits the player character while they're on the ground",
+    "desc": "Truck didn't see the player on the ground",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-22",
+    "made_at": 1797959568,
+    "fresh": true,
+    "hook": "TRUCK HITS PLAYER ON GROUND",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_Stormfall33_ProudHomelyPuddingTh_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_Stormfall33_ProudHomelyPuddingTh_out.mp4"
   }
 ]

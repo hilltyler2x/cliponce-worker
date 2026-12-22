@@ -1,0 +1,24 @@
+{
+  "moments": [
+    {
+      "id": "CuriousHealthyAyeayeJKanStyle-uD14lhpVUL9KO0zk",
+      "ok": false,
+      "score": 4.0,
+      "what": "A character walks toward a burning car. The character opens their inventory and expresses frustration about the game destroying them.",
+      "payoff": "A car is on fire on the street.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1797958588
+    },
+    {
+      "id": "ProudHomelyPuddingThunBeast-Tlz0y_17QJqsjJSt",
+      "ok": true,
+      "score": 7.0,
+      "what": "A player character opens a car door for a woman named Lucia. The woman then gets into the car, but the player character is suddenly knocked down by a truck that drives past. The player character lies ",
+      "payoff": "The player character is knocked down by a truck while trying to help Lucia into the car.",
+      "why_not": "",
+      "title": "A truck hits the player character while they're on the ground",
+      "at_time": 1797959382
+    }
+  ]
+}
