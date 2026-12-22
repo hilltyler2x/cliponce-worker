@@ -8,7 +8,7 @@ Tyler, 2026-12-21: calm talking got clipped, titles did not match, and chat is t
 3. The title is written from what was seen, then checked against the clip. No true title, no clip.
 4. The clean look: readable title, no subtitles or cards (cliponce/clean.py).
 5. Clips are held until he presses Post (config own_needs_ok): in practice about half the picks were good enough.
-Runs by hand in .github/workflows/own_streams.yml, never in the posting job; the ticker does not start it yet. No Claude, no paid service."""
+Runs in .github/workflows/own_streams.yml, started by the ticker every 3 hours, never in the posting job. No Claude, no paid service."""
 import datetime as dt, os, sys, time
 
 import live
