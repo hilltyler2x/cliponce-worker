@@ -1,47 +1,5 @@
 [
   {
-    "id": "2026-12-20_tw_KaiCenat_v2956017265_6914_fd5a88",
-    "video_id": "2956017265",
-    "source": "https://www.twitch.tv/videos/2956017265",
-    "creator": "KaiCenat",
-    "handle": "KaiCenat",
-    "start": 6908.0,
-    "end": 6923.5,
-    "kind": "Insane moment",
-    "score": 1188,
-    "why": "Past stream, Insane moment: viewers titled it “no way kia”; 1188 views on the viewer clip",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "viewers titled it “no way kia”; 1188 views on the viewer clip",
-      "score": 5
-    },
-    "viral": 48,
-    "viral_why": "payoff +20, views +18, viewer title +10",
-    "caption": "Nobody saw this coming 🤯\nKai Cenat reacts to something nobody expected\n🎥 Kai Cenat (twitch.tv/kaicenat)\n#Gaming #Twitch #Gaming",
-    "title": "Nobody saw this coming",
-    "desc": "Kai Cenat reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-20",
-    "made_at": 1797727102,
-    "fresh": false,
-    "hook": "NO WAY",
-    "posted": {
-      "youtube": "submitted (unconfirmed)",
-      "instagram": "instagram media 17970215118250035",
-      "facebook": "https://www.facebook.com/reel/2618395468634739",
-      "tiktok": "submitted (unconfirmed)",
-      "threads": "pending"
-    },
-    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_KaiCenat_v2956017265_6914_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_KaiCenat_v2956017265_6914_fd5a88.mp4",
-    "sha1": "dcbba62f989b833f50f436147e5039bb030ab68c"
-  },
-  {
     "id": "2026-11-20_tw_Sweet_Anita_GrotesqueYummyAlliga",
     "video_id": "2934180634",
     "source": "https://www.twitch.tv/videos/2934180634",
@@ -9133,5 +9091,39 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__v2962715366_11014_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__v2962715366_11014_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-22_tw_hillty1er_o2953000307_5732_3e0e2f",
+    "video_id": "2953000307",
+    "source": "https://www.twitch.tv/videos/2953000307",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 5732.1,
+    "end": 5744.1,
+    "kind": "Stream moment",
+    "score": 7.8,
+    "why": "The game glitches into a distorted view, showing 'Thompson' and 'Died' text. (judge 7.8/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Stream moment",
+      "proof": "The streamer is in a garage with a red car. He talks about helping a friend. Suddenly, the screen flashes red and the game glitches into a distorted v",
+      "score": 7.8
+    },
+    "picked_by": "judge",
+    "caption": "I got glitched out and saw 'Thompson Died' on screen\nI got glitched out and saw 'Thompson Died' on screen\n🎥 twitch.tv/hillty1er\n#Twitch #Gaming #Streamer",
+    "title": "I got glitched out and saw 'Thompson Died' on screen",
+    "desc": "I got glitched out and saw 'Thompson Died' on screen",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-22",
+    "made_at": 1797971612,
+    "fresh": false,
+    "hook": "THOMPSON DIED GLITCH",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_hillty1er_o2953000307_5732_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_hillty1er_o2953000307_5732_3e0e2f.mp4"
   }
 ]
