@@ -1,36 +1,5 @@
 [
   {
-    "id": "2026-12-07_tw_hillty1er_v2950354167_330_3e0e2f",
-    "video_id": "2950354167",
-    "source": "https://www.twitch.tv/videos/2950354167",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 324.0,
-    "end": 362.0,
-    "kind": "Insane moment",
-    "score": 0,
-    "why": "Past stream: big reaction (6.03x louder than usual)",
-    "caption": "This GTA 6 police escape makes no sense 🎮\nHillty1er ends up with the cops in pursuit in GTA 6\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "This GTA 6 police escape makes no sense",
-    "created": "2026-12-07",
-    "made_at": 1796606627,
-    "fresh": false,
-    "hook": "THE COPS HAD NO CHANCE",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-07_tw_hillty1er_v2950354167_330_3e0e2f_h2_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-07_tw_hillty1er_v2950354167_330_3e0e2f_h2.mp4",
-    "namehook": true,
-    "desc": "Hillty1er ends up with the cops in pursuit in GTA 6",
-    "headline_by": "local",
-    "rehead": true
-  },
-  {
     "id": "2026-12-07_tw_hillty1er_v2945450527_5595_3e0e2f",
     "video_id": "2945450527",
     "source": "https://www.twitch.tv/videos/2945450527",
@@ -9126,5 +9095,37 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2948595916_1236_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2948595916_1236_630ea7.mp4",
     "namehook": true
+  },
+  {
+    "id": "2026-12-22_tw_fuslie_TenuousProtectiveTig",
+    "video_id": "2965370494",
+    "source": "https://www.twitch.tv/fuslie/clip/TenuousProtectiveTigerSwiftRage-Y9jY9J5OT2Isp0O0",
+    "creator": "fuslie",
+    "handle": "fuslie",
+    "start": 4.84,
+    "end": 21.9,
+    "kind": "Insane moment",
+    "score": 262,
+    "why": "Insane moment: said “bro”; 262 views on the viewer clip (0.2 h old)",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "said “bro”; 262 views on the viewer clip",
+      "score": 4
+    },
+    "viral": 31,
+    "viral_why": "payoff +16, speed +15, views +15",
+    "caption": "Fuslie had to see this twice 🤯\nFuslie reacts to something nobody expected\n🎥 Credit: Fuslie (twitch.tv/fuslie)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Fuslie had to see this twice",
+    "desc": "Fuslie reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-22",
+    "made_at": 1797908838,
+    "fresh": true,
+    "hook": "DID THAT HAPPEN?",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_fuslie_TenuousProtectiveTig_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_fuslie_TenuousProtectiveTig.mp4"
   }
 ]
