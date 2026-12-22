@@ -1,34 +1,5 @@
 [
   {
-    "id": "2026-12-15_tw_hillty1er_v2940693939_6870_3e0e2f",
-    "video_id": "2940693939",
-    "source": "https://www.twitch.tv/videos/2940693939",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 6864.0,
-    "end": 6902.0,
-    "kind": "Funny moment",
-    "score": 0,
-    "why": "Past stream: big reaction (727.52x louder than usual)",
-    "caption": "This went sideways quickly 😂\nHillty1er reacts live on stream\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "This went sideways quickly",
-    "desc": "Hillty1er reacts live on stream",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-15",
-    "made_at": 1797295006,
-    "fresh": false,
-    "hook": "THIS WENT SIDEWAYS",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_hillty1er_v2940693939_6870_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_hillty1er_v2940693939_6870_3e0e2f.mp4",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-15_tw_hillty1er_v2940693939_54_3e0e2f",
     "video_id": "2940693939",
     "source": "https://www.twitch.tv/videos/2940693939",
@@ -310,7 +281,9 @@
     "posted": {
       "instagram": "instagram media 18456704926121855",
       "facebook": "https://www.facebook.com/reel/1224803113446031",
-      "threads": "pending"
+      "threads": "pending",
+      "youtube": "submitted (unconfirmed)",
+      "tiktok": "submitted (unconfirmed)"
     },
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
     "game": "Just Chatting",
@@ -6835,7 +6808,10 @@
     "made_at": 1797379789,
     "fresh": true,
     "hook": "ARE YOU SERIOUS?",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "Just Chatting",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__OnerousToughAirGuita_630ea7_cover.jpg",
@@ -9142,5 +9118,30 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_KaiCenat_v2956017265_6914_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_KaiCenat_v2956017265_6914_fd5a88.mp4",
     "sha1": "dcbba62f989b833f50f436147e5039bb030ab68c"
+  },
+  {
+    "id": "2026-11-20_tw_Sweet_Anita_GrotesqueYummyAlliga",
+    "video_id": "2934180634",
+    "source": "https://www.twitch.tv/videos/2934180634",
+    "creator": "Sweet_Anita",
+    "handle": "Sweet_Anita",
+    "start": 12786.0,
+    "end": 12844.0,
+    "kind": "Insane moment",
+    "score": 1260,
+    "why": "1260 views in 0.7 h on the Twitch clip of this moment: Anita resists looking at man ass in the eye tracker challenge.",
+    "caption": "Sweet Anita did what? 🎮\n“do we have to do a full 15 minutes? I mean it's not like I mind but I don't know”\n🎥 Credit: Sweet Anita (twitch.tv/sweet_anita)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Sweet Anita did what?",
+    "created": "2026-11-20",
+    "made_at": 1795145907,
+    "fresh": true,
+    "hook": "Sweet Anita did what?",
+    "posted": {
+      "threads_fails": 3,
+      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_Sweet_Anita_GrotesqueYummyAlliga_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_Sweet_Anita_GrotesqueYummyAlliga.mp4",
+    "namehook": true
   }
 ]
