@@ -49,6 +49,9 @@ def main():
         if brand.get("paused"):
             log(f"{brand['name']}: paused, no new clips")
             continue
+        if any(str(brand.get("id") or "").startswith(k) for k in CONFIG.get("own_channels", {})):
+            log(f"{brand['name']}: own small channel, own_streams.py picks its clips")
+            continue
         if not brand.get("legacy") and not brand.get("game") and not brand.get("creators"):
             log(f"{brand['name']}: no game or creators set yet, skipping")
             continue

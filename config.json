@@ -104,5 +104,13 @@
     "pc": 1797044400
   },
   "viral_min_score": 22,
-  "_viral_note": "Tyler 2026-12-17: only moments that can go viral. cliponce/viral.py scores 0-100 (payoff, viewer clip views and speed, loudness, real reactions; filler words alone score low). Below this, no clip."
+  "_viral_note": "Tyler 2026-12-17: only moments that can go viral. cliponce/viral.py scores 0-100 (payoff, viewer clip views and speed, loudness, real reactions; filler words alone score low). Below this, no clip.",
+  "own_channels": {
+    "3e0e2f87": "hillty1er"
+  },
+  "_own_note": "Tyler 2026-12-21: his own channel is small, so views and chat say nothing. own_streams.py listens for his reactions, a free local model watches each moment, and only clips scoring own_min_score or more out of 10 are made (clean look, no subtitles). Zero clips from a stream is fine.",
+  "own_min_score": 7,
+  "own_listen_top": 16,
+  "own_per_stream": 4,
+  "own_keep_ready": 8
 }

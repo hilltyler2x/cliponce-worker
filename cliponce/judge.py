@@ -112,3 +112,50 @@ def watch(video, length, cues, sec=None, viewer_title=""):
         s = min(s, 2.0)
     v["score"] = round(s, 1)
     return v
+
+
+TITLE = _obj(event=S, screen_title=S, post_title=S, description=S)
+CHECK = _obj(what_is_wrong=S, title_is_true=B, stranger_understands_it=B)
+BANNED = re.compile(r"\b(chat (called|lost|was right|went)|went wild|wait for it|you won'?t believe|did what|goes wrong|gone wrong|insane|crazy|epic|"
+                    r"gta|grand theft|vice city)\b", re.I)
+
+
+def _tidy(t, n):
+    t = re.sub(r"\s*[\u2012-\u2015\u2212]\s*", ", ", str(t or ""))
+    t = re.sub(r"[@#\"“”*]|[^\u0000-\u2FFF]", "", t)
+    t = re.sub(r"\s+", " ", t).strip(" ,.-")
+    return t if len(t) <= n else ""
+
+
+def title(video, length, cues, verdict, name, recent=(), viewer_title=""):
+    """{hook, title, line} that say what is really in the clip, or None. A second look has to agree the title is true."""
+    start()
+    pics = [{"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + b}} for _, b in frames(video, length, n=6)]
+    facts = (f"What happens: {verdict['what_happens']}\nThe payoff: {verdict['payoff']}\nWords (speech recognition, streamer and game mixed):\n{transcript(cues)}" +
+             (f"\nA regular viewer called it: {viewer_title}" if viewer_title else ""))
+    tried = []
+    for _ in range(3):
+        a = ask(pics + [{"type": "text", "text": f"""These frames are from one short clip of the streamer {name}.
+{facts}
+Write its title. Name the actual thing that happens, in simple words a 12 year old says out loud. Only what is in the clip.
+event: the thing that happens, in one plain sentence.
+screen_title: 3 to 7 words shown on the video, under 34 letters. It makes people want to see the payoff without giving it all away.
+post_title: under 60 letters, for YouTube and TikTok. Do not start with the streamer's name every time.
+description: one plain sentence.
+No emoji, no hashtags, no dashes, no game name, no swearing. Never vague hype like "this went wrong" or "chat went wild".
+Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}"""}], TITLE, 300)
+        hook, post, line = _tidy(a["screen_title"], 38), _tidy(a["post_title"], 70), _tidy(a["description"], 160)
+        tried += [a["screen_title"], a["post_title"]]
+        if len(hook.split()) < 2 or len(post) < 8 or BANNED.search(hook) or BANNED.search(post):
+            continue
+        c = ask(pics + [{"type": "text", "text": f"""Check a clip title before it is posted. Be suspicious.
+{facts}
+Title on the video: {hook}
+Title of the post: {post}
+what_is_wrong: anything either title claims that the frames and words do not show, or "nothing".
+title_is_true: true only when both titles say what really happens.
+stranger_understands_it: true when someone who never watched him gets what it means."""}], CHECK, 200)
+        if c["title_is_true"] and c["stranger_understands_it"]:
+            return {"hook": hook.upper(), "title": post, "line": line, "by": "judge"}
+        log("title turned down:", hook, "|", post, "|", c["what_is_wrong"][:150])
+    return None

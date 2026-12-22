@@ -10,11 +10,11 @@ from pathlib import Path
 from .common import FONTS, log, run
 from .render import H, W, _noemoji, detect_facecam, esc
 
-CAM_H, BAND_H = 700, 210                # face cam 0-700, title 700-910, gameplay 910-1920
+CAM_H, BAND_H = 680, 260                # face cam 0-680, title 680-940, gameplay 940-1920
 SOLO_TOP, SOLO_H = 230, 1260            # no face cam: title just under the app's own buttons
 
 
-def title_lines(text, width=20):
+def title_lines(text, width=16):
     """One line when it is short, else two balanced lines."""
     w = _noemoji(text).upper().split()
     if len(" ".join(w)) <= width or len(w) < 2:
@@ -26,9 +26,12 @@ def title_lines(text, width=20):
 def build_ass(title, length, band_top, path):
     lines = title_lines(title)
     longest = max(len(x) for x in lines)
-    size = max(56, min(104 if len(lines) > 1 else 132, int(2150 / max(1, longest))))
+    # Anton is about a quarter as wide as its size, and its capitals are about 0.6 of it.
+    size = max(60, min(152 if len(lines) > 1 else 210, int(990 / (.26 * max(1, longest)))))
+    mid = band_top + BAND_H // 2
+    ys = [mid] if len(lines) == 1 else [mid - size * .38, mid + size * .38]
     m, s = divmod(length, 60)
-    body = "\\N".join(esc(x) for x in lines)
+    ev = "\n".join(f"Dialogue: 0,0:00:00.00,0:{int(m):02d}:{s:05.2f},Title,,0,0,0,,{{\\pos({W // 2},{y:.0f})}}{esc(x)}" for x, y in zip(lines, ys))
     Path(path).write_text(f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -41,7 +44,7 @@ Style: Title,Anton,{size},&H00101010,&H00101010,&H00101010,&H00000000,0,0,0,0,10
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:{int(m):02d}:{s:05.2f},Title,,0,0,0,,{{\\pos({W // 2},{band_top + BAND_H // 2})}}{body}
+{ev}
 """, encoding="utf-8")
 
 

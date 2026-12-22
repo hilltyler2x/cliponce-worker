@@ -1,0 +1,31 @@
+name: Own stream clips
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  id-token: write   # brand list from cliponce.vercel.app
+concurrency:
+  group: own-streams
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      EXTRA_PIP: faster-whisper ai-edge-litert numpy
+      TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+      TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: bash .github/workflows/setup.sh
+      - run: bash .github/workflows/judge_setup.sh
+      - run: python own_streams.py
+      - name: Save state
+        if: always()
+        env:
+          SYNC_ONLY: queue.json,seen.json,own_moments.json
+        run: python sync_state.py "own streams $(date -u +%F)"
