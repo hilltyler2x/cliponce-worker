@@ -1,91 +1,5 @@
 [
   {
-    "id": "2026-12-19_tw_ZoReee_VainSeductiveKangaro",
-    "video_id": "2956071729",
-    "source": "https://www.twitch.tv/videos/2956071729",
-    "creator": "ZoReee",
-    "handle": "ZoReee",
-    "start": 7065.0,
-    "end": 7080.0,
-    "kind": "Insane moment",
-    "score": 412,
-    "why": "Insane moment: viewers titled it “I FOUND MY BABY”; 412 views on the viewer clip (0.4 h old)",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "viewers titled it “I FOUND MY BABY”; 412 views on the viewer clip",
-      "score": 2
-    },
-    "viral": 49,
-    "viral_why": "views +16, speed +15, viewer title +10",
-    "caption": "ZoReee's reaction says it all 🤯\nZoReee reacts to something nobody expected\n🎥 Credit: ZoReee (twitch.tv/zoreee)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "ZoReee's reaction says it all",
-    "desc": "ZoReee reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-19",
-    "made_at": 1797711193,
-    "fresh": true,
-    "hook": "DID THAT HAPPEN?",
-    "posted": {
-      "threads": "threads post 18092876309289276",
-      "facebook": "https://www.facebook.com/reel/1880863926259021",
-      "instagram": "instagram media 18102349784692373"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_VainSeductiveKangaro_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_VainSeductiveKangaro.mp4",
-    "sha1": "c1f8fbe412a815ed523a7df061a35edea5b75b41"
-  },
-  {
-    "id": "2026-11-20_tw_Ludwig_BeautifulDaintyMomTw",
-    "video_id": "2934132437",
-    "source": "https://www.twitch.tv/videos/2934132437",
-    "creator": "Ludwig",
-    "handle": "Ludwig",
-    "start": 6839.0,
-    "end": 6883.2,
-    "kind": "Insane moment",
-    "score": 381,
-    "why": "381 views in 1.6 h on the Twitch clip of this moment: And they call the game woke",
-    "caption": "What did Ludwig just do? 🎮\n“American made what happened to that concept nowadays? Everything's being made overseas. Th”\n🎥 Credit: Ludwig (twitch.tv/ludwig)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did Ludwig just do?",
-    "created": "2026-11-20",
-    "made_at": 1795133586,
-    "fresh": true,
-    "hook": "What did Ludwig just do?",
-    "posted": {
-      "threads": "threads post 17930609304435539"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_Ludwig_BeautifulDaintyMomTw_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_Ludwig_BeautifulDaintyMomTw.mp4",
-    "namehook": true
-  },
-  {
-    "id": "2026-11-20_tw_PENTA_SuperOilyTeaRickroll",
-    "video_id": "2932677749",
-    "source": "https://www.twitch.tv/videos/2932677749",
-    "creator": "PENTA",
-    "handle": "PENTA",
-    "start": 20271.0,
-    "end": 20308.6,
-    "kind": "Insane moment",
-    "score": 302,
-    "why": "302 views in 0.7 h on the Twitch clip of this moment: Penta Channels MoonMoon",
-    "caption": "What did PENTA just do? 🎮\n“Okay, it's fine. Just let me fucking take my bills to fucking calm down”\n🎥 Credit: PENTA (twitch.tv/penta)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did PENTA just do?",
-    "created": "2026-11-20",
-    "made_at": 1795134992,
-    "fresh": true,
-    "hook": "What did PENTA just do?",
-    "posted": {
-      "threads_fails": 3,
-      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_PENTA_SuperOilyTeaRickroll_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_PENTA_SuperOilyTeaRickroll.mp4",
-    "namehook": true
-  },
-  {
     "id": "2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi",
     "video_id": "2956071729",
     "source": "https://www.twitch.tv/videos/2956071729",
@@ -801,7 +715,9 @@
     "posted": {
       "instagram": "instagram media 17913143295599274",
       "facebook": "https://www.facebook.com/reel/1689072582890693",
-      "threads": "pending"
+      "threads": "pending",
+      "youtube": "submitted (unconfirmed)",
+      "tiktok": "submitted (unconfirmed)"
     },
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
     "game": "",
@@ -9184,5 +9100,75 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_zackrawrr_JazzyOptimisticMacar_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_zackrawrr_JazzyOptimisticMacar.mp4",
     "namehook": true
+  },
+  {
+    "id": "2026-12-19_pc_Jev_462043d7f3",
+    "creator": "Jev",
+    "handle": "@Jev",
+    "kind": "Glitch",
+    "source": "GTA 6 glitches make the game better",
+    "caption": "This GTA 6 glitch shouldn't be possible 🤯 Found by Jev 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "What happened to Jev?",
+    "hook": "What happened to Jev?",
+    "namehook": true,
+    "sha1": "462043d7f39a7eac2d9c69035059e7f2fed8bbf0",
+    "from_pc": true,
+    "created": "2026-12-19",
+    "made_at": 1797699391,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-19/2026-12-19_pc_Jev_462043d7f3.mp4",
+    "posted": {
+      "youtube": "skip",
+      "threads": "threads post 18160076236528804",
+      "facebook": "https://www.facebook.com/reel/30072391185712202",
+      "instagram": "instagram media 17958966876281117"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-19/2026-12-19_pc_Jev_462043d7f3_cover.jpg"
+  },
+  {
+    "id": "2026-11-19_pc_Lacy_ff9342d34b",
+    "creator": "Lacy",
+    "handle": "@lacy",
+    "kind": "Clip it",
+    "source": "Lacy (live) 2026-11-19 16:02",
+    "caption": "Chat couldn't believe what Lacy did 🎥 Lacy #GTA6 #GTAVI",
+    "title": "Lacy did what?",
+    "hook": "Lacy did what?",
+    "namehook": true,
+    "sha1": "ff9342d34bf29b4572faa786d7dae830a72652ba",
+    "from_pc": true,
+    "created": "2026-11-19",
+    "made_at": 1795122840,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-11-19/2026-11-19_pc_Lacy_ff9342d34b.mp4",
+    "posted": {
+      "youtube": "skip",
+      "threads": "threads post 18039019769899748"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-11-19/2026-11-19_pc_Lacy_ff9342d34b_cover.jpg"
+  },
+  {
+    "id": "2026-12-19_pc_IGN_23500a4936",
+    "creator": "IGN",
+    "handle": "@IGN",
+    "kind": "Hack / trick",
+    "source": "GTA 6 - The Best Cheats to Have a Good Time",
+    "caption": "GTA 6 trick nobody is talking about 💡 Found by IGN 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "IGN did what?",
+    "hook": "IGN did what?",
+    "namehook": true,
+    "sha1": "23500a4936c95fd9fef0d8dc15c82840ce7fbb73",
+    "from_pc": true,
+    "created": "2026-12-19",
+    "made_at": 1797699444,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-19/2026-12-19_pc_IGN_23500a4936.mp4",
+    "posted": {
+      "youtube": "skip",
+      "instagram": "instagram media 18159090139530384",
+      "threads": "threads post 18106666688374647",
+      "facebook": "https://www.facebook.com/reel/1163677413230944"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-19/2026-12-19_pc_IGN_23500a4936_cover.jpg"
   }
 ]
