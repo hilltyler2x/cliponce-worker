@@ -8,14 +8,17 @@ on:
 run-name: "PC clip ${{ inputs.video_url }}"
 permissions:
   contents: write
+# Each clip gets its own group. GitHub keeps only ONE waiting run per group and cancels the others, so sharing
+# "state" lost 1 or 2 of the 3 clips the PC sends each morning (15 of 33 runs, Dec 10 to 21).
 concurrency:
-  group: state
+  group: ingest-${{ github.run_id }}
   cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
+      SYNC_ONLY: queue.json,seen.json   # never write back a stale copy of the posting ledger or counts
       GH_TOKEN: ${{ github.token }}
       VIDEO_URL: ${{ inputs.video_url }}
       META: ${{ inputs.meta }}

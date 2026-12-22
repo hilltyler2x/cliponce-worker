@@ -8,13 +8,17 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 35
     env:
       TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
       TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+      EXTRA_PIP: faster-whisper
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q requests numpy pillow
-      - run: python lab/funnel.py
+      - run: bash .github/workflows/setup.sh
+      - run: python lab/dry.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: dry, path: dry/ }
