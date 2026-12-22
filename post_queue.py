@@ -408,7 +408,7 @@ def main(argv):
         if STATUS:
             alerts["brands"] = {**(alerts.get("brands") or {}), **{k: {**v, "at": int(time.time())} for k, v in STATUS.items()}}
     save("alerts.json", alerts)
-    save("queue.json", queue[-200:])
+    save("queue.json", queue[-300:])   # same length as sync_state.py keeps, or changes to the oldest clips get lost
     save("post_counts.json", counts)
     return rc
 
