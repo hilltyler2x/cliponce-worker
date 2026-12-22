@@ -7,7 +7,8 @@ Tyler, 2026-12-21: calm talking got clipped, titles did not match, and chat is t
 2. A free local model watches every one of them (cliponce/judge.py). No clear payoff, no clip. A stream can give zero.
 3. The title is written from what was seen, then checked against the clip. No true title, no clip.
 4. The clean look: readable title, no subtitles or cards (cliponce/clean.py).
-Runs in .github/workflows/own_streams.yml, never in the posting job. No Claude, no paid service."""
+5. Clips are held until he presses Post (config own_needs_ok): in practice about half the picks were good enough.
+Runs by hand in .github/workflows/own_streams.yml, never in the posting job; the ticker does not start it yet. No Claude, no paid service."""
 import datetime as dt, os, sys, time
 
 import live
@@ -21,8 +22,8 @@ POST_ON = ("youtube", "tiktok", "instagram", "facebook", "threads", "x")
 
 
 def waiting(queue, bid):
-    """New-style clips of this brand that have not been posted anywhere yet."""
-    return [q for q in queue if q.get("brand") == bid and q.get("picked_by") == "judge" and not q.get("held")
+    """New-style clips of this brand that have not been posted anywhere yet, the ones waiting for his OK too."""
+    return [q for q in queue if q.get("brand") == bid and q.get("picked_by") == "judge"
             and not any((q.get("posted") or {}).get(p) for p in POST_ON)]
 
 
@@ -137,6 +138,8 @@ def scan(brand, user, vod, queue, report):
                 "caption": f"{t['title']}\n{t['line']}\n🎥 twitch.tv/{user['login']}\n#Twitch #Gaming #Streamer", "title": t["title"], "desc": t["line"] or t["title"],
                 "headline_by": "judge", "namehook": True, "created": today(), "made_at": int(time.time()), "fresh": False, "hook": t["hook"],
                 "posted": {}, "brand": bid, "game": "", "past": True}
+        if CONFIG.get("own_needs_ok", True):       # practice 2026-12-22: the model is right about half the time, so he taps Post
+            meta["held"], meta["needs_ok"] = True, True
         if os.environ.get("GITHUB_ACTIONS"):
             from cliponce.publish import host
             if cover:

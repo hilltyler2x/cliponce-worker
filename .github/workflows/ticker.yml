@@ -25,13 +25,11 @@ jobs:
         run: |
           fire() { gh api -X POST "repos/$REPO/actions/workflows/$1/dispatches" -f ref=main >/dev/null && echo "$(date -u +%H:%M) started $1" || echo "could not start $1"; }
           end=$(( $(date +%s) + 330*60 ))
-          last_auto=0; last_live=0; last_post=""; last_stats=""; last_own=0
+          last_auto=0; last_live=0; last_post=""; last_stats=""
           while [ "$(date +%s)" -lt "$end" ]; do
             now=$(date +%s); h=$(date -u +%H); m=$(date -u +%M)
             if [ $((now - last_auto)) -ge 1800 ]; then fire autopilot.yml; last_auto=$now; fi
             if [ $((now - last_live)) -ge 900 ]; then fire live.yml; last_live=$now; fi
-            # Tyler's own streams: watching one takes a while, so it has its own job every 3 hours (own_streams.py)
-            if [ $((now - last_own)) -ge 10800 ]; then fire own_streams.yml; last_own=$now; fi
             # posting: every hour; each brand only posts inside its own hours (10 AM to 10 PM New York by default),
             # with its own daily caps and spacing, so hourly checks never mean more posts.
             # audience stats for the earnings dashboard: once a day at 13 UTC (8 AM New York)

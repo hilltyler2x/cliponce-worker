@@ -2,7 +2,7 @@
 # The free local model that watches moments (cliponce/judge.py): llama.cpp plus Qwen3-VL.
 set -e
 mkdir -p models/llama
-A=${LLAMA_URL:-$(gh api "repos/ggml-org/llama.cpp/releases?per_page=50" --jq '[.[].assets[]|select(.name|test("ubuntu-x64\\.(tar\\.gz|zip)$"))|.browser_download_url][0]')}
+A=${LLAMA_URL:-https://github.com/ggml-org/llama.cpp/releases/download/b13590/llama-b13590-bin-ubuntu-x64.tar.gz}   # pinned: newest one tested
 echo "llama.cpp $A"
 curl -sSfL --retry 3 -o /tmp/llama.pkg "$A"
 case "$A" in *.zip) unzip -q /tmp/llama.pkg -d models/llama;; *) tar xzf /tmp/llama.pkg -C models/llama;; esac

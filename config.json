@@ -113,5 +113,6 @@
   "own_listen_top": 8,
   "own_skim_top": 10,
   "own_per_stream": 4,
-  "own_keep_ready": 8
+  "own_keep_ready": 8,
+  "own_needs_ok": true
 }

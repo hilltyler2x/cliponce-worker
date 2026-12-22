@@ -212,7 +212,8 @@ def _light(video, a, b):
 def confirm(video, length, cues, v, viewer=False):
     """Second look, close up, at the seconds around the payoff. The first look sometimes imagines an event between frames,
     and likes the game's own dramatic scenes. `ok` needs: his face on screen, a picture you can see, a real event he is
-    playing (not a story scene or an end screen), and either his own reaction or a viewer who clipped it."""
+    playing (not a story scene or an end screen), and his own reaction, a viewer who clipped it, or a very strong first score
+    (the model often misses how he reacts: he is a calm player)."""
     at = min(max(float(v["payoff_second"]), 0.0), length)
     a, b = max(0.0, at - 7), min(length, at + 7)
     cam, light = find_cam(video, length), _light(video, max(0, at - 4), min(length, at + 4))
@@ -242,7 +243,7 @@ first_second and last_second: where a clip has to start and end so the lead-up a
     c = ask(content, CONFIRM, 700)
     no = [k for k, bad in (("not really there", not c["really_happens"]), ("story scene", c["game_story_scene"]), ("end screen or menu", c["end_screen_or_menu"]),
                            ("needs explaining", not c["clear_without_explaining"]), ("not interesting", not c["interesting_to_strangers"]),
-                           ("he does not react", not (c["he_reacts"] or viewer))) if bad]
+                           ("he does not react", not (c["he_reacts"] or viewer or v["score"] >= 7.5))) if bad]
     c.update(ok=not no, why_not=", ".join(no), light=round(light))
     return c
 
