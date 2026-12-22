@@ -6,7 +6,7 @@ Tyler, 2026-12-22, about a reel that promised a trick and showed a man walking t
 2. New clips: what viewers clipped in GTA 6 streams over the last days, most viewed first. Views only decide what is
    watched first, never what is good. The viewer's own clip is watched, then the same seconds are cut from the broadcast.
 Runs in .github/workflows/page_clips.yml. No Claude, no paid service. Zero clips from a run is fine."""
-import os, random, subprocess, sys, tempfile, time
+import os, random, re, subprocess, sys, tempfile, time
 from pathlib import Path
 
 import numpy as np
@@ -17,6 +17,7 @@ from live import transcribe
 from post_queue import postable, posted_elsewhere
 from twitch_autopilot import RISKY
 
+CRUDE = re.compile(r"\b(suck(ing)? (my|his|your|it)|dicks?|cocks?|pussy|cum(ming)?|blow ?jobs?|horny|jerk(ing)? off)\b", re.I)  # it ends up in big captions
 ASK = ("Rate this 1 to 10.", "Has this happened to you?", "What would you have done?", "Seen anything like this?")
 META = ("instagram", "facebook", "threads")
 
@@ -43,7 +44,7 @@ def look(f, length, creator, queue, report, cid):
     """(verdict, cues, title). title is None when the clip is turned down."""
     cues = transcribe(f)
     said = " ".join(x[2] for x in cues)
-    if is_blocked(said) or RISKY.search(said):
+    if is_blocked(said) or RISKY.search(said) or CRUDE.search(said):
         return {"ok": False, "why_not": "adult or unsafe talk", "score": 0, "what_happens": "", "payoff": ""}, cues, None
     v = page_judge.watch(f, length, cues)
     t = page_judge.title(f, length, cues, v, thumb.pretty_name(creator), recent(queue)) if v["ok"] else None

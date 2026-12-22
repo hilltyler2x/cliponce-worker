@@ -19,6 +19,7 @@ jobs:
       TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }  # newest state, not the state from when a run that had to wait was started
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: bash .github/workflows/setup.sh

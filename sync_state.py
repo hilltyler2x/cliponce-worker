@@ -47,6 +47,9 @@ def merge(name, mine, theirs):
                 by[i] = q
                 order.append(i)
         return [by[i] for i in order][-300:]
+    if name == "page_moments.json":  # a list of verdicts: keep both sides, runs with an old copy must not drop new ones
+        both = {(m.get("id"), m.get("at_time")): m for m in theirs.get("moments", []) + mine.get("moments", [])}
+        return {"moments": sorted(both.values(), key=lambda m: m.get("at_time") or 0)[-300:]}
     if name == "pc_link_jobs.json":
         ids = {j.get("id") for j in mine}
         return ([j for j in theirs if j.get("id") not in ids] + mine)[-50:]
