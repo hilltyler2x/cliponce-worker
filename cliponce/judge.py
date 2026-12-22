@@ -9,6 +9,7 @@ from pathlib import Path
 import requests
 
 from .common import CONFIG, ROOT, log
+from .clean import find_cam
 
 PORT = 8099
 _proc = None
@@ -107,6 +108,11 @@ def watch(video, length, cues, sec=None, viewer_title=""):
     content = [{"type": "text", "text": RULES}]
     for t, b in frames(video, length):
         content += [{"type": "text", "text": f"Frame at {t:.0f}s:"}, {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + b}}]
+    cam = find_cam(video, length)
+    face = _faces(video, cam, 0, length) if cam else None
+    if face:
+        content += [{"type": "text", "text": "His webcam over the whole clip, 8 pictures in order:"},
+                    {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + face}}]
     content.append({"type": "text", "text": f"Sound: {_heard(sec)}.\nWords:\n{transcript(cues)}" +
                     (f"\nA regular viewer saved this moment and called it: {viewer_title}" if viewer_title else "")})
     v = ask(content, VERDICT)
@@ -181,28 +187,63 @@ Put plain talk, story dialogue between game characters and song lyrics last. ord
     return found[:n]
 
 
-CONFIRM = _obj(what_the_frames_show=S, really_happens=B, interesting_to_strangers=B, first_second={"type": "integer", "minimum": 0, "maximum": 90},
+CONFIRM = _obj(his_face=S, he_reacts=B, what_the_frames_show=S, really_happens=B, game_story_scene=B, end_screen_or_menu=B,
+               clear_without_explaining=B, interesting_to_strangers=B, first_second={"type": "integer", "minimum": 0, "maximum": 90},
                last_second={"type": "integer", "minimum": 0, "maximum": 90})
 
 
-def confirm(video, length, cues, v):
-    """Second look, close up, at the seconds around the payoff. The first look sometimes imagines an event between frames."""
+def _faces(video, cam, a, b, n=8):
+    """His webcam at n moments, tiled into one picture, so a small face in the corner is big enough to read."""
+    x, y, w, h = (int(v) // 2 * 2 for v in cam)
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d) / "f.jpg"
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{a:.2f}", "-t", f"{b - a:.2f}", "-i", str(video), "-frames:v", "1",
+                        "-vf", f"fps={n / (b - a):.3f},crop={w}:{h}:{x}:{y},scale=256:-2,tile=4x2", "-q:v", "3", str(p)])
+        return base64.b64encode(p.read_bytes()).decode() if p.exists() else None
+
+
+def _light(video, a, b):
+    """Average brightness 0-255 of the middle of the picture: a night scene nobody can follow is no clip."""
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{a:.2f}", "-t", f"{b - a:.2f}", "-i", str(video),
+                        "-vf", "fps=2,crop=iw/2:ih*0.8,scale=32:32,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
+    return sum(r) / len(r) if r else 0.0
+
+
+def confirm(video, length, cues, v, viewer=False):
+    """Second look, close up, at the seconds around the payoff. The first look sometimes imagines an event between frames,
+    and likes the game's own dramatic scenes. `ok` needs: his face on screen, a picture you can see, a real event he is
+    playing (not a story scene or an end screen), and either his own reaction or a viewer who clipped it."""
     at = min(max(float(v["payoff_second"]), 0.0), length)
     a, b = max(0.0, at - 7), min(length, at + 7)
+    cam, light = find_cam(video, length), _light(video, max(0, at - 4), min(length, at + 4))
+    if not cam or light < CONFIG.get("own_min_light", 28):
+        return {"ok": False, "why_not": "no face cam" if not cam else "too dark to follow", "light": round(light)}
     content = []
     for t, p in frames(video, length, n=10, a=a, b=b):
         content += [{"type": "text", "text": f"{t:.0f}s:"}, {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + p}}]
+    face = _faces(video, cam, a, b)
+    if face:
+        content += [{"type": "text", "text": "His webcam over the same seconds, in order:"},
+                    {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + face}}]
     content.append({"type": "text", "text": f"""Someone claims this happens in a gaming stream around second {at:.0f}: {v['payoff']}
 They describe the clip as: {v['what_happens']}
 Words said (speech recognition, streamer and game mixed):
 {transcript(cues)}
 Do not trust them. Go only by these close up frames and the words.
+his_face: what his webcam face does over these seconds, a few words.
+he_reacts: true only when his face clearly changes (mouth open, laughing, eyes wide, leaning) or HE says something surprised, angry or funny about it. A calm face the whole time is false.
 what_the_frames_show: one sentence.
 really_happens: true only when you can see or hear the claimed thing yourself.
+game_story_scene: true when the game is playing its own scene: film-like close camera, characters acting and talking with subtitles, no map in the corner. False when he is driving, fighting or running with the normal camera behind his character, even if a subtitle shows.
+end_screen_or_menu: true when a menu, map, loading or "stream ending" screen fills these seconds.
+clear_without_explaining: true when someone who sees only this, with no story told to them, gets it at once.
 interesting_to_strangers: true only when it is funny, shocking or impressive to someone who does not know him. An ordinary fight, drive, talk or story scene is false.
 first_second and last_second: where a clip has to start and end so the lead-up and the reaction are both in it."""})
-    c = ask(content, CONFIRM, 500)
-    c["ok"] = c["really_happens"] and c["interesting_to_strangers"]
+    c = ask(content, CONFIRM, 700)
+    no = [k for k, bad in (("not really there", not c["really_happens"]), ("story scene", c["game_story_scene"]), ("end screen or menu", c["end_screen_or_menu"]),
+                           ("needs explaining", not c["clear_without_explaining"]), ("not interesting", not c["interesting_to_strangers"]),
+                           ("he does not react", not (c["he_reacts"] or viewer))) if bad]
+    c.update(ok=not no, why_not=", ".join(no), light=round(light))
     return c
 
 
@@ -225,12 +266,12 @@ def title(video, length, cues, verdict, name, recent=(), viewer_title=""):
     pics = [{"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + b}} for _, b in frames(video, length, n=6)]
     facts = (f"What happens: {verdict['what_happens']}\nThe payoff: {verdict['payoff']}\nWords (speech recognition, streamer and game mixed):\n{transcript(cues)}" +
              (f"\nA regular viewer called it: {viewer_title}" if viewer_title else ""))
-    tried = []
-    for _ in range(3):
+    tried, wrong = [], ""
+    for _ in range(4):
         a = ask(pics + [{"type": "text", "text": f"""These frames are from one short clip of the streamer {name}.
 {facts}
 Write its title. It is posted on his own channel, so write as him: "I" and "my" are fine for what he does.
-Say it like you would tell a friend what happened, in simple words. Never describe the picture like a camera ("character", "streamer", "video game", "a man enters").
+Say it like you would tell a friend what happened, in simple words. Never describe the picture like a camera ("character", "streamer", "video game", "a man enters"). What happens to the person he plays happens to "me".
 Good: "She just watched me get beat up". "I stole the wrong car". "He pulled a bat on me". "The door was a trap".
 Bad: "Woman attacks man" (a caption, no feeling). "Knife kill in kitchen" (flat). "This was wild" (says nothing).
 event: the thing that happens, in one plain sentence.
@@ -238,12 +279,13 @@ screen_title: 3 to 7 words shown on the video, under 34 letters. It makes people
 post_title: the same moment told a little fuller, under 60 letters, a full sentence with a capital first letter.
 description: one plain sentence, as him.
 No emoji, no hashtags, no dashes, no game name, no swearing. Never vague hype like "this went wrong" or "chat went wild".
-Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}"""}], TITLE, 500)
+Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}{wrong}"""}], TITLE, 500)
         hook, post, line = _tidy(a["screen_title"], 38), _tidy(a["post_title"], 70), _tidy(a["description"], 160)
         tried += [a["screen_title"], a["post_title"]]
         if len(hook.split()) < 2 or len(post) < 8 or BANNED.search(hook) or BANNED.search(post):
             continue
-        c = ask(pics + [{"type": "text", "text": f"""Check a clip title before it is posted. Be suspicious.
+        c = ask(pics + [{"type": "text", "text": f"""Check a clip title before it is posted. The streamer posts it himself: "I", "me" and "my" mean him or the person he plays in the game, and that is correct.
+Small differences in wording are fine. A title is false when the main thing it says did not happen, or happened to someone else.
 {facts}
 Title on the video: {hook}
 Title of the post: {post}
@@ -252,5 +294,6 @@ title_is_true: true only when both titles say what really happens.
 stranger_understands_it: true when someone who never watched him gets what it means."""}], CHECK, 400)
         if c["title_is_true"] and c["stranger_understands_it"]:
             return {"hook": hook.upper(), "title": post, "line": line, "by": "judge"}
+        wrong = f"\nThe last try was turned down: {c['what_is_wrong'][:200]}"
         log("title turned down:", hook, "|", post, "|", c["what_is_wrong"][:150])
     return None

@@ -73,11 +73,9 @@ def trim(c, cues, v, look):
     """[start, end] in the source, 12 to 38 s: opens on a sentence shortly before the payoff, ends just after the reaction."""
     L = c["end"] - c["start"]
     at = min(max(float(v["payoff_second"]), 3.0), L - 2)
-    if look["last_second"] > at:                    # the close look says how long the reaction runs
-        at = min(float(look["last_second"]), at + 10, L - 2)
-    s = max(0.0, min(at - 14, max(look["first_second"] - 2, at - 28)))
+    s = max(0.0, min(at - 9, max(look["first_second"] - 2, at - 22)))
     s = max([x[0] - .2 for x in cues if x[0] <= s + 5 and x[0] >= s] + [s])
-    e = min(L, at + 7)
+    e = min(L, max(at + 4, min(float(look["last_second"]) + 1, at + 8)))     # long enough for the reaction, no dead tail
     e = min(L, next((x[1] + .6 for x in cues if x[0] <= e < x[1] and x[1] - e < 5), e))
     if e - s < 12:
         s = max(0.0, e - 12)
@@ -104,12 +102,12 @@ def scan(brand, user, vod, queue, report):
         look = None
         if v["score"] >= CONFIG.get("own_min_score", 7):
             try:
-                look = judge.confirm(f, c["end"] - c["start"], cues, v)
+                look = judge.confirm(f, c["end"] - c["start"], cues, v, bool(c["viewer"]))
             except Exception as e:
                 log("second look failed", tag, str(e)[-200:])
             log("second look:", look)
         log(f"judge {v['score']} {tag} {c['viewer']!r}: {v['what_happens'][:160]} | payoff: {v['payoff'][:100]}")
-        report.append({"vod": vid, "at": int(c["at"]), "start": int(c["start"]), "score": v["score"], "viewer": c["viewer"], "what": v["what_happens"][:200], "payoff": v["payoff"][:120], "second_look": bool(look and look["ok"]), "at_time": int(time.time())})
+        report.append({"vod": vid, "at": int(c["at"]), "start": int(c["start"]), "score": v["score"], "viewer": c["viewer"], "what": v["what_happens"][:200], "payoff": v["payoff"][:120], "second_look": bool(look and look["ok"]), "why_not": (look or {}).get("why_not", ""), "at_time": int(time.time())})
         if look and look["ok"]:
             good.append((v["score"], c, cues, v, look))
     good.sort(key=lambda g: -g[0])

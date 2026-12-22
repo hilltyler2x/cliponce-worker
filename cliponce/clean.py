@@ -48,6 +48,40 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """, encoding="utf-8")
 
 
+def find_cam(src, length, samples=14):
+    """The webcam box (x, y, w, h), or None. detect_facecam misses it when the game is dark or red, so then look again
+    at the side columns alone, enlarged and without its contrast step."""
+    cam = detect_facecam(src, length)
+    if cam:
+        return cam
+    import cv2
+    det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    cap = cv2.VideoCapture(str(src))
+    fw, fh = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)), int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+    if not fw or fw < fh * 1.2:
+        return None
+    k, col, hits = 1080 / fh, int(fw * .3), []
+    for i in range(samples):
+        cap.set(cv2.CAP_PROP_POS_MSEC, 1000 * length * (i + .5) / samples)
+        ok, fr = cap.read()
+        if not ok:
+            continue
+        for x0 in (0, fw - col):
+            g = cv2.resize(cv2.cvtColor(fr[:, x0:x0 + col], cv2.COLOR_BGR2GRAY), None, fx=k, fy=k, interpolation=cv2.INTER_CUBIC)
+            hits += [(x0 + x / k, y / k, w / k, h / k) for x, y, w, h in det.detectMultiScale(g, 1.08, 5, minSize=(60, 60), maxSize=(420, 420))]
+    cap.release()
+    near = lambda a, b: abs(a[0] + a[2] / 2 - b[0] - b[2] / 2) < fw * .04 and abs(a[1] + a[3] / 2 - b[1] - b[3] / 2) < fh * .06
+    best = max(([h for h in hits if near(h, m)] for m in hits), key=len, default=[])
+    if len(best) < samples * .4:
+        return None
+    x, y, w, h = (sorted(b[i] for b in best)[len(best) // 2] for i in range(4))
+    # Same proportions around the face as detect_facecam: a wide panel with the head in the upper middle.
+    H_, W_ = h * 2.0, h * 2.0 * W / CAM_H
+    X, Y = min(max(0, x + w / 2 - W_ / 2), fw - W_), min(max(0, y + h / 2 - H_ * .45), fh - H_)
+    log(f"facecam found on the second try at ({X:.0f}, {Y:.0f}, {W_:.0f}, {H_:.0f})")
+    return int(X), int(Y), int(W_), int(H_)
+
+
 def _size(src):
     r = run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(src)])
     return [int(x) for x in re.findall(r"\d+", r.stdout)[:2]]
@@ -58,7 +92,7 @@ def render(src, out, title, length, cam="auto"):
     fw, fh = _size(src)
     if cam == "auto":
         try:
-            cam = detect_facecam(src, length)
+            cam = find_cam(src, length)
         except Exception as e:
             log("facecam check skipped:", e)
             cam = None
