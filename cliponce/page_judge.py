@@ -14,7 +14,7 @@ VERDICT = _obj(what_happens=S, payoff=S, payoff_second={"type": "integer", "mini
                only_talked_about=B, nothing_special=B, needs_the_full_video=B, nudity_or_sexual=B, strength=N, stranger_would_share=N)
 
 RULES = """You pick clips for a GTA 6 page. Strangers scrolling past must see at once what is going on and be glad they watched.
-Most moments are NOT clips. Walking, driving normally, riding a scooter normally, menus, shopping, calm talk, story scenes and someone only TALKING about a trick are not clips.
+Most moments are NOT clips. Walking, driving normally, riding a scooter normally, menus, shopping, calm talk, story scenes and someone only TALKING about a trick are not clips. Punching, kicking, shooting or robbing someone is ordinary play in this game, also with blood, unless something unexpected or funny comes out of it.
 A clip needs ONE clear payoff that is visible on screen:
 - something goes badly or absurdly wrong, a wild crash or stunt, a glitch you can see, a scare, a really funny moment, or
 - a useful trick or hidden thing where the clip both SAYS what to do and SHOWS the result.
