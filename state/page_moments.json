@@ -89,6 +89,66 @@
       "why_not": "",
       "title": "Nadia gets blown up after opening the door",
       "at_time": 1797968067
+    },
+    {
+      "id": "BlitheFaintTardigradeTBCheesePull-VtJSfFpAYZb5kA_H",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer reacts with surprise as a character in GTA 6 walks out onto a balcony. The character then turns around and walks back inside.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1797972836
+    },
+    {
+      "id": "TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character rides a scooter while holding a gun. She then gets launched into the air and crashes through a parking garage, ending with a 'wasted' screen.",
+      "payoff": "The character is launched into the air and crashes through a parking garage, ending with a 'wasted' screen.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1797973036
+    },
+    {
+      "id": "ImportantFastBurritoPMSTwin-ZkuxxRsXUE76IPs2",
+      "ok": true,
+      "score": 8.5,
+      "what": "A character walks up to a row of scooters, tries to jump on one, and then launches himself into the air, flying over the street. He crashes down and dies.",
+      "payoff": "The character flies high into the air after jumping on a scooter, then crashes and dies.",
+      "why_not": "",
+      "title": "The character jumps on a scooter and soars into the sky",
+      "at_time": 1797973501
+    },
+    {
+      "id": "TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player flies a small plane through a forested area. The plane crashes into trees and lands upside down on a dirt road.",
+      "payoff": "The plane crashes and lands upside down on a dirt road.",
+      "why_not": "",
+      "title": "The plane crashes and lands upside down on a dirt road",
+      "at_time": 1797974136
+    },
+    {
+      "id": "CoweringScaryBadgerDoritosChip-16C6XRLcTIcvzyfT",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman in a yoga class stands up and starts talking about her son being a 'cougar fan' and paying for tickets. Another woman in the class reacts with shock and calls her a 'peach bitch'.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1797974524
+    },
+    {
+      "id": "IgnorantVastJuiceKlappa-3FJAuAXBElMjjhj2",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player drives a car at night on a highway. The car suddenly flips over and crashes, leaving the player stranded.",
+      "payoff": "The car flips over and crashes.",
+      "why_not": "",
+      "title": "The car flips over and crashes on the highway",
+      "at_time": 1797975004
     }
   ]
 }
