@@ -6376,5 +6376,15 @@
     "by": "pc",
     "id": "2026-12-20_tw_Jynxzi_CarelessCrackyDelica_fd5a88",
     "at": "2026-12-22T17:22:35Z"
+  },
+  "e95eb3f2906b5b08f0b423892b762a1a0a139354:facebook": {
+    "ref": "pending",
+    "by": "cloud schedule",
+    "id": "2026-12-22_tw_Stormfall33_ProudHomelyPuddingTh",
+    "moment": [
+      "2964254141",
+      12517.0
+    ],
+    "at": "2026-12-22T17:22:48Z"
   }
 }
