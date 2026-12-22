@@ -148,9 +148,36 @@ best_line: copy the single best line with its [second]. why: a few words. streng
         at = float(m.group(1)) if m else a + span / 2
         if a - 5 <= at <= a + span + 5 and r["strength"] >= 5:
             out.append({"at": at, "strength": r["strength"], "why": (r["best_line"] + " | " + r["why"])[:200]})
-    out.sort(key=lambda m: -m["strength"])
-    log(f"skim: {len(out)} places worth a look in the words")
-    return out[:n]
+    log(f"skim: {len(out)} places worth a look in the words, strengths {sorted((m['strength'] for m in out), reverse=True)[:40]}")
+    return _best(sorted(out, key=lambda m: -m["strength"])[:48], n)
+
+
+def _best(found, n):
+    """The model rates two minutes at a time too kindly, so many places tie. Let them compete, 8 at a time."""
+    while len(found) > n:
+        left = []
+        for g in (found[i::-(-len(found) // 8)] for i in range(-(-len(found) // 8))):
+            keep = max(1, -(-len(g) // 2))
+            if len(g) == 1:
+                left += g
+                continue
+            lines = "\n".join(f"{i + 1}. {m['why']}" for i, m in enumerate(g))
+            try:
+                r = ask([{"type": "text", "text": f"""Lines from a gaming stream, each with a note:
+{lines}
+
+Which would make the best short funny or shocking clip for strangers? Prefer panic, crashes, deaths, real laughing and roasts by the streamer.
+Put plain talk, story dialogue between game characters and song lyrics last. order: every number, best first."""}],
+                        _obj(order={"type": "array", "items": {"type": "integer", "minimum": 1, "maximum": len(g)}, "minItems": 1, "maxItems": len(g)}), 200)
+                best = list(dict.fromkeys(r["order"]))[:keep]
+            except Exception as e:
+                log("skim ranking:", str(e)[-150:])
+                best = range(1, keep + 1)
+            left += [g[i - 1] for i in best]
+        if len(left) >= len(found):
+            break
+        found = left
+    return found[:n]
 
 
 CONFIRM = _obj(what_the_frames_show=S, really_happens=B, interesting_to_strangers=B, first_second={"type": "integer", "minimum": 0, "maximum": 90},

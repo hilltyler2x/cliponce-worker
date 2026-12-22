@@ -4,14 +4,14 @@ on:
     branches: [claude/project-thread-315664]
     paths: ["lab/dry.py"]
 permissions: { contents: write, models: read }
-concurrency: { group: dry, cancel-in-progress: true }
+concurrency: { group: dry2, cancel-in-progress: true }
 jobs:
   lab:
     runs-on: ubuntu-latest
     timeout-minutes: 240
     strategy:
       fail-fast: false
-      matrix: { vod: ["2953915125", "2947282479", "2953000307", "2960463375", "2939748134", "2934275468"] }
+      matrix: { vod: ["2960463375", "2953915125"] }
     env:
       GH_TOKEN: ${{ github.token }}
       GITHUB_TOKEN: ${{ github.token }}

@@ -26,8 +26,8 @@ def waiting(queue, bid):
             and not any((q.get("posted") or {}).get(p) for p in POST_ON)]
 
 
-def candidates(vod, user_id, work):
-    """[{start, end, at, viewer, heard}] worth watching in one broadcast."""
+def viewer_moments(vod, user_id):
+    """Moments of this broadcast that a viewer clipped, with a little room around them."""
     dur, vid = _secs(vod["duration"]), vod["id"]
     out = []
     end = (dt.datetime.strptime(vod["created_at"], "%Y-%m-%dT%H:%M:%SZ") + dt.timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -41,6 +41,13 @@ def candidates(vod, user_id, work):
         if any(abs(b - m["at"]) < 40 for m in out):
             continue
         out.append({"start": max(0.0, a - 4), "end": min(dur, b + 5), "at": b, "viewer": c.get("title") or "", "heard": None})
+    return out
+
+
+def candidates(vod, user_id, work):
+    """[{start, end, at, viewer, heard}] worth watching in one broadcast."""
+    dur, vid = _secs(vod["duration"]), vod["id"]
+    out = viewer_moments(vod, user_id)
     tmpl = work / f"{vid}_audio"
     run(ytdlp_base() + ["-f", "audio_only/Audio_Only/ba/worst", "-o", str(tmpl) + ".%(ext)s", f"https://www.twitch.tv/videos/{vid}"], timeout=2700)
     f = next(iter(work.glob(f"{vid}_audio.*")))
@@ -162,7 +169,8 @@ def main():
             if not todo:
                 log(f"{brand['name']}: every saved stream has been watched")
                 continue
-            vod = todo[0]
+            # Newest first, but take turns among the newest 3: if one stream keeps crashing the runner, it cannot block the rest.
+            vod = todo[int(os.environ.get("GITHUB_RUN_NUMBER") or 0) % min(3, len(todo))]
             log(f"--- {brand['name']}: watching {vod['id']} ({vod['duration']}, {vod['created_at'][:10]})")
             made = scan(brand, user, vod, queue, report["moments"])
             seen["own:" + vod["id"]] = today()
