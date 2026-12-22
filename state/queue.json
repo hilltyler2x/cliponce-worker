@@ -1,35 +1,5 @@
 [
   {
-    "id": "2026-12-14_tw_caseoh__v2954414925_10130_630ea7",
-    "video_id": "2954414925",
-    "source": "https://www.twitch.tv/videos/2954414925",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 10124.0,
-    "end": 10182.0,
-    "kind": "Insane moment",
-    "score": 1821,
-    "why": "Past stream: 1821 views on a viewer clip",
-    "caption": "This went sideways quickly 🎮\nCaseOh reacts live on stream\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "This went sideways quickly",
-    "desc": "CaseOh reacts live on stream",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-14",
-    "made_at": 1797208781,
-    "fresh": false,
-    "hook": "ONE OF THOSE DAYS",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__v2954414925_10130_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__v2954414925_10130_630ea7.mp4"
-  },
-  {
     "id": "2026-12-14_tw_caseoh__v2954414925_1137_630ea7",
     "video_id": "2954414925",
     "source": "https://www.twitch.tv/videos/2954414925",
@@ -9103,5 +9073,34 @@
     "game": "GTA 6",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__VastCheerfulDragonOh_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__VastCheerfulDragonOh_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-14_tw_caseoh__HyperPlainPrariedogB_630ea7",
+    "video_id": "2955323009",
+    "source": "https://www.twitch.tv/videos/2955323009",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 11096.0,
+    "end": 11154.0,
+    "kind": "Insane moment",
+    "score": 29,
+    "why": "29 views in 20.6 h on the Twitch clip of this moment: pizza",
+    "caption": "CaseOh tried to rob the wrong place 🎮\nCaseOh goes after some quick cash in Games + Demos\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#GamesDemos #Twitch #Gaming",
+    "title": "CaseOh tried to rob the wrong place",
+    "desc": "CaseOh goes after some quick cash in Games + Demos",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-14",
+    "made_at": 1797208648,
+    "fresh": true,
+    "hook": "THIS ROBBERY WAS SLOPPY",
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "Games + Demos",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__HyperPlainPrariedogB_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__HyperPlainPrariedogB_630ea7.mp4"
   }
 ]
