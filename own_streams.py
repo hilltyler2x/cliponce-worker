@@ -34,10 +34,13 @@ def candidates(vod, user_id, work):
     for c in twitch.get("/clips", broadcaster_id=user_id, started_at=vod["created_at"], ended_at=end, first=100):
         if str(c.get("video_id")) != str(vid) or c.get("vod_offset") is None or is_blocked(c.get("title")) or RISKY.search(c.get("title") or ""):
             continue
-        a, n = float(c["vod_offset"]), float(c.get("duration") or 25)
-        if any(abs(a - m["at"]) < 40 for m in out):
+        # Twitch's vod_offset is where the clip ENDS in the broadcast (checked by matching the sound of 13 clips,
+        # 2026-12-22). Reading it as the start cut the video right after the moment people clipped.
+        n = min(float(c.get("duration") or 25), 60)
+        a, b = max(0.0, float(c["vod_offset"]) - n), float(c["vod_offset"])
+        if any(abs(b - m["at"]) < 40 for m in out):
             continue
-        out.append({"start": max(0.0, a - 6), "end": min(dur, a + min(n, 45) + 4), "at": a, "viewer": c.get("title") or "", "heard": None})
+        out.append({"start": max(0.0, a - 4), "end": min(dur, b + 5), "at": b, "viewer": c.get("title") or "", "heard": None})
     tmpl = work / f"{vid}_audio"
     run(ytdlp_base() + ["-f", "audio_only/Audio_Only/ba/worst", "-o", str(tmpl) + ".%(ext)s", f"https://www.twitch.tv/videos/{vid}"], timeout=2700)
     f = next(iter(work.glob(f"{vid}_audio.*")))
@@ -59,13 +62,13 @@ def section(vid, a, b, dest, height):
     return dest
 
 
-def trim(c, cues, v):
+def trim(c, cues, v, look):
     """[start, end] in the source, 12 to 38 s: opens on a sentence shortly before the payoff, ends just after the reaction."""
     L = c["end"] - c["start"]
     at = min(max(float(v["payoff_second"]), 3.0), L - 2)
-    if c["heard"]:
-        at = max(at, c["at"] - c["start"])          # the reaction we heard is always inside the clip
-    s = max(0.0, at - 16)
+    if look["last_second"] > at:                    # the close look says how long the reaction runs
+        at = min(float(look["last_second"]), at + 10, L - 2)
+    s = max(0.0, min(at - 14, max(look["first_second"] - 2, at - 28)))
     s = max([x[0] - .2 for x in cues if x[0] <= s + 5 and x[0] >= s] + [s])
     e = min(L, at + 7)
     e = min(L, next((x[1] + .6 for x in cues if x[0] <= e < x[1] and x[1] - e < 5), e))
@@ -91,16 +94,23 @@ def scan(brand, user, vod, queue, report):
         except Exception as e:
             log("could not judge", tag, str(e)[-300:])
             continue
-        log(f"judge {v['score']} {tag} {c['viewer']!r}: {v['what_happens'][:160]} | payoff: {v['payoff'][:100]}")
-        report.append({"vod": vid, "at": int(c["at"]), "start": int(c["start"]), "score": v["score"], "viewer": c["viewer"], "what": v["what_happens"][:200], "at_time": int(time.time())})
+        look = None
         if v["score"] >= CONFIG.get("own_min_score", 7):
-            good.append((v["score"], c, cues, v))
+            try:
+                look = judge.confirm(f, c["end"] - c["start"], cues, v)
+            except Exception as e:
+                log("second look failed", tag, str(e)[-200:])
+            log("second look:", look)
+        log(f"judge {v['score']} {tag} {c['viewer']!r}: {v['what_happens'][:160]} | payoff: {v['payoff'][:100]}")
+        report.append({"vod": vid, "at": int(c["at"]), "start": int(c["start"]), "score": v["score"], "viewer": c["viewer"], "what": v["what_happens"][:200], "payoff": v["payoff"][:120], "second_look": bool(look and look["ok"]), "at_time": int(time.time())})
+        if look and look["ok"]:
+            good.append((v["score"], c, cues, v, look))
     good.sort(key=lambda g: -g[0])
     made = 0
-    for sc, c, cues, v in good:
+    for sc, c, cues, v, look in good:
         if made >= CONFIG.get("own_per_stream", 4):
             break
-        s, e = trim(c, cues, v)
+        s, e = trim(c, cues, v, look)
         a, b = c["start"] + s, c["start"] + e
         name = f"{today()}_tw_{safe_name(who, 24)}_o{vid}_{int(a)}_{bid[:6]}"
         try:

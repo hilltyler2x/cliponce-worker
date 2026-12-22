@@ -16,6 +16,6 @@ finally:
     (W / "res.json").write_text(json.dumps({"q": q, "rep": rep}))
     for r in rep: print("REP", json.dumps(r))
     for r in q: print("CLIP", json.dumps(r))
-    keep = [f"{r['vod']}_{int(r['start'])}.mp4" for r in rep if r["score"] >= 4]
+    keep = [f"{r['vod']}_{int(r['start'])}.mp4" for r in rep if r["score"] >= 5]
     subprocess.run(f"cd {W} && tar cf /tmp/dry{v['id']}.tar res.json *_tw_*.mp4 *_tw_*.jpg {' '.join(keep)}", shell=True)
     print(subprocess.run(f"gh release create dry-{v['id']} --draft --title dry{v['id']} --notes lab /tmp/dry{v['id']}.tar -R hilltyler2x/cliponce-worker", shell=True, capture_output=True, text=True))

@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 240
     strategy:
       fail-fast: false
-      matrix: { vod: ["2953915125", "2947282479", "2953000307", "2960463375"] }
+      matrix: { vod: ["2953915125", "2947282479", "2953000307", "2960463375", "2939748134", "2934275468"] }
     env:
       GH_TOKEN: ${{ github.token }}
       GITHUB_TOKEN: ${{ github.token }}
