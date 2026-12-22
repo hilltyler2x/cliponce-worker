@@ -7083,7 +7083,10 @@
     "made_at": 1796953965,
     "fresh": false,
     "hook": "HOW DID THIS HAPPEN?",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)",
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
@@ -7188,7 +7191,10 @@
     "made_at": 1797293543,
     "fresh": true,
     "hook": "WHAT WAS THAT?",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "Not My Dad",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__FamousTemperedShrewD_630ea7_cover.jpg",
@@ -7214,7 +7220,10 @@
     "made_at": 1797293755,
     "fresh": true,
     "hook": "THE HEIST WENT WRONG",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "Not My Dad",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__HandsomeStrongHorser_630ea7_cover.jpg",
@@ -7240,7 +7249,10 @@
     "made_at": 1797293886,
     "fresh": false,
     "hook": "NOBODY EXPECTED THIS",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
@@ -7267,7 +7279,10 @@
     "made_at": 1797293964,
     "fresh": false,
     "hook": "IT ONLY GOT WORSE",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
