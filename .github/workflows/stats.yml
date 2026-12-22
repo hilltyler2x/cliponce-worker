@@ -5,7 +5,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: state
+  group: stats
   cancel-in-progress: false
 jobs:
   run:
