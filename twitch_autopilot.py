@@ -52,6 +52,19 @@ def hold_old(queue, bid):
         log(f"held back {n} old clips")
 
 
+def hold_unwatched(queue):
+    """Tyler 2026-12-22 ("THIS IS A TERRIBLE CLIP"): this picker matches words and view counts and never looks at the
+    video, so "Scooter Trick Jumps" went out as a man walking to a scooter. Clips of the main page it made that have not
+    been posted anywhere are held once, never deleted. The Post button on the account page still posts one."""
+    n = 0
+    for q in queue:
+        if (q.get("brand") or "default") == "default" and "_tw_" in str(q.get("id")) and q.get("picked_by") != "judge" \
+                and not q.get("posted") and not q.get("watch_checked"):
+            q["watch_checked"], q["held"], n = True, True, n + 1
+    if n:
+        log(f"held back {n} clips nobody watched")
+
+
 def main():
     if not twitch.has_keys():
         log("twitch: no TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET saved yet, skipping")
@@ -69,6 +82,11 @@ def main():
             continue
         if not brand.get("legacy") and not brand.get("game") and not brand.get("creators"):
             log(f"{brand['name']}: no game or creators set yet, skipping")
+            continue
+        if brand.get("legacy") and CONFIG.get("page_picker_paused"):
+            log(f"{brand['name']}: Twitch picker is off until it can watch the clips it picks")
+            hold_unwatched(queue)
+            save("queue.json", queue)
             continue
         try:
             run_brand(brand, seen, queue)
