@@ -3481,7 +3481,9 @@
     "hook": "ohnePixel can't believe this",
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-25/2026-11-25_tw_ohnePixel_CuteBillowingNewtFut_cover.jpg",
-    "namehook": true
+    "namehook": true,
+    "watch_checked": true,
+    "held": true
   },
   {
     "id": "2026-11-26_tw_bender1101_DarlingDifficultLard",
@@ -5910,7 +5912,9 @@
     "hook": "NO WAY",
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_Stormfall33_FrailPoliteSnakeTooS_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_Stormfall33_FrailPoliteSnakeTooS.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_Stormfall33_FrailPoliteSnakeTooS.mp4",
+    "watch_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-07_tw_caseoh__v2948595916_1236_630ea7",
@@ -5967,7 +5971,9 @@
     "hook": "DID THAT HAPPEN?",
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_fuslie_TenuousProtectiveTig_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_fuslie_TenuousProtectiveTig.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_fuslie_TenuousProtectiveTig.mp4",
+    "watch_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-16_tw_caseoh__v2951684585_4539_630ea7",
@@ -7680,7 +7686,9 @@
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_ZoReee_PatientJazzyGarageTr_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-21/2026-11-21_tw_ZoReee_PatientJazzyGarageTr.mp4",
-    "namehook": true
+    "namehook": true,
+    "watch_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-15_pc_Khrazegaming_d357988bb9",
