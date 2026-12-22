@@ -7,7 +7,8 @@ Tyler, 2026-12-21: calm talking got clipped, titles did not match, and chat is t
 2. A free local model watches every one of them (cliponce/judge.py). No clear payoff, no clip. A stream can give zero.
 3. The title is written from what was seen, then checked against the clip. No true title, no clip.
 4. The clean look: readable title, no subtitles or cards (cliponce/clean.py).
-5. Clips are held until he presses Post (config own_needs_ok): in practice about half the picks were good enough.
+5. Clips post by themselves (Tyler 2026-12-22: "Auto post"). When in doubt a moment is skipped: own_min_score 7.5 plus the
+second look. Setting config own_needs_ok to true makes new clips wait for his Post button instead.
 Runs in .github/workflows/own_streams.yml, started by the ticker every 3 hours, never in the posting job. No Claude, no paid service."""
 import datetime as dt, os, sys, time
 
@@ -138,7 +139,7 @@ def scan(brand, user, vod, queue, report):
                 "caption": f"{t['title']}\n{t['line']}\n🎥 twitch.tv/{user['login']}\n#Twitch #Gaming #Streamer", "title": t["title"], "desc": t["line"] or t["title"],
                 "headline_by": "judge", "namehook": True, "created": today(), "made_at": int(time.time()), "fresh": False, "hook": t["hook"],
                 "posted": {}, "brand": bid, "game": "", "past": True}
-        if CONFIG.get("own_needs_ok", True):       # practice 2026-12-22: the model is right about half the time, so he taps Post
+        if CONFIG.get("own_needs_ok"):
             meta["held"], meta["needs_ok"] = True, True
         if os.environ.get("GITHUB_ACTIONS"):
             from cliponce.publish import host
