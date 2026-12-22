@@ -181,8 +181,10 @@ def run_brand(brand, seen, queue):
         try:
             src = None
             if c.get("video_id") and c.get("vod_offset") is not None:
-                start = max(0, float(c["vod_offset"]) - 6)
-                end = start + min(dur + 12, 58)
+                # vod_offset is where the viewer's clip ENDS in the broadcast, not where it starts (checked by matching
+                # the sound of 13 clips, 2026-12-22). Before that every cut began right after the moment.
+                start = max(0, float(c["vod_offset"]) - dur - 6)
+                end = start + min(dur + 12, 66)
                 src_url = f"https://www.twitch.tv/videos/{c['video_id']}"
                 try:
                     # A VOD of a stream that is still live can be very slow; don't let one clip stall the run.
@@ -206,10 +208,12 @@ def run_brand(brand, seen, queue):
                 continue
             # 2026-12-17 (Tyler): only the moments that can go viral, cut down to their best part.
             vs, vnote = viral.score(cues, why, views=c.get("view_count") or 0, vph=c["_vph"])
-            if not viral.good_enough(vs):
+            # Older moments all have many views, so the views alone must not carry one over the line: a filler word
+            # ("missed", "crazy") plus views is not a payoff the title can honestly name.
+            if not viral.good_enough(vs) or (c.get("_proven") and vs < CONFIG.get("proven_viral_min", 34)):
                 log(f"skipped, viral score {vs} too low ({vnote}):", who, "|", title[:60])
                 continue
-            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why, near=(float(c["vod_offset"]) - start) if src_url != c["url"] else None)
+            src, cues, length, cut_off, at = viral.tighten(src, cues, length, why, near=max(0.0, float(c["vod_offset"]) - dur - start) if src_url != c["url"] else None)
             start, end = start + cut_off, start + cut_off + length
             kind = why["kind"]
             quote = max((x[2] for x in cues), key=len, default="")[:90]
