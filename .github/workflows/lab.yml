@@ -2,7 +2,7 @@ name: Lab
 on:
   push:
     branches: [claude/project-thread-315664]
-    paths: ["lab/**", ".github/workflows/lab.yml", ".github/workflows/judge_setup.sh", "cliponce/**"]
+    paths: ["lab/run.py"]
 permissions: { contents: write, models: read }
 concurrency: { group: lab, cancel-in-progress: true }
 jobs:

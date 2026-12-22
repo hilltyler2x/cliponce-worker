@@ -2,7 +2,8 @@
 
 Tyler, 2026-12-21: calm talking got clipped, titles did not match, and chat is too small to tell what is good. So:
 1. Shortlist: moments his regulars clipped themselves (one person pressing "clip" counts, views do not), plus the
-   strongest laughing and shouting heard in the whole broadcast (cliponce/reactions.py).
+   strongest laughing and shouting heard in the whole broadcast (cliponce/reactions.py), plus the best lines found by
+   reading everything that was said (judge.skim).
 2. A free local model watches every one of them (cliponce/judge.py). No clear payoff, no clip. A stream can give zero.
 3. The title is written from what was seen, then checked against the clip. No true title, no clip.
 4. The clean look: readable title, no subtitles or cards (cliponce/clean.py).
@@ -41,9 +42,11 @@ def candidates(vod, user_id, work):
     run(ytdlp_base() + ["-f", "audio_only/Audio_Only/ba/worst", "-o", str(tmpl) + ".%(ext)s", f"https://www.twitch.tv/videos/{vid}"], timeout=2700)
     f = next(iter(work.glob(f"{vid}_audio.*")))
     try:
-        for m in reactions.shortlist(reactions.listen(f), CONFIG.get("own_listen_top", 16)):
-            if not any(c["start"] - 20 < m["at"] < c["end"] + 20 for c in out):
-                out.append({"start": max(0.0, m["at"] - 24), "end": min(dur, m["at"] + 10), "at": m["at"], "viewer": "", "heard": m})
+        heard = reactions.shortlist(reactions.listen(f), CONFIG.get("own_listen_top", 8))
+        said = judge.skim(live.transcribe(f), CONFIG.get("own_skim_top", 10))
+        for m in said + heard:
+            if not any(c["start"] - 10 < m["at"] < c["end"] + 10 for c in out):
+                out.append({"start": max(0.0, m["at"] - 22), "end": min(dur, m["at"] + 14), "at": m["at"], "viewer": "", "heard": m})
     finally:
         f.unlink(missing_ok=True)
     return out
@@ -89,7 +92,7 @@ def scan(brand, user, vod, queue, report):
             log("could not judge", tag, str(e)[-300:])
             continue
         log(f"judge {v['score']} {tag} {c['viewer']!r}: {v['what_happens'][:160]} | payoff: {v['payoff'][:100]}")
-        report.append({"vod": vid, "at": int(c["at"]), "score": v["score"], "viewer": c["viewer"], "what": v["what_happens"][:200], "at_time": int(time.time())})
+        report.append({"vod": vid, "at": int(c["at"]), "start": int(c["start"]), "score": v["score"], "viewer": c["viewer"], "what": v["what_happens"][:200], "at_time": int(time.time())})
         if v["score"] >= CONFIG.get("own_min_score", 7):
             good.append((v["score"], c, cues, v))
     good.sort(key=lambda g: -g[0])

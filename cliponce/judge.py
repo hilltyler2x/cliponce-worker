@@ -46,7 +46,7 @@ def stop():
         _proc = None
 
 
-def frames(video, length, n=8, width=640):
+def frames(video, length, n=7, width=576):
     out = []
     with tempfile.TemporaryDirectory() as d:
         for i in range(n):
@@ -112,6 +112,40 @@ def watch(video, length, cues, sec=None, viewer_title=""):
         s = min(s, 2.0)
     v["score"] = round(s, 1)
     return v
+
+
+SKIM = _obj(best_line=S, why=S, strength=N)
+
+
+def skim(cues, n=14, span=120):
+    """Read everything said in a whole broadcast, two minutes at a time, and point at the places worth watching:
+    [{at, strength, why}]. Finds what a sound classifier misses: a dead calm line that is really funny, a death, a fight."""
+    start()
+    out, k = [], 0
+    while k < len(cues):
+        a = cues[k][0]
+        part = [c for c in cues[k:k + 200] if c[0] < a + span]
+        k += max(1, len(part))
+        text = "\n".join(f"[{c[0]:.0f}] {c[2]}" for c in part if c[2])[:3500]
+        if len(text.split()) < 25:
+            continue
+        try:
+            r = ask([{"type": "text", "text": f"""Two minutes of a gaming stream, speech recognition, streamer and game characters mixed:
+{text}
+
+Would any line here make a stranger laugh out loud or gasp? Look for: sudden panic, dying or crashing, being caught off guard, real laughing, a roast, a wild claim, a very funny line.
+Normal talk, greetings, thanking viewers, reading chat, music lyrics and explaining the game are strength 0 to 2. 7 or more is rare.
+best_line: copy the single best line with its [second]. why: a few words. strength: 0 to 10."""}], SKIM, 160)
+        except Exception as e:
+            log("skim:", str(e)[-150:])
+            continue
+        m = re.search(r"\[(\d+)\]", r["best_line"])
+        at = float(m.group(1)) if m else a + span / 2
+        if a - 5 <= at <= a + span + 5 and r["strength"] >= 5:
+            out.append({"at": at, "strength": r["strength"], "why": (r["best_line"] + " | " + r["why"])[:200]})
+    out.sort(key=lambda m: -m["strength"])
+    log(f"skim: {len(out)} places worth a look in the words")
+    return out[:n]
 
 
 TITLE = _obj(event=S, screen_title=S, post_title=S, description=S)

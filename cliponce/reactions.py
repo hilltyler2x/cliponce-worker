@@ -66,8 +66,9 @@ def _loud_ref(sec):
 
 
 def strength(sec, ref):
-    """0..1+ for one second: heard reaction, plus a little for being louder than the streamer's normal voice."""
-    return max(sec["laugh"], sec["shout"]) + min(.4, max(0.0, sec["db"] - ref) / 20)
+    """0..1+ for one second. Talking and game sound over a laugh keep the classifier's numbers low (0.05 is already
+    something), so they are scaled up. Loudness alone is mostly game music: it only adds a little."""
+    return min(1.0, 4 * max(sec["laugh"], sec["shout"])) + min(.15, max(0.0, sec["db"] - ref) / 60)
 
 
 def shortlist(sec, n=16, apart=50):

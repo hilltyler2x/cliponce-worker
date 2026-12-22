@@ -39,6 +39,19 @@ def short_game(game):
     return {"grand theft auto vi": "GTA 6", "grand theft auto v": "GTA 5"}.get(g.lower(), g)
 
 
+def hold_old(queue, bid):
+    """Tyler 2026-12-21: the clips his own channel still had waiting were picked by the old loudness rule (calm talk,
+    wrong titles, subtitles). Each is held once; the Post button on the account page still posts one he likes."""
+    n = 0
+    for q in queue:
+        if q.get("brand") == bid and q.get("picked_by") != "judge" and not q.get("own_checked"):
+            q["own_checked"] = True
+            if not all((q.get("posted") or {}).get(p) for p in ("youtube", "tiktok")):
+                q["held"], n = True, n + 1
+    if n:
+        log(f"held back {n} old clips")
+
+
 def main():
     if not twitch.has_keys():
         log("twitch: no TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET saved yet, skipping")
@@ -51,6 +64,8 @@ def main():
             continue
         if any(str(brand.get("id") or "").startswith(k) for k in CONFIG.get("own_channels", {})):
             log(f"{brand['name']}: own small channel, own_streams.py picks its clips")
+            hold_old(queue, brand["id"])
+            save("queue.json", queue)
             continue
         if not brand.get("legacy") and not brand.get("game") and not brand.get("creators"):
             log(f"{brand['name']}: no game or creators set yet, skipping")
