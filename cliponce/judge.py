@@ -155,7 +155,7 @@ best_line: copy the single best line with its [second]. why: a few words. streng
 def _best(found, n):
     """The model rates two minutes at a time too kindly, so many places tie. Let them compete, 8 at a time."""
     while len(found) > n:
-        left = []
+        left, out = [], []
         for g in (found[i::-(-len(found) // 8)] for i in range(-(-len(found) // 8))):
             keep = max(1, -(-len(g) // 2))
             if len(g) == 1:
@@ -174,9 +174,10 @@ Put plain talk, story dialogue between game characters and song lyrics last. ord
                 log("skim ranking:", str(e)[-150:])
                 best = range(1, keep + 1)
             left += [g[i - 1] for i in best]
+            out += [m for i, m in enumerate(g, 1) if i not in best]
         if len(left) >= len(found):
             break
-        found = left
+        found = left + out[:max(0, n - len(left))]
     return found[:n]
 
 
