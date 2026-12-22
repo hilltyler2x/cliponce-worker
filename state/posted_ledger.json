@@ -6293,5 +6293,16 @@
       12826.95
     ],
     "at": "2026-12-22T15:01:12Z"
+  },
+  "12e831c0be4c9f22c1b9e53f2220b8b0ebd2f9e4:facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
+    "ref": "pending",
+    "by": "cloud schedule",
+    "id": "2026-12-22_tw_Jynxzi_DirtyDarkTaroVoteYea_fd5a88",
+    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "moment": [
+      "2955962691",
+      12826.95
+    ],
+    "at": "2026-12-22T15:01:19Z"
   }
 }
