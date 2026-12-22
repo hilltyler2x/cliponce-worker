@@ -2,7 +2,7 @@ name: Dry
 on:
   push:
     branches: [claude/project-thread-315664]
-    paths: ["lab/dry.py", ".github/workflows/dry.yml"]
+    paths: ["lab/dry.py"]
 permissions: { contents: write, models: read }
 concurrency: { group: dry, cancel-in-progress: true }
 jobs:

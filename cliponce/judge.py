@@ -46,11 +46,12 @@ def stop():
         _proc = None
 
 
-def frames(video, length, n=7, width=576):
-    out = []
+def frames(video, length, n=10, width=512, a=0.0, b=None):
+    """n evenly spaced frames of [a, b] as (second, base64 jpeg)."""
+    out, b = [], length if b is None else b
     with tempfile.TemporaryDirectory() as d:
         for i in range(n):
-            p, t = Path(d) / f"{i}.jpg", length * (i + .5) / n
+            p, t = Path(d) / f"{i}.jpg", a + (b - a) * (i + .5) / n
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1",
                             "-vf", f"scale={width}:-2", "-q:v", "4", str(p)])
             if p.exists():
@@ -73,17 +74,19 @@ def _obj(**props):
 S, B = {"type": "string"}, {"type": "boolean"}
 N = {"type": "integer", "minimum": 0, "maximum": 10}
 VERDICT = _obj(what_happens=S, payoff=S, payoff_second={"type": "integer", "minimum": 0, "maximum": 90},
-               just_talking_or_walking=B, streamer_reaction=N, payoff_strength=N, stranger_would_share=N)
+               just_talking_or_walking=B, story_cutscene=B, streamer_reaction=N, payoff_strength=N, stranger_would_share=N)
 
 RULES = """You pick clips for a gaming streamer's Shorts page. Strangers who never heard of him must stop scrolling and watch to the end.
 Most moments are NOT clips. Calm talking, chatting with viewers, reading chat, walking, driving normally, cutscenes, menus and shopping are not clips, even when he sounds friendly.
 A clip needs ONE clear payoff you can point to: something goes badly wrong, a crash or a death that surprises him, a big laugh, a scare, a wild glitch, a great play, or a line so funny people repeat it.
-Look at the frames in order, his face cam, and the words. The words come from speech recognition and mix him with game characters.
+What HE says about what is happening is often the funny part: him losing a fight while his partner just stands and watches is a clip, even if his face is calm.
+Look at the frames in order, his face cam, and the words. Between two frames things can happen fast: red edges mean he was hurt, a car that is suddenly wrecked means a crash. The words come from speech recognition and mix him with game characters.
 Fill in:
 what_happens: two plain sentences, only what you can really see or hear.
 payoff: the one thing people would share, or "none".
 payoff_second: the second it happens.
 just_talking_or_walking: true when nothing really happens.
+story_cutscene: true when it is the game's own story playing out (subtitled dialogue, camera angles he does not control, a scripted mission fight) and he adds nothing funny himself. Everyone who plays sees that, so it is not a clip.
 streamer_reaction 0-10: 0 blank face and calm voice, 5 amused, 10 screaming or crying with laughter.
 payoff_strength 0-10: 0 nothing happens, 5 mildly amusing, 8 really funny or shocking.
 stranger_would_share 0-10: be strict, 7 or more is rare."""
@@ -110,6 +113,8 @@ def watch(video, length, cues, sec=None, viewer_title=""):
     s = (v["streamer_reaction"] + 2 * v["payoff_strength"] + 2 * v["stranger_would_share"]) / 5
     if v["just_talking_or_walking"] or v["payoff"].strip().lower() in ("", "none"):
         s = min(s, 2.0)
+    if v["story_cutscene"]:
+        s = min(s, 4.0)
     v["score"] = round(s, 1)
     return v
 
@@ -146,6 +151,31 @@ best_line: copy the single best line with its [second]. why: a few words. streng
     out.sort(key=lambda m: -m["strength"])
     log(f"skim: {len(out)} places worth a look in the words")
     return out[:n]
+
+
+CONFIRM = _obj(what_the_frames_show=S, really_happens=B, interesting_to_strangers=B, first_second={"type": "integer", "minimum": 0, "maximum": 90},
+               last_second={"type": "integer", "minimum": 0, "maximum": 90})
+
+
+def confirm(video, length, cues, v):
+    """Second look, close up, at the seconds around the payoff. The first look sometimes imagines an event between frames."""
+    at = min(max(float(v["payoff_second"]), 0.0), length)
+    a, b = max(0.0, at - 7), min(length, at + 7)
+    content = []
+    for t, p in frames(video, length, n=10, a=a, b=b):
+        content += [{"type": "text", "text": f"{t:.0f}s:"}, {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + p}}]
+    content.append({"type": "text", "text": f"""Someone claims this happens in a gaming stream around second {at:.0f}: {v['payoff']}
+They describe the clip as: {v['what_happens']}
+Words said (speech recognition, streamer and game mixed):
+{transcript(cues)}
+Do not trust them. Go only by these close up frames and the words.
+what_the_frames_show: one sentence.
+really_happens: true only when you can see or hear the claimed thing yourself.
+interesting_to_strangers: true only when it is funny, shocking or impressive to someone who does not know him. An ordinary fight, drive, talk or story scene is false.
+first_second and last_second: where a clip has to start and end so the lead-up and the reaction are both in it."""})
+    c = ask(content, CONFIRM, 260)
+    c["ok"] = c["really_happens"] and c["interesting_to_strangers"]
+    return c
 
 
 TITLE = _obj(event=S, screen_title=S, post_title=S, description=S)

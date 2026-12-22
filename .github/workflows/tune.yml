@@ -1,0 +1,29 @@
+name: Tune
+on:
+  push:
+    branches: [claude/project-thread-315664]
+    paths: ["lab/tune.py", ".github/workflows/tune.yml"]
+permissions: { contents: write, models: read }
+concurrency: { group: tune, cancel-in-progress: true }
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix: { shard: ["0", "1", "2"], model: ["Qwen3-VL-8B-Instruct", "Qwen3-VL-4B-Instruct"], include: [{shard: "9", model: "Qwen3-VL-4B-Instruct"}] }
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      SHARD: ${{ matrix.shard }}
+      JUDGE_MODEL: ${{ matrix.model }}
+      EXTRA_PIP: faster-whisper ai-edge-litert numpy
+      TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+      TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: bash .github/workflows/setup.sh
+      - run: bash .github/workflows/judge_setup.sh
+      - run: python lab/tune.py
