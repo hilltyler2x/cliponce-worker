@@ -15,7 +15,6 @@ from cliponce import judge, page_judge, render, thumb, twitch
 from cliponce.common import CONFIG, OUT, SKIP_CHANNELS, is_blocked, is_secondhand, load, log, run, safe_name, save, today
 from live import transcribe
 from post_queue import postable, posted_elsewhere
-from sync_state import main as push_state
 from twitch_autopilot import RISKY
 
 ASK = ("Rate this 1 to 10.", "Has this happened to you?", "What would you have done?", "Seen anything like this?")
@@ -87,7 +86,8 @@ def watch_waiting(queue, report):
 
 def keep(queue):
     save("queue.json", queue)
-    push_state("page clips")
+    # Only our own files: this job runs for over an hour, its copies of the rest are old by now.
+    subprocess.run([sys.executable, "sync_state.py", "page clips"], env={**os.environ, "SYNC_ONLY": "queue.json,seen.json"})
 
 
 def trim(length, v):
