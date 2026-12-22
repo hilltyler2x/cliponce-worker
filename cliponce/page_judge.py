@@ -11,7 +11,7 @@ from .common import CONFIG, log
 from .judge import B, N, S, _light, _obj, _tidy, ask, frames, transcript
 
 VERDICT = _obj(what_happens=S, payoff=S, payoff_second={"type": "integer", "minimum": 0, "maximum": 90},
-               only_talked_about=B, nothing_special=B, needs_the_full_video=B, strength=N, stranger_would_share=N)
+               only_talked_about=B, nothing_special=B, needs_the_full_video=B, nudity_or_sexual=B, strength=N, stranger_would_share=N)
 
 RULES = """You pick clips for a GTA 6 page. Strangers scrolling past must see at once what is going on and be glad they watched.
 Most moments are NOT clips. Walking, driving normally, riding a scooter normally, menus, shopping, calm talk, story scenes and someone only TALKING about a trick are not clips.
@@ -26,10 +26,11 @@ payoff_second: the second it happens.
 only_talked_about: true when the good part is only described, planned or remembered, and not shown.
 nothing_special: true when it is ordinary play.
 needs_the_full_video: true when it starts or stops in the middle, so a stranger does not get the point.
+nudity_or_sexual: true when any frame shows a naked or nearly naked person, a sex scene or a strip club, or the words are sexual. Game characters count too.
 strength 0-10: 0 nothing happens, 5 mildly amusing, 8 really funny, shocking or useful.
 stranger_would_share 0-10: be strict, 7 or more is rare."""
 
-CONFIRM = _obj(what_the_frames_show=S, really_visible=B, clear_without_explaining=B, interesting_to_strangers=B, wrong_game_or_menu=B,
+CONFIRM = _obj(what_the_frames_show=S, really_visible=B, clear_without_explaining=B, interesting_to_strangers=B, wrong_game_or_menu=B, nudity_or_sexual=B,
                first_second={"type": "integer", "minimum": 0, "maximum": 90}, last_second={"type": "integer", "minimum": 0, "maximum": 90})
 
 TITLE = _obj(event=S, screen_title=S, post_title=S, our_take=S, look_again=S)
@@ -37,7 +38,12 @@ CHECK = _obj(what_is_wrong=S, title_is_true=B, says_what_happens=B)
 # Lines that fit any video say nothing about this one.
 STOCK = re.compile(r"\b(remember this|worth (knowing|remembering|watching)|wait for it|you won'?t believe|did what|did that happen|had to see|"
                    r"saw this coming|says it all|what (just )?happened|nobody (noticed|expected|knows)|missed this|watch this|this trick|"
-                   r"this moment|this one|look closer|insane|crazy|epic|goes wrong|gone wrong|could not believe|couldn'?t believe|twice|reacts?|reaction)\b", re.I)
+                   r"this moment|this one|look closer|insane|crazy|epic|goes wrong|gone wrong|could not believe|couldn'?t believe|twice|reacts?|reaction|surprised?|edge of the screen|most players|right past|absurd|did(n'?t| not) work out)\b", re.I)
+
+
+# Instagram, Facebook and TikTok punish nudity, also when it is a game character (a test clip showed a naked man).
+NUDE = re.compile(r"\b(naked|nud(e|ity)|topless|bare (butt|chest|breasts?)|butt|genitals?|penis|dick|cock|breasts?|lingerie|underwear|shower(s|ing)?|"
+                  r"sex(ual|y)?|strip(per|pers| club)?)\b", re.I)
 
 
 def _pics(video, length, **kw):
@@ -56,6 +62,7 @@ def watch(video, length, cues):
     v["light"] = round(_light(video, max(0, at - 4), min(length, at + 4)))
     no = [k for k, bad in (("no payoff", v["payoff"].strip().lower().strip(".") in ("", "none")), ("only talked about", v["only_talked_about"]),
                            ("ordinary play", v["nothing_special"]), ("needs the full video", v["needs_the_full_video"]),
+                           ("nudity or sexual", v["nudity_or_sexual"] or NUDE.search(v["what_happens"] + " " + v["payoff"])),
                            ("too dark to follow", v["light"] < CONFIG.get("page_min_light", 28)),
                            ("too weak", v["score"] < CONFIG.get("page_min_score", 7))) if bad]
     if not no:
@@ -69,9 +76,11 @@ really_visible: true only when you can see the claimed thing yourself in these f
 clear_without_explaining: true when someone who sees only this clip gets it at once.
 interesting_to_strangers: true only when it is funny, shocking, impressive or useful. Ordinary walking, driving, fighting or talking is false.
 wrong_game_or_menu: true when it is another game, a menu, or a person looking at a web page.
+nudity_or_sexual: true when any frame shows a naked or nearly naked person (game characters too) or anything sexual.
 first_second and last_second: where a clip has to start and end so the lead-up and the result are both in it."""}], CONFIRM, 600)
         no = [k for k, bad in (("not really visible", not c["really_visible"]), ("needs explaining", not c["clear_without_explaining"]),
-                               ("not interesting", not c["interesting_to_strangers"]), ("other game or a menu", c["wrong_game_or_menu"])) if bad]
+                               ("not interesting", not c["interesting_to_strangers"]), ("other game or a menu", c["wrong_game_or_menu"]),
+                               ("nudity or sexual", c["nudity_or_sexual"] or NUDE.search(c["what_the_frames_show"]))) if bad]
         v["second_look"] = c
     v["ok"], v["why_not"] = not no, ", ".join(no)
     return v
@@ -86,13 +95,15 @@ def title(video, length, cues, v, name, recent=()):
     for _ in range(4):
         a = ask(pics + [{"type": "text", "text": f"""These frames are from one short GTA 6 clip. The player is {name}.
 {facts}
+Text an editor drew on the video ("OUR TAKE", "LOOK AGAIN", a headline) is not a fact, never copy it. When it happens to the character the player controls, do not call them a pedestrian.
 Write its text. Name the actual thing that happens, in simple words, like telling a friend.
 Good: "The car folds in half on a trash can". "Shoot this sign for slow motion". "Cop tases his own partner".
 Bad: "Remember this", "This trick is worth knowing", "He had to see it twice": they fit any video and say nothing.
 event: the thing that happens, one plain sentence.
-screen_title: 3 to 7 words shown on the video, under 36 letters.
+screen_title: 3 to 7 words shown on the video, under 36 letters. Natural speech: "She dropped the gas nozzle", never "Wasted by fire after dropping nozzle".
 post_title: the same a little fuller, under 65 letters, a full sentence with a capital first letter.
-our_take: our honest comment on exactly this moment, under 60 letters. Add no facts.
+our_take: a dry, funny remark about exactly this moment, the way a friend would say it, under 60 letters. Add no facts.
+  Good: "Most expensive tank of gas ever", "The trash can won". Bad: "That was a surprise, not expected".
 look_again: for the slow replay, what to look at, under 45 letters. Only something that is really visible.
 No emoji, hashtags, dashes or swearing. Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}{wrong}"""}], TITLE, 500)
         hook, post = _tidy(a["screen_title"], 40), _tidy(a["post_title"], 75)
