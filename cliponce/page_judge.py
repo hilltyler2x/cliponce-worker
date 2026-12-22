@@ -1,0 +1,116 @@
+"""Watch a clip for the DailyGTA6Info page before it may post (Tyler, 2026-12-22: "THIS IS A TERRIBLE CLIP").
+
+The old picker matched words and view counts, so a clip titled "Scooter Trick Jumps" by a viewer went out as a man
+walking to a scooter, under "REMEMBER THIS". Here the free local model (cliponce/judge.py) looks at the frames and the
+words, has to name one thing a stranger can SEE, looks a second time without trusting itself, and only then writes a
+title that says what happens. "No" is the normal answer. No Claude, no paid AI."""
+import re
+
+from . import judge
+from .common import CONFIG, log
+from .judge import B, N, S, _light, _obj, _tidy, ask, frames, transcript
+
+VERDICT = _obj(what_happens=S, payoff=S, payoff_second={"type": "integer", "minimum": 0, "maximum": 90},
+               only_talked_about=B, nothing_special=B, needs_the_full_video=B, strength=N, stranger_would_share=N)
+
+RULES = """You pick clips for a GTA 6 page. Strangers scrolling past must see at once what is going on and be glad they watched.
+Most moments are NOT clips. Walking, driving normally, riding a scooter normally, menus, shopping, calm talk, story scenes and someone only TALKING about a trick are not clips.
+A clip needs ONE clear payoff that is visible on screen:
+- something goes badly or absurdly wrong, a wild crash or stunt, a glitch you can see, a scare, a really funny moment, or
+- a useful trick or hidden thing where the clip both SAYS what to do and SHOWS the result.
+Look at the frames in order and read the words (speech recognition, streamer and game characters mixed). Text drawn on the video by an editor ("OUR TAKE", "LOOK AGAIN", big headlines) proves nothing: ignore it.
+Fill in:
+what_happens: two plain sentences, only what you can really see or hear.
+payoff: the one visible thing people would share, or "none".
+payoff_second: the second it happens.
+only_talked_about: true when the good part is only described, planned or remembered, and not shown.
+nothing_special: true when it is ordinary play.
+needs_the_full_video: true when it starts or stops in the middle, so a stranger does not get the point.
+strength 0-10: 0 nothing happens, 5 mildly amusing, 8 really funny, shocking or useful.
+stranger_would_share 0-10: be strict, 7 or more is rare."""
+
+CONFIRM = _obj(what_the_frames_show=S, really_visible=B, clear_without_explaining=B, interesting_to_strangers=B, wrong_game_or_menu=B,
+               first_second={"type": "integer", "minimum": 0, "maximum": 90}, last_second={"type": "integer", "minimum": 0, "maximum": 90})
+
+TITLE = _obj(event=S, screen_title=S, post_title=S, our_take=S, look_again=S)
+CHECK = _obj(what_is_wrong=S, title_is_true=B, says_what_happens=B)
+# Lines that fit any video say nothing about this one.
+STOCK = re.compile(r"\b(remember this|worth (knowing|remembering|watching)|wait for it|you won'?t believe|did what|did that happen|had to see|"
+                   r"saw this coming|says it all|what (just )?happened|nobody (noticed|expected|knows)|missed this|watch this|this trick|"
+                   r"this moment|this one|look closer|insane|crazy|epic|goes wrong|gone wrong|could not believe|couldn'?t believe|twice|reacts?|reaction)\b", re.I)
+
+
+def _pics(video, length, **kw):
+    out = []
+    for t, b in frames(video, length, **kw):
+        out += [{"type": "text", "text": f"Frame at {t:.0f}s:"}, {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + b}}]
+    return out
+
+
+def watch(video, length, cues):
+    """First look, then a second one close up. Returns the verdict with `ok` and, when not ok, `why_not`."""
+    judge.start()
+    v = ask([{"type": "text", "text": RULES}] + _pics(video, length) + [{"type": "text", "text": "Words:\n" + transcript(cues)}], VERDICT)
+    v["score"] = (v["strength"] + v["stranger_would_share"]) / 2
+    at = min(max(float(v["payoff_second"]), 0.0), length)
+    v["light"] = round(_light(video, max(0, at - 4), min(length, at + 4)))
+    no = [k for k, bad in (("no payoff", v["payoff"].strip().lower().strip(".") in ("", "none")), ("only talked about", v["only_talked_about"]),
+                           ("ordinary play", v["nothing_special"]), ("needs the full video", v["needs_the_full_video"]),
+                           ("too dark to follow", v["light"] < CONFIG.get("page_min_light", 28)),
+                           ("too weak", v["score"] < CONFIG.get("page_min_score", 7))) if bad]
+    if not no:
+        c = ask(_pics(video, length, a=max(0.0, at - 7), b=min(length, at + 7)) + [{"type": "text", "text": f"""Someone claims this happens in a GTA 6 clip around second {at:.0f}: {v['payoff']}
+They describe the clip as: {v['what_happens']}
+Words said:
+{transcript(cues)}
+Do not trust them. Go only by these close up frames and the words. Headlines drawn on the video prove nothing.
+what_the_frames_show: one sentence.
+really_visible: true only when you can see the claimed thing yourself in these frames.
+clear_without_explaining: true when someone who sees only this clip gets it at once.
+interesting_to_strangers: true only when it is funny, shocking, impressive or useful. Ordinary walking, driving, fighting or talking is false.
+wrong_game_or_menu: true when it is another game, a menu, or a person looking at a web page.
+first_second and last_second: where a clip has to start and end so the lead-up and the result are both in it."""}], CONFIRM, 600)
+        no = [k for k, bad in (("not really visible", not c["really_visible"]), ("needs explaining", not c["clear_without_explaining"]),
+                               ("not interesting", not c["interesting_to_strangers"]), ("other game or a menu", c["wrong_game_or_menu"])) if bad]
+        v["second_look"] = c
+    v["ok"], v["why_not"] = not no, ", ".join(no)
+    return v
+
+
+def title(video, length, cues, v, name, recent=()):
+    """{hook, title, take, look} that say what is in this clip, or None when no true title comes out."""
+    judge.start()
+    pics = _pics(video, length, n=6)
+    facts = f"What happens: {v['what_happens']}\nThe payoff: {v['payoff']}\nWords (streamer and game mixed):\n{transcript(cues)}"
+    tried, wrong = [], ""
+    for _ in range(4):
+        a = ask(pics + [{"type": "text", "text": f"""These frames are from one short GTA 6 clip. The player is {name}.
+{facts}
+Write its text. Name the actual thing that happens, in simple words, like telling a friend.
+Good: "The car folds in half on a trash can". "Shoot this sign for slow motion". "Cop tases his own partner".
+Bad: "Remember this", "This trick is worth knowing", "He had to see it twice": they fit any video and say nothing.
+event: the thing that happens, one plain sentence.
+screen_title: 3 to 7 words shown on the video, under 36 letters.
+post_title: the same a little fuller, under 65 letters, a full sentence with a capital first letter.
+our_take: our honest comment on exactly this moment, under 60 letters. Add no facts.
+look_again: for the slow replay, what to look at, under 45 letters. Only something that is really visible.
+No emoji, hashtags, dashes or swearing. Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}{wrong}"""}], TITLE, 500)
+        hook, post = _tidy(a["screen_title"], 40), _tidy(a["post_title"], 75)
+        take, look = _tidy(a["our_take"], 75), _tidy(a["look_again"], 60)
+        tried += [a["screen_title"], a["post_title"]]
+        if len(hook.split()) < 2 or len(post) < 12 or not take or not look or any(STOCK.search(x) for x in (hook, post, take, look)):
+            continue
+        c = ask(pics + [{"type": "text", "text": f"""Check the text of a clip before it is posted.
+{facts}
+Title on the video: {hook}
+Title of the post: {post}
+Comment: {take}
+Replay note: {look}
+what_is_wrong: anything these claim that the frames and words do not show, or "nothing".
+title_is_true: true only when all of it really happens in the clip.
+says_what_happens: true when a stranger who reads only the titles knows what the clip shows."""}], CHECK, 400)
+        if c["title_is_true"] and c["says_what_happens"]:
+            return {"hook": hook.upper(), "title": post, "take": take, "look": look, "by": "judge"}
+        wrong = f"\nThe last try was turned down: {c['what_is_wrong'][:200]}"
+        log("title turned down:", hook, "|", post, "|", c["what_is_wrong"][:150])
+    return None
