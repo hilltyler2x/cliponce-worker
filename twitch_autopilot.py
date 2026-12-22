@@ -46,7 +46,7 @@ def hold_old(queue, bid):
     for q in queue:
         if q.get("brand") == bid and q.get("picked_by") != "judge" and not q.get("own_checked"):
             q["own_checked"] = True
-            if not all((q.get("posted") or {}).get(p) for p in ("youtube", "tiktok")):
+            if any((q.get("posted") or {}).get(p) in (None, "", "pending", "skip") for p in ("youtube", "tiktok")):
                 q["held"], n = True, n + 1
     if n:
         log(f"held back {n} old clips")
