@@ -41,7 +41,7 @@ def main(url, meta):
         tag = "pc-" + today()
         item = {"id": cid, "creator": creator, "handle": m.get("handle") or creator, "kind": kind, "source": m.get("source", ""),
                 "caption": cap, "title": hook[:95], "hook": hook, "namehook": True, "sha1": sha, "from_pc": True,
-                "created": today(), "made_at": int(m.get("made_at") or time.time()), "why": m.get("why") or "Picked on the PC",
+                "created": today(), "needs_watch": True, "made_at": int(m.get("made_at") or time.time()), "why": m.get("why") or "Picked on the PC",
                 "url": host(f, tag), "posted": {"youtube": "skip"}}
         cover = thumb.cover_for(f, Path(d) / (f.stem + "_cover.jpg"), "", quote, kind, f"{pname}", length, hook=hook)
         if cover:
