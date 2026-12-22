@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-11-20_tw_Sweet_Anita_GrotesqueYummyAlliga",
-    "video_id": "2934180634",
-    "source": "https://www.twitch.tv/videos/2934180634",
-    "creator": "Sweet_Anita",
-    "handle": "Sweet_Anita",
-    "start": 12786.0,
-    "end": 12844.0,
-    "kind": "Insane moment",
-    "score": 1260,
-    "why": "1260 views in 0.7 h on the Twitch clip of this moment: Anita resists looking at man ass in the eye tracker challenge.",
-    "caption": "Sweet Anita did what? 🎮\n“do we have to do a full 15 minutes? I mean it's not like I mind but I don't know”\n🎥 Credit: Sweet Anita (twitch.tv/sweet_anita)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Sweet Anita did what?",
-    "created": "2026-11-20",
-    "made_at": 1795145907,
-    "fresh": true,
-    "hook": "Sweet Anita did what?",
-    "posted": {
-      "threads_fails": 3,
-      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_Sweet_Anita_GrotesqueYummyAlliga_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_Sweet_Anita_GrotesqueYummyAlliga.mp4",
-    "namehook": true
-  },
-  {
     "id": "2026-12-15_tw_hillty1er_v2940693939_6870_3e0e2f",
     "video_id": "2940693939",
     "source": "https://www.twitch.tv/videos/2940693939",
@@ -9125,5 +9100,47 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_hillty1er_o2953000307_5732_3e0e2f_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_hillty1er_o2953000307_5732_3e0e2f.mp4"
+  },
+  {
+    "id": "2026-12-20_tw_KaiCenat_v2956017265_6914_fd5a88",
+    "video_id": "2956017265",
+    "source": "https://www.twitch.tv/videos/2956017265",
+    "creator": "KaiCenat",
+    "handle": "KaiCenat",
+    "start": 6908.0,
+    "end": 6923.5,
+    "kind": "Insane moment",
+    "score": 1188,
+    "why": "Past stream, Insane moment: viewers titled it “no way kia”; 1188 views on the viewer clip",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "viewers titled it “no way kia”; 1188 views on the viewer clip",
+      "score": 5
+    },
+    "viral": 48,
+    "viral_why": "payoff +20, views +18, viewer title +10",
+    "caption": "Nobody saw this coming 🤯\nKai Cenat reacts to something nobody expected\n🎥 Kai Cenat (twitch.tv/kaicenat)\n#Gaming #Twitch #Gaming",
+    "title": "Nobody saw this coming",
+    "desc": "Kai Cenat reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-20",
+    "made_at": 1797727102,
+    "fresh": false,
+    "hook": "NO WAY",
+    "posted": {
+      "youtube": "submitted (unconfirmed)",
+      "instagram": "instagram media 17970215118250035",
+      "facebook": "https://www.facebook.com/reel/2618395468634739",
+      "tiktok": "submitted (unconfirmed)",
+      "threads": "pending"
+    },
+    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_KaiCenat_v2956017265_6914_fd5a88_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_KaiCenat_v2956017265_6914_fd5a88.mp4",
+    "sha1": "dcbba62f989b833f50f436147e5039bb030ab68c"
   }
 ]
