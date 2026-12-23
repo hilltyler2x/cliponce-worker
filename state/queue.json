@@ -1,46 +1,5 @@
 [
   {
-    "id": "2026-12-18_tw_stableronaldo_SucculentUnintereste_fd5a88",
-    "video_id": "2960709275",
-    "source": "https://www.twitch.tv/videos/2960709275",
-    "creator": "stableronaldo",
-    "handle": "stableronaldo",
-    "start": 14239.0,
-    "end": 14254.0,
-    "kind": "Jump scare",
-    "score": 28,
-    "why": "Jump scare: viewers titled it “LOOOL, MARLON WAS SCARED FOR HIS LIFE!!!!”; 28 views on the viewer clip (8.3 h old)",
-    "reason": {
-      "type": "scare",
-      "kind": "Jump scare",
-      "proof": "viewers titled it “LOOOL, MARLON WAS SCARED FOR HIS LIFE!!!!”; 28 views on the viewer clip",
-      "score": 6
-    },
-    "viral": 49,
-    "viral_why": "payoff +24, viewer title +10, views +9",
-    "caption": "Stable Ronaldo got genuinely scared 😱\nSomething catches Stable Ronaldo completely off guard\n🎥 Credit: Stable Ronaldo (twitch.tv/stableronaldo)\n#Gaming #Twitch #Gaming",
-    "title": "Stable Ronaldo got genuinely scared",
-    "desc": "Something catches Stable Ronaldo completely off guard",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-18",
-    "made_at": 1797558737,
-    "fresh": true,
-    "hook": "NOPE",
-    "posted": {
-      "instagram": "instagram media 18114922343278562",
-      "facebook": "https://www.facebook.com/reel/1828074358305996",
-      "threads": "pending",
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
-    "game": "Just Chatting",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_stableronaldo_SucculentUnintereste_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_stableronaldo_SucculentUnintereste_fd5a88.mp4",
-    "sha1": "27c0ca9584764fcfca135c332da5d53c7e1306a5"
-  },
-  {
     "id": "2026-12-02_tw_Xop0_KindSlipperyOwlFunRu",
     "video_id": "2947166671",
     "source": "https://www.twitch.tv/videos/2947166671",
@@ -9244,5 +9203,37 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_4155_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_4155_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-23_tw_nyanners_FlirtyBlightedAppleA",
+    "video_id": "2966214674",
+    "source": "https://www.twitch.tv/videos/2966214674",
+    "creator": "nyanners",
+    "handle": "nyanners",
+    "start": 16157.4,
+    "end": 16169.4,
+    "kind": "Highlight",
+    "score": 548,
+    "why": "The man crashes his scooter into a car. (7.0/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A man in a pink shirt punches a woman, then runs after her on a scooter down a busy street. He crashes into a car and continues running.",
+      "score": 7.0
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "caption": "The man crashes his scooter into a car\nScooter crash, not a race\n🎥 Credit: Nyanners (twitch.tv/nyanners)\n#GTA6 #GTAVI #Gaming",
+    "title": "The man crashes his scooter into a car",
+    "desc": "Scooter crash, not a race",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-23",
+    "made_at": 1798051975,
+    "fresh": true,
+    "hook": "SCOOTER CRASHES INTO CAR",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_nyanners_FlirtyBlightedAppleA_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_nyanners_FlirtyBlightedAppleA_out.mp4"
   }
 ]
