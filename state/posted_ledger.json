@@ -7050,13 +7050,13 @@
     "at": "2026-12-23T15:26:25Z"
   },
   "0ecc7b55fa08b426672bc6a5820882f162d763c1:threads": {
-    "ref": "pending",
+    "ref": "threads post 18153891535527514",
     "by": "cloud schedule",
     "id": "2026-12-22_tw_SnapsCube_ImportantFastBurrito",
     "moment": [
       "2964137303",
       8335.0
     ],
-    "at": "2026-12-23T16:28:30Z"
+    "at": "2026-12-23T16:29:10Z"
   }
 }

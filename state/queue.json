@@ -5969,9 +5969,12 @@
     "made_at": 1797973665,
     "fresh": true,
     "hook": "HE JUMPS ON A SCOOTER AND FLIES",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18153891535527514"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_SnapsCube_ImportantFastBurrito_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_SnapsCube_ImportantFastBurrito_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_SnapsCube_ImportantFastBurrito_out.mp4",
+    "sha1": "0ecc7b55fa08b426672bc6a5820882f162d763c1"
   },
   {
     "id": "2026-12-15_tw_caseoh__v2958269581_13935_630ea7",
