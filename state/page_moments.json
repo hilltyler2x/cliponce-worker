@@ -489,6 +489,16 @@
       "why_not": "",
       "title": "The player crashes into a van and ejects the driver",
       "at_time": 1798047542
+    },
+    {
+      "id": "FlirtyBlightedAppleAMPTropPunch-jJstrkyUa36hSLdo",
+      "ok": true,
+      "score": 7.0,
+      "what": "A man in a pink shirt punches a woman, then runs after her on a scooter down a busy street. He crashes into a car and continues running.",
+      "payoff": "The man crashes his scooter into a car.",
+      "why_not": "",
+      "title": "The man crashes his scooter into a car",
+      "at_time": 1798051775
     }
   ]
 }
