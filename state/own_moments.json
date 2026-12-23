@@ -1031,6 +1031,114 @@
       "second_look": false,
       "why_not": "",
       "at_time": 1797983730
+    },
+    {
+      "vod": "2950354167",
+      "at": 4556,
+      "start": 4534,
+      "score": 0.6,
+      "viewer": "",
+      "what": "The streamer is driving a green car on a road. He repeatedly says 'They won't let me out' and 'This ain't me driving it' as the car continues moving forward.",
+      "payoff": "none",
+      "second_look": false,
+      "why_not": "",
+      "at_time": 1797987215
+    },
+    {
+      "vod": "2950354167",
+      "at": 3664,
+      "start": 3642,
+      "score": 7.6,
+      "viewer": "",
+      "what": "The streamer's character is ambushed and killed in a room. He reacts with shock and frustration as the game shows 'Wasted' and 'LUCIA DIED.'",
+      "payoff": "Wasted",
+      "second_look": false,
+      "why_not": "end screen or menu",
+      "at_time": 1797987592
+    },
+    {
+      "vod": "2950354167",
+      "at": 841,
+      "start": 819,
+      "score": 0.6,
+      "viewer": "",
+      "what": "The streamer walks through a dimly lit, unfinished building. He approaches an elevator and then turns to enter a dark room.",
+      "payoff": "none",
+      "second_look": false,
+      "why_not": "",
+      "at_time": 1797987767
+    },
+    {
+      "vod": "2950354167",
+      "at": 5716,
+      "start": 5694,
+      "score": 0.6,
+      "viewer": "",
+      "what": "The streamer enters a shipping container, walks around inside, and exits to find a motorcycle. He gets on the bike and rides off.",
+      "payoff": "none",
+      "second_look": false,
+      "why_not": "",
+      "at_time": 1797987944
+    },
+    {
+      "vod": "2950354167",
+      "at": 5968,
+      "start": 5946,
+      "score": 0.6,
+      "viewer": "",
+      "what": "He rides a motorcycle down a dirt road. He then opens the map and navigates to a location far from his current position.",
+      "payoff": "none",
+      "second_look": false,
+      "why_not": "",
+      "at_time": 1797988112
+    },
+    {
+      "vod": "2950354167",
+      "at": 1080,
+      "start": 1058,
+      "score": 7.0,
+      "viewer": "",
+      "what": "The streamer's character enters a building and walks toward a reception desk. He then tries to jump over a group of guards but fails, and the guards immediately attack him.",
+      "payoff": "He fails to jump over guards and gets attacked.",
+      "second_look": false,
+      "why_not": "",
+      "at_time": 1797988310
+    },
+    {
+      "vod": "2950354167",
+      "at": 3019,
+      "start": 2997,
+      "score": 0.4,
+      "viewer": "",
+      "what": "The streamer is in a dimly lit room with game characters. He asks the game to put Raymond on the phone. The game shows a phone call with 'Unknown' as the caller. The streamer reacts with a confused, d",
+      "payoff": "none",
+      "second_look": false,
+      "why_not": "",
+      "at_time": 1797988484
+    },
+    {
+      "vod": "2950354167",
+      "at": 1118,
+      "start": 1096,
+      "score": 2.0,
+      "viewer": "",
+      "what": "The streamer is talking to a character named Lucia in a game. He asks her about charges and police trouble, then says something about 'this mama' and 'shoot up half a city'.",
+      "payoff": "none",
+      "second_look": false,
+      "why_not": "",
+      "at_time": 1797988683
+    },
+    {
+      "vod": "2950354167",
+      "at": 2488,
+      "start": 2466,
+      "score": 0.6,
+      "viewer": "",
+      "what": "The streamer's character wakes up in a bed with a woman. He gets up and sees two other characters enter the room. He then sits back down and talks to the camera.",
+      "payoff": "none",
+      "second_look": false,
+      "why_not": "",
+      "at_time": 1797988856
     }
   ]
 }
