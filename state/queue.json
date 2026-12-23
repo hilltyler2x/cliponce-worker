@@ -9061,14 +9061,17 @@
     "sha1": "dcce8c275cbacf52c7d3c4f4de58874c63c9d8a9",
     "from_pc": true,
     "created": "2026-12-23",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798040310,
-    "why": "Picked on the PC",
+    "why": "Held: no payoff, only talked about, ordinary play, needs the full video, too weak",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_The-Xclusive-Ace_dcce8c275c.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_The-Xclusive-Ace_dcce8c275c_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_The-Xclusive-Ace_dcce8c275c_cover.jpg",
+    "watch_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-23_pc_Jelly_187ded1504",
