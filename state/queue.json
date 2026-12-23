@@ -3759,7 +3759,9 @@
     "made_at": 1797385634,
     "fresh": false,
     "hook": "ACTUALLY DID IT",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
