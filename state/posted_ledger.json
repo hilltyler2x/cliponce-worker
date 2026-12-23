@@ -6905,7 +6905,7 @@
     "at": "2026-12-23T15:01:43Z"
   },
   "37f3e21ba0a857cb8e13fff498635ccf4b14aa8a:facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/1703452534810592",
     "by": "cloud schedule",
     "id": "2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -6913,6 +6913,6 @@
       "2966105307",
       4803.0
     ],
-    "at": "2026-12-23T15:01:48Z"
+    "at": "2026-12-23T15:02:22Z"
   }
 }
