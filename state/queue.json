@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-12-01_tw_lilypichu_AbnegateFlaccidVampi",
-    "video_id": "2945720127",
-    "source": "https://www.twitch.tv/videos/2945720127",
-    "creator": "lilypichu",
-    "handle": "lilypichu",
-    "start": 16735.0,
-    "end": 16787.8,
-    "kind": "Insane moment",
-    "score": 396,
-    "why": "396 views in 1.0 h on the Twitch clip of this moment: Lily let her guard down at the worst moment",
-    "caption": "What did Lilypichu just do? 🎮\n“I, I, I, I, I, I, I, I took optical pee. I think I almost pissed myself. Sorry. I'll be ri”\n🎥 Credit: Lilypichu (twitch.tv/lilypichu)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did Lilypichu just do?",
-    "created": "2026-12-01",
-    "made_at": 1796104757,
-    "fresh": true,
-    "hook": "What did Lilypichu just do?",
-    "posted": {
-      "instagram": "instagram media 18078902555781328",
-      "threads": "threads post 18123127384754784",
-      "facebook": "https://www.facebook.com/reel/1189430303765303"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_lilypichu_AbnegateFlaccidVampi_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_lilypichu_AbnegateFlaccidVampi.mp4",
-    "namehook": true,
-    "sha1": "1fb54cc58dd0e7e9af4a5430792d877493f3371b"
-  },
-  {
     "id": "2026-12-22_tw_caseoh__ColdChillyCrowThisIs_630ea7",
     "video_id": "2964622055",
     "source": "https://www.twitch.tv/videos/2964622055",
@@ -9246,5 +9219,27 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_hillty1er_o2943424733_1068_3e0e2f_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_hillty1er_o2943424733_1068_3e0e2f.mp4"
+  },
+  {
+    "id": "2026-12-23_pc_The-Xclusive-Ace_dcce8c275c",
+    "creator": "The Xclusive Ace",
+    "handle": "@TheXclusiveAce",
+    "kind": "Glitch",
+    "source": "Are Weapon Variants Actually Better in GTA 6?",
+    "caption": "What do you make of this in GTA 6? 🤯 Found by The Xclusive Ace 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "The Xclusive Ace broke GTA 6?",
+    "hook": "The Xclusive Ace broke GTA 6?",
+    "namehook": true,
+    "sha1": "dcce8c275cbacf52c7d3c4f4de58874c63c9d8a9",
+    "from_pc": true,
+    "created": "2026-12-23",
+    "needs_watch": true,
+    "made_at": 1798040310,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_The-Xclusive-Ace_dcce8c275c.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_The-Xclusive-Ace_dcce8c275c_cover.jpg"
   }
 ]
