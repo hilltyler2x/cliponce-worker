@@ -7148,7 +7148,10 @@
     "made_at": 1797467307,
     "fresh": false,
     "hook": "THIS IS CREEPY BRO",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "",
     "past": true,
