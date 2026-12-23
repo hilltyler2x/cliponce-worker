@@ -7223,7 +7223,7 @@
     "at": "2026-12-23T18:34:12Z"
   },
   "3d86e7334b7b7785c7207e357c366e4606f6f406:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-21_tw_stableronaldo_SplendidSucculentAna_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -7231,7 +7231,7 @@
       "2964124850",
       4301.0
     ],
-    "at": "2026-12-23T23:05:40Z"
+    "at": "2026-12-23T23:05:43Z"
   },
   "d292049f69fc6cce5121195059dbb7764b2146a4:x": {
     "ref": "submitted (unconfirmed)",
