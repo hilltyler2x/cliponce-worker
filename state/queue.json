@@ -1,46 +1,5 @@
 [
   {
-    "id": "2026-12-18_tw_Lacy_EnjoyableSneakyPluma_fd5a88",
-    "video_id": "2960663854",
-    "source": "https://www.twitch.tv/videos/2960663854",
-    "creator": "Lacy",
-    "handle": "Lacy",
-    "start": 16458.0,
-    "end": 16481.4,
-    "kind": "Trick",
-    "score": 155,
-    "why": "Trick: said “How to”; 155 views on the viewer clip (23.9 h old)",
-    "reason": {
-      "type": "tip",
-      "kind": "Trick",
-      "proof": "said “How to”; 155 views on the viewer clip",
-      "score": 3
-    },
-    "viral": 33,
-    "viral_why": "views +13, payoff +12, speed +4",
-    "caption": "Lacy shows a trick most people miss 🧠\nLacy shows a trick worth remembering\n🎥 Credit: Lacy (twitch.tv/lacy)\n#Gaming #Twitch #Gaming",
-    "title": "Lacy shows a trick most people miss",
-    "desc": "Lacy shows a trick worth remembering",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-18",
-    "made_at": 1797557937,
-    "fresh": true,
-    "hook": "WISH I KNEW THIS",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)",
-      "instagram": "instagram media 18113322737255318",
-      "facebook": "https://www.facebook.com/reel/1960600551639113",
-      "threads": "pending"
-    },
-    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
-    "game": "Just Chatting",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_Lacy_EnjoyableSneakyPluma_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_Lacy_EnjoyableSneakyPluma_fd5a88.mp4",
-    "sha1": "2fa7a52bdd78f4c10b9507ef62b144ee39b7d32f"
-  },
-  {
     "id": "2026-12-18_tw_stableronaldo_SucculentUnintereste_fd5a88",
     "video_id": "2960709275",
     "source": "https://www.twitch.tv/videos/2960709275",
@@ -9243,5 +9202,40 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_6794_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_6794_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-18_tw_caseoh__v2960941087_4155_630ea7",
+    "video_id": "2960941087",
+    "source": "https://www.twitch.tv/videos/2960941087",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 4149.0,
+    "end": 4166.0,
+    "kind": "Insane moment",
+    "score": 350,
+    "why": "Past stream, Insane moment: viewers titled it “Appreciate that rade Nate”; 350 views on the viewer clip",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "viewers titled it “Appreciate that rade Nate”; 350 views on the viewer clip",
+      "score": 2
+    },
+    "viral": 33,
+    "viral_why": "views +15, viewer title +10, payoff +8",
+    "caption": "CaseOh's chat went wild for this 🤯\nCaseOh reacts to something nobody expected\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "CaseOh's chat went wild for this",
+    "desc": "CaseOh reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-18",
+    "made_at": 1797557788,
+    "fresh": false,
+    "hook": "CHAT WAS RIGHT",
+    "posted": {},
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_4155_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_4155_630ea7.mp4"
   }
 ]
