@@ -6820,13 +6820,13 @@
     "at": "2026-12-23T13:02:43Z"
   },
   "44cd77ddff6f71c5b2f931fe1654de0a2cdf89df:facebook": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/1619492359946591",
     "by": "cloud schedule",
     "id": "2026-12-22_tw_Gingy_IgnorantVastJuiceKla",
     "moment": [
       "2964503833",
       3807.2
     ],
-    "at": "2026-12-23T13:02:45Z"
+    "at": "2026-12-23T13:03:17Z"
   }
 }
