@@ -439,6 +439,56 @@
       "why_not": "",
       "title": "The Lamborghini crashes into a pickup truck, sending sparks flying",
       "at_time": 1798045735
+    },
+    {
+      "id": "SecretiveFurryWallabyVoteYea-KFNkIHvq9jt-FLK7",
+      "ok": false,
+      "score": 8.0,
+      "what": "A character enters a bedroom where two others are struggling to lift a third person suspended from a ceiling rig. The character tries to help by taking the weight, but the situation is chaotic and the",
+      "payoff": "A character is suspended upside down from a ceiling rig while two others try to lift them, with one character yelling 'B",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798046235
+    },
+    {
+      "id": "AggressiveTiredAuberginePJSugar-nS2zXoJFylX30Oty",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player is driving a car at night and crashes into a parked vehicle, causing a large explosion and the player's character to be killed.",
+      "payoff": "The player's character is killed and the word 'wasted' appears on screen.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798046569
+    },
+    {
+      "id": "ElatedInspiringAsparagusNerfRedBlaster--Epd_RNf1J5VXpT2",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a pickup truck and intentionally crashes into a parked sports car, then gets out and punches the driver. The driver is thrown out of the car and lands on the road.",
+      "payoff": "The driver is violently thrown out of the car and lands on the road after being punched.",
+      "why_not": "not really visible, needs explaining",
+      "title": "",
+      "at_time": 1798046903
+    },
+    {
+      "id": "ObeseExquisiteMarrowWoofer-0NlQFXRS3-2garfy",
+      "ok": false,
+      "score": 1.5,
+      "what": "Two people are sitting by a campfire at night near a lake with tents. They are talking while the streamer's chat scrolls on the right.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798047104
+    },
+    {
+      "id": "BitterSourPicklesTF2John-PuyH_kKGLDXEoNiQ",
+      "ok": true,
+      "score": 7.0,
+      "what": "A player rides a scooter on a highway and crashes into a van, ejecting the driver. The player then gets up and walks away.",
+      "payoff": "The player crashes into a van and ejects the driver, who lands on the ground.",
+      "why_not": "",
+      "title": "The player crashes into a van and ejects the driver",
+      "at_time": 1798047542
     }
   ]
 }
