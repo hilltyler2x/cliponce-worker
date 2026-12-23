@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-12-01_tw_Fanum_UgliestAmericanTitan",
-    "video_id": "2945882550",
-    "source": "https://www.twitch.tv/videos/2945882550",
-    "creator": "Fanum",
-    "handle": "Fanum",
-    "start": 943.0,
-    "end": 985.0,
-    "kind": "Insane moment",
-    "score": 286,
-    "why": "286 views in 1.6 h on the Twitch clip of this moment: Fanum · Grand Theft Auto VI",
-    "caption": "Fanum can't believe this 🎮\n“Oh my god, I don't know if it's me or if it's the last thing, but lucky it's out, that mig”\n🎥 Credit: Fanum (twitch.tv/fanum)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Fanum can't believe this",
-    "created": "2026-12-01",
-    "made_at": 1796103037,
-    "fresh": true,
-    "hook": "Fanum can't believe this",
-    "posted": {
-      "threads": "threads post 18066046436632225",
-      "instagram": "instagram media 18197503666405697",
-      "facebook": "https://www.facebook.com/reel/1721904262783893"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_Fanum_UgliestAmericanTitan_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-01/2026-12-01_tw_Fanum_UgliestAmericanTitan.mp4",
-    "namehook": true,
-    "sha1": "501abfc94c2755e8be316c1a2dd52d3de8e74f5a"
-  },
-  {
     "id": "2026-12-01_tw_lilypichu_AbnegateFlaccidVampi",
     "video_id": "2945720127",
     "source": "https://www.twitch.tv/videos/2945720127",
@@ -9211,5 +9184,39 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-30/2026-11-30_tw_Xop0_NurturingSneakyJagua.mp4",
     "namehook": true,
     "sha1": "602d4db234accf6ea2e0086d6ef460293868ab11"
+  },
+  {
+    "id": "2026-12-23_tw_hillty1er_o2943424733_1068_3e0e2f",
+    "video_id": "2943424733",
+    "source": "https://www.twitch.tv/videos/2943424733",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 1068.0,
+    "end": 1080.0,
+    "kind": "Stream moment",
+    "score": 7.8,
+    "why": "The purple sports car crashes into the gold SUV, knocking the woman out. (judge 7.8/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Stream moment",
+      "proof": "A woman in a pink jersey walks toward a gold SUV. She gets in, and a purple sports car crashes into the SUV, knocking her out.",
+      "score": 7.8
+    },
+    "picked_by": "judge",
+    "caption": "I got knocked out by a car crash\nI got knocked out by a car crash\n🎥 twitch.tv/hillty1er\n#Twitch #Gaming #Streamer",
+    "title": "I got knocked out by a car crash",
+    "desc": "I got knocked out by a car crash",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-23",
+    "made_at": 1798033370,
+    "fresh": false,
+    "hook": "CAR CRASH KNOCKED ME OUT",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_hillty1er_o2943424733_1068_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_hillty1er_o2943424733_1068_3e0e2f.mp4"
   }
 ]
