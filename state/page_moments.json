@@ -179,6 +179,156 @@
       "why_not": "",
       "title": "The character walks straight through the active railroad crossing lights",
       "at_time": 1798031830
+    },
+    {
+      "id": "PluckyCoyFlyTinyFace-n5rNf6PcdcfRBBsa",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman walks down a hallway and enters a room where a man is standing. They stand facing each other, talking.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798038516
+    },
+    {
+      "id": "BlatantPunchyDonutAliens-RYnPQMQjY_nwpkZD",
+      "ok": false,
+      "score": 0.0,
+      "what": "A streamer with red hair sits in a chair, talking into a microphone while a chat window is visible on screen. She announces she is about to make a clip for viewers who can't watch live.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798038635
+    },
+    {
+      "id": "OpenHelpfulHedgehogGingerPower-ZpGj3eByxGW6qHJi",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player fails a mission, and the screen shows 'Failed' with a message about the cartel being alerted. The player then drives a car to find a target named Nicole, and after a short drive, the car cr",
+      "payoff": "The car crashes into a curb.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798038770
+    },
+    {
+      "id": "BlightedHilariousHabaneroRuleFive-iYuzPGOUPcnG29zF",
+      "ok": false,
+      "score": 2.5,
+      "what": "Two characters walk down a street at night, then stop to talk and share a brief, awkward kiss before parting ways.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798038931
+    },
+    {
+      "id": "AmorphousPlacidFrogSmoocherZ-xDg36MaV8iEUW9kJ",
+      "ok": false,
+      "score": 2.5,
+      "what": "A streamer is filming a scene at a pool party where characters are posing for a 'BJ missionary anal' shot. The streamer then asks a character named Rodney to 'stiffen up and get involved'. The scene e",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798039134
+    },
+    {
+      "id": "CuriousTrustworthyBananaBrainSlug-hQRpOVIqOYj2RT19",
+      "ok": false,
+      "score": 5.5,
+      "what": "Niko threatens Giorgio with a gun. Giorgio is shot and falls to the ground, screaming in pain.",
+      "payoff": "Giorgio is shot and falls to the ground, screaming in pain.",
+      "why_not": "nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798039262
+    },
+    {
+      "id": "OilyJazzyArugulaDoritosChip-n9-x8SdSQzNetFI4",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer is in the photo studio menu, reading out what other players are saying in the chat. He complains that they're not helping him get his bag and then starts talking about how much he craves 't",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798039382
+    },
+    {
+      "id": "SolidWrongFinchBleedPurple-hLhJAgFD1A2L19Qw",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player is on the GTA 6 main menu, looking at the 'Continue where you left off' screen. A female streamer in the top right corner says 'Sweet!' while holding a phone.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798039478
+    },
+    {
+      "id": "EvilMoralCaribouDatBoi-EP2Ah5wJhfQBozYz",
+      "ok": false,
+      "score": 2.5,
+      "what": "A player character stands in a club while dancers perform. A red-haired dancer approaches and puts her arms around him, then another dancer joins in, touching him.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798039634
+    },
+    {
+      "id": "AverageAdventurousAlligatorPRChase-Qk6WPAQv9m9LijxD",
+      "ok": false,
+      "score": 7.0,
+      "what": "The player is driving a car with auto drive enabled, but the car repeatedly slows down for traffic. The player then drives the car into a truck, causing a crash.",
+      "payoff": "The car crashes into a truck after the auto drive fails to handle traffic properly.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798039877
+    },
+    {
+      "id": "EphemeralPlayfulBillMingLee-AUm0l1Hrs-1bckCa",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer in a pink outfit talks about her pink Ferrari. She drives the pink car through a city street.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798040015
+    },
+    {
+      "id": "SmoggyCreativeJellyfishPRChase-jaQuk310C5PiIdTA",
+      "ok": false,
+      "score": 0.0,
+      "what": "A character is in a dimly lit room with a woman in a revealing outfit. The player character is interacting with her, and she moves around the space.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798040149
+    },
+    {
+      "id": "InterestingUnsightlyBaboonAliens-Wsf1bGUc-mfOXXmI",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer reads comments about a burger challenge. Someone mentions a 'pedophile' in a comment about a 'punch the monkey' video.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798040275
+    },
+    {
+      "id": "BoldCrackyAubergineBatChest-0umqhpqDid9gP4Uf",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character enters a jewelry store and opens a safe. After exiting, they are confronted by a man on a scooter who attacks them. The character is shot, falls to the ground, and the scooter crashes into",
+      "payoff": "The character is shot and falls to the ground, then the scooter crashes into a wall.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798040798
+    },
+    {
+      "id": "OriginalBoldWombatPlanking-V7iqmi4KyjHFlzFA",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character in a yellow vest stands next to a pile of luggage on an airport tarmac. He interacts with NPCs and listens to their dialogue about getting laid or being played.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798040955
     }
   ]
 }
