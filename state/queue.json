@@ -1,39 +1,5 @@
 [
   {
-    "id": "2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7",
-    "video_id": "2964622055",
-    "source": "https://www.twitch.tv/videos/2964622055",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 14526.2,
-    "end": 14542.2,
-    "kind": "Insane moment",
-    "score": 3425,
-    "why": "Insane moment: viewers titled it “W DEVS CASEOH CAMEO IN GAME🔥😂😂”; 3425 views on the viewer clip (16.9 h old)",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "viewers titled it “W DEVS CASEOH CAMEO IN GAME🔥😂😂”; 3425 views on the viewer clip",
-      "score": 2
-    },
-    "viral": 51,
-    "viral_why": "views +21, speed +12, viewer title +10",
-    "caption": "CaseOh could not believe what just happened 🤯\nCaseOh reacts to something nobody expected\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#GamesDemos #Twitch #Gaming",
-    "title": "CaseOh could not believe what just happened",
-    "desc": "CaseOh reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-22",
-    "made_at": 1797897910,
-    "fresh": true,
-    "hook": "WATCH THE REACTION",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "Games + Demos",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7.mp4"
-  },
-  {
     "id": "2026-12-22_tw_caseoh__v2938655753_8412_630ea7",
     "video_id": "2938655753",
     "source": "https://www.twitch.tv/videos/2938655753",
@@ -9229,5 +9195,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_Jelly_187ded1504_cover.jpg"
+  },
+  {
+    "id": "2026-12-23_pc_Mr-Dalek-JD_9de9ee0d3a",
+    "creator": "Mr Dalek JD",
+    "handle": "@MrDalekJD",
+    "kind": "First ever",
+    "source": "100+ MINDBLOWING Details In GTA 6 You NEVER NOTICED!",
+    "caption": "Take a look at this in GTA 6 👀 Found by Mr Dalek JD 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Mr Dalek JD can't believe this",
+    "hook": "Mr Dalek JD can't believe this",
+    "namehook": true,
+    "sha1": "9de9ee0d3a37a2e6290e01034a61d443bf2ff44a",
+    "from_pc": true,
+    "created": "2026-12-23",
+    "needs_watch": true,
+    "made_at": 1798040317,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_Mr-Dalek-JD_9de9ee0d3a.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_Mr-Dalek-JD_9de9ee0d3a_cover.jpg"
   }
 ]
