@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-12-02_tw_ZoReee_AmusedKindHornetSmoo",
-    "video_id": "2945674945",
-    "source": "https://www.twitch.tv/videos/2945674945",
-    "creator": "ZoReee",
-    "handle": "ZoReee",
-    "start": 14101.0,
-    "end": 14125.5,
-    "kind": "Funny moment",
-    "score": 1236,
-    "why": "1236 views in 0.7 h on the Twitch clip of this moment: Bro what Are We Doing Here",
-    "caption": "ZoReee did what? 😂\n“and make an attempt. You didn't even make a tiny attempt to get over that fence properly.”\n🎥 Credit: ZoReee (twitch.tv/zoreee)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "ZoReee did what?",
-    "created": "2026-12-02",
-    "made_at": 1796212898,
-    "fresh": true,
-    "hook": "ZoReee did what?",
-    "posted": {
-      "instagram": "instagram media 18122360878988291",
-      "threads": "threads post 18138086521665900",
-      "facebook": "https://www.facebook.com/reel/2102247513830454"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-02/2026-12-02_tw_ZoReee_AmusedKindHornetSmoo_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-02/2026-12-02_tw_ZoReee_AmusedKindHornetSmoo.mp4",
-    "namehook": true,
-    "sha1": "3c50132a340034dce00178745afc92bad0e0adc3"
-  },
-  {
     "id": "2026-12-02_tw_saber2080_AdorablePowerfulStar",
     "video_id": "2947033721",
     "source": "https://www.twitch.tv/videos/2947033721",
@@ -9242,5 +9215,37 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_KaiCenat_v2965099067_9678_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_KaiCenat_v2965099067_9678_fd5a88.mp4"
+  },
+  {
+    "id": "2026-12-23_tw_chiblee_BitterSourPicklesTF2",
+    "video_id": "2965225407",
+    "source": "https://www.twitch.tv/chiblee/clip/BitterSourPicklesTF2John-PuyH_kKGLDXEoNiQ",
+    "creator": "chiblee",
+    "handle": "chiblee",
+    "start": 3.0,
+    "end": 15.0,
+    "kind": "Highlight",
+    "score": 490,
+    "why": "The player crashes into a van and ejects the driver, who lands on the ground. (7.0/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A player rides a scooter on a highway and crashes into a van, ejecting the driver. The player then gets up and walks away.",
+      "score": 7.0
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "caption": "The player crashes into a van and ejects the driver\nScooter crash, driver gets launched\n🎥 Credit: Chiblee (twitch.tv/chiblee)\n#GTA6 #GTAVI #Gaming",
+    "title": "The player crashes into a van and ejects the driver",
+    "desc": "Scooter crash, driver gets launched",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-23",
+    "made_at": 1798047730,
+    "fresh": true,
+    "hook": "SCOOTER CRASHES INTO VAN, DRIVER EJECTED",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_chiblee_BitterSourPicklesTF2_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_chiblee_BitterSourPicklesTF2_out.mp4"
   }
 ]
