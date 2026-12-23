@@ -7368,12 +7368,15 @@
     "made_at": 1797989677,
     "fresh": false,
     "hook": "NOBODY EXPECTED THIS",
-    "posted": {},
+    "posted": {
+      "instagram": "instagram media 18125067484960271"
+    },
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
     "game": "",
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88.mp4",
+    "sha1": "37f3e21ba0a857cb8e13fff498635ccf4b14aa8a"
   },
   {
     "id": "2026-12-23_tw_Jynxzi_v2966105307_1730_fd5a88",
@@ -9218,7 +9221,8 @@
     "fresh": false,
     "hook": "CAR CRASH KNOCKED ME OUT",
     "posted": {
-      "youtube": "submitted (unconfirmed)"
+      "youtube": "submitted (unconfirmed)",
+      "tiktok": "submitted (unconfirmed)"
     },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
