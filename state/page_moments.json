@@ -329,6 +329,116 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798040955
+    },
+    {
+      "id": "2026-12-23_pc_The-Xclusive-Ace_dcce8c275c",
+      "ok": false,
+      "score": 2.0,
+      "what": "A player checks weapon stats in GTA 6, then performs a trick to 'max out' stats, only to discover it's a display bug. The player concludes the weapon variants are purely cosmetic with no real stat dif",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798041607
+    },
+    {
+      "id": "2026-12-23_pc_Jelly_187ded1504",
+      "ok": false,
+      "score": 2.0,
+      "what": "A streamer explains his plan to stay hidden as a sniper inside a military base to kill soldiers. He enters an ammo shop to get a sniper rifle and ammo.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798042144
+    },
+    {
+      "id": "2026-12-23_pc_Mr-Dalek-JD_9de9ee0d3a",
+      "ok": false,
+      "score": 8.5,
+      "what": "A shirtless character is chased by police who use a stun gun. The darts from the stun gun are visibly stuck in his skin.",
+      "payoff": "Taser darts are visibly stuck in the character's skin after being shot.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798042695
+    },
+    {
+      "id": "FunnyIcyGalagoKeepo--B__oyEPjagmwpX8",
+      "ok": false,
+      "score": 0.0,
+      "what": "A character is standing under a shower, wet and nude from behind. The camera stays still as they remain in the same position.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798042950
+    },
+    {
+      "id": "MiniatureDistinctStapleResidentSleeper-ZxCuJmHr55_GE3Sz",
+      "ok": false,
+      "score": 7.0,
+      "what": "A character in a red hoodie is kicked off a chair. A man in a black jacket sits down. A shirtless man appears and says 'It's been a long time.'",
+      "payoff": "A shirtless man appears and says 'It's been a long time.'",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798043156
+    },
+    {
+      "id": "FunnyPiercingLampKreygasm-uE9FcomvYpxNbmpO",
+      "ok": false,
+      "score": 8.0,
+      "what": "The streamer is watching an anime. The scene shifts to a snowy landscape with blood, then to a group of naked anime characters in a room.",
+      "payoff": "A group of naked anime characters are shown together.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798043376
+    },
+    {
+      "id": "TemperedImpossibleFlyUncleNox-LSVKWaDGI6fP_Fxq",
+      "ok": false,
+      "score": 5.0,
+      "what": "The player drives a golf cart on a beach, then gets out and walks toward a dead animal. The player approaches the animal and a 'PICK UP' prompt appears.",
+      "payoff": "The player finds a dead animal on the beach and can pick it up.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798043674
+    },
+    {
+      "id": "SingleCaringHippoTheTarFu-TvOWhuDRWW81soCP",
+      "ok": false,
+      "score": 2.5,
+      "what": "The player is driving a truck with a safe in the back, following a delivery route. They pass a group of bikers and then drive through a cemetery to evade pursuers.",
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798043885
+    },
+    {
+      "id": "CorrectEmpathicDuckHassanChop-m1Ttk6dIJC9_j4Gv",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a pickup truck in a city at night. The truck hits a curb and flips over, ending up on its side on a set of stairs.",
+      "payoff": "The truck flips over and lands on its side on a set of stairs.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798044186
+    },
+    {
+      "id": "HonestRelievedPotatoSMOrc-zl9zRfm0LxLl64fv",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player on a scooter races down a dirt track, weaving between other vehicles. The scooter crashes into a car, flipping over and throwing the rider off.",
+      "payoff": "The scooter flips and the rider is thrown into the air, landing on the ground.",
+      "why_not": "",
+      "title": "The scooter flips and the rider is thrown into the air",
+      "at_time": 1798044815
+    },
+    {
+      "id": "FragileVivaciousFungusTTours-myQ2eNOVDAS0ZBh0",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player drives a yellow Lamborghini down a highway. The car crashes into a pickup truck, causing sparks and smoke.",
+      "payoff": "The Lamborghini crashes into a pickup truck, sending sparks and smoke into the air.",
+      "why_not": "",
+      "title": "The Lamborghini crashes into a pickup truck, sending sparks flying",
+      "at_time": 1798045735
     }
   ]
 }
