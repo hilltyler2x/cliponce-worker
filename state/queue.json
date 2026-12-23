@@ -6256,9 +6256,12 @@
     "made_at": 1797974301,
     "fresh": true,
     "hook": "PLANE CRASHES UPSIDE DOWN IN FOREST",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18151999816600835"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_DizzyKitten_TallBoringVultureCho_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_DizzyKitten_TallBoringVultureCho_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_DizzyKitten_TallBoringVultureCho_out.mp4",
+    "sha1": "20769020724aaa32ab94f32a6665e30d520d990f"
   },
   {
     "id": "2026-12-15_tw_hillty1er_v2940693939_5467_3e0e2f",
