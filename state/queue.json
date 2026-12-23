@@ -1,40 +1,5 @@
 [
   {
-    "id": "2026-12-18_tw_caseoh__v2960941087_4155_630ea7",
-    "video_id": "2960941087",
-    "source": "https://www.twitch.tv/videos/2960941087",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 4149.0,
-    "end": 4166.0,
-    "kind": "Insane moment",
-    "score": 350,
-    "why": "Past stream, Insane moment: viewers titled it “Appreciate that rade Nate”; 350 views on the viewer clip",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "viewers titled it “Appreciate that rade Nate”; 350 views on the viewer clip",
-      "score": 2
-    },
-    "viral": 33,
-    "viral_why": "views +15, viewer title +10, payoff +8",
-    "caption": "CaseOh's chat went wild for this 🤯\nCaseOh reacts to something nobody expected\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh's chat went wild for this",
-    "desc": "CaseOh reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-18",
-    "made_at": 1797557788,
-    "fresh": false,
-    "hook": "CHAT WAS RIGHT",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_4155_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_4155_630ea7.mp4"
-  },
-  {
     "id": "2026-12-18_tw_Lacy_EnjoyableSneakyPluma_fd5a88",
     "video_id": "2960663854",
     "source": "https://www.twitch.tv/videos/2960663854",
@@ -9054,7 +9019,8 @@
     "fresh": true,
     "hook": "LAMBORGHINI CRASHES INTO TRUCK",
     "posted": {
-      "threads": "threads post 18117449522268997"
+      "threads": "threads post 18117449522268997",
+      "facebook": "https://www.facebook.com/reel/1060829807068903"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Peter_FragileVivaciousFung_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Peter_FragileVivaciousFung_out.mp4",
@@ -9242,5 +9208,40 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-02/2026-12-02_tw_saber2080_ExuberantHonorableAr.mp4",
     "namehook": true,
     "sha1": "940f54496dc20c73fcd0db5c0b0c44b8d1516920"
+  },
+  {
+    "id": "2026-12-18_tw_caseoh__v2960941087_6794_630ea7",
+    "video_id": "2960941087",
+    "source": "https://www.twitch.tv/videos/2960941087",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 6813.0,
+    "end": 6828.0,
+    "kind": "Insane moment",
+    "score": 1946,
+    "why": "Past stream, Insane moment: viewers titled it “W PLUG🔥 Kreekcraft Cameo W Devs‼️”; 1946 views on the viewer clip",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "viewers titled it “W PLUG🔥 Kreekcraft Cameo W Devs‼️”; 1946 views on the viewer clip",
+      "score": 2
+    },
+    "viral": 38,
+    "viral_why": "views +20, viewer title +10, payoff +8",
+    "caption": "This the game moment escalated fast 🤯\nCaseOh reacts to something nobody expected\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "This the game moment escalated fast",
+    "desc": "CaseOh reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-18",
+    "made_at": 1797557588,
+    "fresh": false,
+    "hook": "THIS WENT SIDEWAYS",
+    "posted": {},
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_6794_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_6794_630ea7.mp4"
   }
 ]
