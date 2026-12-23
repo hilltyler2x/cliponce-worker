@@ -1,39 +1,5 @@
 [
   {
-    "id": "2026-12-22_tw_caseoh__ColdChillyCrowThisIs_630ea7",
-    "video_id": "2964622055",
-    "source": "https://www.twitch.tv/videos/2964622055",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 12771.0,
-    "end": 12811.0,
-    "kind": "Funny moment",
-    "score": 6060,
-    "why": "Funny moment: viewers titled it “😭LMAOO?/ GOO GOO GAGA 😂😂😂😂”; 6060 views on the viewer clip (17.3 h old)",
-    "reason": {
-      "type": "funny",
-      "kind": "Funny moment",
-      "proof": "viewers titled it “😭LMAOO?/ GOO GOO GAGA 😂😂😂😂”; 6060 views on the viewer clip",
-      "score": 3
-    },
-    "viral": 57,
-    "viral_why": "views +23, speed +13, payoff +12",
-    "caption": "This had CaseOh crying laughing 😂\nSomething sends CaseOh into a laughing fit\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#GamesDemos #Twitch #Gaming",
-    "title": "This had CaseOh crying laughing",
-    "desc": "Something sends CaseOh into a laughing fit",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-22",
-    "made_at": 1797897799,
-    "fresh": true,
-    "hook": "THIS KILLED ME",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "Games + Demos",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__ColdChillyCrowThisIs_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__ColdChillyCrowThisIs_630ea7.mp4"
-  },
-  {
     "id": "2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7",
     "video_id": "2964622055",
     "source": "https://www.twitch.tv/videos/2964622055",
@@ -9241,5 +9207,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_The-Xclusive-Ace_dcce8c275c_cover.jpg"
+  },
+  {
+    "id": "2026-12-23_pc_Jelly_187ded1504",
+    "creator": "Jelly",
+    "handle": "@Jelly",
+    "kind": "Easter egg",
+    "source": "How Long Can I Stay HIDDEN In The GTA 6 Military Base?",
+    "caption": "What do you make of this GTA 6 find? 🥚 Found by Jelly 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Jelly spotted this in GTA 6",
+    "hook": "Jelly spotted this in GTA 6",
+    "namehook": true,
+    "sha1": "187ded1504b72196f33b0098d45b1076d820258d",
+    "from_pc": true,
+    "created": "2026-12-23",
+    "needs_watch": true,
+    "made_at": 1798040322,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_Jelly_187ded1504.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_Jelly_187ded1504_cover.jpg"
   }
 ]
