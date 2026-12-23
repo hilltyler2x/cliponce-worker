@@ -6928,7 +6928,7 @@
     "at": "2026-12-23T15:04:13Z"
   },
   "12e831c0be4c9f22c1b9e53f2220b8b0ebd2f9e4:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "released",
+    "ref": "pending",
     "by": "cloud schedule",
     "id": "2026-12-22_tw_Jynxzi_DirtyDarkTaroVoteYea_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -6936,7 +6936,7 @@
       "2955962691",
       12826.95
     ],
-    "at": "2026-12-23T17:14:06Z"
+    "at": "2026-12-23T17:47:57Z"
   },
   "2bb8c23d7ac1580134d2e04ae537b338fbb3af66:youtube:630ea7df-a90e-4c28-a057-7222c094c13d": {
     "ref": "submitted (unconfirmed)",
