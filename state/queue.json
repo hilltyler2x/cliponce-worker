@@ -1,39 +1,5 @@
 [
   {
-    "id": "2026-12-22_tw_stableronaldo_CogentCogentPepperDo_fd5a88",
-    "video_id": "2965240304",
-    "source": "https://www.twitch.tv/videos/2965240304",
-    "creator": "stableronaldo",
-    "handle": "stableronaldo",
-    "start": 9229.0,
-    "end": 9256.6,
-    "kind": "Insane moment",
-    "score": 266,
-    "why": "Insane moment: said “no way”; 266 views on the viewer clip (0.6 h old)",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "said “no way”; 266 views on the viewer clip",
-      "score": 8
-    },
-    "viral": 63,
-    "viral_why": "payoff +32, views +15, speed +13",
-    "caption": "Chat could not believe this 🤯\nStable Ronaldo reacts to something nobody expected\n🎥 Credit: Stable Ronaldo (twitch.tv/stableronaldo)\n#Gaming #Twitch #Gaming",
-    "title": "Chat could not believe this",
-    "desc": "Stable Ronaldo reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-22",
-    "made_at": 1797898275,
-    "fresh": true,
-    "hook": "THE ENDING THOUGH",
-    "posted": {},
-    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
-    "game": "Just Chatting",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_stableronaldo_CogentCogentPepperDo_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_stableronaldo_CogentCogentPepperDo_fd5a88.mp4"
-  },
-  {
     "id": "2026-12-22_tw_KaiCenat_v2965099067_671_fd5a88",
     "video_id": "2965099067",
     "source": "https://www.twitch.tv/videos/2965099067",
@@ -9224,5 +9190,37 @@
     "game": "Games + Demos",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-23_tw_Sweet_Anita_HonestRelievedPotato",
+    "video_id": "2966099365",
+    "source": "https://www.twitch.tv/sweet_anita/clip/HonestRelievedPotatoSMOrc-zl9zRfm0LxLl64fv",
+    "creator": "Sweet_Anita",
+    "handle": "Sweet_Anita",
+    "start": 16.0,
+    "end": 28.0,
+    "kind": "Highlight",
+    "score": 528,
+    "why": "The scooter flips and the rider is thrown into the air, landing on the ground. (8.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A player on a scooter races down a dirt track, weaving between other vehicles. The scooter crashes into a car, flipping over and throwing the rider of",
+      "score": 8.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "caption": "The scooter flips and the rider is thrown into the air\nScooter flip, rider gets launched\n🎥 Credit: Sweet Anita (twitch.tv/sweet_anita)\n#GTA6 #GTAVI #Gaming",
+    "title": "The scooter flips and the rider is thrown into the air",
+    "desc": "Scooter flip, rider gets launched",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-23",
+    "made_at": 1798045060,
+    "fresh": true,
+    "hook": "SCOOTER FLIPS, RIDER THROWN",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Sweet_Anita_HonestRelievedPotato_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Sweet_Anita_HonestRelievedPotato_out.mp4"
   }
 ]
