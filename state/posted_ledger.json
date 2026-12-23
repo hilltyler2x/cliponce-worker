@@ -6756,7 +6756,7 @@
     "at": "2026-12-23T00:33:09Z"
   },
   "f581a8e2b8767c47318df141f1dad17288568f80:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-21_tw_KaiCenat_HandsomeFineFishTheR_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -6764,6 +6764,6 @@
       "2964358650",
       6792.15
     ],
-    "at": "2026-12-23T02:01:04Z"
+    "at": "2026-12-23T02:01:05Z"
   }
 }
