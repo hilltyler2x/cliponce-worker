@@ -9086,14 +9086,17 @@
     "sha1": "187ded1504b72196f33b0098d45b1076d820258d",
     "from_pc": true,
     "created": "2026-12-23",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798040322,
-    "why": "Picked on the PC",
+    "why": "Held: no payoff, only talked about, needs the full video, too weak",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_Jelly_187ded1504.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_Jelly_187ded1504_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-23/2026-12-23_pc_Jelly_187ded1504_cover.jpg",
+    "watch_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-23_pc_Mr-Dalek-JD_9de9ee0d3a",
