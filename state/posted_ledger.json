@@ -6959,5 +6959,15 @@
     "by": "pc",
     "id": "2026-12-16_tw_caseoh__v2951684585_4539_630ea7",
     "at": "2026-12-23T15:14:08Z"
+  },
+  "20769020724aaa32ab94f32a6665e30d520d990f:facebook": {
+    "ref": "pending",
+    "by": "cloud schedule",
+    "id": "2026-12-22_tw_DizzyKitten_TallBoringVultureCho",
+    "moment": [
+      "2963548201",
+      17058.1
+    ],
+    "at": "2026-12-23T15:14:35Z"
   }
 }
