@@ -1,39 +1,5 @@
 [
   {
-    "id": "2026-12-17_tw_hillty1er_TalentedVibrantCrois_3e0e2f",
-    "video_id": "2960463375",
-    "source": "https://www.twitch.tv/videos/2960463375",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 4603.0,
-    "end": 4645.0,
-    "kind": "Rage moment",
-    "score": 6,
-    "why": "Rage moment: said “Come on”; 6 views on the viewer clip (5.9 h old)",
-    "reason": {
-      "type": "rage",
-      "kind": "Rage moment",
-      "proof": "said “Come on”; 6 views on the viewer clip",
-      "score": 4
-    },
-    "caption": "The moment Hillty1er ran out of patience 😤\nHillty1er is pushed right to the edge\n🎥 Credit: Hillty1er (twitch.tv/hillty1er)\n#GTA6 #Twitch #Gaming",
-    "title": "The moment Hillty1er ran out of patience",
-    "desc": "Hillty1er is pushed right to the edge",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-17",
-    "made_at": 1797466526,
-    "fresh": true,
-    "hook": "WHY WOULD IT DO THAT?",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "GTA 6",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_TalentedVibrantCrois_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_TalentedVibrantCrois_3e0e2f.mp4",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-17_tw_hillty1er_v2938637190_7355_3e0e2f",
     "video_id": "2938637190",
     "source": "https://www.twitch.tv/videos/2938637190",
@@ -1690,7 +1656,7 @@
     "end": 12781.0,
     "kind": "Insane moment",
     "score": 1018,
-    "why": "Past stream, Insane moment: viewers titled it “OH LAWWWWD Caseoh falling in the toilet 😂😂🤣🤣”; 1018 views on the viewer clip",
+    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -1715,7 +1681,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-23_tw_Chloe__IRL_TsundereUnsightlyHer",
@@ -5179,7 +5145,7 @@
     "end": 19974.0,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "Held: made with pop-up cards (2026-12-24)",
+    "why": "",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -5201,8 +5167,8 @@
     "remade_from": "2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean.mp4",
-    "held": true,
-    "popups_held": true,
+    "held": false,
+    "popups_held": false,
     "clean_edit": true,
     "plain_edit": true,
     "air_checked": true,
@@ -9853,5 +9819,39 @@
     "sha1": "1ca7518a57b1a490fe6e91f10baee8023f871bc0",
     "held": true,
     "popups_held": true
+  },
+  {
+    "id": "2026-12-17_tw_hillty1er_BelovedAlluringPassi_3e0e2f",
+    "video_id": "2960463375",
+    "source": "https://www.twitch.tv/videos/2960463375",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 2022.0,
+    "end": 2058.5,
+    "kind": "Funny moment",
+    "score": 8,
+    "why": "Funny moment: viewers titled it “wait wait wait😂😂”; 8 views on the viewer clip (6.6 h old)",
+    "reason": {
+      "type": "funny",
+      "kind": "Funny moment",
+      "proof": "viewers titled it “wait wait wait😂😂”; 8 views on the viewer clip",
+      "score": 1
+    },
+    "caption": "Hillty1er could not stop laughing 😂\nSomething sends Hillty1er into a laughing fit\n🎥 Credit: Hillty1er (twitch.tv/hillty1er)\n#GTA6 #Twitch #Gaming",
+    "title": "Hillty1er could not stop laughing",
+    "desc": "Something sends Hillty1er into a laughing fit",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-17",
+    "made_at": 1797466379,
+    "fresh": true,
+    "hook": "TOO FUNNY",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "GTA 6",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_BelovedAlluringPassi_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_BelovedAlluringPassi_3e0e2f.mp4",
+    "own_checked": true,
+    "held": true
   }
 ]
