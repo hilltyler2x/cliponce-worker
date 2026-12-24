@@ -1,35 +1,5 @@
 [
   {
-    "id": "2026-12-11_tw_caseoh__v2953496345_7186_630ea7",
-    "video_id": "2953496345",
-    "source": "https://www.twitch.tv/videos/2953496345",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 7180.0,
-    "end": 7206.1,
-    "kind": "Insane moment",
-    "score": 263,
-    "why": "Past stream: 263 views on a viewer clip",
-    "caption": "CaseOh had one of those moments in GTA 6 🎮\nA moment from CaseOh's GTA 6 stream that escalated quickly\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh had one of those moments in GTA 6",
-    "desc": "A moment from CaseOh's GTA 6 stream that escalated quickly",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-11",
-    "made_at": 1796950380,
-    "fresh": false,
-    "hook": "IT ONLY GOT WORSE",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-11/2026-12-11_tw_caseoh__v2953496345_7186_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-11/2026-12-11_tw_caseoh__v2953496345_7186_630ea7.mp4"
-  },
-  {
     "id": "2026-12-11_tw_hillty1er_v2954824254_4504_3e0e2f",
     "video_id": "2954824254",
     "source": "https://www.twitch.tv/videos/2954824254",
@@ -9342,5 +9312,37 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2948595916_1539_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2948595916_1539_630ea7.mp4",
     "namehook": true
+  },
+  {
+    "id": "2026-12-24_tw_Vinesauce_StrangeNiceMagpieGra",
+    "video_id": "2966387840",
+    "source": "https://www.twitch.tv/videos/2966387840",
+    "creator": "Vinesauce",
+    "handle": "Vinesauce",
+    "start": 12291.2,
+    "end": 12303.2,
+    "kind": "Highlight",
+    "score": 554,
+    "why": "A white horse with long hair pops out of the car's trunk. (8.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A character opens the trunk of a car at night. A white horse with long hair emerges from the trunk.",
+      "score": 8.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "caption": "A white horse pops out of the car's trunk\nHorse out of trunk, not a glitch, just a weird car feature\n🎥 Credit: Vinesauce (twitch.tv/vinesauce)\n#GTA6 #GTAVI #Gaming",
+    "title": "A white horse pops out of the car's trunk",
+    "desc": "Horse out of trunk, not a glitch, just a weird car feature",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-24",
+    "made_at": 1798132913,
+    "fresh": true,
+    "hook": "WHITE HORSE EMERGES FROM TRUNK",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_StrangeNiceMagpieGra_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_StrangeNiceMagpieGra_out.mp4"
   }
 ]
