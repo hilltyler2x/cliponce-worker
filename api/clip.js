@@ -14,12 +14,31 @@ function send(res, status, body) {
   res.statusCode = status; res.setHeader('Content-Type', 'application/json'); res.setHeader('Cache-Control', 'no-store');
   res.end(JSON.stringify(body));
 }
-function gh(path, opts = {}) {
+function ghRaw(path, opts = {}) {
+  // The worker repo is public: read its files without a token.
+  const c = /^\/contents\/([^?]+)\?ref=main$/.exec(path);
+  if (c && !opts.method) return fetch('https://raw.githubusercontent.com/' + REPO + '/main/' + c[1], { cache: 'no-store' });
   return fetch('https://api.github.com/repos/' + REPO + path, {
     ...opts,
     headers: { Authorization: 'Bearer ' + process.env.GH_DISPATCH_TOKEN, Accept: 'application/vnd.github+json',
       'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'cliponce', ...(opts.headers || {}) },
   });
+}
+// Starting a worker job: try GitHub directly; if that fails (the dispatch token expired on 2026-12-19 and broke every
+// button), queue it in the database. The worker's Ticker picks queued jobs up within about a minute (api/brands
+// ?action=worker_jobs, GitHub OIDC), so the buttons keep working with no token at all.
+async function gh(path, opts = {}) {
+  const m = /^\/actions\/workflows\/([\w.-]+)\/dispatches$/.exec(path);
+  if (!m || opts.method !== 'POST') return ghRaw(path, opts);
+  let r = null;
+  if (process.env.GH_DISPATCH_TOKEN) r = await ghRaw(path, opts).catch(() => null);
+  if (r && r.status === 204) return r;
+  if (r) console.error('direct dispatch failed, queueing', m[1], r.status);
+  const body = JSON.parse(opts.body || '{}');
+  await q(`create table if not exists co_dispatch (id bigserial primary key, workflow text not null, inputs jsonb not null default '{}',
+    created_at timestamptz not null default now(), taken_at timestamptz)`);
+  await q('insert into co_dispatch (workflow, inputs) values ($1, $2)', [m[1], JSON.stringify(body.inputs || {})]);
+  return { status: 204, text: async () => '', queued: true };
 }
 // The worker repo is public: read the same queue file the account page shows (the dispatch token may not read contents).
 async function queue() {
@@ -49,7 +68,6 @@ module.exports = async (req, res) => {
     if (req.method === 'POST' && action === 'start') {
       const origin = req.headers.origin || '';
       if (origin) { let h = ''; try { h = new URL(origin).host; } catch (e) {} if (h !== req.headers.host) return send(res, 403, { error: 'Bad origin' }); }
-      if (!process.env.GH_DISPATCH_TOKEN) return send(res, 503, { error: 'Cloud link clipping is being switched on. Try again soon, or drop a file above.' });
       const b = typeof req.body === 'object' && req.body ? req.body : {};
       let url = String(b.url || '').trim().replace(/^http:\/\//i, 'https://');
       if (!/^https:\/\//i.test(url)) url = 'https://' + url;
@@ -77,7 +95,6 @@ module.exports = async (req, res) => {
       // ledger as autopilot clips). Optional campaign details (required tags, hashtags, caption text) go on every clip.
       const origin = req.headers.origin || '';
       if (origin) { let h = ''; try { h = new URL(origin).host; } catch (e) {} if (h !== req.headers.host) return send(res, 403, { error: 'Bad origin' }); }
-      if (!process.env.GH_DISPATCH_TOKEN) return send(res, 503, { error: 'Cloud link clipping is being switched on. Try again soon.' });
       const b = typeof req.body === 'object' && req.body ? req.body : {};
       const brand = await brands.owned(q, u, b.brand);
       if (!brand) return send(res, 404, { error: 'Pick a brand first.' });
@@ -119,7 +136,6 @@ module.exports = async (req, res) => {
       const origin = req.headers.origin || '';
       if (origin) { let h = ''; try { h = new URL(origin).host; } catch (e) {} if (h !== req.headers.host) return send(res, 403, { error: 'Bad origin' }); }
       if (u.plan !== 'owner') return send(res, 403, { error: 'Autopilot posting is not on your plan yet.' });
-      if (!process.env.GH_DISPATCH_TOKEN) return send(res, 503, { error: 'Cloud posting is being switched on. Try again soon.' });
       const b = typeof req.body === 'object' && req.body ? req.body : {};
       const id = String(b.id || '');
       if (!/^[\w.-]{1,140}$/.test(id)) return send(res, 400, { error: 'Bad clip id' });
@@ -144,7 +160,6 @@ module.exports = async (req, res) => {
       // post's privacy and interaction settings and ticked TikTok's consent box. Only then is this one clip posted.
       const origin = req.headers.origin || '';
       if (origin) { let h = ''; try { h = new URL(origin).host; } catch (e) {} if (h !== req.headers.host) return send(res, 403, { error: 'Bad origin' }); }
-      if (!process.env.GH_DISPATCH_TOKEN) return send(res, 503, { error: 'Cloud posting is being switched on. Try again soon.' });
       const b = typeof req.body === 'object' && req.body ? req.body : {};
       const id = String(b.id || '');
       if (!/^[\w.-]{1,140}$/.test(id)) return send(res, 400, { error: 'Bad clip id' });
@@ -171,7 +186,6 @@ module.exports = async (req, res) => {
       // and its free clip checker watches the clip to work out what went wrong. `undo` puts the clip back.
       const origin = req.headers.origin || '';
       if (origin) { let h = ''; try { h = new URL(origin).host; } catch (e) {} if (h !== req.headers.host) return send(res, 403, { error: 'Bad origin' }); }
-      if (!process.env.GH_DISPATCH_TOKEN) return send(res, 503, { error: 'This is being switched on. Try again soon.' });
       const b = typeof req.body === 'object' && req.body ? req.body : {};
       const id = String(b.id || '');
       if (!/^[\w.-]{1,140}$/.test(id)) return send(res, 400, { error: 'Bad clip id' });

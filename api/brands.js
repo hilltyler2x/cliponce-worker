@@ -17,6 +17,16 @@ module.exports = async (req, res) => {
       if (!w) return send(res, 401, { error: 'worker only' });
       return send(res, 200, { brands: await brands.forWorker(q) });
     }
+    if (action === 'worker_jobs') {
+      // Jobs the site's buttons queued (see gh() in api/clip.js). Each is handed out once.
+      const w = await verifyWorker(req);
+      if (!w) return send(res, 401, { error: 'worker only' });
+      await q(`create table if not exists co_dispatch (id bigserial primary key, workflow text not null, inputs jsonb not null default '{}',
+        created_at timestamptz not null default now(), taken_at timestamptz)`);
+      const jobs = await q(`update co_dispatch set taken_at = now() where id in (select id from co_dispatch where taken_at is null
+        and created_at > now() - interval '1 day' order by id limit 10 for update skip locked) returning id, workflow, inputs`);
+      return send(res, 200, { jobs });
+    }
     const s = core.readSession(req);
     if (!s) return send(res, 401, { error: 'Log in first.', login: true });
     const u = await core.me(q, s.uid);
