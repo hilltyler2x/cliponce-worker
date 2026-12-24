@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-12-02_tw_PunkCafe_BetterSpunkyHornetAr",
-    "video_id": "2945578853",
-    "source": "https://www.twitch.tv/videos/2945578853",
-    "creator": "PunkCafe",
-    "handle": "PunkCafe",
-    "start": 11977.0,
-    "end": 12020.7,
-    "kind": "Insane moment",
-    "score": 278,
-    "why": "278 views in 0.7 h on the Twitch clip of this moment: A typical day in the US.",
-    "caption": "What did PunkCafe just do? 🎮\n“Yeah, but why why were they picking a fight with me? Oh wait no what the guy down? I don't”\n🎥 Credit: PunkCafe (twitch.tv/punkcafe)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did PunkCafe just do?",
-    "created": "2026-12-02",
-    "made_at": 1796232754,
-    "fresh": true,
-    "hook": "What did PunkCafe just do?",
-    "posted": {
-      "instagram": "instagram media 17867530854693282",
-      "facebook": "https://www.facebook.com/reel/1753120159786688",
-      "threads": "threads post 18131843584848618"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-02/2026-12-02_tw_PunkCafe_BetterSpunkyHornetAr_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-02/2026-12-02_tw_PunkCafe_BetterSpunkyHornetAr.mp4",
-    "namehook": true,
-    "sha1": "292d6f337f83298c6aff07cfa3826eb7605c410b"
-  },
-  {
     "id": "2026-12-02_tw_ohnePixel_OnerousAssiduousVani",
     "video_id": "2947078955",
     "source": "https://www.twitch.tv/ohnepixel/clip/OnerousAssiduousVanillaDendiFace-4RzGMLSNSsQEzO_h",
@@ -9259,5 +9232,39 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_stableronaldo_SucculentUnintereste_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_stableronaldo_SucculentUnintereste_fd5a88.mp4",
     "sha1": "27c0ca9584764fcfca135c332da5d53c7e1306a5"
+  },
+  {
+    "id": "2026-12-23_tw_hillty1er_o2945450527_5725_3e0e2f",
+    "video_id": "2945450527",
+    "source": "https://www.twitch.tv/videos/2945450527",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 5725.8,
+    "end": 5741.8,
+    "kind": "Stream moment",
+    "score": 8.8,
+    "why": "The car crashes into the water. (judge 8.8/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Stream moment",
+      "proof": "The streamer drives a car on a bridge, then crashes into the water. He reacts with shock and laughter after the crash.",
+      "score": 8.8
+    },
+    "picked_by": "judge",
+    "caption": "I crashed my car into the water under the bridge\nI crashed my car into the water under the bridge\n🎥 twitch.tv/hillty1er\n#Twitch #Gaming #Streamer",
+    "title": "I crashed my car into the water under the bridge",
+    "desc": "I crashed my car into the water under the bridge",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-24",
+    "made_at": 1798070432,
+    "fresh": false,
+    "hook": "I CRASHED INTO THE WATER",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_hillty1er_o2945450527_5725_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_hillty1er_o2945450527_5725_3e0e2f.mp4"
   }
 ]
