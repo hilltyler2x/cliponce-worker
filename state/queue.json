@@ -1,91 +1,5 @@
 [
   {
-    "id": "2026-12-09_tw_caseoh__v2952581724_7302_630ea7",
-    "video_id": "2952581724",
-    "source": "https://www.twitch.tv/videos/2952581724",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 7296.0,
-    "end": 7354.0,
-    "kind": "Funny moment",
-    "score": 357,
-    "why": "Past stream: 357 views on a viewer clip",
-    "caption": "“Bro that is perfect man” 😂\nCaseOh pulls something off in GTA 6 that should not have worked\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "“Bro that is perfect man”",
-    "desc": "CaseOh pulls something off in GTA 6 that should not have worked",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-09",
-    "made_at": 1796779197,
-    "fresh": false,
-    "hook": "BRO THAT IS PERFECT MAN",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2952581724_7302_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2952581724_7302_630ea7.mp4",
-    "held": true,
-    "remake": true
-  },
-  {
-    "id": "2026-12-09_tw_everybodyh8zlee_AltruisticAgileTofuT",
-    "video_id": "2953487902",
-    "source": "https://www.twitch.tv/videos/2953487902",
-    "creator": "everybodyh8zlee",
-    "handle": "everybodyh8zlee",
-    "start": 4676.0,
-    "end": 4708.3,
-    "kind": "Insane moment",
-    "score": 262,
-    "why": "262 views in 1.1 h on the Twitch clip of this moment: running from the police was fun until the road ended… wtf ?",
-    "caption": "How Everybodyh8zlee lost the cops in GTA 6 🎮\nEverybodyh8zlee ends up with the cops in pursuit in GTA 6\n🎥 Credit: Everybodyh8zlee (twitch.tv/everybodyh8zlee)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "How Everybodyh8zlee lost the cops in GTA 6",
-    "desc": "Everybodyh8zlee ends up with the cops in pursuit in GTA 6",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-09",
-    "made_at": 1796793344,
-    "fresh": true,
-    "hook": "THE COPS HAD NO CHANCE",
-    "posted": {
-      "threads": "threads post 17884108518651140",
-      "instagram": "instagram media 18107148626381902",
-      "facebook": "https://www.facebook.com/reel/1518395333773075"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_everybodyh8zlee_AltruisticAgileTofuT_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_everybodyh8zlee_AltruisticAgileTofuT.mp4",
-    "sha1": "ed14477fc7f6e30b7db5214f0e17e40b81b0573c",
-    "held": true,
-    "popups_held": true
-  },
-  {
-    "id": "2026-12-22_pc_Robbin-Rams_1d67be5b29",
-    "creator": "Robbin Rams",
-    "handle": "@RobbinRams",
-    "kind": "Easter egg",
-    "source": "GTA 6: SHOOT THIS TV to REVEAL the TRUTH! (GTA 6 Gliding Man Mystery)",
-    "caption": "GTA 6 easter egg 99% of players missed 🥚 Found by Robbin Rams 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
-    "title": "Robbin Rams found what?",
-    "hook": "Robbin Rams found what?",
-    "namehook": true,
-    "sha1": "1d67be5b293ff4b91cdbfebdc04468c437f77acc",
-    "from_pc": true,
-    "created": "2026-12-22",
-    "made_at": 1797911357,
-    "why": "Picked on the PC",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-22/2026-12-22_pc_Robbin-Rams_1d67be5b29.mp4",
-    "posted": {
-      "youtube": "skip",
-      "instagram": "instagram media 17963184240338194",
-      "threads": "threads post 18090379814711635",
-      "facebook": "https://www.facebook.com/reel/1020963007265166"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-22/2026-12-22_pc_Robbin-Rams_1d67be5b29_cover.jpg",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-22_tw_caseoh__v2965527003_11492_630ea7",
     "video_id": "2965527003",
     "source": "https://www.twitch.tv/videos/2965527003",
@@ -95,7 +9,7 @@
     "end": 11517.929999999998,
     "kind": "Jump scare",
     "score": 0,
-    "why": "Past stream, Jump scare: said “Terrified”; 8.75x louder than usual",
+    "why": "Held: too weak",
     "reason": {
       "type": "scare",
       "kind": "Jump scare",
@@ -120,7 +34,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__v2965527003_11492_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__v2965527003_11492_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-14_tw_hillty1er_v2956719922_137_3e0e2f",
@@ -632,7 +546,7 @@
     "end": 10201.12,
     "kind": "Trick",
     "score": 1023,
-    "why": "Past stream, Trick: said “how to”; 1023 views on the viewer clip",
+    "why": "Held: no payoff, only talked about, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "tip",
       "kind": "Trick",
@@ -657,7 +571,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_caseoh__v2946779841_10177_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_caseoh__v2946779841_10177_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-22_tw_kyootbot_BumblingDarkBorkMrDe",
@@ -1049,7 +963,7 @@
     "end": 5668.5,
     "kind": "Funny moment",
     "score": 7794,
-    "why": "Funny moment: viewers titled it “You not going anywhere😂😂😂”; 7794 views on the viewer clip (19.7 h old)",
+    "why": "Held: no payoff, only talked about, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "funny",
       "kind": "Funny moment",
@@ -1073,7 +987,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__PhilanthropicCallous_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__PhilanthropicCallous_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-20_tw_caseoh__BlightedCooperativeF_630ea7",
@@ -1085,7 +999,7 @@
     "end": 4537.6,
     "kind": "Insane moment",
     "score": 2152,
-    "why": "Insane moment: said “dude”; 2152 views on the viewer clip (9.7 h old)",
+    "why": "Held: no payoff, needs the full video, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -1109,7 +1023,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__BlightedCooperativeF_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__BlightedCooperativeF_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-20_tw_caseoh__v2962715366_11014_630ea7",
@@ -1121,7 +1035,7 @@
     "end": 11050.0,
     "kind": "Insane moment",
     "score": 925,
-    "why": "Past stream, Insane moment: said “no way”; 925 views on the viewer clip",
+    "why": "Held: no payoff, only talked about, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -1146,7 +1060,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__v2962715366_11014_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__v2962715366_11014_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-22_tw_hillty1er_o2953000307_5732_3e0e2f",
@@ -1553,7 +1467,7 @@
     "end": 1309.38,
     "kind": "Fail",
     "score": 24936,
-    "why": "Past stream, Fail: said “crash”; 24936 views on the viewer clip",
+    "why": "Held: made again as 2026-12-20_tw_caseoh__v2945860555_1299_630ea7_w",
     "reason": {
       "type": "fail",
       "kind": "Fail",
@@ -1578,7 +1492,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__v2945860555_1299_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__v2945860555_1299_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-22_tw_Gingy_IgnorantVastJuiceKla",
@@ -1874,7 +1788,7 @@
     "end": 8560.64,
     "kind": "Trick",
     "score": 2069,
-    "why": "Trick: said “unlimited”; 2069 views on the viewer clip (9.2 h old)",
+    "why": "Held: no payoff, too weak",
     "reason": {
       "type": "tip",
       "kind": "Trick",
@@ -1898,7 +1812,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__BigFastCasetteShazBo_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__BigFastCasetteShazBo_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7",
@@ -1910,7 +1824,7 @@
     "end": 1829.0,
     "kind": "Insane moment",
     "score": 3229,
-    "why": "Insane moment: said “bro”; 3229 views on the viewer clip (20.5 h old)",
+    "why": "Held: made again as 2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_w",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -1934,7 +1848,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-23_tw_KaiCenat_PoorMoralWatercressS_fd5a88",
@@ -1946,7 +1860,7 @@
     "end": 48.040000000000006,
     "kind": "Rage moment",
     "score": 17,
-    "why": "Held: the streamer's face is not in it",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "rage",
       "kind": "Rage moment",
@@ -1970,7 +1884,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_KaiCenat_PoorMoralWatercressS_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_KaiCenat_PoorMoralWatercressS_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-23_tw_Lacy_JoyousBloodyPresiden_fd5a88",
@@ -1982,7 +1896,7 @@
     "end": 4626.820000000001,
     "kind": "Insane moment",
     "score": 16,
-    "why": "Held: too weak",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -2006,7 +1920,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Lacy_JoyousBloodyPresiden_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Lacy_JoyousBloodyPresiden_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-23_tw_Lacy_v2966152181_1617_fd5a88",
@@ -2018,7 +1932,7 @@
     "end": 1634.66,
     "kind": "Fail",
     "score": 85,
-    "why": "Held: no payoff, needs the full video, too weak",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "fail",
       "kind": "Fail",
@@ -2043,7 +1957,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Lacy_v2966152181_1617_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Lacy_v2966152181_1617_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-21_tw_caseoh__FurrySplendidGarageY_630ea7",
@@ -2055,7 +1969,7 @@
     "end": 9726.0,
     "kind": "Jump scare",
     "score": 10,
-    "why": "Jump scare: viewers titled it “Mrs Miller Jumpscare”; 10 views on the viewer clip (5.7 h old)",
+    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "scare",
       "kind": "Jump scare",
@@ -2079,7 +1993,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__FurrySplendidGarageY_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__FurrySplendidGarageY_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7",
@@ -2091,7 +2005,7 @@
     "end": 13501.0,
     "kind": "Jump scare",
     "score": 17,
-    "why": "Jump scare: viewers titled it “Melissa's scary self scaring caseoh”; 17 views on the viewer clip (20.4 h old)",
+    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "scare",
       "kind": "Jump scare",
@@ -2115,7 +2029,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-21_tw_caseoh__v2940013635_4303_630ea7",
@@ -2127,7 +2041,7 @@
     "end": 4354.150000000001,
     "kind": "Clutch play",
     "score": 4930,
-    "why": "Past stream, Clutch play: said “I won”; 4930 views on the viewer clip",
+    "why": "Held: no payoff, ordinary play, too weak",
     "reason": {
       "type": "clutch",
       "kind": "Clutch play",
@@ -2152,7 +2066,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2940013635_4303_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2940013635_4303_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-21_tw_caseoh__v2940013635_12968_630ea7",
@@ -2164,7 +2078,7 @@
     "end": 12996.38,
     "kind": "Jump scare",
     "score": 2362,
-    "why": "Past stream, Jump scare: said “jump scare”; 2362 views on the viewer clip",
+    "why": "Held: no payoff, only talked about, needs the full video, too dark to follow, too weak",
     "reason": {
       "type": "scare",
       "kind": "Jump scare",
@@ -2189,7 +2103,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2940013635_12968_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2940013635_12968_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-21_tw_stableronaldo_SplendidSucculentAna_fd5a88",
@@ -2244,7 +2158,7 @@
     "end": 3636.15,
     "kind": "Insane moment",
     "score": 631,
-    "why": "Held: made again as 2026-12-23_tw_Lacy_ArtisticPatientSnail_fd5a88_w",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -2268,7 +2182,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Lacy_ArtisticPatientSnail_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Lacy_ArtisticPatientSnail_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-23_tw_stableronaldo_GiantObliqueGarlicAl_fd5a88",
@@ -2280,7 +2194,7 @@
     "end": 7096.0,
     "kind": "Clutch play",
     "score": 75,
-    "why": "Held: the streamer's face is not in it",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "clutch",
       "kind": "Clutch play",
@@ -2304,7 +2218,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_stableronaldo_GiantObliqueGarlicAl_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_stableronaldo_GiantObliqueGarlicAl_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-21_tw_stableronaldo_OriginalImportantDog_fd5a88",
@@ -2582,7 +2496,7 @@
     "end": 28.8,
     "kind": "Funny moment",
     "score": 29,
-    "why": "Held: no payoff, needs the full video, too weak",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "funny",
       "kind": "Funny moment",
@@ -2606,7 +2520,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_KaiCenat_ConcernedResoluteBat_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_KaiCenat_ConcernedResoluteBat_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88",
@@ -2618,7 +2532,7 @@
     "end": 27821.04,
     "kind": "Insane moment",
     "score": 153,
-    "why": "Held: no payoff, only talked about, ordinary play, too weak",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -2642,7 +2556,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88",
@@ -4042,7 +3956,7 @@
     "end": 7574.9,
     "kind": "Insane moment",
     "score": 1555,
-    "why": "Past stream, Insane moment: viewers titled it “THE 2011 JUPIDER INCIDENT”; 1555 views on the viewer clip",
+    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -4067,7 +3981,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2940013635_7534_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2940013635_7534_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-21_tw_caseoh__v2938655753_28846_630ea7",
@@ -4079,7 +3993,7 @@
     "end": 28890.7,
     "kind": "Insane moment",
     "score": 12084,
-    "why": "Past stream, Insane moment: viewers titled it “Casoh's soft locked from completing the game by his chat and”; 12084 views on the viewer clip",
+    "why": "Held: no payoff, ordinary play, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -4104,7 +4018,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2938655753_28846_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2938655753_28846_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-21_tw_KaiCenat_HandsomeFineFishTheR_fd5a88",
@@ -4541,7 +4455,7 @@
     "end": 12781.0,
     "kind": "Insane moment",
     "score": 1018,
-    "why": "Past stream, Insane moment: viewers titled it “OH LAWWWWD Caseoh falling in the toilet 😂😂🤣🤣”; 1018 views on the viewer clip",
+    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -4566,7 +4480,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-23_tw_Chloe__IRL_TsundereUnsightlyHer",
@@ -4787,7 +4701,7 @@
     "end": 12811.0,
     "kind": "Funny moment",
     "score": 6060,
-    "why": "Funny moment: viewers titled it “😭LMAOO?/ GOO GOO GAGA 😂😂😂😂”; 6060 views on the viewer clip (17.3 h old)",
+    "why": "Held: the streamer's face is not in it",
     "reason": {
       "type": "funny",
       "kind": "Funny moment",
@@ -4811,7 +4725,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__ColdChillyCrowThisIs_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__ColdChillyCrowThisIs_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7",
@@ -4823,7 +4737,7 @@
     "end": 14542.2,
     "kind": "Insane moment",
     "score": 3425,
-    "why": "Insane moment: viewers titled it “W DEVS CASEOH CAMEO IN GAME🔥😂😂”; 3425 views on the viewer clip (16.9 h old)",
+    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -4847,7 +4761,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-23_tw_Sweet_Anita_HonestRelievedPotato",
@@ -5174,7 +5088,7 @@
     "end": 6828.0,
     "kind": "Insane moment",
     "score": 1946,
-    "why": "Past stream, Insane moment: viewers titled it “W PLUG🔥 Kreekcraft Cameo W Devs‼️”; 1946 views on the viewer clip",
+    "why": "Held: no payoff, ordinary play, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -5199,7 +5113,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_6794_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_6794_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-18_tw_caseoh__v2960941087_4155_630ea7",
@@ -5211,7 +5125,7 @@
     "end": 4166.0,
     "kind": "Insane moment",
     "score": 350,
-    "why": "Past stream, Insane moment: viewers titled it “Appreciate that rade Nate”; 350 views on the viewer clip",
+    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -5236,7 +5150,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_4155_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__v2960941087_4155_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-23_tw_nyanners_FlirtyBlightedAppleA",
@@ -5367,7 +5281,7 @@
     "end": 7226.799999999999,
     "kind": "Trick",
     "score": 375,
-    "why": "Trick: said “You can”; 375 views on the viewer clip (19.0 h old)",
+    "why": "Held: no payoff, only talked about, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "tip",
       "kind": "Trick",
@@ -5391,7 +5305,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
@@ -5403,7 +5317,7 @@
     "end": 9969.53,
     "kind": "Insane moment",
     "score": 56,
-    "why": "Insane moment: said “no way”; 56 views on the viewer clip (21.8 h old)",
+    "why": "Held: nothing happens on screen for seconds",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -5427,7 +5341,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-24_tw_stableronaldo_ProtectiveGoodChowde_fd5a88",
@@ -5439,7 +5353,7 @@
     "end": 11768.11,
     "kind": "Clutch play",
     "score": 12,
-    "why": "Held: no payoff, ordinary play, too weak",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "clutch",
       "kind": "Clutch play",
@@ -5463,7 +5377,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_stableronaldo_ProtectiveGoodChowde_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_stableronaldo_ProtectiveGoodChowde_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-24_tw_stableronaldo_DepressedHumbleWalle_fd5a88",
@@ -5475,7 +5389,7 @@
     "end": 11402.390000000001,
     "kind": "Fail",
     "score": 13,
-    "why": "Held: no payoff, ordinary play, too weak",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "fail",
       "kind": "Fail",
@@ -5499,7 +5413,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_stableronaldo_DepressedHumbleWalle_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_stableronaldo_DepressedHumbleWalle_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-02_tw_ohnePixel_OnerousAssiduousVani",
@@ -5628,7 +5542,7 @@
     "end": 12326.0,
     "kind": "Funny moment",
     "score": 21,
-    "why": "Held: the streamer's face is not in it",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "funny",
       "kind": "Funny moment",
@@ -5652,7 +5566,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_stableronaldo_KitschySlipperySnail_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_stableronaldo_KitschySlipperySnail_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-04_tw_hillty1er_v2947282479_3561_3e0e2f",
@@ -7028,7 +6942,7 @@
     "end": 10470.0,
     "kind": "Insane moment",
     "score": 14934,
-    "why": "Insane moment: viewers titled it “Thank You Caseoh! Much love! I Voiced the Old People! <3 xD”; 14934 views on the viewer clip (20.7 h old)",
+    "why": "Held: nudity or sexual",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -7052,7 +6966,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__VainSpeedyStapleKeep_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__VainSpeedyStapleKeep_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-24_tw_KaiCenat_FineDaintyGoblinHotP_fd5a88",
@@ -7064,7 +6978,7 @@
     "end": 39.3,
     "kind": "Clutch play",
     "score": 19,
-    "why": "Held: no payoff, ordinary play, too weak",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "clutch",
       "kind": "Clutch play",
@@ -7088,7 +7002,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_KaiCenat_FineDaintyGoblinHotP_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_KaiCenat_FineDaintyGoblinHotP_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-18_tw_KaiCenat_v2959980078_12945_fd5a88",
@@ -7144,7 +7058,7 @@
     "end": 5654.53,
     "kind": "Jump scare",
     "score": 125,
-    "why": "Held: the streamer's face is not in it",
+    "why": "Held: old picker, being watched again",
     "reason": {
       "type": "scare",
       "kind": "Jump scare",
@@ -7168,7 +7082,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_KaiCenat_PerfectCooperativeSp_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_KaiCenat_PerfectCooperativeSp_fd5a88.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88",
@@ -7962,7 +7876,7 @@
     "end": 9973.5,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "CaseOh's horrified facial reaction to the monster. (8.5/10)",
+    "why": "Held: nothing happens on screen for seconds",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -7986,7 +7900,7 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_out.mp4",
     "clean_edit": true,
     "held": true,
-    "popups_held": true,
+    "popups_held": false,
     "plain_edit": true
   },
   {
@@ -8030,7 +7944,7 @@
     "end": 19974.0,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "",
+    "why": "The streamer's face shows a shocked, screaming reaction as he dies. (8.5/10)",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -8046,14 +7960,14 @@
     "namehook": true,
     "hook": "PLAYER GETS AMBUSHED AND KILLED",
     "created": "2026-12-24",
-    "made_at": 1798141970,
+    "made_at": 1798141182,
     "fresh": false,
     "posted": {},
     "remade_from": "2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean.mp4",
-    "held": false,
-    "popups_held": false,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_out.mp4",
+    "held": true,
+    "popups_held": true,
     "clean_edit": true,
     "plain_edit": true,
     "air_checked": true
@@ -9861,5 +9775,100 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2952581724_6881_630ea7.mp4",
     "held": true,
     "remake": true
+  },
+  {
+    "id": "2026-12-09_tw_caseoh__v2952581724_1540_630ea7",
+    "video_id": "2952581724",
+    "source": "https://www.twitch.tv/videos/2952581724",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 1534.0,
+    "end": 1562.0,
+    "kind": "Funny moment",
+    "score": 864,
+    "why": "Past stream: 864 views on a viewer clip",
+    "caption": "Nobody expected that 😂\nSomething catches CaseOh completely off guard in GTA 6\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "Nobody expected that",
+    "desc": "Something catches CaseOh completely off guard in GTA 6",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-09",
+    "made_at": 1796777490,
+    "fresh": false,
+    "hook": "WHAT WAS THAT?",
+    "posted": {},
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2952581724_1540_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2952581724_1540_630ea7.mp4",
+    "held": true,
+    "remake": true
+  },
+  {
+    "id": "2026-12-09_tw_hillty1er_v2952089658_2120_3e0e2f",
+    "video_id": "2952089658",
+    "source": "https://www.twitch.tv/videos/2952089658",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 2114.0,
+    "end": 2152.0,
+    "kind": "Funny moment",
+    "score": 0,
+    "why": "Past stream: big reaction (5.32x louder than usual)",
+    "caption": "GTA 6 completely broke here 😂\nGTA 6 does something it definitely should not do\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
+    "title": "GTA 6 completely broke here",
+    "desc": "GTA 6 does something it definitely should not do",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-09",
+    "made_at": 1796778978,
+    "fresh": false,
+    "hook": "STUCK FOREVER?",
+    "posted": {
+      "tiktok": "pending",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_2120_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_2120_3e0e2f.mp4",
+    "sha1": "b904485a35e2b9e4a6ee27fdaec8bf9a5d919199",
+    "own_checked": true,
+    "held": true
+  },
+  {
+    "id": "2026-12-09_tw_hillty1er_v2952089658_6926_3e0e2f",
+    "video_id": "2952089658",
+    "source": "https://www.twitch.tv/videos/2952089658",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 6920.0,
+    "end": 6958.0,
+    "kind": "Insane moment",
+    "score": 0,
+    "why": "Past stream: big reaction (4.67x louder than usual)",
+    "caption": "Hillty1er on a chaotic day in GTA 6 🎮\nA moment from Hillty1er's GTA 6 stream that escalated quickly\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
+    "title": "Hillty1er on a chaotic day in GTA 6",
+    "desc": "A moment from Hillty1er's GTA 6 stream that escalated quickly",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-09",
+    "made_at": 1796779050,
+    "fresh": false,
+    "hook": "HOW DID THIS HAPPEN?",
+    "posted": {
+      "tiktok": "pending",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_6926_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_6926_3e0e2f.mp4",
+    "sha1": "081ed9e0aa7b761c9b29f3288982161e2c99c85c",
+    "own_checked": true,
+    "held": true
   }
 ]
