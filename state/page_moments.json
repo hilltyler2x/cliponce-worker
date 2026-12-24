@@ -599,6 +599,36 @@
       "why_not": "",
       "title": "Four police officers stand motionless behind a brick wall",
       "at_time": 1798124458
+    },
+    {
+      "id": "2026-12-24_pc_Robbin-Rams_edc4cbd14c",
+      "ok": false,
+      "score": 0.0,
+      "what": "A character enters an elevator and goes to the second floor. After exiting, he walks into a luxurious room.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798126472
+    },
+    {
+      "id": "2026-12-24_pc_MrRoflWaffles_4612bf3330",
+      "ok": false,
+      "score": 5.0,
+      "what": "A player runs past a security guard, then tackles him to the ground. The player then walks to a police station and looks at a car parked on a pedestal.",
+      "payoff": "A police car is parked on a pedestal outside the police station.",
+      "why_not": "needs the full video, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798126875
+    },
+    {
+      "id": "HonorableTangibleWaterCurseLit-7fBQ5K1YdKgKrLT2",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player jumps from a helicopter and opens a parachute to land on a beach. They land awkwardly and fall over.",
+      "payoff": "The player crashes and falls onto the beach after landing.",
+      "why_not": "",
+      "title": "The player lands awkwardly on the beach after a parachute jump",
+      "at_time": 1798127328
     }
   ]
 }
