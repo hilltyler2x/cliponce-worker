@@ -1,34 +1,5 @@
 [
   {
-    "id": "2026-12-15_tw_caseoh__HandsomeStrongHorser_630ea7",
-    "video_id": "2958269581",
-    "source": "https://www.twitch.tv/videos/2958269581",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 10491.0,
-    "end": 10549.0,
-    "kind": "Funny moment",
-    "score": 1681,
-    "why": "1681 views in 9.3 h on the Twitch clip of this moment: chris slaps",
-    "caption": "CaseOh's robbery did not go to plan 😂\nCaseOh goes after some quick cash in Not My Dad\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#NotMyDad #Twitch #Gaming",
-    "title": "CaseOh's robbery did not go to plan",
-    "desc": "CaseOh goes after some quick cash in Not My Dad",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-15",
-    "made_at": 1797293755,
-    "fresh": true,
-    "hook": "THE HEIST WENT WRONG",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "Not My Dad",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__HandsomeStrongHorser_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__HandsomeStrongHorser_630ea7.mp4"
-  },
-  {
     "id": "2026-12-15_tw_caseoh__v2954414925_13938_630ea7",
     "video_id": "2954414925",
     "source": "https://www.twitch.tv/videos/2954414925",
@@ -6938,7 +6909,7 @@
     "end": 7226.799999999999,
     "kind": "Trick",
     "score": 375,
-    "why": "Held: no payoff, only talked about, too dark to follow, too weak",
+    "why": "Trick: said “You can”; 375 views on the viewer clip (19.0 h old)",
     "reason": {
       "type": "tip",
       "kind": "Trick",
@@ -6962,7 +6933,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
@@ -6974,7 +6945,7 @@
     "end": 9969.53,
     "kind": "Insane moment",
     "score": 56,
-    "why": "Held: no payoff, ordinary play, too weak",
+    "why": "Insane moment: said “no way”; 56 views on the viewer clip (21.8 h old)",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -6998,7 +6969,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-24_tw_stableronaldo_ProtectiveGoodChowde_fd5a88",
@@ -8715,7 +8686,7 @@
     "end": 19978.98,
     "kind": "Insane moment",
     "score": 7,
-    "why": "Held: old picker, being watched again",
+    "why": "Held: made again as 2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -8739,7 +8710,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-24_tw_Jynxzi_v2965210245_3184_fd5a88",
@@ -9483,12 +9454,12 @@
     "namehook": true,
     "hook": "CASEOH SEES GIANT SPIDER MONSTER",
     "created": "2026-12-24",
-    "made_at": 1798140754,
+    "made_at": 1798140408,
     "fresh": false,
     "posted": {},
     "remade_from": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_clean_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_clean.mp4",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_out.mp4",
     "clean_edit": true
   },
   {
@@ -9519,5 +9490,40 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_hillty1er_v2943424733_9556_3e0e2f.mp4",
     "own_checked": true,
     "held": true
+  },
+  {
+    "video_id": "2967033049",
+    "source": "https://www.twitch.tv/videos/2967033049",
+    "creator": "Jynxzi",
+    "handle": "Jynxzi",
+    "game": "Rainbow Six Siege",
+    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "id": "2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w",
+    "start": 19962.0,
+    "end": 19974.0,
+    "kind": "Highlight",
+    "picked_by": "judge",
+    "why": "The streamer's face shows a shocked, screaming reaction as he dies. (8.5/10)",
+    "watch_checked": true,
+    "face_checked": true,
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "The streamer is playing a game, moving through a desert map. He gets caught in a surprise attack and is killed by an enemy.",
+      "score": 8.5
+    },
+    "caption": "The player gets ambushed and killed by an enemy\nThe enemy had a better plan than the player's\n🎥 Credit: Jynxzi (twitch.tv/jynxzi)\n#RainbowSixSiege #Twitch #Gaming",
+    "title": "The player gets ambushed and killed by an enemy",
+    "desc": "The enemy had a better plan than the player's",
+    "headline_by": "judge",
+    "namehook": true,
+    "hook": "PLAYER GETS AMBUSHED AND KILLED",
+    "created": "2026-12-24",
+    "made_at": 1798141182,
+    "fresh": false,
+    "posted": {},
+    "remade_from": "2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_out.mp4"
   }
 ]
