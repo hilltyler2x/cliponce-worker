@@ -173,8 +173,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def remix(src, out, kind="", game="GTA 6", brand="", seed=None, take=None, context="", bubble_y=560, fonts_dir=None,
-          font="DejaVu Sans", bold_font="Anton", ffmpeg=None, ffprobe=None, encode=None, log=print, own=None, peak=None):
-    """Turn a finished 1080x1920 clip into our edit. Returns the lines used (for the caption and logs)."""
+          font="DejaVu Sans", bold_font="Anton", ffmpeg=None, ffprobe=None, encode=None, log=print, own=None, peak=None, popups=False):
+    """Turn a finished 1080x1920 clip into our edit. Returns the lines used (for the caption and logs).
+    popups=False (Tyler, 2026-12-24: "these popping up too is a no"): no text cards, sticker, replay badge or end card.
+    The punch-in at the payoff and the slowed replay stay, without any text on them."""
     ffmpeg = _ff(ffmpeg)
     ffprobe = ffprobe or (shutil.which("ffprobe") or str(Path(ffmpeg).with_name(Path(ffmpeg).name.replace("ffmpeg", "ffprobe"))))
     D, has_audio = _probe(src, ffprobe)
@@ -190,12 +192,15 @@ def remix(src, out, kind="", game="GTA 6", brand="", seed=None, take=None, conte
     peak = min(max(1.5, peak), D - 1.5)
     r0, r1 = max(0.5, peak - 1.4), min(D - 0.1, peak + 1.4)
     rlen = round((r1 - r0) / REPLAY_SPEED, 2)
-    T = D + rlen + OUTRO
+    outro = OUTRO if popups else 0.0
+    T = D + rlen + outro
     tmp = Path(tempfile.mkdtemp())
     try:
         build_ass(tmp / "r.ass", D, peak, rlen, lines, brand or "", bubble_y, font, bold_font)
         fd = str(fonts_dir) if fonts_dir and Path(fonts_dir).exists() else ""
         sub = "subtitles=r.ass" + (":fontsdir='" + fd.replace("\\", "/").replace(":", "\\:") + "'" if fd else "")
+        if not popups:
+            sub = "null"
         a, b = peak - 0.15, peak + 1.5
         z = f"(1+0.07*clip(min((t-{a:.2f})/0.18\\,({b:.2f}-t)/0.3)\\,0\\,1))"
         fc = (f"[0:v]fps=30,setsar=1,split=3[m0][r0][o0];"
@@ -203,9 +208,10 @@ def remix(src, out, kind="", game="GTA 6", brand="", seed=None, take=None, conte
               f"crop={W}:{H},setsar=1[m];"
               f"[r0]trim={r0:.2f}:{r1:.2f},setpts=(PTS-STARTPTS)/{REPLAY_SPEED},"
               f"eq=saturation=1.25:contrast=1.08,vignette=PI/5,setsar=1[r];"
-              f"[o0]trim=start={D - 0.06:.2f},setpts=PTS-STARTPTS,trim=end_frame=1,tpad=stop_mode=clone:stop_duration={OUTRO + 0.2},"
-              f"trim=0:{OUTRO},boxblur=24:3,eq=brightness=-0.32:saturation=0.6,setsar=1[o];"
-              f"[m][r][o]concat=n=3:v=1:a=0,{sub},format=yuv420p[v];")
+              + (f"[o0]trim=start={D - 0.06:.2f},setpts=PTS-STARTPTS,trim=end_frame=1,tpad=stop_mode=clone:stop_duration={OUTRO + 0.2},"
+                 f"trim=0:{OUTRO},boxblur=24:3,eq=brightness=-0.32:saturation=0.6,setsar=1[o];"
+                 f"[m][r][o]concat=n=3:v=1:a=0,{sub},format=yuv420p[v];" if popups else
+                 f"[o0]nullsink;[m][r]concat=n=2:v=1:a=0,format=yuv420p[v];"))
         aud = "[0:a]" if has_audio else f"anullsrc=r=48000:cl=stereo,atrim=0:{D},"
         whoosh = lambda d: (f"anoisesrc=d=0.45:c=pink:a=0.5,highpass=f=500,lowpass=f=6000,afade=t=in:d=0.25,"
                             f"afade=t=out:st=0.25:d=0.2,volume=0.35,adelay={int(d * 1000)}|{int(d * 1000)}")
@@ -215,11 +221,16 @@ def remix(src, out, kind="", game="GTA 6", brand="", seed=None, take=None, conte
                    f"[ar0]atrim={r0:.2f}:{r1:.2f},asetpts=PTS-STARTPTS,atempo={REPLAY_SPEED},volume=0.9[ar];")
         else:
             fc += (f"anullsrc=r=48000:cl=stereo,atrim=0:{D}[am];anullsrc=r=48000:cl=stereo,atrim=0:{rlen}[ar];")
-        fc += (f"anullsrc=r=48000:cl=stereo,atrim=0:{OUTRO}[ao];"
-               f"[am][ar][ao]concat=n=3:v=0:a=1[base];"
-               f"{whoosh(a)}[w1];{whoosh(D - 0.2)}[w2];{whoosh(D + rlen - 0.2)}[w3];"
-               f"[base][w1][w2][w3]amix=inputs=4:duration=first:normalize=0,alimiter=limit=0.95,"
-               f"aformat=channel_layouts=stereo,atrim=0:{T:.2f}[a]")
+        if popups:
+            fc += (f"anullsrc=r=48000:cl=stereo,atrim=0:{OUTRO}[ao];"
+                   f"[am][ar][ao]concat=n=3:v=0:a=1[base];"
+                   f"{whoosh(a)}[w1];{whoosh(D - 0.2)}[w2];{whoosh(D + rlen - 0.2)}[w3];"
+                   f"[base][w1][w2][w3]amix=inputs=4:duration=first:normalize=0,alimiter=limit=0.95,"
+                   f"aformat=channel_layouts=stereo,atrim=0:{T:.2f}[a]")
+        else:
+            fc += (f"[am][ar]concat=n=2:v=0:a=1[base];{whoosh(a)}[w1];{whoosh(D - 0.2)}[w2];"
+                   f"[base][w1][w2]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95,"
+                   f"aformat=channel_layouts=stereo,atrim=0:{T:.2f}[a]")
         enc = encode or ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k"]
         cmd = [ffmpeg, "-v", "error", "-y", "-i", str(Path(src).resolve()), "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
                *enc, "-r", "30", "-movflags", "+faststart", str(tmp / "out.mp4")]
@@ -229,5 +240,5 @@ def remix(src, out, kind="", game="GTA 6", brand="", seed=None, take=None, conte
         shutil.move(str(tmp / "out.mp4"), str(out))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
-    log(f"remix: take '{lines['take']}', sticker '{lines['sticker']}' at {peak:.1f}s, replay {rlen:.1f}s, end card {brand}")
+    log(f"remix: punch-in at {peak:.1f}s, replay {rlen:.1f}s" + (f", take '{lines['take']}', end card {brand}" if popups else ", no pop-ups"))
     return dict(lines, peak=peak, length=T)

@@ -271,6 +271,44 @@ def new_clips(queue, seen, report, end):
     log(f"watched {watched} new clips, kept {made}")
 
 
+def rerender_waiting(queue, end):
+    """Tyler 2026-12-24: no pop-up cards, end cards or zoom-ins on any clip. Watched clips still waiting that were made
+    with them are made again from the same seconds of the source, with the same title, the clean way."""
+    out = {v.get("id") for v in load("posted_ledger.json", {}).values()}
+    since = float(CONFIG.get("popups_off_since", 0))
+    for q in queue:
+        if time.time() > end:
+            break
+        if not (main_page(q) and q.get("picked_by") == "judge" and not q.get("held") and not q.get("clean_edit") and q.get("source")
+                and q.get("hook") and float(q.get("made_at") or 0) < since and q["id"] not in out
+                and not posted_elsewhere(q.get("posted") or {}, "")):
+            continue
+        work, name = OUT / today() / "page", q["id"] + "_clean"
+        try:
+            src = render.download_section(q["source"], float(q.get("start") or 0), float(q.get("end") or 30), work / (name + "_src"), timeout=400)
+            length = min(float(q.get("end") or 30) - float(q.get("start") or 0), seconds(src))
+            pname = thumb.pretty_name(q.get("creator") or "")
+            ass = work / (name + ".ass")
+            render.build_ass(transcribe(src), 0, length, q["hook"], f"{pname} on Twitch", ass)
+            f = render.render(src, ass, work / (name + ".mp4"), length, kind="Highlight", game=q.get("game") or "GTA 6",
+                              brand=BRAND["name"] if BRAND else "DailyGTA6Info", seed=name, need_face=True)
+            cover = thumb.cover_for(src, work / (name + "_cover.jpg"), q.get("title") or "", "", "", f"{pname} on Twitch", length,
+                                    around=length / 2, hook=q["hook"])
+            if os.environ.get("GITHUB_ACTIONS"):
+                from cliponce.publish import host
+                q["url"] = host(f, "clips-" + today())
+                if cover:
+                    q["thumb"] = host(cover, "clips-" + today())
+            q.update(clean_edit=True, face_checked=True, made_at=int(time.time()))
+            log("made again without pop-ups:", q["id"])
+        except Exception as e:
+            if isinstance(e, render.NoFace):
+                q.update(held=True, why="Held: the streamer's face is not in it")
+            q["clean_edit"] = True  # one try only
+            log("could not make it again:", q["id"], str(e)[-200:])
+        keep(queue)
+
+
 def remake(queue, report, end):
     """Old-picker clips of a streamer brand: the same part of the broadcast, watched and made again from scratch.
     A good one becomes a new clip (new title, face cam), the old one stays held."""
@@ -342,6 +380,7 @@ def main():
         if BRAND:
             hold_old_picks(queue)
         face_check(queue)
+        rerender_waiting(queue, end)
         if BRAND:
             remake(queue, report["moments"], end)
         watch_waiting(queue, report["moments"])
