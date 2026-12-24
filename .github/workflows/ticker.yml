@@ -10,6 +10,7 @@ on:
 permissions:
   actions: write
   contents: read
+  id-token: write   # proves to cliponce.vercel.app that this is the worker, to collect jobs its buttons queued
 concurrency:
   group: ticker
   cancel-in-progress: false
@@ -23,6 +24,18 @@ jobs:
     steps:
       - name: Keep the schedule
         run: |
+          # Jobs queued by the site's buttons (Post to TikTok, Post, Edit, Dislike, link clipping), every minute.
+          jobs() {
+            otok=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=cliponce" | jq -r .value) || return 0
+            echo "::add-mask::$otok"
+            curl -fsS -H "Authorization: Bearer $otok" "https://cliponce.vercel.app/api/brands?action=worker_jobs" | jq -c '.jobs[]?' | while read -r j; do
+              wf=$(jq -r .workflow <<<"$j")
+              case "$wf" in clip_action.yml|dislike.yml|link.yml|page_clips.yml) ;; *) echo "skipping unknown job $wf"; continue ;; esac
+              args=(); for k in $(jq -r '.inputs | keys[]' <<<"$j"); do args+=(-f "inputs[$k]=$(jq -r --arg k "$k" '.inputs[$k] | tostring' <<<"$j")"); done
+              gh api -X POST "repos/$REPO/actions/workflows/$wf/dispatches" -f ref=main "${args[@]}" >/dev/null \
+                && echo "$(date -u +%H:%M) started $wf from the site" || echo "could not start $wf from the site"
+            done || true
+          }
           fire() { gh api -X POST "repos/$REPO/actions/workflows/$1/dispatches" -f ref=main >/dev/null && echo "$(date -u +%H:%M) started $1" || echo "could not start $1"; }
           end=$(( $(date +%s) + 330*60 ))
           last_auto=0; last_live=0; last_post=""; last_stats=""; last_own=0; last_page=0; last_watch=0
@@ -47,6 +60,7 @@ jobs:
             # audience stats for the earnings dashboard: once a day at 13 UTC (8 AM New York)
             if [ "$h" = "13" ] && [ "$last_stats" != "$(date -u +%F)" ]; then fire stats.yml; last_stats=$(date -u +%F); fi
             if [ "$last_post" != "$h" ]; then fire post.yml; last_post=$h; fi
+            jobs
             sleep 60
           done
           fire ticker.yml
