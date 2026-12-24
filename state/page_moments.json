@@ -639,6 +639,86 @@
       "why_not": "no payoff, only talked about, needs the full video, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798127946
+    },
+    {
+      "id": "RoundWittyGoshawkFUNgineer-_Qal-rB0D2OVqIs2",
+      "ok": false,
+      "score": 0.0,
+      "what": "A character walks toward a trash can and then turns to face a food cart. The character is standing still, looking at the cart.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798130420
+    },
+    {
+      "id": "OilySullenAsparagusShazBotstix-75eys7vCOntIQpWI",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player is inside a large airplane flying over a city. They attempt to exit the plane but are unable to do so.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798130654
+    },
+    {
+      "id": "ImpossibleGiantYakinikuHassaanChop-S4zPGAqEw3fymzkc",
+      "ok": false,
+      "score": 7.0,
+      "what": "A character is in a shop, then runs outside and accidentally drops their gun while reloading. They walk around confused and apologizing, then continue walking through the city and a parking garage.",
+      "payoff": "The character accidentally drops their gun while reloading, then walks away confused and apologizing.",
+      "why_not": "not really visible, needs explaining",
+      "title": "",
+      "at_time": 1798131162
+    },
+    {
+      "id": "GleamingImpossibleChickenChefFrank-2Wdf2ZAP3gRXleYN",
+      "ok": false,
+      "score": 8.5,
+      "what": "A racer crashes and lands on his back, then gets up and carries a fallen racer to a truck. The carried racer complains about his broken leg and 'busted' dick.",
+      "payoff": "The racer being carried complains that his 'dong is out' and 'leg is broken' after the crash.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798131469
+    },
+    {
+      "id": "AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player drives a pink jeep to a bank, gets out, and then drives away. The player then enters a photo studio and laughs while covering their face.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798131686
+    },
+    {
+      "id": "BoringPleasantCougarCclamChamp-Di5XotG8p2nuwG4R",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player rides a scooter down a city street while a streamer in a Santa hat talks. The streamer says the player 'over exaggerated' and 'scratched the game' for it.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798131910
+    },
+    {
+      "id": "PoorPoisedMetalTakeNRG-8oVdhUKO86Y_WsyM",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman in a revealing outfit is in a dimly lit room with a man. She leans over him, then sits up and talks to him before he leaves.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798132197
+    },
+    {
+      "id": "StrangeNiceMagpieGrammarKing-aNESUtojp_sIFZIQ",
+      "ok": true,
+      "score": 8.5,
+      "what": "A character opens the trunk of a car at night. A white horse with long hair emerges from the trunk.",
+      "payoff": "A white horse with long hair pops out of the car's trunk.",
+      "why_not": "",
+      "title": "A white horse pops out of the car's trunk",
+      "at_time": 1798132749
     }
   ]
 }
