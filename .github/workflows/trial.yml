@@ -1,0 +1,22 @@
+name: Dislike trial
+on: { push: { branches: [claude/dislike-trial] } }
+permissions: { contents: read }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { part: review, ids: "" }
+          - { part: a, ids: "2026-12-24_tw_Vinesauce_StrangeNiceMagpieGra 2026-12-22_tw_AdrianaChechik__CrackyDarlingVelocir 2026-12-22_tw_kyootbot_BumblingDarkBorkMrDe" }
+          - { part: b, ids: "2026-12-23_tw_Chloe__IRL_TsundereUnsightlyHer 2026-12-23_tw_nyanners_FlirtyBlightedAppleA 2026-12-22_tw_DizzyKitten_TallBoringVultureCho" }
+    env: { EXTRA_PIP: faster-whisper numpy, PART: "${{ matrix.part }}", IDS: "${{ matrix.ids }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: bash .github/workflows/setup.sh
+      - run: bash .github/workflows/judge_setup.sh
+      - run: python trial.py
