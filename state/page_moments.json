@@ -1021,6 +1021,16 @@
       "at_time": 1798146669
     },
     {
+      "id": "2026-12-20_tw_caseoh__v2962715366_11014_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is on a phone call with Terry, who tells him to upload files. The streamer reacts with increasing disbelief and laughter as he realizes Terry is ignoring a person standing in the dark kit",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798147044
+    },
+    {
       "id": "2026-12-23_tw_Lacy_ArtisticPatientSnail_fd5a88",
       "ok": true,
       "score": 7.0,
@@ -1029,6 +1039,156 @@
       "why_not": "",
       "title": "Santa’s face when he saw what was on his phone",
       "at_time": 1798147263
+    },
+    {
+      "id": "2026-12-20_tw_caseoh__BlightedCooperativeF_630ea7",
+      "ok": false,
+      "score": 2.5,
+      "what": "A man stands in the middle of a road next to a white car. The streamer in the corner reacts with shock as a black car drives past and then a white van drives past.",
+      "payoff": "none",
+      "why_not": "no payoff, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798147266
+    },
+    {
+      "id": "2026-12-20_tw_caseoh__PhilanthropicCallous_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "CaseOh is talking to his audience, warning them that something spooky is about to happen. He then talks about a game he's playing, mentioning its positive reviews.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798147492
+    },
+    {
+      "id": "2026-12-19_tw_caseoh__v2946779841_10177_630ea7",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is paused in a game and laughs at something funny. He then asks viewers to show him how to find a specific in-game item.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798147710
+    },
+    {
+      "id": "2026-12-18_tw_caseoh__v2960941087_4155_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "CaseOh is talking to his audience while wearing a hoodie and headphones in a dimly lit room. He makes facial expressions and gestures as he speaks about cake and a raid.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798147935
+    },
+    {
+      "id": "2026-12-18_tw_caseoh__v2960941087_6794_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player enters a room and finds a TV with a menu. They then enter a bedroom where a woman is sitting on the bed.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798148170
+    },
+    {
+      "id": "2026-12-18_tw_caseoh__VainSpeedyStapleKeep_630ea7",
+      "ok": false,
+      "score": 7.0,
+      "what": "The streamer is playing a bingo game where characters react dramatically to the game's events. An old man threatens to physically confront the player for the machine not working.",
+      "payoff": "The old man's angry threat to kick the player's butt.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798148404
+    },
+    {
+      "id": "2026-12-17_tw_caseoh__v2960051141_12876_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer enters a store, finds a token, and then goes back outside to a generator. He reads a note on the counter before heading back out.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798148673
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__v2952581724_7302_630ea7",
+      "ok": false,
+      "score": 8.5,
+      "what": "CaseOh is playing a game where he must clean up a shop. He accidentally scares a character named Josh by jumping out from behind a locker. Josh reacts with surprise and says, 'What the hell Josh, you ",
+      "payoff": "CaseOh jumps out from behind a locker and scares Josh, who says, 'What the hell Josh, you scared me!'",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798148983
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__v2952581724_1540_630ea7",
+      "ok": true,
+      "score": 7.5,
+      "what": "The streamer is watching a dark, grainy video feed. The feed cuts to a close-up of a person's face, then to two people reacting with shock.",
+      "payoff": "The streamer and a friend react with wide-eyed shock to something in the video.",
+      "why_not": "",
+      "title": "The camera zooms in on a face, then cuts to two people reacting with shock",
+      "at_time": 1798149558
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__v2952581724_6881_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a coffee shop game, looking at instructions for making hot chocolate. He picks up cocoa powder and milk, then tries to make a drink by scooping the powder directly into a cup.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798149832
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__v2948595916_1713_630ea7",
+      "ok": false,
+      "score": 2.5,
+      "what": "CaseOhh and other players take turns performing sound challenges in a Roblox game. The streamer reacts with surprise and amusement as the game's scoring system reveals unexpectedly low scores for some",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798150057
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__v2948595916_2306_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer sets up a game lobby with 'Normal' difficulty. He enters a house, finds a knife, and then goes to answer the door.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798150339
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is driving at night and sees a car crash ahead. He reacts with shock and horror.",
+      "payoff": "A car crashes into a barrier, sending up sparks and debris.",
+      "why_not": "",
+      "title": "A blue truck crashes into a barrier, sending up sparks",
+      "at_time": 1798150906
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__ComfortableHyperHare_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer drives a car on a highway, complaining about other drivers and using strong language. The video cuts to a night scene with a truck ahead.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798151241
+    },
+    {
+      "id": "2026-12-08_tw_caseoh__v2948595916_6398_630ea7",
+      "ok": false,
+      "score": 5.5,
+      "what": "The streamer is working as a waiter in a restaurant, serving drinks and food. He checks the restroom and finds it locked from the inside, then hears a customer complain about being cold.",
+      "payoff": "The streamer discovers the restroom is locked from the inside.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798151584
     }
   ]
 }
