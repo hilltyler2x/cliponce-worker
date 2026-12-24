@@ -1,29 +1,5 @@
 [
   {
-    "id": "2026-12-07_tw_caseoh__ZanyPlainStarlingDen_630ea7",
-    "video_id": "2937666104",
-    "source": "https://www.twitch.tv/videos/2937666104",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 8857.0,
-    "end": 8886.5,
-    "kind": "Insane moment",
-    "score": 7,
-    "why": "7 views in 2.0 h on the Twitch clip of this moment: just a little bit dangerous",
-    "caption": "CaseOh can't believe this 🎮\n“Others ran over a deer. There's no way that deer survived. That was going about 60. Hold o”\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh can't believe this",
-    "created": "2026-12-07",
-    "made_at": 1796602570,
-    "fresh": true,
-    "hook": "CaseOh can't believe this",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__ZanyPlainStarlingDen_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__ZanyPlainStarlingDen_630ea7.mp4",
-    "namehook": true
-  },
-  {
     "id": "2026-12-07_tw_caseoh__v2949540970_3835_630ea7",
     "video_id": "2949540970",
     "source": "https://www.twitch.tv/videos/2949540970",
@@ -9318,5 +9294,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_Robbin-Rams_edc4cbd14c_cover.jpg"
+  },
+  {
+    "id": "2026-12-24_pc_MrRoflWaffles_4612bf3330",
+    "creator": "MrRoflWaffles",
+    "handle": "@MrRoflWaffles",
+    "kind": "Easter egg",
+    "source": "30 INSANE Police Details in GTA 6!",
+    "caption": "What do you make of this GTA 6 find? 🥚 Found by MrRoflWaffles 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "MrRoflWaffles spotted this in GTA 6",
+    "hook": "MrRoflWaffles spotted this in GTA 6",
+    "namehook": true,
+    "sha1": "4612bf33308df1156f2e3726719fb63613ed501c",
+    "from_pc": true,
+    "created": "2026-12-24",
+    "needs_watch": true,
+    "made_at": 1798125988,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_MrRoflWaffles_4612bf3330.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_MrRoflWaffles_4612bf3330_cover.jpg"
   }
 ]
