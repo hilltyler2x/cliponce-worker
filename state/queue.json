@@ -1,31 +1,5 @@
 [
   {
-    "id": "2026-12-16_pc_Mr-Dalek-JD_d366477eee",
-    "creator": "Mr Dalek JD",
-    "handle": "@MrDalekJD",
-    "kind": "Easter egg",
-    "source": "GTA 6: EVERY UNDERWATER Easter Egg You NEVER KNEW Existed!",
-    "caption": "Rockstar hid this in GTA 6 🥚 Found by Mr Dalek JD 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
-    "title": "Mr Dalek JD found what?",
-    "hook": "Mr Dalek JD found what?",
-    "namehook": true,
-    "sha1": "d366477eeec6c79d3934abe54e93c5b115339b7d",
-    "from_pc": true,
-    "created": "2026-12-16",
-    "made_at": 1797430599,
-    "why": "Picked on the PC",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-16/2026-12-16_pc_Mr-Dalek-JD_d366477eee.mp4",
-    "posted": {
-      "youtube": "skip",
-      "threads": "threads post 17925569790530532",
-      "facebook": "https://www.facebook.com/reel/4749879681892433",
-      "instagram": "instagram media 18440241979151378"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-16/2026-12-16_pc_Mr-Dalek-JD_d366477eee_cover.jpg",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-17_tw_Jerma985_DelightfulPreciousWe",
     "video_id": "2960443448",
     "source": "https://www.twitch.tv/videos/2960443448",
@@ -9858,6 +9832,33 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Jynxzi_v2966105307_1730_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Jynxzi_v2966105307_1730_fd5a88.mp4",
     "sha1": "1d9031c0eaa5ec7125dea351b81780d581f8db1b",
+    "held": true,
+    "popups_held": true
+  },
+  {
+    "id": "2026-11-22_tw_Silky_AbstruseBoldPassionf",
+    "video_id": "2936828440",
+    "source": "https://www.twitch.tv/videos/2936828440",
+    "creator": "Silky",
+    "handle": "Silky",
+    "start": 8787.0,
+    "end": 8832.2,
+    "kind": "Funny moment",
+    "score": 278,
+    "why": "278 views in 1.2 h on the Twitch clip of this moment: NO KILL",
+    "caption": "What did Silky just do? 😂\n“bro I was not trying to weak you where you going work you tell oh my oh my oh my”\n🎥 Credit: Silky (twitch.tv/silky)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "What did Silky just do?",
+    "created": "2026-11-22",
+    "made_at": 1795324706,
+    "fresh": true,
+    "hook": "What did Silky just do?",
+    "posted": {
+      "threads": "threads post 18086134907389973"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Silky_AbstruseBoldPassionf_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-22/2026-11-22_tw_Silky_AbstruseBoldPassionf.mp4",
+    "namehook": true,
+    "sha1": "6388e68b68e1d96893793e3ba169651af7f5d44a",
     "held": true,
     "popups_held": true
   }
