@@ -9109,7 +9109,8 @@
     "remade_from": "2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_w_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_w_out.mp4",
-    "edited_at": 1798145063
+    "edited_at": 1798145063,
+    "air_checked": true
   },
   {
     "id": "2026-11-19_tw_Joe_Bartolozzi_RudeSilkyHerdNotLike",
@@ -9776,7 +9777,7 @@
     "end": 1313.4,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "The car crashes into a pole after swerving into a ditch. (8.5/10)",
+    "why": "Held: the streamer's face is not in it",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -9797,7 +9798,9 @@
     "posted": {},
     "remade_from": "2026-12-20_tw_caseoh__v2945860555_1299_630ea7",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-20_tw_caseoh__v2945860555_1299_630ea7_w_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-20_tw_caseoh__v2945860555_1299_630ea7_w_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-20_tw_caseoh__v2945860555_1299_630ea7_w_out.mp4",
+    "air_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-07_tw_hillty1er_v2945450527_5595_3e0e2f",
