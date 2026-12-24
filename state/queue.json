@@ -1,75 +1,5 @@
 [
   {
-    "id": "2026-12-17_tw_hillty1er_v2938637190_7355_3e0e2f",
-    "video_id": "2938637190",
-    "source": "https://www.twitch.tv/videos/2938637190",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 7349.0,
-    "end": 7387.0,
-    "kind": "Jump scare",
-    "score": 0,
-    "why": "Past stream, Jump scare: said “Oh my god”; 4.84x louder than usual",
-    "reason": {
-      "type": "scare",
-      "kind": "Jump scare",
-      "proof": "said “Oh my god”; 4.84x louder than usual",
-      "score": 3
-    },
-    "caption": "“Oh my god” 😱\nSomething catches Hillty1er completely off guard\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "“Oh my god”",
-    "desc": "Something catches Hillty1er completely off guard",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-17",
-    "made_at": 1797466751,
-    "fresh": false,
-    "hook": "OH MY GOD",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_v2938637190_7355_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_v2938637190_7355_3e0e2f.mp4",
-    "own_checked": true,
-    "held": true
-  },
-  {
-    "id": "2026-12-17_tw_hillty1er_v2938637190_6828_3e0e2f",
-    "video_id": "2938637190",
-    "source": "https://www.twitch.tv/videos/2938637190",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 6822.0,
-    "end": 6860.0,
-    "kind": "Clutch play",
-    "score": 0,
-    "why": "Past stream, Clutch play: said “Let's go”; 4.76x louder than usual",
-    "reason": {
-      "type": "clutch",
-      "kind": "Clutch play",
-      "proof": "said “Let's go”; 4.76x louder than usual",
-      "score": 5
-    },
-    "caption": "“Let's go down” 🔥\nHillty1er pulls off something that should not have worked\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "“Let's go down”",
-    "desc": "Hillty1er pulls off something that should not have worked",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-17",
-    "made_at": 1797466880,
-    "fresh": false,
-    "hook": "LET'S GO DOWN",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_v2938637190_6828_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_v2938637190_6828_3e0e2f.mp4",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-17_tw_caseoh__ImportantBovineLapto_630ea7",
     "video_id": "2960051141",
     "source": "https://www.twitch.tv/videos/2960051141",
@@ -1656,7 +1586,7 @@
     "end": 12781.0,
     "kind": "Insane moment",
     "score": 1018,
-    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
+    "why": "Past stream, Insane moment: viewers titled it “OH LAWWWWD Caseoh falling in the toilet 😂😂🤣🤣”; 1018 views on the viewer clip",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -1681,7 +1611,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-23_tw_Chloe__IRL_TsundereUnsightlyHer",
@@ -2482,7 +2412,7 @@
     "end": 7226.799999999999,
     "kind": "Trick",
     "score": 375,
-    "why": "Held: no payoff, only talked about, too dark to follow, too weak",
+    "why": "Trick: said “You can”; 375 views on the viewer clip (19.0 h old)",
     "reason": {
       "type": "tip",
       "kind": "Trick",
@@ -2506,7 +2436,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
@@ -2518,7 +2448,7 @@
     "end": 9969.53,
     "kind": "Insane moment",
     "score": 56,
-    "why": "Held: no payoff, ordinary play, too weak",
+    "why": "Insane moment: said “no way”; 56 views on the viewer clip (21.8 h old)",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -2542,7 +2472,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-24_tw_stableronaldo_ProtectiveGoodChowde_fd5a88",
@@ -9853,5 +9783,72 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_BelovedAlluringPassi_3e0e2f.mp4",
     "own_checked": true,
     "held": true
+  },
+  {
+    "id": "2026-12-17_tw_hillty1er_TalentedVibrantCrois_3e0e2f",
+    "video_id": "2960463375",
+    "source": "https://www.twitch.tv/videos/2960463375",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 4603.0,
+    "end": 4645.0,
+    "kind": "Rage moment",
+    "score": 6,
+    "why": "Rage moment: said “Come on”; 6 views on the viewer clip (5.9 h old)",
+    "reason": {
+      "type": "rage",
+      "kind": "Rage moment",
+      "proof": "said “Come on”; 6 views on the viewer clip",
+      "score": 4
+    },
+    "caption": "The moment Hillty1er ran out of patience 😤\nHillty1er is pushed right to the edge\n🎥 Credit: Hillty1er (twitch.tv/hillty1er)\n#GTA6 #Twitch #Gaming",
+    "title": "The moment Hillty1er ran out of patience",
+    "desc": "Hillty1er is pushed right to the edge",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-17",
+    "made_at": 1797466526,
+    "fresh": true,
+    "hook": "WHY WOULD IT DO THAT?",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "GTA 6",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_TalentedVibrantCrois_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_TalentedVibrantCrois_3e0e2f.mp4",
+    "own_checked": true,
+    "held": true
+  },
+  {
+    "id": "2026-12-24_tw_Elina_AdorableOddDeerCclam",
+    "video_id": "2966057578",
+    "source": "https://www.twitch.tv/videos/2966057578",
+    "creator": "Elina",
+    "handle": "Elina",
+    "start": 17787.7,
+    "end": 17799.7,
+    "kind": "Highlight",
+    "score": 494,
+    "why": "A portable toilet crashes over after being bumped. (7.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "Two women are walking near a truck at night. One woman tries to open a portable toilet, causing it to tip over and crash.",
+      "score": 7.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "face_checked": true,
+    "caption": "A portable toilet crashes after being bumped by a character\nThat was the most dramatic toilet collapse ever\n🎥 Credit: Elina (twitch.tv/elina)\n#GTA6 #GTAVI #Gaming",
+    "title": "A portable toilet crashes after being bumped by a character",
+    "desc": "That was the most dramatic toilet collapse ever",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-24",
+    "made_at": 1798153474,
+    "fresh": true,
+    "hook": "TOILET CRASHES AFTER BUMP",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Elina_AdorableOddDeerCclam_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Elina_AdorableOddDeerCclam_out.mp4"
   }
 ]
