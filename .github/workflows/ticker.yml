@@ -25,7 +25,7 @@ jobs:
         run: |
           fire() { gh api -X POST "repos/$REPO/actions/workflows/$1/dispatches" -f ref=main >/dev/null && echo "$(date -u +%H:%M) started $1" || echo "could not start $1"; }
           end=$(( $(date +%s) + 330*60 ))
-          last_auto=0; last_live=0; last_post=""; last_stats=""; last_own=0; last_page=0
+          last_auto=0; last_live=0; last_post=""; last_stats=""; last_own=0; last_page=0; last_watch=0
           while [ "$(date +%s)" -lt "$end" ]; do
             now=$(date +%s); h=$(date -u +%H); m=$(date -u +%M)
             if [ $((now - last_auto)) -ge 1800 ]; then fire autopilot.yml; last_auto=$now; fi
@@ -34,6 +34,14 @@ jobs:
             if [ $((now - last_own)) -ge 10800 ]; then fire own_streams.yml; last_own=$now; fi
             # the GTA 6 page: watch new clips every 2 hours (clips sent from the PC start this job themselves)
             if [ $((now - last_page)) -ge 7200 ]; then fire page_clips.yml; last_page=$now; fi
+            # streamer brands (config watch_brands: caseoh_, HeyTyClips): every clip watched first, every 3 hours
+            if [ $((now - last_watch)) -ge 10800 ]; then
+              for b in 630ea7df-a90e-4c28-a057-7222c094c13d fd5a8834-74c2-4ee2-ab08-67979715dcfc; do
+                gh api -X POST "repos/$REPO/actions/workflows/page_clips.yml/dispatches" -f ref=main -f "inputs[brand]=$b" >/dev/null \
+                  && echo "$(date -u +%H:%M) started page_clips.yml for $b" || echo "could not start page_clips.yml for $b"
+              done
+              last_watch=$now
+            fi
             # posting: every hour; each brand only posts inside its own hours (10 AM to 10 PM New York by default),
             # with its own daily caps and spacing, so hourly checks never mean more posts.
             # audience stats for the earnings dashboard: once a day at 13 UTC (8 AM New York)

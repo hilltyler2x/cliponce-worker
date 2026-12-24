@@ -2,10 +2,16 @@ name: Page clips
 # Watches every clip for the DailyGTA6Info page before it may post, and picks new ones from Twitch. Free, no Claude.
 on:
   workflow_dispatch:
+    inputs:
+      brand:
+        description: "Brand id for a streamer brand (config watch_brands); empty for the DailyGTA6Info page"
+        required: false
+        default: ""
 permissions:
   contents: write
+  id-token: write   # brand list from cliponce.vercel.app (streamer brands)
 concurrency:
-  group: page-clips
+  group: page-clips-${{ inputs.brand }}
   cancel-in-progress: false
 jobs:
   run:
@@ -25,6 +31,8 @@ jobs:
       - run: bash .github/workflows/setup.sh
       - run: bash .github/workflows/judge_setup.sh
       - run: python page_clips.py
+        env:
+          PAGE_BRAND: ${{ inputs.brand }}
       - name: Save state
         if: always()
         env:

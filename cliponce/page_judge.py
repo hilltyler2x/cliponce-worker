@@ -13,8 +13,8 @@ from .judge import B, N, S, _light, _obj, _tidy, ask, frames, transcript
 VERDICT = _obj(what_happens=S, payoff=S, payoff_second={"type": "integer", "minimum": 0, "maximum": 90},
                only_talked_about=B, nothing_special=B, needs_the_full_video=B, nudity_or_sexual=B, strength=N, stranger_would_share=N)
 
-RULES = """You pick clips for a GTA 6 page. Strangers scrolling past must see at once what is going on and be glad they watched.
-Most moments are NOT clips. Walking, driving normally, riding a scooter normally, menus, shopping, calm talk, story scenes and someone only TALKING about a trick are not clips. Punching, kicking, shooting or robbing someone is ordinary play in this game, also with blood, unless something unexpected or funny comes out of it.
+RULES = """You pick clips for {page}. Strangers scrolling past must see at once what is going on and be glad they watched.
+Most moments are NOT clips. {ordinary}
 A clip needs ONE clear payoff that is visible on screen:
 - something goes badly or absurdly wrong, a wild crash or stunt, a glitch you can see, a scare, a really funny moment, or
 - a useful trick or hidden thing where the clip both SAYS what to do and SHOWS the result.
@@ -29,6 +29,21 @@ needs_the_full_video: true when it starts or stops in the middle, so a stranger 
 nudity_or_sexual: true when any frame shows a naked or nearly naked person, a sex scene or a strip club, or the words are sexual. Game characters count too.
 strength 0-10: 0 nothing happens, 5 mildly amusing, 8 really funny, shocking or useful.
 stranger_would_share 0-10: be strict, 7 or more is rare."""
+
+GTA = {"page": "a GTA 6 page", "what": "GTA 6 clip", "game": "GTA 6",
+       "ordinary": "Walking, driving normally, riding a scooter normally, menus, shopping, calm talk, story scenes and someone only TALKING about a trick are not clips. "
+                   "Punching, kicking, shooting or robbing someone is ordinary play in this game, also with blood, unless something unexpected or funny comes out of it.",
+       "other": "true when it is another game, a menu, or a person looking at a web page."}
+
+
+def streamer(name):
+    """Prompts for a page that clips one streamer, whatever they play or do (caseoh_, HeyTyClips)."""
+    return {"page": f"a page that posts the best moments of the streamer {name}, in any game or in real life",
+            "what": f"clip from a {name} stream", "game": "",
+            "ordinary": "Walking around, a monster or a person just standing there, menus, loading screens, reading chat, waiting, calm talk, "
+                        "and someone only TALKING about something are not clips. The streamer's own reaction on the face cam counts: "
+                        "a real scream, a laughing fit or a huge overreaction to something you can see IS a payoff.",
+            "other": "true when it is a menu, a loading screen, a stream starting soon or ending screen, or a person looking at a web page."}
 
 CONFIRM = _obj(what_the_frames_show=S, really_visible=B, clear_without_explaining=B, interesting_to_strangers=B, wrong_game_or_menu=B, nudity_or_sexual=B,
                first_second={"type": "integer", "minimum": 0, "maximum": 90}, last_second={"type": "integer", "minimum": 0, "maximum": 90})
@@ -53,10 +68,12 @@ def _pics(video, length, **kw):
     return out
 
 
-def watch(video, length, cues):
-    """First look, then a second one close up. Returns the verdict with `ok` and, when not ok, `why_not`."""
+def watch(video, length, cues, who=None):
+    """First look, then a second one close up. Returns the verdict with `ok` and, when not ok, `why_not`.
+    `who`: GTA (the default, the DailyGTA6Info page) or streamer(name)."""
+    who = who or GTA
     judge.start()
-    v = ask([{"type": "text", "text": RULES}] + _pics(video, length) + [{"type": "text", "text": "Words:\n" + transcript(cues)}], VERDICT)
+    v = ask([{"type": "text", "text": RULES.format(page=who["page"], ordinary=who["ordinary"])}] + _pics(video, length) + [{"type": "text", "text": "Words:\n" + transcript(cues)}], VERDICT)
     v["score"] = (v["strength"] + v["stranger_would_share"]) / 2
     at = min(max(float(v["payoff_second"]), 0.0), length)
     v["light"] = round(_light(video, max(0, at - 4), min(length, at + 4)))
@@ -66,7 +83,7 @@ def watch(video, length, cues):
                            ("too dark to follow", v["light"] < CONFIG.get("page_min_light", 28)),
                            ("too weak", v["score"] < CONFIG.get("page_min_score", 7))) if bad]
     if not no:
-        c = ask(_pics(video, length, a=max(0.0, at - 7), b=min(length, at + 7)) + [{"type": "text", "text": f"""Someone claims this happens in a GTA 6 clip around second {at:.0f}: {v['payoff']}
+        c = ask(_pics(video, length, a=max(0.0, at - 7), b=min(length, at + 7)) + [{"type": "text", "text": f"""Someone claims this happens in a {who['what']} around second {at:.0f}: {v['payoff']}
 They describe the clip as: {v['what_happens']}
 Words said:
 {transcript(cues)}
@@ -75,7 +92,7 @@ what_the_frames_show: one sentence.
 really_visible: true only when you can see the claimed thing yourself in these frames.
 clear_without_explaining: true when someone who sees only this clip gets it at once.
 interesting_to_strangers: true only when it is funny, shocking, impressive or useful. Ordinary walking, driving, fighting or talking is false.
-wrong_game_or_menu: true when it is another game, a menu, or a person looking at a web page.
+wrong_game_or_menu: {who['other']}
 nudity_or_sexual: true when any frame shows a naked or nearly naked person (game characters too) or anything sexual.
 first_second and last_second: where a clip has to start and end so the lead-up and the result are both in it."""}], CONFIRM, 600)
         no = [k for k, bad in (("not really visible", not c["really_visible"]), ("needs explaining", not c["clear_without_explaining"]),
@@ -86,14 +103,16 @@ first_second and last_second: where a clip has to start and end so the lead-up a
     return v
 
 
-def title(video, length, cues, v, name, recent=()):
+def title(video, length, cues, v, name, recent=(), who=None):
     """{hook, title, take, look} that say what is in this clip, or None when no true title comes out."""
+    who = who or GTA
+    game_rule = ("" if who["game"] else "\nNever name a game: the clip may not be one (Tyler, 2026-12-11).")
     judge.start()
     pics = _pics(video, length, n=6)
     facts = f"What happens: {v['what_happens']}\nThe payoff: {v['payoff']}\nWords (streamer and game mixed):\n{transcript(cues)}"
     tried, wrong = [], ""
     for _ in range(4):
-        a = ask(pics + [{"type": "text", "text": f"""These frames are from one short GTA 6 clip. The player is {name}.
+        a = ask(pics + [{"type": "text", "text": f"""These frames are from one short {who['what']}. The player is {name}.
 {facts}
 Text an editor drew on the video ("OUR TAKE", "LOOK AGAIN", a headline) is not a fact, never copy it. When it happens to the character the player controls, do not call them a pedestrian.
 Write its text. Name the actual thing that happens, in simple words, like telling a friend.
@@ -105,7 +124,7 @@ post_title: the same a little fuller, under 65 letters, a full sentence with a c
 our_take: a dry, funny remark about exactly this moment, the way a friend would say it, under 60 letters. Add no facts.
   Good: "Most expensive tank of gas ever", "The trash can won". Bad: "That was a surprise, not expected".
 look_again: for the slow replay, what to look at, under 45 letters. Only something that is really visible.
-No emoji, hashtags, dashes or swearing. Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}{wrong}"""}], TITLE, 500)
+No emoji, hashtags, dashes or swearing.{game_rule} Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}{wrong}"""}], TITLE, 500)
         hook, post = _tidy(a["screen_title"], 40), _tidy(a["post_title"], 75)
         take, look = _tidy(a["our_take"], 75), _tidy(a["look_again"], 60)
         tried += [a["screen_title"], a["post_title"]]
