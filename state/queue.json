@@ -1,35 +1,5 @@
 [
   {
-    "id": "2026-12-15_tw_caseoh__v2954414925_6769_630ea7",
-    "video_id": "2954414925",
-    "source": "https://www.twitch.tv/videos/2954414925",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 6763.0,
-    "end": 6786.4,
-    "kind": "Insane moment",
-    "score": 64,
-    "why": "Past stream: 64 views on a viewer clip",
-    "caption": "This went sideways quickly 🎮\nCaseOh reacts live on stream\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "This went sideways quickly",
-    "desc": "CaseOh reacts live on stream",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-15",
-    "made_at": 1797293964,
-    "fresh": false,
-    "hook": "IT ONLY GOT WORSE",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__v2954414925_6769_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__v2954414925_6769_630ea7.mp4"
-  },
-  {
     "id": "2026-11-19_tw_ohnePixel_AggressiveTardyDrago",
     "video_id": "2933599748",
     "source": "https://www.twitch.tv/ohnepixel/clip/AggressiveTardyDragonHotPokket--9_zAHpPX48qQTS-",
@@ -3552,7 +3522,7 @@
     "end": 1829.0,
     "kind": "Insane moment",
     "score": 3229,
-    "why": "Insane moment: said “bro”; 3229 views on the viewer clip (20.5 h old)",
+    "why": "Held: not really visible, needs explaining, not interesting",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -3576,7 +3546,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-23_tw_KaiCenat_PoorMoralWatercressS_fd5a88",
@@ -9524,5 +9494,35 @@
     "game": "Not My Dad",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__HandsomeStrongHorser_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__HandsomeStrongHorser_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-15_tw_caseoh__v2954414925_13938_630ea7",
+    "video_id": "2954414925",
+    "source": "https://www.twitch.tv/videos/2954414925",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 13932.0,
+    "end": 13974.0,
+    "kind": "Insane moment",
+    "score": 162,
+    "why": "Past stream: 162 views on a viewer clip",
+    "caption": "CaseOh had one of those moments in the game 🎮\nCaseOh reacts live on stream\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "CaseOh had one of those moments in the game",
+    "desc": "CaseOh reacts live on stream",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-15",
+    "made_at": 1797293886,
+    "fresh": false,
+    "hook": "NOBODY EXPECTED THIS",
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__v2954414925_13938_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__v2954414925_13938_630ea7.mp4"
   }
 ]
