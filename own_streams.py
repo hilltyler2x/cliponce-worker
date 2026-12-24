@@ -13,7 +13,7 @@ Runs in .github/workflows/own_streams.yml, started by the ticker every 3 hours, 
 import datetime as dt, os, sys, time
 
 import live
-from cliponce import clean, judge, reactions, render, thumb, twitch
+from cliponce import clean, dislikes, judge, reactions, render, thumb, twitch
 from cliponce.brands import load_brands
 from cliponce.common import CONFIG, OUT, is_blocked, load, log, run, safe_name, save, today, ytdlp_base
 from twitch_autopilot import RISKY, _secs
@@ -104,14 +104,14 @@ def scan(brand, user, vod, queue, report):
             said = " ".join(x[2] for x in cues)
             if is_blocked(said) or RISKY.search(said):
                 continue
-            v = judge.watch(f, c["end"] - c["start"], cues, reactions.listen(f), c["viewer"])
+            v = judge.watch(f, c["end"] - c["start"], cues, reactions.listen(f), c["viewer"], dislikes.bad_picks(bid))
         except Exception as e:
             log("could not judge", tag, str(e)[-300:])
             continue
         look = None
         if v["score"] >= CONFIG.get("own_min_score", 7):
             try:
-                look = judge.confirm(f, c["end"] - c["start"], cues, v, bool(c["viewer"]))
+                look = judge.confirm(f, c["end"] - c["start"], cues, v, bool(c["viewer"]), dislikes.bad_picks(bid))
             except Exception as e:
                 log("second look failed", tag, str(e)[-200:])
             log("second look:", look)
@@ -131,7 +131,7 @@ def scan(brand, user, vod, queue, report):
             src = render.download_section(f"https://www.twitch.tv/videos/{vid}", a, b, work / "src" / name, timeout=600)
             cut = live.transcribe(src)
             recent = [t for q in queue if q.get("brand") == bid for t in (q.get("hook"), q.get("title")) if t][-30:]
-            t = judge.title(src, b - a, cut, v, thumb.pretty_name(who), recent, c["viewer"])
+            t = judge.title(src, b - a, cut, v, thumb.pretty_name(who), recent, c["viewer"], dislikes.bad_titles(bid))
             if not t:
                 log("no title we can stand behind, skipped:", name)
                 continue

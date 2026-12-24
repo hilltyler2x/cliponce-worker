@@ -6,6 +6,8 @@ from pathlib import Path
 STATE = Path("state")
 WATCHED = ("needs_watch", "held", "picked_by", "title", "desc", "caption", "why")
 
+DISLIKED = ("held", "disliked", "disliked_at", "needs_watch", "remake", "popups_held", "why")
+
 
 def sh(cmd, check=True):
     return subprocess.run(cmd, shell=True, text=True, capture_output=True, check=check)
@@ -45,6 +47,9 @@ def merge(name, mine, theirs):
                 # A run that started before post_queue.py held a pop-up clip must not unhold it.
                 if by[i].get("popups_held") and by[i].get("held") and "popups_held" not in q:
                     m.update(held=True, popups_held=True, why=by[i].get("why"))
+                # Dislike button: the newest press wins, a run with an older copy must not bring the clip back.
+                if (by[i].get("disliked_at") or 0) > (q.get("disliked_at") or 0):
+                    m.update({k: by[i][k] for k in DISLIKED if k in by[i]})
                 by[i] = m
             else:
                 by[i] = q
@@ -53,6 +58,13 @@ def merge(name, mine, theirs):
     if name == "page_moments.json":  # a list of verdicts: keep both sides, runs with an old copy must not drop new ones
         both = {(m.get("id"), m.get("at_time")): m for m in theirs.get("moments", []) + mine.get("moments", [])}
         return {"moments": sorted(both.values(), key=lambda m: m.get("at_time") or 0)[-300:]}
+    if name == "dislikes.json":  # per clip the newest press wins; the same press keeps a review the other side added
+        out = dict(theirs)
+        for k, v in mine.items():
+            t = out.get(k) or {}
+            if (v.get("at") or 0) >= (t.get("at") or 0):
+                out[k] = {**t, **v} if v.get("at") == t.get("at") else v
+        return out
     if name == "pc_link_jobs.json":
         ids = {j.get("id") for j in mine}
         return ([j for j in theirs if j.get("id") not in ids] + mine)[-50:]
@@ -84,7 +96,7 @@ def main():
             mine[str(p)] = json.loads(p.read_text(encoding="utf-8"))
         except Exception:
             print("skipping unreadable", p)
-    for attempt in range(5):
+    for attempt in range(8):  # several Dislike presses can save at the same time
         sh("git fetch -q origin main")
         sh("git reset -q --hard origin/main")
         for rel, data in mine.items():
