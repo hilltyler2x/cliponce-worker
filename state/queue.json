@@ -1,46 +1,5 @@
 [
   {
-    "id": "2026-12-23_tw_Jynxzi_v2966105307_1730_fd5a88",
-    "video_id": "2966105307",
-    "source": "https://www.twitch.tv/videos/2966105307",
-    "creator": "Jynxzi",
-    "handle": "Jynxzi",
-    "start": 1761.1,
-    "end": 1779.9599999999998,
-    "kind": "Funny moment",
-    "score": 9,
-    "why": "Past stream, Funny moment: viewers titled it “Joe crashout lol”; 9 views on the viewer clip",
-    "reason": {
-      "type": "funny",
-      "kind": "Funny moment",
-      "proof": "viewers titled it “Joe crashout lol”; 9 views on the viewer clip",
-      "score": 5
-    },
-    "viral": 36,
-    "viral_why": "payoff +20, viewer title +10, views +6",
-    "caption": "This had Jynxzi crying laughing 😂\nSomething sends Jynxzi into a laughing fit\n🎥 Jynxzi (twitch.tv/jynxzi)\n#Gaming #Twitch #Gaming",
-    "title": "This had Jynxzi crying laughing",
-    "desc": "Something sends Jynxzi into a laughing fit",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-23",
-    "made_at": 1797989798,
-    "fresh": false,
-    "hook": "THIS KILLED ME",
-    "posted": {
-      "instagram": "instagram media 18120118679110165",
-      "facebook": "https://www.facebook.com/reel/1924389108753421"
-    },
-    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Jynxzi_v2966105307_1730_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Jynxzi_v2966105307_1730_fd5a88.mp4",
-    "sha1": "1d9031c0eaa5ec7125dea351b81780d581f8db1b",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-11-22_tw_Silky_AbstruseBoldPassionf",
     "video_id": "2936828440",
     "source": "https://www.twitch.tv/videos/2936828440",
@@ -5344,7 +5303,7 @@
     "end": 19974.0,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "Held: the streamer's face is not in it",
+    "why": "",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -5366,7 +5325,7 @@
     "remade_from": "2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean.mp4",
-    "held": true,
+    "held": false,
     "popups_held": false,
     "clean_edit": true,
     "plain_edit": true,
@@ -6434,7 +6393,7 @@
     "end": 3623.0,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "Held: the streamer's face is not in it",
+    "why": "The man in the Santa suit reacts with a huge, surprised expression after looking at his phone. (7.0/10)",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -7945,7 +7904,7 @@
     "end": 4811.6,
     "kind": "Highlight",
     "score": 2857,
-    "why": "Held: the streamer's face is not in it",
+    "why": "The streamer laughs and covers his mouth in surprise after making a move that puts the opponent's king in check. (7.0/10)",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -9024,7 +8983,7 @@
     "end": 7717.0,
     "kind": "Highlight",
     "score": 662,
-    "why": "Held: the streamer's face is not in it",
+    "why": "The screen turns black and white. (8.5/10)",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -9844,5 +9803,46 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88.mp4",
     "held": true,
     "remake": false
+  },
+  {
+    "id": "2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88",
+    "video_id": "2966105307",
+    "source": "https://www.twitch.tv/videos/2966105307",
+    "creator": "Jynxzi",
+    "handle": "Jynxzi",
+    "start": 4803.0,
+    "end": 4818.0,
+    "kind": "Insane moment",
+    "score": 28,
+    "why": "Past stream, Insane moment: said “bro”; 28 views on the viewer clip",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "said “bro”; 28 views on the viewer clip",
+      "score": 3
+    },
+    "viral": 24,
+    "viral_why": "payoff +12, views +9, reaction +3",
+    "caption": "Jynxzi had to see this twice 🤯\nJynxzi reacts to something nobody expected\n🎥 Jynxzi (twitch.tv/jynxzi)\n#Gaming #Twitch #Gaming",
+    "title": "Jynxzi had to see this twice",
+    "desc": "Jynxzi reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-23",
+    "made_at": 1797989677,
+    "fresh": false,
+    "hook": "NOBODY EXPECTED THIS",
+    "posted": {
+      "instagram": "instagram media 18125067484960271",
+      "facebook": "https://www.facebook.com/reel/1703452534810592"
+    },
+    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88.mp4",
+    "sha1": "37f3e21ba0a857cb8e13fff498635ccf4b14aa8a",
+    "held": true,
+    "popups_held": true
   }
 ]
