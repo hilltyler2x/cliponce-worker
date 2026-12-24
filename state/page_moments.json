@@ -779,6 +779,16 @@
       "why_not": "nudity or sexual, too dark to follow, too weak",
       "title": "",
       "at_time": 1798143533
+    },
+    {
+      "id": "AmazonianGiftedStorkHassanChop-aV7ueIzpNLctew0X",
+      "ok": true,
+      "score": 8.5,
+      "what": "A red car crashes into a motorcycle, then flips violently into a traffic light pole. A woman in a black top climbs into the upside-down car.",
+      "payoff": "The red car flips and lands upside down on a traffic light pole.",
+      "why_not": "",
+      "title": "The car flips and ends up stuck upside down on a traffic light pole",
+      "at_time": 1798145855
     }
   ]
 }
