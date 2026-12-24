@@ -1935,7 +1935,7 @@
     "end": 11050.0,
     "kind": "Insane moment",
     "score": 925,
-    "why": "Past stream, Insane moment: said “no way”; 925 views on the viewer clip",
+    "why": "Held: no payoff, only talked about, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -1960,7 +1960,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__v2962715366_11014_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__v2962715366_11014_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-22_tw_hillty1er_o2953000307_5732_3e0e2f",
