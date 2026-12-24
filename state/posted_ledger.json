@@ -7522,13 +7522,13 @@
     "at": "2026-12-24T15:16:07Z"
   },
   "afa03582131745ff287d8a45c9dd137372498b0c:facebook": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/1796956438060016",
     "by": "cloud schedule",
     "id": "2026-12-24_tw_TeaWithMandy_TacitTemperedAntelop",
     "moment": [
       "2963733130",
       16974.6
     ],
-    "at": "2026-12-24T15:16:31Z"
+    "at": "2026-12-24T15:17:12Z"
   }
 }
