@@ -1,0 +1,53 @@
+name: Dislike a clip
+# The account page's Dislike button. Not in the "state" group on purpose: GitHub keeps only one waiting run per group,
+# so pressing Dislike on three clips in a row would lose one. sync_state.py merges runs that save at the same time.
+on:
+  workflow_dispatch:
+    inputs:
+      id: { required: true, type: string }
+      data: { required: false, type: string, default: "{}" }
+run-name: "Dislike ${{ inputs.id }}"
+permissions:
+  contents: write
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: dislike-${{ inputs.id }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Hold the clip and keep the reason
+        env:
+          CLIP_ID: ${{ inputs.id }}
+          DATA: ${{ inputs.data }}
+        run: python3 dislike.py "$CLIP_ID" "$DATA"
+      - name: Save state
+        env:
+          SYNC_ONLY: queue.json,dislikes.json
+        run: python3 sync_state.py "dislike"
+  review:
+    needs: save
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    concurrency:   # one at a time: a run reviews everything that is waiting, so a replaced waiting run loses nothing
+      group: dislike-review
+      cancel-in-progress: false
+    env:
+      EXTRA_PIP: faster-whisper numpy
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Anything to review?
+        id: todo
+        run: python -c "from cliponce import dislikes as d; print('n=%d' % sum(1 for x in d.active() if not x.get('review') and (x.get('review_tries') or 0) < 2))" >> "$GITHUB_OUTPUT"
+      - if: steps.todo.outputs.n != '0'
+        run: bash .github/workflows/setup.sh
+      - if: steps.todo.outputs.n != '0'
+        run: bash .github/workflows/judge_setup.sh
+      - if: steps.todo.outputs.n != '0'
+        run: python dislike_review.py

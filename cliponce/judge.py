@@ -100,15 +100,29 @@ def transcript(cues):
     return "\n".join(f"[{c[0]:.0f}s] {c[2]}" for c in cues if c[2])[:2500] or "(nobody talks)"
 
 
+def with_removed(schema, removed):
+    """The second look gets one more question when the owner has disliked clips (cliponce/dislikes.py)."""
+    return _obj(**schema["properties"], same_problem_as_removed=B) if removed else schema
+
+
+def removed_rule(removed):
+    return (f"{removed}\nsame_problem_as_removed: true only when this clip has the SAME problem as one of those. "
+            "The same game, place or kind of event is not enough: a better, funnier or clearer moment is false.") if removed else ""
+
+
+def disliked_titles(titles):
+    return "\nThe owner disliked these titles, do not write in that way: " + "; ".join(titles) if titles else ""
+
+
 def _heard(sec):
     big = [s for s in sec or [] if max(s["laugh"], s["shout"]) >= .25]
     return ", ".join(f"{'laughing' if s['laugh'] >= s['shout'] else 'shouting'} at {s['t']:.0f}s" for s in big[:12]) or "no laughing or shouting heard"
 
 
-def watch(video, length, cues, sec=None, viewer_title=""):
+def watch(video, length, cues, sec=None, viewer_title="", removed=""):
     """The model's verdict on one moment, plus `score` 0-10."""
     start()
-    content = [{"type": "text", "text": RULES}]
+    content = [{"type": "text", "text": RULES + (removed + "\nA moment with the same problem gets payoff_strength 4 or less." if removed else "")}]
     for t, b in frames(video, length):
         content += [{"type": "text", "text": f"Frame at {t:.0f}s:"}, {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + b}}]
     cam = find_cam(video, length)
@@ -212,7 +226,7 @@ def _light(video, a, b):
     return sum(r) / len(r) if r else 0.0
 
 
-def confirm(video, length, cues, v, viewer=False):
+def confirm(video, length, cues, v, viewer=False, removed=""):
     """Second look, close up, at the seconds around the payoff. The first look sometimes imagines an event between frames,
     and likes the game's own dramatic scenes. `ok` needs: his face on screen, a picture you can see, a real event he is
     playing (not a story scene or an end screen), and his own reaction, a viewer who clipped it, or a very strong first score
@@ -242,10 +256,11 @@ game_story_scene: true when the game is playing its own scene: film-like close c
 end_screen_or_menu: true when a menu, map, loading or "stream ending" screen fills these seconds.
 clear_without_explaining: true when someone who sees only this, with no story told to them, gets it at once.
 interesting_to_strangers: true only when it is funny, shocking or impressive to someone who does not know him. An ordinary fight, drive, talk or story scene is false.
-first_second and last_second: where a clip has to start and end so the lead-up and the reaction are both in it."""})
-    c = ask(content, CONFIRM, 700)
+first_second and last_second: where a clip has to start and end so the lead-up and the reaction are both in it.""" + removed_rule(removed)})
+    c = ask(content, with_removed(CONFIRM, removed), 700)
     no = [k for k, bad in (("not really there", not c["really_happens"]), ("story scene", c["game_story_scene"]), ("end screen or menu", c["end_screen_or_menu"]),
                            ("needs explaining", not c["clear_without_explaining"]), ("not interesting", not c["interesting_to_strangers"]),
+                           ("like a clip the owner disliked", c.get("same_problem_as_removed")),
                            ("he does not react", not (c["he_reacts"] or viewer or v["score"] >= 7.5))) if bad]
     c.update(ok=not no, why_not=", ".join(no), light=round(light))
     return c
@@ -264,7 +279,7 @@ def _tidy(t, n):
     return t[:1].upper() + t[1:] if len(t) <= n else ""
 
 
-def title(video, length, cues, verdict, name, recent=(), viewer_title=""):
+def title(video, length, cues, verdict, name, recent=(), viewer_title="", disliked=()):
     """{hook, title, line} that say what is really in the clip, or None. A second look has to agree the title is true."""
     start()
     pics = [{"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + b}} for _, b in frames(video, length, n=6)]
@@ -283,7 +298,7 @@ screen_title: 3 to 7 words shown on the video, under 34 letters. It makes people
 post_title: the same moment told a little fuller, under 60 letters, a full sentence with a capital first letter.
 description: one plain sentence, as him.
 No emoji, no hashtags, no dashes, no game name, no swearing. Never vague hype like "this went wrong" or "chat went wild".
-Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}{wrong}"""}], TITLE, 500)
+Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}{disliked_titles(disliked)}{wrong}"""}], TITLE, 500)
         hook, post, line = _tidy(a["screen_title"], 38), _tidy(a["post_title"], 70), _tidy(a["description"], 160)
         tried += [a["screen_title"], a["post_title"]]
         if len(hook.split()) < 2 or len(post) < 8 or BANNED.search(hook) or BANNED.search(post):

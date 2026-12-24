@@ -16,7 +16,7 @@ from pathlib import Path
 
 import numpy as np
 
-from cliponce import judge, page_judge, render, thumb, twitch
+from cliponce import dislikes, judge, page_judge, render, thumb, twitch
 from cliponce.common import CONFIG, OUT, SKIP_CHANNELS, is_blocked, is_secondhand, load, log, run, safe_name, save, today
 from live import transcribe
 from post_queue import postable, posted_elsewhere
@@ -64,9 +64,9 @@ def look(f, length, creator, queue, report, cid):
     said = " ".join(x[2] for x in cues)
     if is_blocked(said) or RISKY.search(said) or CRUDE.search(said):
         return {"ok": False, "why_not": "adult or unsafe talk", "score": 0, "what_happens": "", "payoff": ""}, cues, None
-    who = page_judge.streamer(thumb.pretty_name(creator)) if BRAND else None
-    v = page_judge.watch(f, length, cues, who)
-    t = page_judge.title(f, length, cues, v, thumb.pretty_name(creator), recent(queue), who) if v["ok"] else None
+    who, mine = page_judge.streamer(thumb.pretty_name(creator)) if BRAND else None, BRAND["id"] if BRAND else "default"
+    v = page_judge.watch(f, length, cues, who, dislikes.bad_picks(mine))
+    t = page_judge.title(f, length, cues, v, thumb.pretty_name(creator), recent(queue), who, dislikes.bad_titles(mine)) if v["ok"] else None
     if v["ok"] and not t:
         v.update(ok=False, why_not="no true title")
     log(f"{'YES' if v['ok'] else 'no '} {v['score']} {cid}: {v['what_happens'][:160]} | {v['payoff'][:90]} | {v['why_not'] or t['title']}")
@@ -227,6 +227,10 @@ def new_clips(queue, seen, report, end):
                 or who.lower() in SKIP_CHANNELS or is_secondhand(title, who) or per.get(who, 0) >= cap():
             continue
         seen[pre() + "page:" + cid] = seen[moment] = today()
+        if c.get("vod_offset") is not None and dislikes.same_moment(BRAND["id"] if BRAND else "default", c.get("video_id"),
+                                                                    float(c["vod_offset"]) - float(c.get("duration") or 30)):
+            log("skipped, this moment was disliked:", cid)
+            continue
         cgame = "GTA 6" if not BRAND else short_game(twitch.game_name(c.get("game_id")))
         watched += 1
         name, work = f"{today()}_tw_{safe_name(who.replace(' ', ''), 24)}_{cid[:20]}" + ("_" + BRAND["id"][:6] if BRAND else ""), OUT / today() / "page"
