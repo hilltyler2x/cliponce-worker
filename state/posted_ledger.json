@@ -7860,7 +7860,7 @@
     "at": "2026-12-24T21:44:31Z"
   },
   "2fd1013dbfee3fb4dc6cb44d062e5dc83a82eabb:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-24_tw_Jynxzi_DeterminedFurtiveEgg_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -7868,7 +7868,7 @@
       "2966105307",
       4799.6
     ],
-    "at": "2026-12-24T22:14:46Z"
+    "at": "2026-12-24T22:14:48Z"
   },
   "b3fb2e84203ba31bbd93c53169a3b08af84badea:youtube:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
     "ref": "submitted (unconfirmed)",
