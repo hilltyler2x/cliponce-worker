@@ -1,42 +1,5 @@
 [
   {
-    "id": "2026-12-16_tw_caseoh__CoyHumbleBeaverSMOrc_630ea7",
-    "video_id": "2959157269",
-    "source": "https://www.twitch.tv/videos/2959157269",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 3058.0,
-    "end": 3100.0,
-    "kind": "Insane moment",
-    "score": 876,
-    "why": "Insane moment: viewers titled it “fallout new vegas”; 876 views on the viewer clip (20.2 h old)",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "viewers titled it “fallout new vegas”; 876 views on the viewer clip",
-      "score": 2
-    },
-    "caption": "This Just Chatting moment escalated fast 🤯\nCaseOh reacts to something nobody expected\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "This Just Chatting moment escalated fast",
-    "desc": "CaseOh reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-16",
-    "made_at": 1797379890,
-    "fresh": true,
-    "hook": "DID THAT HAPPEN?",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "Just Chatting",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__CoyHumbleBeaverSMOrc_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__CoyHumbleBeaverSMOrc_630ea7.mp4",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-16_tw_caseoh__v2959157269_1422_630ea7",
     "video_id": "2959157269",
     "source": "https://www.twitch.tv/videos/2959157269",
@@ -3349,7 +3312,7 @@
     "end": 12996.38,
     "kind": "Jump scare",
     "score": 2362,
-    "why": "Past stream, Jump scare: said “jump scare”; 2362 views on the viewer clip",
+    "why": "Held: no payoff, only talked about, needs the full video, too dark to follow, too weak",
     "reason": {
       "type": "scare",
       "kind": "Jump scare",
@@ -3374,7 +3337,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2940013635_12968_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2940013635_12968_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-21_tw_stableronaldo_SplendidSucculentAna_fd5a88",
@@ -9842,6 +9805,43 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_chiblee_PiliableDistinctMoch_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_chiblee_PiliableDistinctMoch.mp4",
     "sha1": "ee8fd838c16eae8b36c1524c238511b699012f17",
+    "held": true,
+    "popups_held": true
+  },
+  {
+    "id": "2026-12-16_tw_caseoh__OnerousToughAirGuita_630ea7",
+    "video_id": "2959157269",
+    "source": "https://www.twitch.tv/videos/2959157269",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 3583.0,
+    "end": 3615.5,
+    "kind": "Rage moment",
+    "score": 2881,
+    "why": "Rage moment: said “Come on”; 2881 views on the viewer clip (20.0 h old)",
+    "reason": {
+      "type": "rage",
+      "kind": "Rage moment",
+      "proof": "said “Come on”; 2881 views on the viewer clip",
+      "score": 3
+    },
+    "caption": "CaseOh completely lost it 😤\nCaseOh is pushed right to the edge\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "CaseOh completely lost it",
+    "desc": "CaseOh is pushed right to the edge",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-16",
+    "made_at": 1797379789,
+    "fresh": true,
+    "hook": "ARE YOU SERIOUS?",
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "Just Chatting",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__OnerousToughAirGuita_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__OnerousToughAirGuita_630ea7.mp4",
     "held": true,
     "popups_held": true
   }
