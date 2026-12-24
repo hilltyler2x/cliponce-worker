@@ -741,6 +741,16 @@
       "at_time": 1798142455
     },
     {
+      "id": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
+      "ok": true,
+      "score": 8.5,
+      "what": "CaseOh is hiding behind a wall, watching a large, spider-like monster in a hallway. He reacts with shock and horror as the monster remains motionless.",
+      "payoff": "CaseOh's horrified facial reaction to the monster.",
+      "why_not": "",
+      "title": "CaseOh stares in horror at a giant spider monster",
+      "at_time": 1798142495
+    },
+    {
       "id": "TangibleLightWrenchCeilingCat-hQDoHU4N8eD8z4xb",
       "ok": false,
       "score": 5.5,
@@ -751,12 +761,32 @@
       "at_time": 1798142690
     },
     {
+      "id": "2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is talking about a long-term relationship and how cheating feels, using the phrase 'four years' to emphasize the time. He contrasts it with a hypothetical 'ten years' to show the differen",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798142744
+    },
+    {
       "id": "AgitatedPreciousWrenchDoggo-cWegK2YWn8_BjV7h",
       "ok": false,
       "score": 2.5,
       "what": "A streamer is talking about a game mechanic where killing a character causes a car to instantly die. He then reacts with frustration and confusion when he realizes he can't kill a cat in the game.",
       "payoff": "none",
       "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798142945
+    },
+    {
+      "id": "2026-12-23_tw_caseoh__v2966444449_12764_630ea7",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is at the main menu of a game called 'Midnight Diner'. They are standing still, looking at the options.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
       "title": "",
       "at_time": 1798142945
     },
@@ -771,6 +801,16 @@
       "at_time": 1798143176
     },
     {
+      "id": "2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7",
+      "ok": true,
+      "score": 7.5,
+      "what": "A driver is stopped at an intersection and a small car merges into them. The driver reacts with surprise and frustration.",
+      "payoff": "A small car merges into the driver's vehicle at an intersection.",
+      "why_not": "",
+      "title": "A small car merges into the driver's vehicle at an intersection",
+      "at_time": 1798143514
+    },
+    {
       "id": "EsteemedRelatedHareLitty-O8rK31fakGH559fH",
       "ok": false,
       "score": 5.5,
@@ -781,6 +821,86 @@
       "at_time": 1798143533
     },
     {
+      "id": "2026-12-23_tw_caseoh__BigFastCasetteShazBo_630ea7",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer navigates a room with multiple branching paths, using a tool to mark routes. He discovers a circular interface that shows different areas he can access.",
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798143792
+    },
+    {
+      "id": "2026-12-22_tw_caseoh__v2965527003_11492_630ea7",
+      "ok": false,
+      "score": 5.5,
+      "what": "The streamer is in a creepy, empty hallway with a bed in one room. He walks forward, then pulls out a camera and starts taking pictures, but the monster he was chasing is gone.",
+      "payoff": "The streamer takes a picture of the empty hallway, unaware the monster has vanished.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798144022
+    },
+    {
+      "id": "2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a dark, blocky room. A text box appears saying 'The box was right here...' then a yellow item appears on the floor.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798144233
+    },
+    {
+      "id": "2026-12-22_tw_caseoh__ColdChillyCrowThisIs_630ea7",
+      "ok": true,
+      "score": 8.5,
+      "what": "A Santa-like character in a game is repeatedly hit by a projectile, causing it to break apart and reassemble in a glitched, crab-like form. The streamer is shouting encouragement as the character move",
+      "payoff": "A Santa character glitches into a crab-like form after being hit.",
+      "why_not": "",
+      "title": "Santa glitches into a crab after getting hit",
+      "at_time": 1798144829
+    },
+    {
+      "id": "2026-12-21_tw_caseoh__v2938655753_28846_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer drives a car down a dirt road, stops, and gets out. He then drives to a parking lot and gets out again.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798145087
+    },
+    {
+      "id": "2026-12-21_tw_caseoh__v2940013635_7534_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer reads a letter from a game character named 'Daddy' that gives a clue about a number on a record. He then holds up a lightsaber and gestures with it while talking.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798145281
+    },
+    {
+      "id": "2026-12-21_tw_caseoh__v2940013635_12968_630ea7",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is in a game's loading screen, visibly reacting with horror and pain after a jump scare. He complains about being dizzy and having torn his ACL.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798145493
+    },
+    {
+      "id": "2026-12-21_tw_caseoh__v2940013635_4303_630ea7",
+      "ok": false,
+      "score": 2.5,
+      "what": "CaseOh is reacting to chat messages while sitting in his kitchen. He laughs and makes exaggerated facial expressions, including covering his face and looking down.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798145720
+    },
+    {
       "id": "AmazonianGiftedStorkHassanChop-aV7ueIzpNLctew0X",
       "ok": true,
       "score": 8.5,
@@ -789,6 +909,36 @@
       "why_not": "",
       "title": "The car flips and ends up stuck upside down on a traffic light pole",
       "at_time": 1798145855
+    },
+    {
+      "id": "2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is in a dark room with a game menu on screen. A character is lying motionless on the floor.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798145913
+    },
+    {
+      "id": "2026-12-21_tw_caseoh__FurrySplendidGarageY_630ea7",
+      "ok": false,
+      "score": 1.0,
+      "what": "The streamer is in a dark room, looking at a door. He says he has to check a room.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798146107
+    },
+    {
+      "id": "2026-12-20_tw_caseoh__v2945860555_1299_630ea7",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is driving a car on a wet road and suddenly swerves into a ditch, crashing into a pole. He reacts with shock and laughter as the car comes to a stop.",
+      "payoff": "The car crashes into a pole after swerving into a ditch.",
+      "why_not": "",
+      "title": "The car crashes into a pole after swerving off the road",
+      "at_time": 1798146669
     }
   ]
 }
