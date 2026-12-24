@@ -1,34 +1,5 @@
 [
   {
-    "id": "2026-11-20_tw_TenzinNiznet_ScrumptiousRoundAste",
-    "video_id": "2932777883",
-    "source": "https://www.twitch.tv/videos/2932777883",
-    "creator": "TenzinNiznet",
-    "handle": "TenzinNiznet",
-    "start": 91755.0,
-    "end": 91800.1,
-    "kind": "Insane moment",
-    "score": 332,
-    "why": "332 views in 1.4 h on the Twitch clip of this moment: Tenzin struggling with his 24hr GTA 6 stream",
-    "caption": "TenzinNiznet can't believe this 🎮\n“Let's go, let's go, run, run, run.”\n🎥 Credit: TenzinNiznet (twitch.tv/tenzinniznet)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "TenzinNiznet can't believe this",
-    "created": "2026-11-20",
-    "made_at": 1795136834,
-    "fresh": true,
-    "hook": "TenzinNiznet can't believe this",
-    "posted": {
-      "instagram": "instagram media 18025370825944054",
-      "facebook": "https://www.facebook.com/reel/1522723936351790",
-      "threads_fails": 3,
-      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_TenzinNiznet_ScrumptiousRoundAste_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_TenzinNiznet_ScrumptiousRoundAste.mp4",
-    "namehook": true,
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-11-20_tw_SIXDADON87_ArborealAdorableMink",
     "video_id": "2934342500",
     "source": "https://www.twitch.tv/sixdadon87/clip/ArborealAdorableMinkPMSTwin-4FEKsoSt6NumMxyO",
@@ -1546,7 +1517,7 @@
     "end": 11517.929999999998,
     "kind": "Jump scare",
     "score": 0,
-    "why": "Held: too weak",
+    "why": "Past stream, Jump scare: said “Terrified”; 8.75x louder than usual",
     "reason": {
       "type": "scare",
       "kind": "Jump scare",
@@ -1571,7 +1542,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__v2965527003_11492_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_caseoh__v2965527003_11492_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-14_tw_hillty1er_v2956719922_137_3e0e2f",
@@ -8185,7 +8156,9 @@
     "hook": "OH MY GOD",
     "posted": {
       "instagram": "instagram media 18149867483499704",
-      "facebook": "https://www.facebook.com/reel/1731399218697447"
+      "facebook": "https://www.facebook.com/reel/1731399218697447",
+      "youtube": "submitted (unconfirmed)",
+      "tiktok": "submitted (unconfirmed)"
     },
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
     "game": "",
@@ -9844,5 +9817,33 @@
     "namehook": true,
     "face_checked": true,
     "held": true
+  },
+  {
+    "id": "2026-11-20_tw_AvoidingThePuddle_LittleStylishPastaBa",
+    "video_id": "2934239945",
+    "source": "https://www.twitch.tv/videos/2934239945",
+    "creator": "AvoidingThePuddle",
+    "handle": "AvoidingThePuddle",
+    "start": 2538.0,
+    "end": 2559.2,
+    "kind": "Insane moment",
+    "score": 299,
+    "why": "299 views in 1.1 h on the Twitch clip of this moment: Sick sound effects",
+    "caption": "AvoidingThePuddle can't believe this 🎮\n“Okay, I'm lucky I got out of there, you know.”\n🎥 Credit: AvoidingThePuddle (twitch.tv/avoidingthepuddle)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "AvoidingThePuddle can't believe this",
+    "created": "2026-11-20",
+    "made_at": 1795133507,
+    "fresh": true,
+    "hook": "AvoidingThePuddle can't believe this",
+    "posted": {
+      "threads_fails": 3,
+      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_AvoidingThePuddle_LittleStylishPastaBa_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_AvoidingThePuddle_LittleStylishPastaBa.mp4",
+    "namehook": true,
+    "face_checked": true,
+    "held": true,
+    "popups_held": true
   }
 ]
