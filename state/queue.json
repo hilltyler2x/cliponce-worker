@@ -9270,9 +9270,12 @@
     "made_at": 1798118476,
     "fresh": true,
     "hook": "PARACHUTE JUMP ENDS IN DEATH",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18136953697691625"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_RespectfulAffluentPo_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_RespectfulAffluentPo_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_RespectfulAffluentPo_out.mp4",
+    "sha1": "caed0a59aae2ff203ee760d09e98adaf1813efca"
   },
   {
     "id": "2026-11-30_tw_ohnePixel_WildDeliciousStarVot",
