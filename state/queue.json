@@ -4988,7 +4988,10 @@
     "made_at": 1797466946,
     "fresh": true,
     "hook": "WAIT FOR IT",
-    "posted": {},
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "Shift at Midnight",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__ImportantBovineLapto_630ea7_cover.jpg",
@@ -5021,7 +5024,8 @@
     "fresh": true,
     "hook": "SMART TRICK",
     "posted": {
-      "tiktok": "submitted (unconfirmed)"
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
     },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "No More Seats",
@@ -9155,9 +9159,12 @@
     "made_at": 1798124547,
     "fresh": true,
     "hook": "OFFICERS STAND STILL BEHIND WALL",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18136092032478885"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_TeaWithMandy_TacitTemperedAntelop_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_TeaWithMandy_TacitTemperedAntelop_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_TeaWithMandy_TacitTemperedAntelop_out.mp4",
+    "sha1": "afa03582131745ff287d8a45c9dd137372498b0c"
   },
   {
     "id": "2026-12-18_tw_Juicy_Tao_ImpartialBumblingApe",
