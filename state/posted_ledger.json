@@ -7520,5 +7520,15 @@
     "by": "pc",
     "id": "2026-12-21_tw_KaiCenat_OutstandingEmpathicB_fd5a88",
     "at": "2026-12-24T15:16:07Z"
+  },
+  "afa03582131745ff287d8a45c9dd137372498b0c:facebook": {
+    "ref": "pending",
+    "by": "cloud schedule",
+    "id": "2026-12-24_tw_TeaWithMandy_TacitTemperedAntelop",
+    "moment": [
+      "2963733130",
+      16974.6
+    ],
+    "at": "2026-12-24T15:16:31Z"
   }
 }
