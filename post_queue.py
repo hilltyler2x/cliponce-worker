@@ -154,9 +154,12 @@ def brand_platforms(brand):
             if cr is None:
                 continue
             if plat == "youtube" and not approved.get("youtube"):
-                # Until Google audits the ClipOnce API project, its uploads are locked to private. Hold them.
-                log(f"{brand['name']} youtube: waiting for Google's API audit before public uploads")
-                note_status(brand, plat, "Waiting for Google to approve ClipOnce for public YouTube uploads")
+                # Google lifted the private-only lock on unaudited API projects on 2026-11-02, so this is our own switch now.
+                if is_owner(brand):
+                    log(f"{brand['name']} youtube: posted by the owner's PC")  # nothing is waiting, so no account page note
+                else:
+                    log(f"{brand['name']} youtube: cloud uploads are not switched on")
+                    note_status(brand, plat, "Automatic YouTube posting is not switched on in ClipOnce yet")
                 continue
         out.append((plat, fn, cr))
     return out
