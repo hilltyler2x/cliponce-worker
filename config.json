@@ -121,5 +121,8 @@
     "fd5a8834-74c2-4ee2-ab08-67979715dcfc"
   ],
   "_watch_brands_note": "Tyler 2026-12-24 on a caseoh_ clip: 'that video is trash as well' and 'the streamer face should always be present'. These brands (caseoh_, HeyTyClips) get clips only through page_clips.py with PAGE_BRAND: each viewer clip is watched by the free local model, gets a title that says what happens, and must show the streamer's face cam.",
-  "brand_min_views": 150
+  "brand_min_views": 150,
+  "clip_popups": false,
+  "popups_off_since": 1798140510,
+  "_popups_note": "Tyler 2026-12-24: 'these popping up too is a no' and 'bad zoom ins'. render.render skips remix.py (cards, sticker, punch-in, replay, end card) unless clip_popups is true. page_clips.rerender_waiting remakes waiting watched clips made before popups_off_since."
 }

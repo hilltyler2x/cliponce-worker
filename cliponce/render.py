@@ -235,8 +235,12 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", 
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-t", L, "-filter_complex", fc,
          "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-t", L, out], timeout=1200)
-    # Our own edit on top (commentary cards, punch-in, replay, end card): every clip, every brand, every platform.
-    # If it fails the clip fails too, so a plain re-cut never gets posted.
+    # Tyler, 2026-12-24: "these popping up too is a no" and "bad zoom ins". No commentary cards, sticker, punch-in, replay
+    # or end card on any clip: the face cam layout, the title band and the captions are the edit. config clip_popups
+    # true brings the old remix edit back.
+    from .common import CONFIG
+    if not CONFIG.get("clip_popups", False):
+        return out
     from . import remix
     plain = Path(str(out)).with_name(Path(str(out)).stem + "_plain.mp4")
     Path(str(out)).replace(plain)
