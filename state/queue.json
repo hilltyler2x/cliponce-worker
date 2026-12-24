@@ -1,76 +1,5 @@
 [
   {
-    "id": "2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe",
-    "video_id": "2938310833",
-    "source": "https://www.twitch.tv/cohhcarnage/clip/ArtsyGenerousAniseDendiFace-NxwfD1GOBiYOHbfx",
-    "creator": "CohhCarnage",
-    "handle": "CohhCarnage",
-    "start": 0,
-    "end": 58,
-    "kind": "Easter egg",
-    "score": 787,
-    "why": "787 views in 1.0 h on the Twitch clip of this moment: Cohh realized something about the UFO Easter Egg he found in GTA 6",
-    "caption": "CohhCarnage found what? 🥚\n“She's too heavy for the aliens to suck into the ship.”\n🎥 Credit: CohhCarnage (twitch.tv/cohhcarnage)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "CohhCarnage found what?",
-    "created": "2026-11-23",
-    "made_at": 1795460559,
-    "fresh": true,
-    "hook": "CohhCarnage found what?",
-    "posted": {
-      "threads": "threads post 17920936794499959"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe.mp4",
-    "namehook": true,
-    "sha1": "7c632f2015c90bfdd6890699e5cbf52c0ba4c6b5",
-    "held": true,
-    "popups_held": true
-  },
-  {
-    "id": "2026-12-21_tw_KaiCenat_v2964358650_4553_fd5a88",
-    "video_id": "2964358650",
-    "source": "https://www.twitch.tv/videos/2964358650",
-    "creator": "KaiCenat",
-    "handle": "KaiCenat",
-    "start": 4583.42,
-    "end": 4601.5,
-    "kind": "Clutch play",
-    "score": 14,
-    "why": "Past stream, Clutch play: said “Let's go”; 14 views on the viewer clip",
-    "reason": {
-      "type": "clutch",
-      "kind": "Clutch play",
-      "proof": "said “Let's go”; 14 views on the viewer clip",
-      "score": 3
-    },
-    "viral": 22,
-    "viral_why": "payoff +12, views +7, reaction +3",
-    "caption": "Kai Cenat actually pulled it off 🔥\nKai Cenat pulls off something that should not have worked\n🎥 Kai Cenat (twitch.tv/kaicenat)\n#Gaming #Twitch #Gaming",
-    "title": "Kai Cenat actually pulled it off",
-    "desc": "Kai Cenat pulls off something that should not have worked",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-21",
-    "made_at": 1797815933,
-    "fresh": false,
-    "hook": "CLUTCH",
-    "posted": {
-      "youtube": "submitted (unconfirmed)",
-      "tiktok": "submitted (unconfirmed)",
-      "instagram": "instagram media 17901770958415309",
-      "facebook": "https://www.facebook.com/reel/1218817864047484",
-      "threads": "pending"
-    },
-    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_KaiCenat_v2964358650_4553_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_KaiCenat_v2964358650_4553_fd5a88.mp4",
-    "sha1": "cde47f41d883123d7e5d590ccbef79f95c998964",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-17_pc_gamespot_6990f93ad5",
     "creator": "gamespot",
     "handle": "@gamespot",
@@ -695,7 +624,7 @@
     "end": 28890.7,
     "kind": "Insane moment",
     "score": 12084,
-    "why": "Past stream, Insane moment: viewers titled it “Casoh's soft locked from completing the game by his chat and”; 12084 views on the viewer clip",
+    "why": "Held: no payoff, ordinary play, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -720,7 +649,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2938655753_28846_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__v2938655753_28846_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-21_tw_KaiCenat_HandsomeFineFishTheR_fd5a88",
@@ -9856,5 +9785,69 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2960051141_12876_630ea7.mp4",
     "held": true,
     "remake": true
+  },
+  {
+    "id": "2026-12-17_tw_caseoh__v2960051141_10995_630ea7",
+    "video_id": "2960051141",
+    "source": "https://www.twitch.tv/videos/2960051141",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 10989.0,
+    "end": 11038.0,
+    "kind": "Insane moment",
+    "score": 2432,
+    "why": "Past stream, Insane moment: viewers titled it “They’re crazy about bingo 😂😂”; 2432 views on the viewer clip",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "viewers titled it “They’re crazy about bingo 😂😂”; 2432 views on the viewer clip",
+      "score": 6
+    },
+    "caption": "“You know what am I playing bro?” 🤯\nCaseOh reacts to something nobody expected\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "“You know what am I playing bro?”",
+    "desc": "CaseOh reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-17",
+    "made_at": 1797470357,
+    "fresh": false,
+    "hook": "YOU KNOW WHAT AM I PLAYING BRO?",
+    "posted": {
+      "youtube": "submitted (unconfirmed)",
+      "tiktok": "submitted (unconfirmed)"
+    },
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2960051141_10995_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2960051141_10995_630ea7.mp4",
+    "held": true,
+    "popups_held": true
+  },
+  {
+    "id": "2026-12-17_pc_Mr-Boss-FTW_14271c8efd",
+    "creator": "Mr Boss FTW",
+    "handle": "@MrBossFTW",
+    "kind": "Easter egg",
+    "source": "If You Save BOTH Tootsie And Kyle In GTA 6 Something AWESOME Will Happen! (SECRET Ending)",
+    "caption": "Rockstar hid this in GTA 6 🥚 Found by Mr Boss FTW 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Mr Boss FTW spotted this in GTA 6",
+    "hook": "Mr Boss FTW spotted this in GTA 6",
+    "namehook": true,
+    "sha1": "14271c8efd3c37a7a72eb838c14ea3fc32b4c850",
+    "from_pc": true,
+    "created": "2026-12-17",
+    "made_at": 1797517835,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-17/2026-12-17_pc_Mr-Boss-FTW_14271c8efd.mp4",
+    "posted": {
+      "youtube": "skip",
+      "threads": "threads post 18004503548828819",
+      "instagram": "instagram media 18114875966245661",
+      "facebook": "https://www.facebook.com/reel/1733388685084163"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-17/2026-12-17_pc_Mr-Boss-FTW_14271c8efd_cover.jpg",
+    "held": true,
+    "popups_held": true
   }
 ]
