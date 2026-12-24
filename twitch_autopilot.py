@@ -80,6 +80,10 @@ def main():
             hold_old(queue, brand["id"])
             save("queue.json", queue)
             continue
+        if brand.get("id") in CONFIG.get("watch_brands", []):
+            # Tyler 2026-12-24: these brands' clips are watched first (page_clips.py with PAGE_BRAND), not picked by words and views.
+            log(f"{brand['name']}: clips are made by the watched picker (page_clips.py)")
+            continue
         if not brand.get("legacy") and not brand.get("game") and not brand.get("creators"):
             log(f"{brand['name']}: no game or creators set yet, skipping")
             continue
@@ -207,7 +211,7 @@ def run_brand(brand, seen, queue):
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
             out = render.render(src, ass, work / (name + ".mp4"), length, kind=kind, game=cgame or "the game",
-                                brand=brand.get("name") or "", context=pk.get("line", ""), seed=name)
+                                brand=brand.get("name") or "", context=pk.get("line", ""), seed=name, need_face=True)
         except Exception as e:
             log("twitch render failed:", e)
             continue
@@ -357,7 +361,7 @@ def run_vods(brand, seen, queue):
             ass = work / (name + ".ass")
             render.build_ass(cues, 0, length, hook, f"{pname} on Twitch", ass)
             out = render.render(src, ass, work / (name + ".mp4"), length, kind=kind, game=game or "the game",
-                                brand=brand.get("name") or "", context=pk.get("line", ""), seed=name)
+                                brand=brand.get("name") or "", context=pk.get("line", ""), seed=name, need_face=True)
         except Exception as e:
             log("past stream render failed:", str(e)[-300:])
             continue

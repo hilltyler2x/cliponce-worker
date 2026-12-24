@@ -159,8 +159,33 @@ def detect_facecam(src, length, samples=10):
     return box
 
 
+class NoFace(RuntimeError):
+    """A streamer clip without the streamer's face is never made (Tyler, 2026-12-24)."""
+
+
+def face_shown(video, samples=8):
+    """True when a finished vertical clip shows a real face in most frames (the face cam panel). For clips made before
+    the face rule: the ones without the streamer's face are held, never deleted."""
+    import cv2
+    det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    cap = cv2.VideoCapture(str(video))
+    n = cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0
+    seen = got = 0
+    for i in range(samples):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, int(n * (i + .5) / samples * 0.8))  # the end card comes last
+        ok, fr = cap.read()
+        if not ok:
+            continue
+        got += 1
+        g = cv2.equalizeHist(cv2.cvtColor(fr, cv2.COLOR_BGR2GRAY))
+        if len(det.detectMultiScale(g, 1.1, 5, minSize=(90, 90))):
+            seen += 1
+    cap.release()
+    return got > 0 and seen >= max(2, got * .5)
+
+
 def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", game="GTA 6", brand="DailyGTA6Info",
-           context="", seed=None, lines=None, peak=None):
+           context="", seed=None, lines=None, peak=None, need_face=False):
     """Gameplay zoomed to fill the middle (no blurred bands), dark hook band on top, credit band below,
     a thin progress bar, captions burned in. When the stream shows the creator's face, the facecam gets its own
     panel above the gameplay so viewers see the reaction. `lines` and `peak`: comments written for this very clip and the
@@ -170,10 +195,14 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", 
     L = f"{length:.2f}"
     if cam == "auto":
         try:
-            cam = detect_facecam(src, length)
+            from .clean import find_cam  # the face detector plus a second look at the side columns (dark or red games)
+            cam = find_cam(src, length)
         except Exception as e:
             log("facecam check skipped:", e)
             cam = None
+    if need_face and not cam:
+        # Tyler, 2026-12-24: "the streamer face should always be present". No face cam found, no clip.
+        raise NoFace("no streamer face cam in this moment")
     if cam:
         cx, cy, cw, ch = cam
         gh = GAME_H - CAM_H

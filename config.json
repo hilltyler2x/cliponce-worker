@@ -115,5 +115,11 @@
   "own_skim_top": 10,
   "own_per_stream": 4,
   "own_keep_ready": 8,
-  "own_needs_ok": false
+  "own_needs_ok": false,
+  "watch_brands": [
+    "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "fd5a8834-74c2-4ee2-ab08-67979715dcfc"
+  ],
+  "_watch_brands_note": "Tyler 2026-12-24 on a caseoh_ clip: 'that video is trash as well' and 'the streamer face should always be present'. These brands (caseoh_, HeyTyClips) get clips only through page_clips.py with PAGE_BRAND: each viewer clip is watched by the free local model, gets a title that says what happens, and must show the streamer's face cam.",
+  "brand_min_views": 150
 }
