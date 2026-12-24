@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-12-07_tw_caseoh__v2949540970_2871_630ea7",
-    "video_id": "2949540970",
-    "source": "https://www.twitch.tv/videos/2949540970",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 2865.0,
-    "end": 2909.1,
-    "kind": "Funny moment",
-    "score": 29,
-    "why": "Past stream: 29 views on a viewer clip",
-    "caption": "CaseOh did what? 😂\n“Okay, relax, relax just a little bit.”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh did what?",
-    "created": "2026-12-07",
-    "made_at": 1796602729,
-    "fresh": false,
-    "hook": "CaseOh did what?",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2949540970_2871_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2949540970_2871_630ea7.mp4",
-    "namehook": true
-  },
-  {
     "id": "2026-12-07_tw_hillty1er_v2950354167_6998_3e0e2f",
     "video_id": "2950354167",
     "source": "https://www.twitch.tv/videos/2950354167",
@@ -9261,14 +9236,17 @@
     "sha1": "edc4cbd14cfc1347b3bf9a7213f995c11c32bc22",
     "from_pc": true,
     "created": "2026-12-24",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798125986,
-    "why": "Picked on the PC",
+    "why": "Held: no payoff, only talked about, ordinary play, needs the full video, too dark to follow, too weak",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_Robbin-Rams_edc4cbd14c.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_Robbin-Rams_edc4cbd14c_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_Robbin-Rams_edc4cbd14c_cover.jpg",
+    "watch_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-24_pc_MrRoflWaffles_4612bf3330",
@@ -9313,5 +9291,30 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_Mr-Boss-FTW_d0952de806_cover.jpg"
+  },
+  {
+    "id": "2026-12-07_tw_caseoh__v2949540970_3835_630ea7",
+    "video_id": "2949540970",
+    "source": "https://www.twitch.tv/videos/2949540970",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 3829.0,
+    "end": 3887.0,
+    "kind": "Insane moment",
+    "score": 33,
+    "why": "Past stream: 33 views on a viewer clip",
+    "caption": "CaseOh can't believe this 🎮\n“I'm talking generational bomb. Tell you that's copyrighted. That's a crazy name. Thank you”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "CaseOh can't believe this",
+    "created": "2026-12-07",
+    "made_at": 1796602658,
+    "fresh": false,
+    "hook": "CaseOh can't believe this",
+    "posted": {},
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2949540970_3835_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2949540970_3835_630ea7.mp4",
+    "namehook": true
   }
 ]
