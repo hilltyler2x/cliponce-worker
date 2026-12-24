@@ -280,6 +280,10 @@ def scheduled(queue, counts, ledger, alerts, brands):
                 # approve ClipOnce. A cloud try here only fails (unaudited app) and its claim blocked the PC (2026-12-10).
                 release_cloud_claims(ledger, brand, plat)
                 continue
+            if plat == "tiktok":
+                # TikTok app review (2026-12-23): the user must review and confirm every TikTok post. Autopilot never
+                # posts there; each clip waits for its "Post to TikTok" button on the account page (manual()).
+                continue
             if blocked(alerts, plat):
                 log(f"{name} {plat}: Meta has API posting blocked, waiting (next try {BLOCK_HOURS} h after the last block)")
                 continue
@@ -354,9 +358,23 @@ def manual(queue, counts, ledger, alerts, cid, edit, brands):
         return 1
     day = counts.setdefault(today(), {})
     caps = brand.get("caps") or {}
+    only = (edit or {}).get("platforms")
     for plat, fn, cr in brand_platforms(brand):
         ck = plat + brand_key(brand)
-        if int(caps.get(plat, CONFIG.get("daily_caps", {}).get(plat, 0)) or 0) <= 0:
+        if only and plat not in only:
+            continue  # this button was for one platform (the per-clip "Post to TikTok" box)
+        post_item = item
+        if plat == "tiktok":
+            tt = (edit or {}).get("tt")
+            if not (only and isinstance(tt, dict) and tt.get("privacy") and tt.get("consent_at")):
+                log("tiktok: needs the user's own review of this clip (Post to TikTok), not posting it here")
+                continue
+            # This post's own choices from the review box, not standing settings.
+            cr = {**cr, "TIKTOK_SETTINGS": tt}
+            cap_text = str((edit or {}).get("tiktok_caption") or "").strip()
+            if cap_text:
+                post_item = dict(item, caption=cap_text[:2200])  # shares item["posted"], so the result is recorded
+        elif int(caps.get(plat, CONFIG.get("daily_caps", {}).get(plat, 0)) or 0) <= 0:
             continue  # platforms this brand doesn't post to from the cloud
         st = item.setdefault("posted", {})
         if st.get(plat) and st[plat] != "skip":
@@ -366,7 +384,7 @@ def manual(queue, counts, ledger, alerts, cid, edit, brands):
             continue
         try:
             st.pop(plat, None)
-            link = post_one(item, plat, fn, ledger, "manual post button", alerts, brand, cr)
+            link = post_one(post_item, plat, fn, ledger, "manual post button" if plat != "tiktok" else "user approved TikTok post", alerts, brand, cr)
             if link:
                 day[ck] = day.get(ck, 0) + 1
                 counts.setdefault("_last", {})[ck] = int(time.time())
