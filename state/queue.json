@@ -1,47 +1,5 @@
 [
   {
-    "id": "2026-12-18_tw_KaiCenat_v2956741889_5232_fd5a88",
-    "video_id": "2956741889",
-    "source": "https://www.twitch.tv/videos/2956741889",
-    "creator": "KaiCenat",
-    "handle": "KaiCenat",
-    "start": 5269.0,
-    "end": 5284.0,
-    "kind": "Insane moment",
-    "score": 39578,
-    "why": "Past stream, Insane moment: viewers titled it “Kevin Feige, the President of Marvel Studios pulls up to Kai”; 39578 views on the viewer clip",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "viewers titled it “Kevin Feige, the President of Marvel Studios pulls up to Kai”; 39578 views on the viewer clip",
-      "score": 2
-    },
-    "viral": 42,
-    "viral_why": "views +24, viewer title +10, payoff +8",
-    "caption": "Chat could not believe this 🤯\nKai Cenat reacts to something nobody expected\n🎥 Kai Cenat (twitch.tv/kaicenat)\n#Gaming #Twitch #Gaming",
-    "title": "Chat could not believe this",
-    "desc": "Kai Cenat reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-18",
-    "made_at": 1797560599,
-    "fresh": false,
-    "hook": "CHAT CALLED IT",
-    "posted": {
-      "instagram": "instagram media 18159675730539171",
-      "facebook": "https://www.facebook.com/reel/1683425846850239",
-      "threads": "pending",
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_KaiCenat_v2956741889_5232_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_KaiCenat_v2956741889_5232_fd5a88.mp4",
-    "sha1": "850d3d48fbaf524c1c8a577b3204bf8dcaa10292"
-  },
-  {
     "id": "2026-12-07_tw_hillty1er_v2950354167_9790_3e0e2f",
     "video_id": "2950354167",
     "source": "https://www.twitch.tv/videos/2950354167",
@@ -9159,7 +9117,8 @@
     "fresh": true,
     "hook": "WATCH THE REACTION",
     "posted": {
-      "instagram": "instagram media 18191115982415667"
+      "instagram": "instagram media 18191115982415667",
+      "facebook": "https://www.facebook.com/reel/2274809156784059"
     },
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
     "game": "Just Chatting",
@@ -9299,5 +9258,46 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_Juicy_Tao_ImpartialBumblingApe_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_Juicy_Tao_ImpartialBumblingApe.mp4",
     "sha1": "05d3d68bbd03c5c6cad90b39f751b20d2b38c46f"
+  },
+  {
+    "id": "2026-12-18_tw_stableronaldo_TenderRenownedRuffOS_fd5a88",
+    "video_id": "2961593268",
+    "source": "https://www.twitch.tv/videos/2961593268",
+    "creator": "stableronaldo",
+    "handle": "stableronaldo",
+    "start": 12929.0,
+    "end": 12944.0,
+    "kind": "Jump scare",
+    "score": 115,
+    "why": "Jump scare: said “Oh my God”; 115 views on the viewer clip (0.3 h old)",
+    "reason": {
+      "type": "scare",
+      "kind": "Jump scare",
+      "proof": "said “Oh my God”; 115 views on the viewer clip",
+      "score": 3
+    },
+    "viral": 23,
+    "viral_why": "speed +13, views +12, payoff +12",
+    "caption": "Stable Ronaldo jumped out of the chair 😱\nSomething catches Stable Ronaldo completely off guard\n🎥 Credit: Stable Ronaldo (twitch.tv/stableronaldo)\n#Gaming #Twitch #Gaming",
+    "title": "Stable Ronaldo jumped out of the chair",
+    "desc": "Something catches Stable Ronaldo completely off guard",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-18",
+    "made_at": 1797559662,
+    "fresh": true,
+    "hook": "NOPE",
+    "posted": {
+      "instagram": "instagram media 18501502042111399",
+      "facebook": "https://www.facebook.com/reel/1539357881375883",
+      "threads": "pending",
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "game": "Just Chatting",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_stableronaldo_TenderRenownedRuffOS_fd5a88_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_stableronaldo_TenderRenownedRuffOS_fd5a88.mp4",
+    "sha1": "74900e6e6ca9e85970234005e8921e8f151cfe12"
   }
 ]
