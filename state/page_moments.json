@@ -1369,6 +1369,46 @@
       "why_not": "no payoff, only talked about, needs the full video, too weak",
       "title": "",
       "at_time": 1798152081
+    },
+    {
+      "id": "DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player drives a police car and runs over a pedestrian. The car crashes into a building, and the player is killed.",
+      "payoff": "The player is killed and the screen turns red with the word 'wasted'.",
+      "why_not": "",
+      "title": "The player crashes the police car into a building and dies",
+      "at_time": 1798152749
+    },
+    {
+      "id": "SaltyTangentialGoblinDatSheffy-NGttZaEj7wp69Vmu",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character walks down a roadside carrying a long gun. She approaches a truck and tries to get inside.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798153030
+    },
+    {
+      "id": "AdorableOddDeerCclamChamp-O-ttdFJZ1W9B-DjI",
+      "ok": true,
+      "score": 7.5,
+      "what": "Two women are walking near a truck at night. One woman tries to open a portable toilet, causing it to tip over and crash.",
+      "payoff": "A portable toilet crashes over after being bumped.",
+      "why_not": "",
+      "title": "A portable toilet crashes after being bumped by a character",
+      "at_time": 1798153377
+    },
+    {
+      "id": "UgliestYawningCaribouDatSheffy-Mt-k2PtY8QQuXVuZ",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player drives a white SUV through a town intersection. The streamer comments on the car's appearance and mentions 'Catalana' as a reference.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798153611
     }
   ]
 }
