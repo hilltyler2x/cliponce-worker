@@ -9533,7 +9533,7 @@
     "end": 9973.5,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "CaseOh's horrified facial reaction to the monster. (8.5/10)",
+    "why": "Held: nothing happens on screen for seconds",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -9557,7 +9557,8 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_out.mp4",
     "clean_edit": true,
     "held": true,
-    "popups_held": true
+    "popups_held": false,
+    "plain_edit": true
   },
   {
     "id": "2026-12-15_tw_hillty1er_v2943424733_9556_3e0e2f",
