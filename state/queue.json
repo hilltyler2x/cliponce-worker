@@ -1,39 +1,5 @@
 [
   {
-    "id": "2026-12-17_tw_hillty1er_BelovedAlluringPassi_3e0e2f",
-    "video_id": "2960463375",
-    "source": "https://www.twitch.tv/videos/2960463375",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 2022.0,
-    "end": 2058.5,
-    "kind": "Funny moment",
-    "score": 8,
-    "why": "Funny moment: viewers titled it “wait wait wait😂😂”; 8 views on the viewer clip (6.6 h old)",
-    "reason": {
-      "type": "funny",
-      "kind": "Funny moment",
-      "proof": "viewers titled it “wait wait wait😂😂”; 8 views on the viewer clip",
-      "score": 1
-    },
-    "caption": "Hillty1er could not stop laughing 😂\nSomething sends Hillty1er into a laughing fit\n🎥 Credit: Hillty1er (twitch.tv/hillty1er)\n#GTA6 #Twitch #Gaming",
-    "title": "Hillty1er could not stop laughing",
-    "desc": "Something sends Hillty1er into a laughing fit",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-17",
-    "made_at": 1797466379,
-    "fresh": true,
-    "hook": "TOO FUNNY",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "GTA 6",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_BelovedAlluringPassi_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_BelovedAlluringPassi_3e0e2f.mp4",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-17_tw_hillty1er_TalentedVibrantCrois_3e0e2f",
     "video_id": "2960463375",
     "source": "https://www.twitch.tv/videos/2960463375",
@@ -2550,7 +2516,7 @@
     "end": 7226.799999999999,
     "kind": "Trick",
     "score": 375,
-    "why": "Trick: said “You can”; 375 views on the viewer clip (19.0 h old)",
+    "why": "Held: no payoff, only talked about, too dark to follow, too weak",
     "reason": {
       "type": "tip",
       "kind": "Trick",
@@ -2574,7 +2540,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
@@ -9848,6 +9814,43 @@
       "instagram": "instagram media 18440241979151378"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-16/2026-12-16_pc_Mr-Dalek-JD_d366477eee_cover.jpg",
+    "held": true,
+    "popups_held": true
+  },
+  {
+    "id": "2026-12-17_tw_Jerma985_DelightfulPreciousWe",
+    "video_id": "2960443448",
+    "source": "https://www.twitch.tv/videos/2960443448",
+    "creator": "Jerma985",
+    "handle": "Jerma985",
+    "start": 22336.0,
+    "end": 22371.0,
+    "kind": "Insane moment",
+    "score": 178,
+    "why": "Insane moment: said “insane”; 178 views on the viewer clip (1.4 h old)",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "said “insane”; 178 views on the viewer clip",
+      "score": 2
+    },
+    "caption": "Jerma985's reaction says it all 🤯\nJerma985 reacts to something nobody expected\n🎥 Credit: Jerma985 (twitch.tv/jerma985)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Jerma985's reaction says it all",
+    "desc": "Jerma985 reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-17",
+    "made_at": 1797466188,
+    "fresh": true,
+    "hook": "DID THAT HAPPEN?",
+    "posted": {
+      "threads": "threads post 18137265040765197",
+      "facebook": "https://www.facebook.com/reel/2214156026161093",
+      "instagram": "instagram media 18198658954396917"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_DelightfulPreciousWe_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_DelightfulPreciousWe.mp4",
+    "sha1": "1ca7518a57b1a490fe6e91f10baee8023f871bc0",
     "held": true,
     "popups_held": true
   }
