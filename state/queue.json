@@ -9310,9 +9310,12 @@
     "made_at": 1798132913,
     "fresh": true,
     "hook": "WHITE HORSE EMERGES FROM TRUNK",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17923572090503255"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_StrangeNiceMagpieGra_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_StrangeNiceMagpieGra_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_StrangeNiceMagpieGra_out.mp4",
+    "sha1": "48e12aabf574e898f2a267f2cb0b3f9a218cf8d9"
   },
   {
     "id": "2026-12-11_tw_caseoh__v2953496345_7186_630ea7",
