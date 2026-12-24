@@ -131,6 +131,33 @@ module.exports = async (req, res) => {
       return send(res, 200, { ok: true });
     }
 
+    if (req.method === 'POST' && action === 'tiktok_post') {
+      // "Post to TikTok" on one clip: the user saw the video, its caption, their TikTok account and picked this
+      // post's privacy and interaction settings and ticked TikTok's consent box. Only then is this one clip posted.
+      const origin = req.headers.origin || '';
+      if (origin) { let h = ''; try { h = new URL(origin).host; } catch (e) {} if (h !== req.headers.host) return send(res, 403, { error: 'Bad origin' }); }
+      if (!process.env.GH_DISPATCH_TOKEN) return send(res, 503, { error: 'Cloud posting is being switched on. Try again soon.' });
+      const b = typeof req.body === 'object' && req.body ? req.body : {};
+      const id = String(b.id || '');
+      if (!/^[\w.-]{1,140}$/.test(id)) return send(res, 400, { error: 'Bad clip id' });
+      const chk = await brands.tiktokCheck(q, u, b);
+      if (chk.status !== 200) return send(res, chk.status, { error: chk.error });
+      const qr = await gh('/contents/state/queue.json?ref=main', { headers: { Accept: 'application/vnd.github.raw+json' } });
+      const list = qr.ok ? await qr.json().catch(() => []) : [];
+      const item = (Array.isArray(list) ? list : []).find(c => c && c.id === id);
+      const want = chk.brand.legacy ? 'default' : chk.brand.id;
+      if (!item || (item.brand || 'default') !== want) return send(res, 404, { error: 'That clip is not one of this brand\'s clips.' });
+      const done = (item.posted || {}).tiktok;
+      if (done && done !== 'skip' && !String(done).startsWith('released')) return send(res, 409, { error: 'This clip is already on TikTok.' });
+      const caption = String(b.caption || '').replace(/[\u0000-\u0008\u000b-\u001f]/g, '').trim().slice(0, 2200);
+      if (!caption) return send(res, 400, { error: 'Write a caption for this post.' });
+      const edit = JSON.stringify({ post: true, platforms: ['tiktok'], tiktok_caption: caption, tt: chk.tt });
+      const r = await gh('/actions/workflows/clip_action.yml/dispatches', { method: 'POST',
+        body: JSON.stringify({ ref: 'main', inputs: { id, edit } }) });
+      if (r.status !== 204) { console.error('tiktok post failed', r.status, (await r.text()).slice(0, 200)); return send(res, 502, { error: 'The cloud did not answer. Try again in a minute.' }); }
+      return send(res, 200, { ok: true });
+    }
+
     if (req.method === 'GET' && action === 'status') {
       const id = String((req.query && req.query.id) || '');
       if (!/^[0-9a-f-]{36}$/i.test(id)) return send(res, 400, { error: 'Bad job id' });

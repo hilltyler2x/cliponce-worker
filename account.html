@@ -301,6 +301,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
       list.sort(function(a,b){return (b.made_at||0)-(a.made_at||0)||String(b.created||'').localeCompare(String(a.created||''))});
       list=list.slice(0,24);AUTO={};list.forEach(function(c){AUTO[c.id]=c});
       var gm=(ab&&ab.game)||'GTA 6';$('autoNote').textContent=list.length?'Clips for '+(ab?ab.name:'this brand')+'. The cloud checks for fresh '+gm+' moments every 30 minutes, with your PC off. Newest first.':(ab&&!ab.legacy&&!ab.game&&!ab.creators?'Add a game or creators above and the cloud starts making clips for this brand.':'Clips for this brand show up here after the next cloud run.');
+      var own=USER&&USER.plan==='owner',ttOn=!!(ab&&ab.connections&&ab.connections.tiktok&&ab.connections.tiktok.state==='connected');
       $('autoList').innerHTML=list.map(function(c){var p=c.posted||{};
         var done=['youtube','tiktok','instagram','threads','facebook'].filter(function(k){return p[k]&&p[k]!=='skip'});
         var tags=done.length?done.map(function(k){var v=p[k];return /^https?:/.test(v)?'<a class="ok" href="'+esc(v)+'" target="_blank" rel="noopener">'+k+' \u2713</a>':'<span class="ok">'+k+' \u2713</span>'}).join(''):'<span>Not posted yet</span>';
@@ -310,7 +311,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
         hook=String(hook).replace(/[^\x20-\u2FFF]/g,'').trim();
         var poster=c.thumb?' poster="'+esc(c.thumb)+'"':'';
         var src=esc(c.url)+(c.thumb?'':'#t=2');
-        return '<div class="ac">'+(c.url?'<video src="'+src+'"'+poster+' controls playsinline preload="'+(c.thumb?'none':'metadata')+'"></video>':'')+'<b>'+esc(c.desc&&c.title?c.title:hook)+'</b><span>'+(c.desc?esc(c.desc):esc(c.kind)+' from '+esc(plainName(c.creator||c.handle))+'\u2019s stream')+'</span><a href="'+esc(c.source)+'" target="_blank" rel="noopener">Watch the original</a><div class="tags">'+tags+'</div><div class="acts"><button type="button" data-act="edit" data-id="'+esc(c.id)+'">Edit</button><button type="button" class="go" data-act="post" data-id="'+esc(c.id)+'"'+(done.length>=3?' disabled':'')+'>Post</button></div></div>'}).join('');
+        return '<div class="ac">'+(c.url?'<video src="'+src+'"'+poster+' controls playsinline preload="'+(c.thumb?'none':'metadata')+'"></video>':'')+'<b>'+esc(c.desc&&c.title?c.title:hook)+'</b><span>'+(c.desc?esc(c.desc):esc(c.kind)+' from '+esc(plainName(c.creator||c.handle))+'\u2019s stream')+'</span><a href="'+esc(c.source)+'" target="_blank" rel="noopener">Watch the original</a><div class="tags">'+tags+'</div><div class="acts">'+(own?'<button type="button" data-act="edit" data-id="'+esc(c.id)+'">Edit</button><button type="button" data-act="post" data-id="'+esc(c.id)+'"'+(done.length>=3?' disabled':'')+'>Post</button>':'')+(ttOn&&(!p.tiktok||p.tiktok==='skip')&&c.url?'<button type="button" class="go" data-ttpost="'+esc(c.id)+'">Post to TikTok</button>':'')+'</div></div>'}).join('');
     }).catch(function(){$('autoNote').textContent='The cloud autopilot is not connected yet. Once it is, its clips and where they were posted show up here.'});
   }
   // ---------- brands ----------
@@ -322,7 +323,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
       .then(function(r){return r.json().then(function(j){if(!r.ok){var e=new Error(j.error||'Something went wrong.');e.needAddon=j.needAddon;throw e}return j})});
   }
   function activeBrand(){return BR&&BR.brands.filter(function(b){return b.id===BR.active})[0]}
-  function loadBrands(){bapi('list').then(function(j){BR=j;drawBrands();if(USER&&USER.plan==='owner')showAuto()}).catch(function(e){$('brandNote').textContent=e.message})}
+  function loadBrands(){bapi('list').then(function(j){BR=j;drawBrands();showAuto()}).catch(function(e){$('brandNote').textContent=e.message})}
   function addonLink(){var A=(BR&&BR.limits.addonLink)||ADDON;return A?A+'?prefilled_email='+encodeURIComponent(USER.email)+'&client_reference_id='+encodeURIComponent(USER.id):''}
   function drawBrands(){
     var L=BR.limits,n=BR.brands.length;
@@ -332,7 +333,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
     var rec=BR.recommended,lab=BR.labels;
     var conns=BR.platforms.map(function(p){var c=b.connections[p]||{},st,btn='';
       if(c.state==='cloud'){st='<span class="st ok">'+esc(c.handle)+' ✓ '+esc(c.note)+'</span>'}
-      else if(c.state==='connected'){st='<span class="st ok">'+esc(c.handle)+' ✓ Connected'+(p==='tiktok'?(c.settings?'. Posts visible to: '+esc(TTP[c.privacy]||c.privacy):'</span><span class="st warn">Choose your TikTok post settings before ClipOnce can post'):'')+'</span>';btn=(p==='tiktok'?'<button type="button" class="sbtn'+(c.settings?'':' go')+'" data-tt="1">Post settings</button>':'')+'<a class="sbtn" href="/api/connect?p='+p+'&brand='+b.id+'" title="Sign in with another '+esc(lab[p])+' account for '+esc(b.name)+'">Switch account</a><button type="button" class="sbtn" data-disc="'+p+'">Disconnect</button>'}
+      else if(c.state==='connected'){st='<span class="st ok">'+esc(c.handle)+' ✓ Connected'+(p==='tiktok'?'. You review and approve each TikTok post: press Post to TikTok on a clip below':'')+'</span>';btn='<a class="sbtn" href="/api/connect?p='+p+'&brand='+b.id+'" title="Sign in with another '+esc(lab[p])+' account for '+esc(b.name)+'">Switch account</a><button type="button" class="sbtn" data-disc="'+p+'">Disconnect</button>'}
       else if(c.state==='soon'){st='<span class="st">Coming soon. '+esc(c.note)+'</span>';btn='<span class="sbtn" aria-disabled="true" style="opacity:.55;cursor:default">Coming soon</span>'}
       else if(c.state==='connect'){st='<span class="st">Not connected'+(c.note?'. '+esc(c.note):'')+'</span>';btn='<a class="sbtn go" href="/api/connect?p='+p+'&brand='+b.id+'">Connect</a>'}
       else{st='<span class="st">Not connected</span>';btn='<button type="button" class="sbtn go" data-setup="'+p+'">Connect</button>'}
@@ -380,35 +381,36 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
     modal('<h4 id="mdlT">Add a brand</h4><p>A brand is one set of social accounts, like your gaming channel or a clip page.</p><label>Brand name<input id="nbName" maxlength="40" placeholder="My gaming page"></label><label>Game to clip (optional)<input id="nbGame" maxlength="80" placeholder="Fortnite"></label><div class="err" id="nbErr" role="alert"></div><div class="row2"><button type="button" data-m="close">Cancel</button><button type="button" class="go" data-m="bcreate">Add brand</button></div>');
   }
   var TTP={PUBLIC_TO_EVERYONE:'Everyone',MUTUAL_FOLLOW_FRIENDS:'Friends',FOLLOWER_OF_CREATOR:'Followers',SELF_ONLY:'Only me'};
-  function ttModal(){var b=activeBrand();if(!b)return;
-    modal('<h4 id="mdlT">TikTok post settings</h4><p class="note">Loading your TikTok account...</p>');
-    bapi('tiktok&id='+encodeURIComponent(b.id)).then(function(j){var c=j.creator,s=j.saved||{};
-      var opts='<option value="">Choose who can see your posts</option>'+c.privacy.map(function(o){return '<option value="'+esc(o.v)+'"'+(s.privacy===o.v?' selected':'')+'>'+esc(o.label)+'</option>'}).join('');
-      function box(k,label,off){return '<label class="ck"><input type="checkbox" id="tt_'+k+'"'+(off?' disabled':'')+(s[k]&&!off?' checked':'')+'> '+label+(off?' <small>(turned off in your TikTok settings)</small>':'')+'</label>'}
-      var disc=!!(s.brand_organic||s.brand_content);
-      modal('<h4 id="mdlT">TikTok post settings</h4>'+
-        '<div class="ttwho">'+(c.avatar?'<img src="'+esc(c.avatar)+'" alt="" width="40" height="40">':'')+'<div><b>Posting as '+esc(c.nickname||c.username||'your TikTok account')+'</b><small>ClipOnce posts clips for '+esc(b.name)+' to this account on your schedule.</small></div></div>'+
-        '<label>Who can see these posts<select id="tt_privacy">'+opts+'</select></label>'+
+  function ttModal(cid){var b=activeBrand(),clip=AUTO[cid];if(!b||!clip)return;
+    modal('<h4 id="mdlT">Post to TikTok</h4><p class="note">Loading your TikTok account...</p>');
+    bapi('tiktok&id='+encodeURIComponent(b.id)).then(function(j){var c=j.creator;
+      var opts='<option value="">Choose who can see this post</option>'+c.privacy.map(function(o){return '<option value="'+esc(o.v)+'">'+esc(o.label)+'</option>'}).join('');
+      function box(k,label,off){return '<label class="ck"><input type="checkbox" id="tt_'+k+'"'+(off?' disabled':'')+'> '+label+(off?' <small>(turned off in your TikTok settings)</small>':'')+'</label>'}
+      modal('<h4 id="mdlT">Post to TikTok</h4>'+
+        '<div class="ttwho">'+(c.avatar?'<img src="'+esc(c.avatar)+'" alt="" width="40" height="40">':'')+'<div><b>Posting as '+esc(c.nickname||c.username||'your TikTok account')+'</b><small>Only this one video is posted, and only when you press Post to TikTok.</small></div></div>'+
+        '<video src="'+esc(clip.url)+'" controls playsinline preload="metadata" style="width:100%;max-height:340px;border-radius:12px;background:#000;margin:6px 0 10px"></video>'+
+        '<label>Caption<textarea id="tt_cap" maxlength="2200">'+esc(clip.caption||'')+'</textarea></label>'+
+        '<label>Who can see this post<select id="tt_privacy">'+opts+'</select></label>'+
         '<div class="ckgrp"><span class="k">Let viewers</span>'+box('comment','Comment',c.commentOff)+box('duet','Duet',c.duetOff)+box('stitch','Stitch',c.stitchOff)+'</div>'+
-        '<label class="ck"><input type="checkbox" id="tt_disc"'+(disc?' checked':'')+'> These videos promote a brand, product or service</label>'+
-        '<div id="tt_discBox"'+(disc?'':' hidden')+' class="ckgrp sub">'+
-          '<label class="ck"><input type="checkbox" id="tt_yourBrand"'+(s.brand_organic?' checked':'')+'> <span>Your brand<small>You are promoting yourself or your own business. Videos get a "Promotional content" label.</small></span></label>'+
-          '<label class="ck"><input type="checkbox" id="tt_branded"'+(s.brand_content?' checked':'')+'> <span>Branded content<small>You are promoting another brand or a third party. Videos get a "Paid partnership" label.</small></span></label></div>'+
-        (c.maxSec?'<p class="note">TikTok lets this account post videos up to '+(c.maxSec%60?Math.floor(c.maxSec/60)+' min '+(c.maxSec%60)+' s':(c.maxSec/60)+' minutes')+' long. ClipOnce clips are shorter.</p>':'')+
+        '<label class="ck"><input type="checkbox" id="tt_disc"> This video promotes a brand, product or service</label>'+
+        '<div id="tt_discBox" hidden class="ckgrp sub">'+
+          '<label class="ck"><input type="checkbox" id="tt_yourBrand"> <span>Your brand<small>You are promoting yourself or your own business. The video gets a "Promotional content" label.</small></span></label>'+
+          '<label class="ck"><input type="checkbox" id="tt_branded"> <span>Branded content<small>You are promoting another brand or a third party. The video gets a "Paid partnership" label.</small></span></label></div>'+
         '<label class="ck consent"><input type="checkbox" id="tt_consent"> <span id="tt_consentTxt"></span></label>'+
-        '<p class="note">After each post, TikTok can take a few minutes to process the video before it shows on your profile.</p>'+
-        '<div class="err" id="ttErr" role="alert"></div><div class="row2"><button type="button" data-m="close">Cancel</button><button type="button" class="go" data-ttsave="1">Save settings</button></div>');
+        '<p class="note">After you post, TikTok can take a few minutes to process the video before it shows on your profile.</p>'+
+        '<div class="err" id="ttErr" role="alert"></div><div class="row2"><button type="button" data-m="close">Cancel</button><button type="button" class="go" data-ttsave="'+esc(cid)+'">Post to TikTok</button></div>');
       ttConsent();
-    }).catch(function(err){modal('<h4 id="mdlT">TikTok post settings</h4><p>'+esc(err.message)+'</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')})}
+    }).catch(function(err){modal('<h4 id="mdlT">Post to TikTok</h4><p>'+esc(err.message)+'</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')})}
   function ttConsent(){var el=$('tt_consentTxt');if(!el)return;var br=$('tt_disc').checked&&$('tt_branded').checked;
-    el.innerHTML='By letting ClipOnce post, you agree to TikTok\'s '+(br?'<a href="https://www.tiktok.com/legal/page/global/bc-policy/en" target="_blank" rel="noopener">Branded Content Policy</a> and ':'')+'<a href="https://www.tiktok.com/legal/page/global/music-usage-confirmation/en" target="_blank" rel="noopener">Music Usage Confirmation</a>.';
+    el.innerHTML='By posting, you agree to TikTok\'s '+(br?'<a href="https://www.tiktok.com/legal/page/global/bc-policy/en" target="_blank" rel="noopener">Branded Content Policy</a> and ':'')+'<a href="https://www.tiktok.com/legal/page/global/music-usage-confirmation/en" target="_blank" rel="noopener">Music Usage Confirmation</a>.';
     var priv=$('tt_privacy'),self=priv.querySelector('option[value="SELF_ONLY"]');if(self){self.disabled=br;if(br&&priv.value==='SELF_ONLY')priv.value=''}}
   document.addEventListener('change',function(e){if(e.target.id==='tt_disc'){$('tt_discBox').hidden=!e.target.checked;ttConsent()}if(e.target.id==='tt_branded')ttConsent()});
-  document.addEventListener('click',function(e){var t=e.target.closest('[data-tt],[data-ttsave]');if(!t)return;
-    if(t.hasAttribute('data-tt'))return ttModal();
-    var b=activeBrand(),g=function(id){var x=$(id);return !!(x&&x.checked&&!x.disabled)};$('ttErr').textContent='';t.disabled=true;
-    bapi('tiktok_save',{id:b.id,privacy:$('tt_privacy').value,comment:g('tt_comment'),duet:g('tt_duet'),stitch:g('tt_stitch'),disclose:g('tt_disc'),yourBrand:g('tt_yourBrand'),brandedContent:g('tt_branded'),consent:g('tt_consent')})
-      .then(function(j){var a=BR.active;BR=j;BR.active=a;drawBrands();modal('<h4 id="mdlT">TikTok settings saved</h4><p>ClipOnce will post to TikTok for '+esc(b.name)+' with these settings. You can change them any time.</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')})
+  document.addEventListener('click',function(e){var t=e.target.closest('[data-ttpost],[data-ttsave]');if(!t)return;
+    if(t.hasAttribute('data-ttpost'))return ttModal(t.getAttribute('data-ttpost'));
+    var b=activeBrand(),cid=t.getAttribute('data-ttsave'),g=function(id){var x=$(id);return !!(x&&x.checked&&!x.disabled)};$('ttErr').textContent='';t.disabled=true;
+    fetch('/api/clip?action=tiktok_post',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'same-origin',body:JSON.stringify({id:cid,brand:b.id,caption:$('tt_cap').value,privacy:$('tt_privacy').value,comment:g('tt_comment'),duet:g('tt_duet'),stitch:g('tt_stitch'),disclose:g('tt_disc'),yourBrand:g('tt_yourBrand'),brandedContent:g('tt_branded'),consent:g('tt_consent')})})
+      .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'Something went wrong.');return j})})
+      .then(function(){modal('<h4 id="mdlT">Posting to TikTok</h4><p>Your video is on its way to TikTok. It usually shows on your profile within a few minutes, and this page marks the clip as posted once it is live.</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')})
       .catch(function(err){t.disabled=false;$('ttErr').textContent=err.message})});
   document.addEventListener('input',function(e){if(e.target.matches('[data-cap]'))capWarn()});
   document.addEventListener('click',function(e){
@@ -432,7 +434,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
   function lstat(t,bad){var el=$('lStat');if(el){el.textContent=t;el.style.color=bad?'var(--bad)':''}}
   function pollLink(){if(!LJOB)return;
     fetch('/api/clip?action=status&id='+LJOB.id,{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(j){
-      if(j.status==='done'){var n=j.queued||(j.clips||[]).length;lstat(n+' clip'+(n===1?'':'s')+' made and queued for '+LJOB.brand+'. They post on this brand\'s schedule and show under Autopilot clips.');LJOB=null;if(USER&&USER.plan==='owner')showAuto();return}
+      if(j.status==='done'){var n=j.queued||(j.clips||[]).length;lstat(n+' clip'+(n===1?'':'s')+' made and queued for '+LJOB.brand+'. They post on this brand\'s schedule and show under Autopilot clips.');LJOB=null;showAuto();return}
       if(j.status==='failed'){lstat('Could not clip that link: '+(j.error||'unknown problem'),true);LJOB=null;return}
       lstat((j.step||'Working')+'. You can leave this page, the cloud keeps going.');setTimeout(pollLink,15000)}).catch(function(){setTimeout(pollLink,20000)})}
   document.addEventListener('click',function(e){var t=e.target.closest('[data-lgo]');if(!t)return;var b=activeBrand();if(!b)return;
@@ -470,7 +472,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
   (function(){var u=new URLSearchParams(location.search),mp=u.get('meta_pick');if(!mp)return;history.replaceState(null,'','/account.html');
     var w=setInterval(function(){if(BR){clearInterval(w);metaPicker()}},300)})();
   (function(){var u=new URLSearchParams(location.search),c=u.get('connected'),er=u.get('connect_error'),ad=u.get('brand_added');
-    if(c==='TikTok'){history.replaceState(null,'','/account.html');var w=setInterval(function(){if(BR){clearInterval(w);ttModal()}},300);return}
+    if(c==='TikTok'){history.replaceState(null,'','/account.html');modal('<h4 id="mdlT">TikTok connected</h4><p>ClipOnce never posts to TikTok on its own. When a clip is ready, press <b>Post to TikTok</b> on it under Autopilot clips to watch it, set who can see it, and post it.</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>');return}
     if(c||er||ad){history.replaceState(null,'','/account.html');setTimeout(function(){modal(c?'<h4>'+esc(c)+' connected</h4><p>This brand can now post there from the cloud.</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>':ad?'<h4>Brand slot added</h4><p>Thanks. Tap "+ Add brand" to set up your new brand.</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>':'<h4>Could not connect</h4><p>'+esc(er)+'</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')},400)}})();
   // ---------- Creator Partner ----------
   var KIND='',REF='';
