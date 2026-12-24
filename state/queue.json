@@ -7362,9 +7362,12 @@
     "made_at": 1798051975,
     "fresh": true,
     "hook": "SCOOTER CRASHES INTO CAR",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17882394081573238"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_nyanners_FlirtyBlightedAppleA_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_nyanners_FlirtyBlightedAppleA_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_nyanners_FlirtyBlightedAppleA_out.mp4",
+    "sha1": "97dd76ca7cb208e55646c4eb17a8eb6a736bb9f9"
   },
   {
     "id": "2026-12-18_tw_stableronaldo_SucculentUnintereste_fd5a88",
