@@ -14,20 +14,18 @@
       "live": [
         "tiktok"
       ],
-      "at": 1798152308
+      "at": 1798153252
     },
     "fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
       "name": "HeyTyClips",
-      "platforms": {
-        "threads": "Sign-in problem, reconnect this account: Threads sign-in problem (needs a new THREADS_TOKEN): {'error': {'message': 'Error validating access token: Session has e"
-      },
+      "platforms": {},
       "live": [
         "tiktok",
         "instagram",
         "threads",
         "facebook"
       ],
-      "at": 1798152308
+      "at": 1798153252
     }
   }
 }
