@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-11-19_tw_Joe_Bartolozzi_PiliableDeafDonutKla",
-    "video_id": "2933806710",
-    "source": "https://www.twitch.tv/videos/2933806710",
-    "creator": "Joe_Bartolozzi",
-    "handle": "Joe_Bartolozzi",
-    "start": 583.0,
-    "end": 641.0,
-    "kind": "Insane moment",
-    "score": 294,
-    "why": "294 views in 2.4 h on the Twitch clip of this moment: JOES RULES ON GTA 6",
-    "caption": "Joe Bartolozzi can't believe this 🎮\n“when you're like 40 or something, and then you have four fingers.”\n🎥 Credit: Joe Bartolozzi (twitch.tv/joe_bartolozzi)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Joe Bartolozzi can't believe this",
-    "created": "2026-11-19",
-    "made_at": 1795113321,
-    "fresh": true,
-    "hook": "Joe Bartolozzi can't believe this",
-    "posted": {
-      "instagram": "instagram media 17917248723508168",
-      "threads": "threads post 18112651481266156"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_Joe_Bartolozzi_PiliableDeafDonutKla_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_Joe_Bartolozzi_PiliableDeafDonutKla.mp4",
-    "namehook": true,
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-11-19_tw_Joe_Bartolozzi_RudeSilkyHerdNotLike",
     "video_id": "2933806710",
     "source": "https://www.twitch.tv/videos/2933806710",
@@ -3478,7 +3451,7 @@
     "end": 8560.64,
     "kind": "Trick",
     "score": 2069,
-    "why": "Held: no payoff, too weak",
+    "why": "Trick: said “unlimited”; 2069 views on the viewer clip (9.2 h old)",
     "reason": {
       "type": "tip",
       "kind": "Trick",
@@ -3502,7 +3475,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__BigFastCasetteShazBo_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__BigFastCasetteShazBo_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7",
@@ -3514,7 +3487,7 @@
     "end": 1829.0,
     "kind": "Insane moment",
     "score": 3229,
-    "why": "Held: not really visible, needs explaining, not interesting",
+    "why": "Insane moment: said “bro”; 3229 views on the viewer clip (20.5 h old)",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -3538,7 +3511,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-23_tw_KaiCenat_PoorMoralWatercressS_fd5a88",
@@ -6145,7 +6118,7 @@
     "end": 12781.0,
     "kind": "Insane moment",
     "score": 1018,
-    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
+    "why": "Past stream, Insane moment: viewers titled it “OH LAWWWWD Caseoh falling in the toilet 😂😂🤣🤣”; 1018 views on the viewer clip",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -6170,7 +6143,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-23_tw_Chloe__IRL_TsundereUnsightlyHer",
@@ -6969,7 +6942,7 @@
     "end": 7226.799999999999,
     "kind": "Trick",
     "score": 375,
-    "why": "Held: no payoff, only talked about, too dark to follow, too weak",
+    "why": "Trick: said “You can”; 375 views on the viewer clip (19.0 h old)",
     "reason": {
       "type": "tip",
       "kind": "Trick",
@@ -6993,7 +6966,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
@@ -7005,7 +6978,7 @@
     "end": 9969.53,
     "kind": "Insane moment",
     "score": 56,
-    "why": "Held: no payoff, ordinary play, too weak",
+    "why": "Insane moment: said “no way”; 56 views on the viewer clip (21.8 h old)",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -7029,7 +7002,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-24_tw_stableronaldo_ProtectiveGoodChowde_fd5a88",
@@ -8780,7 +8753,7 @@
     "end": 19978.98,
     "kind": "Insane moment",
     "score": 7,
-    "why": "Held: old picker, being watched again",
+    "why": "Held: made again as 2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -8804,7 +8777,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-24_tw_Jynxzi_v2965210245_3184_fd5a88",
@@ -8816,7 +8789,7 @@
     "end": 3213.1,
     "kind": "Insane moment",
     "score": 58,
-    "why": "Held: old picker, being watched again",
+    "why": "Held: the streamer's face is not in it",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -8841,7 +8814,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_v2965210245_3184_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_v2965210245_3184_fd5a88.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-24_tw_Lacy_PoliteSplendidNighti_fd5a88",
@@ -9576,12 +9549,12 @@
     "namehook": true,
     "hook": "CASEOH SEES GIANT SPIDER MONSTER",
     "created": "2026-12-24",
-    "made_at": 1798140754,
+    "made_at": 1798140408,
     "fresh": false,
     "posted": {},
     "remade_from": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_clean_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_clean.mp4",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_out.mp4",
     "clean_edit": true,
     "held": true,
     "popups_held": true
@@ -9825,5 +9798,30 @@
     "namehook": true,
     "face_checked": true,
     "held": true
+  },
+  {
+    "id": "2026-11-19_tw_xQc_FurryLittleBunnyCool",
+    "video_id": "2932113307",
+    "source": "https://www.twitch.tv/videos/2932113307",
+    "creator": "xQc",
+    "handle": "xQc",
+    "start": 83056.0,
+    "end": 83114.0,
+    "kind": "Insane moment",
+    "score": 713,
+    "why": "713 views in 1.3 h on the Twitch clip of this moment: gta6 review so far",
+    "caption": "What did xQc just do? 🎮\n“Some characters are NPC some characters are not NPC and I think that the the mix of both s”\n🎥 Credit: xQc (twitch.tv/xqc)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "What did xQc just do?",
+    "created": "2026-11-19",
+    "made_at": 1795111616,
+    "fresh": true,
+    "hook": "What did xQc just do?",
+    "posted": {
+      "instagram": "instagram media 18030551132919636",
+      "threads": "threads post 17946292305363542"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_xQc_FurryLittleBunnyCool_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_xQc_FurryLittleBunnyCool.mp4",
+    "namehook": true
   }
 ]
