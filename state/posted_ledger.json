@@ -7877,7 +7877,7 @@
     "at": "2026-12-24T22:03:37Z"
   },
   "bff4e37d5a11c3c7be4a64427a12adf7db782412:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-24_tw_stableronaldo_TenuousKitschyFennel_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -7885,6 +7885,6 @@
       "2965240304",
       7705.0
     ],
-    "at": "2026-12-24T22:45:06Z"
+    "at": "2026-12-24T22:45:08Z"
   }
 }
