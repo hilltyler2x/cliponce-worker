@@ -1,40 +1,5 @@
 [
   {
-    "id": "2026-12-16_tw_hillty1er_v2939748134_5913_3e0e2f",
-    "video_id": "2939748134",
-    "source": "https://www.twitch.tv/videos/2939748134",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 5907,
-    "end": 5945,
-    "kind": "Insane moment",
-    "score": 0,
-    "why": "Past stream, Insane moment: said “What the”; 4.15x louder than usual",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "said “What the”; 4.15x louder than usual",
-      "score": 5
-    },
-    "caption": "“Stop playing me bro” 🤯\nHillty1er reacts to something nobody expected\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "“Stop playing me bro”",
-    "desc": "Hillty1er reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-16",
-    "made_at": 1797383423,
-    "fresh": false,
-    "hook": "STOP PLAYING ME BRO",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_hillty1er_v2939748134_5913_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_hillty1er_v2939748134_5913_3e0e2f.mp4",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-16_tw_hillty1er_v2939748134_12851_3e0e2f",
     "video_id": "2939748134",
     "source": "https://www.twitch.tv/videos/2939748134",
@@ -3166,7 +3131,7 @@
     "end": 13501.0,
     "kind": "Jump scare",
     "score": 17,
-    "why": "Jump scare: viewers titled it “Melissa's scary self scaring caseoh”; 17 views on the viewer clip (20.4 h old)",
+    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "scare",
       "kind": "Jump scare",
@@ -3190,7 +3155,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-21_tw_caseoh__v2940013635_4303_630ea7",
@@ -9846,5 +9811,40 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2959157269_1422_630ea7.mp4",
     "held": true,
     "popups_held": true
+  },
+  {
+    "id": "2026-12-16_tw_hillty1er_v2939748134_6830_3e0e2f",
+    "video_id": "2939748134",
+    "source": "https://www.twitch.tv/videos/2939748134",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 6824,
+    "end": 6862,
+    "kind": "Insane moment",
+    "score": 0,
+    "why": "Past stream, Insane moment: said “crazy”; 4.33x louder than usual",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "said “crazy”; 4.33x louder than usual",
+      "score": 3
+    },
+    "caption": "“Oh I said I'll go too crazy” 🤯\nHillty1er reacts to something nobody expected\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
+    "title": "“Oh I said I'll go too crazy”",
+    "desc": "Hillty1er reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-16",
+    "made_at": 1797383282,
+    "fresh": false,
+    "hook": "OH I SAID I'LL GO TOO CRAZY",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_hillty1er_v2939748134_6830_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_hillty1er_v2939748134_6830_3e0e2f.mp4",
+    "own_checked": true,
+    "held": true
   }
 ]
