@@ -1899,7 +1899,7 @@
     "end": 4537.6,
     "kind": "Insane moment",
     "score": 2152,
-    "why": "Insane moment: said “dude”; 2152 views on the viewer clip (9.7 h old)",
+    "why": "Held: no payoff, needs the full video, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -1923,7 +1923,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__BlightedCooperativeF_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__BlightedCooperativeF_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-20_tw_caseoh__v2962715366_11014_630ea7",
