@@ -97,6 +97,11 @@ def post_one(item, plat, fn, ledger, by, alerts, brand=None, cr=None):
     st = item.setdefault("posted", {})
     key = f"{video_sha1(item)}:{plat}{brand_key(brand) if brand else ''}"
     ledger.update(remote_json("posted_ledger.json", {}))
+    d = remote_json("dislikes.json", {}).get(item["id"])  # Dislike pressed after this run started
+    if d and not d.get("undone"):
+        item.update(held=True, disliked=True, disliked_at=d.get("at"))
+        log(f"{plat}: {item['id']} was disliked, not posting it")
+        return None
     if key in ledger and ledger[key].get("ref") != "released":
         st[plat] = ledger[key].get("ref") or "posted"
         log(f"{plat}: {item['id']} is already posted there ({ledger[key].get('by')}), skipping the duplicate")
@@ -345,6 +350,9 @@ def manual(queue, counts, ledger, alerts, cid, edit, brands):
     if not item:
         log("no such clip:", cid)
         return 1
+    if item.get("disliked"):
+        log("this clip was disliked, not changing or posting it:", cid)
+        return 0
     if edit:
         for k in ("caption", "title", "hook"):
             if isinstance(edit.get(k), str) and edit[k].strip():

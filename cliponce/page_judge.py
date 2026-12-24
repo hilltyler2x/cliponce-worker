@@ -68,12 +68,13 @@ def _pics(video, length, **kw):
     return out
 
 
-def watch(video, length, cues, who=None):
+def watch(video, length, cues, who=None, removed=""):
     """First look, then a second one close up. Returns the verdict with `ok` and, when not ok, `why_not`.
-    `who`: GTA (the default, the DailyGTA6Info page) or streamer(name)."""
+    `who`: GTA (the default, the DailyGTA6Info page) or streamer(name).
+    `removed`: dislikes.bad_picks(brand), clips the owner took off this page and why."""
     who = who or GTA
     judge.start()
-    v = ask([{"type": "text", "text": RULES.format(page=who["page"], ordinary=who["ordinary"])}] + _pics(video, length) + [{"type": "text", "text": "Words:\n" + transcript(cues)}], VERDICT)
+    v = ask([{"type": "text", "text": RULES.format(page=who["page"], ordinary=who["ordinary"]) + (removed + "\nA moment with the same problem gets strength 4 or less." if removed else "")}] + _pics(video, length) + [{"type": "text", "text": "Words:\n" + transcript(cues)}], VERDICT)
     v["score"] = (v["strength"] + v["stranger_would_share"]) / 2
     at = min(max(float(v["payoff_second"]), 0.0), length)
     v["light"] = round(_light(video, max(0, at - 4), min(length, at + 4)))
@@ -94,16 +95,17 @@ clear_without_explaining: true when someone who sees only this clip gets it at o
 interesting_to_strangers: true only when it is funny, shocking, impressive or useful. Ordinary walking, driving, fighting or talking is false.
 wrong_game_or_menu: {who['other']}
 nudity_or_sexual: true when any frame shows a naked or nearly naked person (game characters too) or anything sexual.
-first_second and last_second: where a clip has to start and end so the lead-up and the result are both in it."""}], CONFIRM, 600)
+first_second and last_second: where a clip has to start and end so the lead-up and the result are both in it.""" + judge.removed_rule(removed)}], judge.with_removed(CONFIRM, removed), 600)
         no = [k for k, bad in (("not really visible", not c["really_visible"]), ("needs explaining", not c["clear_without_explaining"]),
                                ("not interesting", not c["interesting_to_strangers"]), ("other game or a menu", c["wrong_game_or_menu"]),
+                               ("like a clip the owner disliked", c.get("same_problem_as_removed")),
                                ("nudity or sexual", c["nudity_or_sexual"] or NUDE.search(c["what_the_frames_show"]))) if bad]
         v["second_look"] = c
     v["ok"], v["why_not"] = not no, ", ".join(no)
     return v
 
 
-def title(video, length, cues, v, name, recent=(), who=None):
+def title(video, length, cues, v, name, recent=(), who=None, disliked=()):
     """{hook, title, take, look} that say what is in this clip, or None when no true title comes out."""
     who = who or GTA
     game_rule = ("" if who["game"] else "\nNever name a game: the clip may not be one (Tyler, 2026-12-11).")
@@ -124,7 +126,7 @@ post_title: the same a little fuller, under 65 letters, a full sentence with a c
 our_take: a dry, funny remark about exactly this moment, the way a friend would say it, under 60 letters. Add no facts.
   Good: "Most expensive tank of gas ever", "The trash can won". Bad: "That was a surprise, not expected".
 look_again: for the slow replay, what to look at, under 45 letters. Only something that is really visible.
-No emoji, hashtags, dashes or swearing.{game_rule} Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}{wrong}"""}], TITLE, 500)
+No emoji, hashtags, dashes or swearing.{game_rule} Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}{judge.disliked_titles(disliked)}{wrong}"""}], TITLE, 500)
         hook, post = _tidy(a["screen_title"], 40), _tidy(a["post_title"], 75)
         take, look = _tidy(a["our_take"], 75), _tidy(a["look_again"], 60)
         tried += [a["screen_title"], a["post_title"]]
