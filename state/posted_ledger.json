@@ -7849,7 +7849,7 @@
     "at": "2026-12-24T20:44:26Z"
   },
   "beb466eeccd39e68a19aa9afd7073e9d231b0b41:threads:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "released",
     "by": "cloud schedule",
     "id": "2026-12-23_tw_Lacy_ArtisticPatientSnail_fd5a88_w",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -7857,6 +7857,6 @@
       "2966152181",
       3611.0
     ],
-    "at": "2026-12-24T21:26:12Z"
+    "at": "2026-12-24T21:26:14Z"
   }
 }
