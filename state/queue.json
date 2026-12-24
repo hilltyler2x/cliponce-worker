@@ -1,47 +1,5 @@
 [
   {
-    "id": "2026-12-18_tw_KaiCenat_v2959980078_12945_fd5a88",
-    "video_id": "2959980078",
-    "source": "https://www.twitch.tv/videos/2959980078",
-    "creator": "KaiCenat",
-    "handle": "KaiCenat",
-    "start": 12965.47,
-    "end": 12986.539999999999,
-    "kind": "Clutch play",
-    "score": 306,
-    "why": "Past stream, Clutch play: said “Let's go”; 306 views on the viewer clip",
-    "reason": {
-      "type": "clutch",
-      "kind": "Clutch play",
-      "proof": "said “Let's go”; 306 views on the viewer clip",
-      "score": 8
-    },
-    "viral": 53,
-    "viral_why": "payoff +32, views +15, reaction +6",
-    "caption": "“Let's go see the car man” 🔥\nKai Cenat pulls off something that should not have worked\n🎥 Kai Cenat (twitch.tv/kaicenat)\n#Gaming #Twitch #Gaming",
-    "title": "“Let's go see the car man”",
-    "desc": "Kai Cenat pulls off something that should not have worked",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-18",
-    "made_at": 1797554946,
-    "fresh": false,
-    "hook": "LET'S GO SEE THE CAR MAN",
-    "posted": {
-      "youtube": "submitted (unconfirmed)",
-      "tiktok": "submitted (unconfirmed)",
-      "instagram": "instagram media 18119840519144051",
-      "facebook": "https://www.facebook.com/reel/1518227116910482",
-      "threads": "pending"
-    },
-    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_KaiCenat_v2959980078_12945_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_KaiCenat_v2959980078_12945_fd5a88.mp4",
-    "sha1": "4cdc1111639a45033f86f8422922bcc2d14beec2"
-  },
-  {
     "id": "2026-11-30_tw_sashagrey_PleasantHardSnakeEag",
     "video_id": "2943964249",
     "source": "https://www.twitch.tv/videos/2943964249",
@@ -9250,5 +9208,39 @@
     "game": "Games + Demos",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__VainSpeedyStapleKeep_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_caseoh__VainSpeedyStapleKeep_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-24_tw_KaiCenat_FineDaintyGoblinHotP_fd5a88",
+    "video_id": "2967135881",
+    "source": "https://www.twitch.tv/kaicenat/clip/FineDaintyGoblinHotPokket-haPYo-jLoHG75WzB",
+    "creator": "KaiCenat",
+    "handle": "KaiCenat",
+    "start": 11.51,
+    "end": 27.68,
+    "kind": "Clutch play",
+    "score": 17,
+    "why": "Clutch play: said “let's go”; 17 views on the viewer clip (2.3 h old)",
+    "reason": {
+      "type": "clutch",
+      "kind": "Clutch play",
+      "proof": "said “let's go”; 17 views on the viewer clip",
+      "score": 9
+    },
+    "viral": 53,
+    "viral_why": "payoff +32, reaction +9, views +8",
+    "caption": "That should not have worked for Kai Cenat 🔥\nKai Cenat pulls off something that should not have worked\n🎥 Credit: Kai Cenat (twitch.tv/kaicenat)\n#Gaming #Twitch #Gaming",
+    "title": "That should not have worked for Kai Cenat",
+    "desc": "Kai Cenat pulls off something that should not have worked",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-24",
+    "made_at": 1798077970,
+    "fresh": true,
+    "hook": "HOW DID THIS HAPPEN?",
+    "posted": {},
+    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "game": "Just Chatting",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_KaiCenat_FineDaintyGoblinHotP_fd5a88_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_KaiCenat_FineDaintyGoblinHotP_fd5a88.mp4"
   }
 ]
