@@ -21,6 +21,14 @@ function gh(path, opts = {}) {
       'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'cliponce', ...(opts.headers || {}) },
   });
 }
+// The worker repo is public: read the same queue file the account page shows (the dispatch token may not read contents).
+async function queue() {
+  let r = await fetch('https://raw.githubusercontent.com/' + REPO + '/main/state/queue.json', { cache: 'no-store' }).catch(() => null);
+  if (!r || !r.ok) r = await gh('/contents/state/queue.json?ref=main', { headers: { Accept: 'application/vnd.github.raw+json' } });
+  const list = r.ok ? await r.json().catch(() => []) : [];
+  return Array.isArray(list) ? list : [];
+}
+const DISLIKE = ['nothing', 'not_funny', 'title', 'timing', 'face', 'looks', 'unclear']; // same codes as the worker's cliponce/dislikes.py
 async function setup() {
   if (ready) return;
   await core.migrate(q);
@@ -142,12 +150,9 @@ module.exports = async (req, res) => {
       if (!/^[\w.-]{1,140}$/.test(id)) return send(res, 400, { error: 'Bad clip id' });
       const chk = await brands.tiktokCheck(q, u, b);
       if (chk.status !== 200) return send(res, chk.status, { error: chk.error });
-      // The worker repo is public: read the same queue file the account page shows (the dispatch token may not read contents).
-      let qr = await fetch('https://raw.githubusercontent.com/' + REPO + '/main/state/queue.json', { cache: 'no-store' }).catch(() => null);
-      if (!qr || !qr.ok) qr = await gh('/contents/state/queue.json?ref=main', { headers: { Accept: 'application/vnd.github.raw+json' } });
-      const list = qr.ok ? await qr.json().catch(() => []) : [];
-      if (!Array.isArray(list) || !list.length) return send(res, 502, { error: 'Could not load your clips right now. Try again in a minute.' });
-      const item = (Array.isArray(list) ? list : []).find(c => c && c.id === id);
+      const list = await queue();
+      if (!list.length) return send(res, 502, { error: 'Could not load your clips right now. Try again in a minute.' });
+      const item = list.find(c => c && c.id === id);
       const want = chk.brand.legacy ? 'default' : chk.brand.id;
       if (!item || (item.brand || 'default') !== want) return send(res, 404, { error: 'That clip is not one of this brand\'s clips.' });
       const done = (item.posted || {}).tiktok;
@@ -158,6 +163,31 @@ module.exports = async (req, res) => {
       const r = await gh('/actions/workflows/clip_action.yml/dispatches', { method: 'POST',
         body: JSON.stringify({ ref: 'main', inputs: { id, edit } }) });
       if (r.status !== 204) { console.error('tiktok post failed', r.status, (await r.text()).slice(0, 200)); return send(res, 502, { error: 'The cloud did not answer. Try again in a minute.' }); }
+      return send(res, 200, { ok: true });
+    }
+
+    if (req.method === 'POST' && action === 'dislike') {
+      // Dislike button on one clip: the worker holds it (it leaves this page and never posts again), keeps the reason,
+      // and its free clip checker watches the clip to work out what went wrong. `undo` puts the clip back.
+      const origin = req.headers.origin || '';
+      if (origin) { let h = ''; try { h = new URL(origin).host; } catch (e) {} if (h !== req.headers.host) return send(res, 403, { error: 'Bad origin' }); }
+      if (!process.env.GH_DISPATCH_TOKEN) return send(res, 503, { error: 'This is being switched on. Try again soon.' });
+      const b = typeof req.body === 'object' && req.body ? req.body : {};
+      const id = String(b.id || '');
+      if (!/^[\w.-]{1,140}$/.test(id)) return send(res, 400, { error: 'Bad clip id' });
+      const brand = await brands.owned(q, u, b.brand);
+      if (!brand) return send(res, 404, { error: 'Pick a brand first.' });
+      const list = await queue();
+      if (!list.length) return send(res, 502, { error: 'Could not load your clips right now. Try again in a minute.' });
+      const item = list.find(c => c && c.id === id);
+      if (!item || (item.brand || 'default') !== (brand.legacy ? 'default' : brand.id)) return send(res, 404, { error: 'That clip is not one of this brand\'s clips.' });
+      const data = b.undo ? { undo: true } : {
+        reasons: (Array.isArray(b.reasons) ? b.reasons : []).filter(r => DISLIKE.includes(r)),
+        note: String(b.note || '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, 300),
+      };
+      const r = await gh('/actions/workflows/dislike.yml/dispatches', { method: 'POST',
+        body: JSON.stringify({ ref: 'main', inputs: { id, data: JSON.stringify(data) } }) });
+      if (r.status !== 204) { console.error('dislike failed', r.status, (await r.text()).slice(0, 200)); return send(res, 502, { error: 'The cloud did not answer. Try again in a minute.' }); }
       return send(res, 200, { ok: true });
     }
 

@@ -67,6 +67,23 @@ input:focus{border-color:var(--sun1)}
 .ac .acts button.go{background:var(--sunset);border-color:transparent;color:#16070f}
 .ac .acts button:focus-visible,.mdl button:focus-visible{outline:2px solid var(--sun2);outline-offset:2px}
 .alert{margin-top:10px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,138,61,.5);background:rgba(255,138,61,.08);color:var(--text);font-size:13px}
+.ac .acts{flex-wrap:wrap}
+.ac .acts button{min-width:56px;white-space:nowrap}
+.ac .acts .go{flex:1 0 100%;order:1}
+.ac .acts .dis{display:inline-flex;align-items:center;justify-content:center;gap:5px}
+.ac .acts .dis:hover{border-color:var(--sun2)}
+.dis svg{width:13px;height:13px;flex:none}
+.why{display:flex;flex-wrap:wrap;gap:8px}
+.why button{all:unset;cursor:pointer;padding:8px 12px;border-radius:99px;border:1px solid var(--hair2);font:500 13px var(--body);color:var(--text)}
+.why button[aria-pressed=true]{border-color:var(--sun2);background:rgba(255,140,60,.16)}
+.mdl textarea.short{min-height:64px}
+.gone{margin-top:20px;border-top:1px solid var(--hair);padding-top:14px}
+.gone summary{cursor:pointer;font:600 13.5px var(--body);color:var(--text)}
+.gone .g{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--hair);font-size:13px;color:var(--dim);line-height:1.5}
+.gone .g:last-child{border-bottom:0}
+.gone .g b{display:block;color:var(--text)}
+.gone .g button{all:unset;cursor:pointer;flex:none;padding:7px 12px;border-radius:10px;border:1px solid var(--hair2);font:600 12.5px var(--body);color:var(--text)}
+.gone .g button:focus-visible,.gone summary:focus-visible{outline:2px solid var(--sun2);outline-offset:2px}
 .mdl{position:fixed;inset:0;background:rgba(5,5,10,.72);display:grid;place-items:center;padding:20px;z-index:50}
 .mdl[hidden]{display:none}
 .mdl .box{width:min(460px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#14141c;border:1px solid var(--hair2);border-radius:18px;padding:22px;display:grid;gap:12px}
@@ -217,6 +234,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
       <p class="note" id="autoNote" style="margin-top:6px">Loading...</p>
       <div class="alert" id="autoAlert" hidden></div>
       <div class="auto" id="autoList"></div>
+      <details class="gone" id="goneBox" hidden><summary id="goneSum"></summary><div id="goneList"></div></details>
     </div>
     <div class="panel" id="upgrade" style="margin-top:18px">
       <h3 style="font:600 13px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--dim)">Get more minutes</h3>
@@ -266,10 +284,53 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
     var id=b.getAttribute('data-id'),a=b.getAttribute('data-act')||b.getAttribute('data-m');
     if(a==='edit'||a==='post')return warnThen(a,id);
     if(a==='close')return closeModal();
+    if(a==='dislike')return dislikeForm(id);
+    if(a==='dislike2')return dislikeSend(id,b);
+    if(a==='undislike')return undislike(id,b);
     if(a==='edit2')return editForm(id);
     if(a==='post2'){b.disabled=true;return clipAction({id:id},'Posting this clip now.')}
     if(a==='save'||a==='savepost'){b.disabled=true;return clipAction({id:id,edit:{title:$('edTitle').value,caption:$('edCap').value,post:a==='savepost'}},a==='savepost'?'Saving your changes and posting.':'Saving your changes.')}
   });
+  // ---------- dislike ----------
+  // Codes match the worker's cliponce/dislikes.py.
+  var DISLIKE={nothing:'Nothing happens',not_funny:'Not funny or interesting',title:'Bad or wrong title',timing:'Starts or ends at the wrong time',face:'Streamer\u2019s face is missing',looks:'Looks bad',unclear:'Hard to see or follow'};
+  var THUMB='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M17 3v11l-5 8c-1.7 0-2.6-1.2-2.3-2.8L10.5 15H5a2 2 0 0 1-2-2.4l1.5-8A2 2 0 0 1 6.5 3H17zM17 3h4v11h-4"/></svg>';
+  // The saved clip list can be a few minutes old, so remember what was just pressed here.
+  function pressed(set){var m={};try{m=JSON.parse(localStorage.getItem('co_dislikes')||'{}')}catch(e){}
+    Object.keys(m).forEach(function(k){if(Date.now()-m[k].at>9e5)delete m[k]});if(set)m[set.id]={at:Date.now(),off:!!set.off,c:set.c};
+    try{localStorage.setItem('co_dislikes',JSON.stringify(m))}catch(e){}return m}
+  function dislikeCall(body){var ab=activeBrand();
+    return fetch('/api/clip?action=dislike',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'same-origin',body:JSON.stringify(Object.assign({brand:ab&&ab.id},body))})
+      .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.error||'Something went wrong.');return j})})}
+  function failed(e){modal('<h4 id="mdlT">Could not do that</h4><p>'+esc(e.message)+'</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')}
+  function dislikeForm(id){
+    var c=AUTO[id]||{},p=c.posted||{},live=['youtube','tiktok','instagram','threads','facebook'].filter(function(k){return p[k]&&!/^(skip|pending|released)/.test(p[k])}).map(function(k){return {youtube:'YouTube',tiktok:'TikTok',instagram:'Instagram',threads:'Threads',facebook:'Facebook'}[k]});
+    modal('<h4 id="mdlT">What\u2019s wrong with this clip?</h4><p>It comes off this page and won\u2019t post anywhere else. Pick what fits, or just remove it.'+(live.length?' It\u2019s already on '+esc(live.join(live.length>2?', ':' and '))+(live.length>1?', and those posts stay up.':', and that post stays up.'):'')+'</p>'+
+      '<div class="why" role="group" aria-label="What is wrong">'+Object.keys(DISLIKE).map(function(k){return '<button type="button" data-why="'+k+'" aria-pressed="false">'+DISLIKE[k]+'</button>'}).join('')+'</div>'+
+      '<label>Anything else? (optional)<textarea class="short" id="disNote" maxlength="300" placeholder="Say it in your own words"></textarea></label><p style="font-size:12px">Notes are saved with the clip in a public list, so leave out anything private.</p>'+
+      '<div class="row2"><button type="button" data-m="close">Cancel</button><button type="button" class="go" data-m="dislike2" data-id="'+esc(id)+'">Remove clip</button></div>');
+  }
+  function dislikeSend(id,b){
+    var reasons=[].map.call(document.querySelectorAll('[data-why][aria-pressed=true]'),function(x){return x.getAttribute('data-why')}),note=$('disNote').value.trim(),c=AUTO[id]||{};
+    b.disabled=true;b.textContent='Removing...';
+    dislikeCall({id:id,reasons:reasons,note:note}).then(function(){
+      pressed({id:id,c:{brand:c.brand,title:c.title||c.hook||'',at:Math.floor(Date.now()/1000),reasons:reasons,note:note}});showAuto();
+      modal('<h4 id="mdlT">Clip removed</h4><p>The clip checker is watching it now to work out what went wrong. Its answer shows under \u201cClips you disliked\u201d below, usually within 20 minutes.</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')}).catch(failed);
+  }
+  function undislike(id,b){b.disabled=true;b.textContent='Putting back...';
+    dislikeCall({id:id,undo:true}).then(function(){pressed({id:id,off:true});showAuto();
+      modal('<h4 id="mdlT">On its way back</h4><p>The clip shows up here again within a few minutes.</p><div class="row2"><button type="button" class="go" data-m="close">OK</button></div>')}).catch(function(e){b.disabled=false;b.textContent='Put it back';failed(e)})}
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-why]');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true')});
+  function showGone(ab){
+    fetch('https://raw.githubusercontent.com/'+WORKER+'/main/state/dislikes.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(all){
+      if(ab!==activeBrand())return;
+      var now=pressed();Object.keys(now).forEach(function(k){if(now[k].off){if(all[k])all[k].undone=true}else if(!all[k]||all[k].undone)all[k]=now[k].c});
+      var ids=Object.keys(all).filter(function(k){var d=all[k],b=d.brand||'default';return !d.undone&&(ab?(ab.legacy?b==='default':b===ab.id):b==='default')}).sort(function(a,b){return (all[b].at||0)-(all[a].at||0)});
+      $('goneBox').hidden=!ids.length;$('goneSum').textContent='Clips you disliked ('+ids.length+')';
+      $('goneList').innerHTML=ids.slice(0,20).map(function(k){var d=all[k],why=(d.reasons||[]).map(function(r){return DISLIKE[r]||''}).filter(Boolean);if(d.note)why.push('\u201c'+d.note+'\u201d');
+        return '<div class="g"><div><b>'+esc(d.title||d.hook||'Clip')+'</b>'+(why.length?'<div>You said: '+esc(why.join(', '))+'</div>':'')+'<div>'+(d.review?'What went wrong: '+esc(d.review):(d.review_tries||0)>1?'The clip checker could not watch this one.':'The clip checker is still watching it.')+'</div></div><button type="button" data-m="undislike" data-id="'+esc(k)+'">Put it back</button></div>'}).join('');
+    });
+  }
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('mdl').hidden)closeModal()});
   $('mdl').addEventListener('click',function(e){if(e.target===$('mdl'))closeModal()});
   // Google shows its own "unverified app" screen until Google finishes reviewing ClipOnce. Tell people first, calmly.
@@ -297,7 +358,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
     $('autoBox').hidden=false;showAlerts();
     fetch('https://raw.githubusercontent.com/'+WORKER+'/main/state/queue.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(list){
       // Held-back clips (skipped on every platform) never show here.
-      var ab=activeBrand();list=list.filter(function(c){var p=c.posted||{};return !(p.youtube==='skip'&&p.instagram==='skip'&&p.threads==='skip')&&!c.held&&(ab?(c.brand?c.brand===ab.id:ab.legacy):true)});
+      var ab=activeBrand(),now=pressed();showGone(ab);list=list.filter(function(c){if(now[c.id]&&!now[c.id].off)return false;var p=c.posted||{};return !(p.youtube==='skip'&&p.instagram==='skip'&&p.threads==='skip')&&!c.held&&(ab?(c.brand?c.brand===ab.id:ab.legacy):true)});
       list.sort(function(a,b){return (b.made_at||0)-(a.made_at||0)||String(b.created||'').localeCompare(String(a.created||''))});
       list=list.slice(0,24);AUTO={};list.forEach(function(c){AUTO[c.id]=c});
       var gm=(ab&&ab.game)||'GTA 6';$('autoNote').textContent=list.length?'Clips for '+(ab?ab.name:'this brand')+'. The cloud checks for fresh '+gm+' moments every 30 minutes, with your PC off. Newest first.':(ab&&!ab.legacy&&!ab.game&&!ab.creators?'Add a game or creators above and the cloud starts making clips for this brand.':'Clips for this brand show up here after the next cloud run.');
@@ -311,7 +372,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
         hook=String(hook).replace(/[^\x20-\u2FFF]/g,'').trim();
         var poster=c.thumb?' poster="'+esc(c.thumb)+'"':'';
         var src=esc(c.url)+(c.thumb?'':'#t=2');
-        return '<div class="ac">'+(c.url?'<video src="'+src+'"'+poster+' controls playsinline preload="'+(c.thumb?'none':'metadata')+'"></video>':'')+'<b>'+esc(c.desc&&c.title?c.title:hook)+'</b><span>'+(c.desc?esc(c.desc):esc(c.kind)+' from '+esc(plainName(c.creator||c.handle))+'\u2019s stream')+'</span><a href="'+esc(c.source)+'" target="_blank" rel="noopener">Watch the original</a><div class="tags">'+tags+'</div><div class="acts">'+(own?'<button type="button" data-act="edit" data-id="'+esc(c.id)+'">Edit</button><button type="button" data-act="post" data-id="'+esc(c.id)+'"'+(done.length>=3?' disabled':'')+'>Post</button>':'')+(ttOn&&(!p.tiktok||p.tiktok==='skip')&&c.url?'<button type="button" class="go" data-ttpost="'+esc(c.id)+'">Post to TikTok</button>':'')+'</div></div>'}).join('');
+        return '<div class="ac">'+(c.url?'<video src="'+src+'"'+poster+' controls playsinline preload="'+(c.thumb?'none':'metadata')+'"></video>':'')+'<b>'+esc(c.desc&&c.title?c.title:hook)+'</b><span>'+(c.desc?esc(c.desc):esc(c.kind)+' from '+esc(plainName(c.creator||c.handle))+'\u2019s stream')+'</span><a href="'+esc(c.source)+'" target="_blank" rel="noopener">Watch the original</a><div class="tags">'+tags+'</div><div class="acts">'+(own?'<button type="button" data-act="edit" data-id="'+esc(c.id)+'">Edit</button><button type="button" data-act="post" data-id="'+esc(c.id)+'"'+(done.length>=3?' disabled':'')+'>Post</button>':'')+(ttOn&&(!p.tiktok||p.tiktok==='skip')&&c.url?'<button type="button" class="go" data-ttpost="'+esc(c.id)+'">Post to TikTok</button>':'')+'<button type="button" class="dis" data-act="dislike" data-id="'+esc(c.id)+'">'+THUMB+'Dislike</button></div></div>'}).join('');
     }).catch(function(){$('autoNote').textContent='The cloud autopilot is not connected yet. Once it is, its clips and where they were posted show up here.'});
   }
   // ---------- brands ----------
