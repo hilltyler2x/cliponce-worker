@@ -87,7 +87,7 @@ def face_check(queue):
     """Tyler 2026-12-24: "the streamer face should always be present". Watched clips still waiting that do not show
     the streamer's face cam are held (never deleted)."""
     for q in queue:
-        if not (main_page(q) and q.get("url") and not q.get("held") and not q.get("face_checked")
+        if not (main_page(q) and q.get("url") and not q.get("held") and not q.get("air_checked")
                 and not posted_elsewhere(q.get("posted") or {}, "") and str(q.get("id", "")).find("_tw_") > 0):
             continue
         with tempfile.TemporaryDirectory() as d:
@@ -95,13 +95,17 @@ def face_check(queue):
             try:
                 run(["curl", "-sSL", "--fail", "-o", str(f), q["url"]], timeout=600)
                 ok = render.face_shown(f)
+                still = render.still_seconds(f)
             except Exception as e:
                 log("face check failed", q["id"], str(e)[-150:])
                 continue
-        q["face_checked"] = True
+        q.update(face_checked=True, air_checked=True)
         if not ok:
             q.update(held=True, why="Held: the streamer's face is not in it")
             log("held, no streamer face:", q["id"], "|", q.get("title"))
+        elif still >= float(CONFIG.get("dead_air_max", 2.0)):
+            q.update(held=True, why=f"Held: nothing happens on screen for {still:.0f} s")
+            log("held, dead air:", q["id"], "|", q.get("title"))
     keep(queue)
 
 
@@ -275,11 +279,13 @@ def rerender_waiting(queue, end):
     """Tyler 2026-12-24: no pop-up cards, end cards or zoom-ins on any clip. Watched clips still waiting that were made
     with them are made again from the same seconds of the source, with the same title, the clean way."""
     out = {v.get("id") for v in load("posted_ledger.json", {}).values()}
-    since = float(CONFIG.get("popups_off_since", 0))
+    since = float(CONFIG.get("plain_edit_since") or CONFIG.get("popups_off_since") or 0)
     for q in queue:
         if time.time() > end:
             break
-        if not (main_page(q) and q.get("picked_by") == "judge" and not q.get("held") and not q.get("clean_edit") and q.get("source")
+        # post_queue.hold_popup_clips holds these until they are made again here (popups_held); other holds stay held.
+        if not (main_page(q) and q.get("picked_by") == "judge" and (not q.get("held") or q.get("popups_held"))
+                and not q.get("plain_edit") and q.get("source")
                 and q.get("hook") and float(q.get("made_at") or 0) < since and q["id"] not in out
                 and not posted_elsewhere(q.get("posted") or {}, "")):
             continue
@@ -299,12 +305,17 @@ def rerender_waiting(queue, end):
                 q["url"] = host(f, "clips-" + today())
                 if cover:
                     q["thumb"] = host(cover, "clips-" + today())
-            q.update(clean_edit=True, face_checked=True, made_at=int(time.time()))
+            q.update(clean_edit=True, plain_edit=True, face_checked=True, air_checked=True, made_at=int(time.time()))
+            if q.get("popups_held"):  # False, not pop: sync_state.py merges keys, so a popped key comes back
+                q.update(held=False, popups_held=False, why="")
             log("made again without pop-ups:", q["id"])
         except Exception as e:
             if isinstance(e, render.NoFace):
                 q.update(held=True, why="Held: the streamer's face is not in it")
-            q["clean_edit"] = True  # one try only
+            elif isinstance(e, render.DeadAir):
+                q.update(held=True, why="Held: nothing happens on screen for seconds")
+            q.update(clean_edit=True, plain_edit=True)  # one try only
+            q["popups_held"] = False  # a failed remake stays held, for its own reason or the pop-ups
             log("could not make it again:", q["id"], str(e)[-200:])
         keep(queue)
 
@@ -339,7 +350,8 @@ def remake(queue, report, end):
             cover = thumb.cover_for(src, work / (name + "_cover.jpg"), t["title"], "", "", f"{pname} on Twitch", length,
                                     around=min(max(at, 1), length - 1), hook=t["hook"])
         except Exception as e:
-            q["why"] = ("Held: the streamer's face is not in it" if isinstance(e, render.NoFace) else "Held: could not be made again")[:160]
+            q["why"] = ("Held: the streamer's face is not in it" if isinstance(e, render.NoFace) else
+                        "Held: nothing happens on screen for seconds" if isinstance(e, render.DeadAir) else "Held: could not be made again")[:160]
             log("remake failed:", q["id"], str(e)[-200:])
             keep(queue)
             continue

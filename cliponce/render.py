@@ -1,5 +1,6 @@
 """Download only the needed part of a video and render a 1080x1920 clip with captions and credit."""
 import re
+import subprocess
 from pathlib import Path
 from .common import run, ytdlp_base, FONTS, log
 
@@ -64,7 +65,10 @@ def build_ass(cues, start, end, header, credit, path):
     longest = max(len(" ".join(ln)) for ln in lines if ln) if words else 1
     fs = max(70, min(124, int(2250 / max(1, longest))))  # as big as fits the width
     ev.append(f"Dialogue: 1,{ass_time(0)},{ass_time(L)},Hook,,0,0,0,,{{\\fs{fs}}}{hook}")
-    if credit:
+    from .common import CONFIG
+    # Tyler, 2026-12-24: "every video have these two! title and subtitles nothing extra". The creator credit lives
+    # in the post caption, not on the video. config clip_extras true brings the credit pill and progress bar back.
+    if credit and CONFIG.get("clip_extras", False):
         ev.append(f"Dialogue: 1,{ass_time(0)},{ass_time(L)},Credit,,0,0,0,,  {esc(credit)}  ")
     path.write_text(f"""[Script Info]
 ScriptType: v4.00+
@@ -163,6 +167,32 @@ class NoFace(RuntimeError):
     """A streamer clip without the streamer's face is never made (Tyler, 2026-12-24)."""
 
 
+class DeadAir(RuntimeError):
+    """A clip where the picture stands still for seconds is never made (Tyler, 2026-12-24: "the video has nothing
+    playing for seconds")."""
+
+
+def still_seconds(video, length=None) -> float:
+    """The longest stretch, in seconds, where the whole picture barely changes (face cam and gameplay both still)."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(video)] + (["-t", f"{length:.2f}"] if length else []) + ["-an", "-vf", "freezedetect=n=0.003:d=1",
+                        "-f", "null", "-"], capture_output=True, text=True, timeout=600)
+    longest = 0.0
+    for m in re.finditer(r"freeze_duration: ([0-9.]+)", r.stderr):
+        longest = max(longest, float(m.group(1)))
+    starts = re.findall(r"freeze_start: ([0-9.]+)", r.stderr)
+    ends = re.findall(r"freeze_end: ([0-9.]+)", r.stderr)
+    if len(starts) > len(ends):  # still until the very end: ffmpeg prints no duration for it
+        try:
+            dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                        str(video)], capture_output=True, text=True).stdout.strip())
+            if length:
+                dur = min(dur, float(length))
+            longest = max(longest, dur - float(starts[-1]))
+        except ValueError:
+            pass
+    return longest
+
+
 def face_shown(video, samples=8):
     """True when a finished vertical clip shows a real face in most frames (the face cam panel). For clips made before
     the face rule: the ones without the streamer's face are held, never deleted."""
@@ -200,6 +230,8 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", 
         except Exception as e:
             log("facecam check skipped:", e)
             cam = None
+    from .common import CONFIG
+    extras = CONFIG.get("clip_extras", False)  # progress bar (Tyler 2026-12-24: title and subtitles, nothing extra)
     if need_face and not cam:
         # Tyler, 2026-12-24: "the streamer face should always be present". No face cam found, no clip.
         raise NoFace("no streamer face cam in this moment")
@@ -219,19 +251,19 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", 
               f"[a]crop={cw}:{ch}:{cx}:{cy},scale={W}:{CAM_H}:flags=lanczos,setsar=1,fps=30[cam];"
               f"[b]crop={gw}:ih:{gx}:0,scale={W}:{gh}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{gh},"
               f"eq=contrast=1.06:saturation=1.15,setsar=1,fps=30[g];"
-              f"color=c=0xFFD23D:s={W}x8:r=30:d={L}[pb];"
+              + (f"color=c=0xFFD23D:s={W}x8:r=30:d={L}[pb];" if extras else "") +
               f"color=c=0xFFD23D:s={W}x6:r=30:d={L}[ln];"
               f"[bg][cam]overlay=0:{TOP}:shortest=1[c0];"
               f"[c0][g]overlay=0:{TOP + CAM_H}:shortest=1[c1];"
               f"[c1][ln]overlay=0:{TOP + CAM_H - 3}:shortest=1[c];"
-              f"[c][pb]overlay=x='-w+w*t/{L}':y={TOP + GAME_H}:shortest=1,{sub}[v]")
+              + (f"[c][pb]overlay=x='-w+w*t/{L}':y={TOP + GAME_H}:shortest=1,{sub}[v]" if extras else f"[c]{sub}[v]"))
     else:
         fc = (f"color=c=0x0B0B10:s={W}x{H}:r=30:d={L}[bg];"
               f"[0:v]scale={W}:{GAME_H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{GAME_H},"
               f"eq=contrast=1.06:saturation=1.15,setsar=1,fps=30[g];"
-              f"color=c=0xFFD23D:s={W}x8:r=30:d={L}[pb];"
+              + (f"color=c=0xFFD23D:s={W}x8:r=30:d={L}[pb];" if extras else "") +
               f"[bg][g]overlay=0:{TOP}:shortest=1[c];"
-              f"[c][pb]overlay=x='-w+w*t/{L}':y={TOP + GAME_H}:shortest=1,{sub}[v]")
+              + (f"[c][pb]overlay=x='-w+w*t/{L}':y={TOP + GAME_H}:shortest=1,{sub}[v]" if extras else f"[c]{sub}[v]"))
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-t", L, "-filter_complex", fc,
          "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-t", L, out], timeout=1200)
@@ -239,6 +271,10 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", 
     # or end card on any clip: the face cam layout, the title band and the captions are the edit. config clip_popups
     # true brings the old remix edit back.
     from .common import CONFIG
+    if need_face:  # the source, not the finished clip: its captions change even when nothing happens
+        still = still_seconds(src, length)
+        if still >= float(CONFIG.get("dead_air_max", 2.0)):
+            raise DeadAir(f"the picture stands still for {still:.1f} s")
     if not CONFIG.get("clip_popups", False):
         return out
     from . import remix

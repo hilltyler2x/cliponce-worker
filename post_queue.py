@@ -402,6 +402,27 @@ def manual(queue, counts, ledger, alerts, cid, edit, brands):
     return 0
 
 
+def hold_popup_clips(queue):
+    """Tyler 2026-12-24: "these popping up too is a no" and "every video have these two! title and subtitles nothing
+    extra". Clips made before the plain edit (cards, end card, zoom-ins, credit pill) are held so they never post and the
+    account page stops showing them. Nothing is deleted; clear `popups_held` and `held` to undo. Tylers Live clips from
+    own_streams.py were always made without them."""
+    since = float(CONFIG.get("plain_edit_since") or CONFIG.get("popups_off_since") or 0)
+    if not since or CONFIG.get("clip_popups", False):
+        return 0
+    n = 0
+    for q in queue:
+        if q.get("held") or float(q.get("made_at") or 0) >= since:  # made again by page_clips.py = a new made_at
+            continue
+        if q.get("brand") == "3e0e2f87-44e7-4793-8b84-90ee9b0d4698" and q.get("picked_by") == "judge":
+            continue  # Tylers Live (own_streams.py, clean.render): never had them
+        q.update(held=True, popups_held=True, why="Held: made with pop-up cards (2026-12-24)")
+        n += 1
+    if n:
+        log("held clips made with pop-up cards:", n)
+    return n
+
+
 def main(argv):
     queue = load("queue.json", [])
     counts = load("post_counts.json", {})
@@ -419,6 +440,7 @@ def main(argv):
     brands = load_brands()
     publish_pc_brands(brands)
     sync_pc_posts(queue, ledger)
+    hold_popup_clips(queue)
     if "--id" in argv:
         i = argv.index("--id")
         edit = json.loads(argv[argv.index("--edit") + 1]) if "--edit" in argv else None

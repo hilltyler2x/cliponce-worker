@@ -124,5 +124,9 @@
   "brand_min_views": 150,
   "clip_popups": false,
   "popups_off_since": 1798140510,
-  "_popups_note": "Tyler 2026-12-24: 'these popping up too is a no' and 'bad zoom ins'. render.render skips remix.py (cards, sticker, punch-in, replay, end card) unless clip_popups is true. page_clips.rerender_waiting remakes waiting watched clips made before popups_off_since."
+  "_popups_note": "Tyler 2026-12-24: 'these popping up too is a no' and 'bad zoom ins'. render.render skips remix.py (cards, sticker, punch-in, replay, end card) unless clip_popups is true. page_clips.rerender_waiting remakes waiting watched clips made before popups_off_since.",
+  "plain_edit_since": 1798142225,
+  "clip_extras": false,
+  "dead_air_max": 2.0,
+  "_plain_edit_note": "Tyler 2026-12-24: 'every video have these two! title and subtitles nothing extra' and 'the video has nothing playing for seconds'. clip_extras false = no credit pill or progress bar on the video (credit stays in the caption). Clips made before plain_edit_since are held by post_queue.hold_popup_clips (popups_held) and watched ones are made again by page_clips.rerender_waiting. dead_air_max: a streamer clip whose whole picture stands still this many seconds is not made."
 }

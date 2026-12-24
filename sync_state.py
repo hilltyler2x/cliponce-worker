@@ -42,6 +42,9 @@ def merge(name, mine, theirs):
                 # A run that started before page_clips.py watched this clip must not put its old words or its wait back.
                 if by[i].get("watch_checked") and not q.get("watch_checked"):
                     m.update({k: by[i][k] for k in WATCHED if k in by[i]})
+                # A run that started before post_queue.py held a pop-up clip must not unhold it.
+                if by[i].get("popups_held") and by[i].get("held") and "popups_held" not in q:
+                    m.update(held=True, popups_held=True, why=by[i].get("why"))
                 by[i] = m
             else:
                 by[i] = q
