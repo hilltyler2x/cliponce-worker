@@ -771,6 +771,16 @@
       "at_time": 1798142744
     },
     {
+      "id": "2026-12-24_tw_KaiCenat_PerfectCooperativeSp_fd5a88",
+      "ok": true,
+      "score": 8.5,
+      "what": "Kai Cenat, wearing a Santa hat and apron, is in a store with two children and a woman. He holds up a phone and the children react with surprise and laughter.",
+      "payoff": "The children react with exaggerated surprise and laughter to something Kai Cenat shows on his phone.",
+      "why_not": "",
+      "title": "Kai Cenat shows kids something on his phone that makes them laugh",
+      "at_time": 1798142843
+    },
+    {
       "id": "AgitatedPreciousWrenchDoggo-cWegK2YWn8_BjV7h",
       "ok": false,
       "score": 2.5,
@@ -799,6 +809,16 @@
       "why_not": "no payoff, ordinary play, needs the full video, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798143176
+    },
+    {
+      "id": "2026-12-24_tw_KaiCenat_FineDaintyGoblinHotP_fd5a88",
+      "ok": false,
+      "score": 1.5,
+      "what": "Kai Cenat walks up to a group of people on a sidewalk at night, holding a large folder. He asks them if they're busy, and they laugh and say they are. He then walks away, still holding the folder.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798143255
     },
     {
       "id": "2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7",
@@ -841,6 +861,16 @@
       "at_time": 1798144022
     },
     {
+      "id": "2026-12-24_tw_stableronaldo_KitschySlipperySnail_fd5a88",
+      "ok": true,
+      "score": 8.5,
+      "what": "A person in a black hoodie tries to move a large, heavy box by pushing it. Another person watches from behind the box, reacting with surprise and laughter as the box moves unexpectedly.",
+      "payoff": "The box tips over and falls to the floor, revealing its contents.",
+      "why_not": "",
+      "title": "The box tipped over and revealed its contents",
+      "at_time": 1798144127
+    },
+    {
       "id": "2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7",
       "ok": false,
       "score": 1.5,
@@ -849,6 +879,16 @@
       "why_not": "no payoff, ordinary play, too dark to follow, too weak",
       "title": "",
       "at_time": 1798144233
+    },
+    {
+      "id": "2026-12-24_tw_stableronaldo_DepressedHumbleWalle_fd5a88",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is driving a car with a passenger in the back. The passenger laughs and reacts to something happening in the car.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798144532
     },
     {
       "id": "2026-12-22_tw_caseoh__ColdChillyCrowThisIs_630ea7",
@@ -861,6 +901,16 @@
       "at_time": 1798144829
     },
     {
+      "id": "2026-12-24_tw_stableronaldo_ProtectiveGoodChowde_fd5a88",
+      "ok": false,
+      "score": 1.5,
+      "what": "Two men are in a car, one is laughing while holding a drink, the other is talking and gesturing. The driver then gets out and the camera pans to show the car's exterior.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798144875
+    },
+    {
       "id": "2026-12-21_tw_caseoh__v2938655753_28846_630ea7",
       "ok": false,
       "score": 1.5,
@@ -869,6 +919,16 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798145087
+    },
+    {
+      "id": "2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is talking to someone off-screen, gesturing and reacting with exaggerated expressions. He repeatedly asks for money or a check, then says he'll write one for a million dollars.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798145195
     },
     {
       "id": "2026-12-21_tw_caseoh__v2940013635_7534_630ea7",
@@ -889,6 +949,16 @@
       "why_not": "no payoff, only talked about, needs the full video, too dark to follow, too weak",
       "title": "",
       "at_time": 1798145493
+    },
+    {
+      "id": "2026-12-23_tw_KaiCenat_ConcernedResoluteBat_fd5a88",
+      "ok": false,
+      "score": 4.0,
+      "what": "Kai Cenat and his friends are reacting with exaggerated shock and laughter to something happening in one of their streamer feeds. They are all visibly amused and shouting at each other.",
+      "payoff": "none",
+      "why_not": "no payoff, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798145524
     },
     {
       "id": "2026-12-21_tw_caseoh__v2940013635_4303_630ea7",
@@ -931,6 +1001,16 @@
       "at_time": 1798146107
     },
     {
+      "id": "2026-12-23_tw_stableronaldo_GiantObliqueGarlicAl_fd5a88",
+      "ok": true,
+      "score": 8.5,
+      "what": "Two men are playing Pokémon cards. One man pulls a card from a pack and reacts with disbelief and laughter at what he sees.",
+      "payoff": "The man pulls a rare Pokémon card from the pack.",
+      "why_not": "",
+      "title": "He pulled a rare Pokémon card from the pack",
+      "at_time": 1798146361
+    },
+    {
       "id": "2026-12-20_tw_caseoh__v2945860555_1299_630ea7",
       "ok": true,
       "score": 8.5,
@@ -939,6 +1019,16 @@
       "why_not": "",
       "title": "The car crashes into a pole after swerving off the road",
       "at_time": 1798146669
+    },
+    {
+      "id": "2026-12-23_tw_Lacy_ArtisticPatientSnail_fd5a88",
+      "ok": true,
+      "score": 7.0,
+      "what": "Two men in holiday costumes are playing a game involving phones. One man in a Santa suit reacts with surprise and excitement to something on his phone.",
+      "payoff": "The man in the Santa suit reacts with a huge, surprised expression after looking at his phone.",
+      "why_not": "",
+      "title": "Santa’s face when he saw what was on his phone",
+      "at_time": 1798147263
     }
   ]
 }
