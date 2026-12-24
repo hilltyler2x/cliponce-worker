@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-11-19_tw_Dahlia_HeadstrongCovertStap",
-    "video_id": "",
-    "source": "https://www.twitch.tv/dahlia/clip/HeadstrongCovertStapleTebowing-xZYzJwl58p-UGJGn",
-    "creator": "Dahlia",
-    "handle": "Dahlia",
-    "start": 0,
-    "end": 30.0,
-    "kind": "Insane moment",
-    "score": 372,
-    "why": "372 views in 2.1 h on the Twitch clip of this moment: Grocery Shopping",
-    "caption": "Dahlia did what? 🎮\n“Okay, I don't know, but they were going option on me. There was no option to get like chic”\n🎥 Credit: Dahlia (twitch.tv/dahlia)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Dahlia did what?",
-    "created": "2026-11-19",
-    "made_at": 1795122504,
-    "fresh": true,
-    "hook": "Dahlia did what?",
-    "posted": {
-      "threads_fails": 3,
-      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_Dahlia_HeadstrongCovertStap_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_Dahlia_HeadstrongCovertStap.mp4",
-    "namehook": true,
-    "face_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-11-19_pc_Asmongold_e311dbdf69",
     "creator": "Asmongold",
     "handle": "@zackrawrr",
@@ -2227,7 +2200,7 @@
     "end": 8569.5,
     "kind": "Highlight",
     "score": 815,
-    "why": "The character is killed by an explosion after the gas nozzle is ejected. (8.5/10)",
+    "why": "",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -2242,16 +2215,16 @@
     "headline_by": "judge",
     "namehook": true,
     "created": "2026-12-22",
-    "made_at": 1797966305,
+    "made_at": 1798141985,
     "fresh": true,
     "hook": "GAS NOZZLE EXPLODES, KILLS CHARACTER",
     "posted": {},
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_kyootbot_BumblingDarkBorkMrDe_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_kyootbot_BumblingDarkBorkMrDe_out.mp4",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-22_tw_kyootbot_BumblingDarkBorkMrDe_clean_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-22_tw_kyootbot_BumblingDarkBorkMrDe_clean.mp4",
     "face_checked": true,
     "clean_edit": true,
-    "held": true,
-    "popups_held": true,
+    "held": false,
+    "popups_held": false,
     "plain_edit": true,
     "air_checked": true
   },
@@ -3462,7 +3435,7 @@
     "end": 1829.0,
     "kind": "Insane moment",
     "score": 3229,
-    "why": "Held: made again as 2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_w",
+    "why": "Insane moment: said “bro”; 3229 views on the viewer clip (20.5 h old)",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -3486,7 +3459,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-23_tw_KaiCenat_PoorMoralWatercressS_fd5a88",
@@ -6093,7 +6066,7 @@
     "end": 12781.0,
     "kind": "Insane moment",
     "score": 1018,
-    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
+    "why": "Past stream, Insane moment: viewers titled it “OH LAWWWWD Caseoh falling in the toilet 😂😂🤣🤣”; 1018 views on the viewer clip",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -6118,7 +6091,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-23_tw_Chloe__IRL_TsundereUnsightlyHer",
@@ -6411,7 +6384,7 @@
     "end": 28.0,
     "kind": "Highlight",
     "score": 528,
-    "why": "The scooter flips and the rider is thrown into the air, landing on the ground. (8.5/10)",
+    "why": "",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -6426,16 +6399,16 @@
     "headline_by": "judge",
     "namehook": true,
     "created": "2026-12-23",
-    "made_at": 1798045060,
+    "made_at": 1798142064,
     "fresh": true,
     "hook": "SCOOTER FLIPS, RIDER THROWN",
     "posted": {},
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Sweet_Anita_HonestRelievedPotato_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Sweet_Anita_HonestRelievedPotato_out.mp4",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_Sweet_Anita_HonestRelievedPotato_clean_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_Sweet_Anita_HonestRelievedPotato_clean.mp4",
     "face_checked": true,
     "clean_edit": true,
-    "held": true,
-    "popups_held": true,
+    "held": false,
+    "popups_held": false,
     "plain_edit": true,
     "air_checked": true
   },
@@ -6919,7 +6892,7 @@
     "end": 7226.799999999999,
     "kind": "Trick",
     "score": 375,
-    "why": "Held: no payoff, only talked about, ordinary play, too dark to follow, too weak",
+    "why": "Trick: said “You can”; 375 views on the viewer clip (19.0 h old)",
     "reason": {
       "type": "tip",
       "kind": "Trick",
@@ -6943,7 +6916,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
@@ -6955,7 +6928,7 @@
     "end": 9969.53,
     "kind": "Insane moment",
     "score": 56,
-    "why": "Held: nothing happens on screen for seconds",
+    "why": "Insane moment: said “no way”; 56 views on the viewer clip (21.8 h old)",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -6979,7 +6952,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-24_tw_stableronaldo_ProtectiveGoodChowde_fd5a88",
@@ -9446,7 +9419,7 @@
     "end": 1293.0,
     "kind": "Highlight",
     "score": 571,
-    "why": "The truck catches fire and burns. (7.0/10)",
+    "why": "",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -9461,16 +9434,16 @@
     "headline_by": "judge",
     "namehook": true,
     "created": "2026-12-24",
-    "made_at": 1798137918,
+    "made_at": 1798142120,
     "fresh": true,
     "hook": "TRUCK CATCHES FIRE AT GAS STATION",
     "posted": {},
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_out.mp4",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_clean_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_clean.mp4",
     "face_checked": true,
     "clean_edit": true,
-    "held": true,
-    "popups_held": true,
+    "held": false,
+    "popups_held": false,
     "plain_edit": true,
     "air_checked": true
   },
@@ -9512,7 +9485,7 @@
     "end": 9973.5,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "Held: nothing happens on screen for seconds",
+    "why": "CaseOh's horrified facial reaction to the monster. (8.5/10)",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -9536,7 +9509,7 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_out.mp4",
     "clean_edit": true,
     "held": true,
-    "popups_held": false,
+    "popups_held": true,
     "plain_edit": true
   },
   {
@@ -9845,5 +9818,32 @@
     "remade_from": "2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_w_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_w_out.mp4"
+  },
+  {
+    "id": "2026-11-19_tw_Joe_Bartolozzi_RudeSilkyHerdNotLike",
+    "video_id": "2933806710",
+    "source": "https://www.twitch.tv/videos/2933806710",
+    "creator": "Joe_Bartolozzi",
+    "handle": "Joe_Bartolozzi",
+    "start": 8152.0,
+    "end": 8210.0,
+    "kind": "Funny moment",
+    "score": 323,
+    "why": "323 views in 1.4 h on the Twitch clip of this moment: JOE MEETS MANDY",
+    "caption": "What did Joe Bartolozzi just do? 😂\n“That was not a bug plug that looked like a phone for fixing my thing. Oh, I appreciate tha”\n🎥 Credit: Joe Bartolozzi (twitch.tv/joe_bartolozzi)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "What did Joe Bartolozzi just do?",
+    "created": "2026-11-19",
+    "made_at": 1795117157,
+    "fresh": true,
+    "hook": "What did Joe Bartolozzi just do?",
+    "posted": {
+      "instagram": "instagram media 18105279428359233",
+      "threads": "threads post 18025402655722504"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_Joe_Bartolozzi_RudeSilkyHerdNotLike_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_Joe_Bartolozzi_RudeSilkyHerdNotLike.mp4",
+    "namehook": true,
+    "held": true,
+    "popups_held": true
   }
 ]
