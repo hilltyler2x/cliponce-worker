@@ -9267,9 +9267,12 @@
     "made_at": 1798127485,
     "fresh": true,
     "hook": "PARACHUTE LANDING ENDS IN SAND",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18515913823102448"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_TeaWithMandy_HonorableTangibleWat_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_TeaWithMandy_HonorableTangibleWat_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_TeaWithMandy_HonorableTangibleWat_out.mp4",
+    "sha1": "c1cc14b26c6faf601ca7a326702c07df94beb571"
   },
   {
     "id": "2026-12-07_tw_hillty1er_v2950354167_6359_3e0e2f",
