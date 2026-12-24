@@ -7403,5 +7403,15 @@
       15.0
     ],
     "at": "2026-12-24T14:07:34Z"
+  },
+  "caed0a59aae2ff203ee760d09e98adaf1813efca:facebook": {
+    "ref": "pending",
+    "by": "cloud schedule",
+    "id": "2026-12-24_tw_Vinesauce_RespectfulAffluentPo",
+    "moment": [
+      "https://www.twitch.tv/vinesauce/clip/respectfulaffluentpotatomvgame-7zv-vtinmxqidfbx",
+      15.0
+    ],
+    "at": "2026-12-24T14:07:36Z"
   }
 }
