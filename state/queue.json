@@ -1,37 +1,5 @@
 [
   {
-    "id": "2026-12-07_tw_hillty1er_v2950354167_6998_3e0e2f",
-    "video_id": "2950354167",
-    "source": "https://www.twitch.tv/videos/2950354167",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 6992.0,
-    "end": 7030.0,
-    "kind": "Insane moment",
-    "score": 0,
-    "why": "Past stream: big reaction (6.81x louder than usual)",
-    "caption": "Chat could not believe this 🎮\nHillty1er and the chat react to a moment in GTA 6\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "Chat could not believe this",
-    "created": "2026-12-07",
-    "made_at": 1796604239,
-    "fresh": false,
-    "hook": "CHAT CALLED IT",
-    "posted": {
-      "youtube": "submitted (unconfirmed)",
-      "tiktok": "submitted (unconfirmed)"
-    },
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-07_tw_hillty1er_v2950354167_6998_3e0e2f_h2_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-07_tw_hillty1er_v2950354167_6998_3e0e2f_h2.mp4",
-    "namehook": true,
-    "desc": "Hillty1er and the chat react to a moment in GTA 6",
-    "headline_by": "local",
-    "rehead": true,
-    "own_checked": true
-  },
-  {
     "id": "2026-12-07_tw_hillty1er_v2950354167_6359_3e0e2f",
     "video_id": "2950354167",
     "source": "https://www.twitch.tv/videos/2950354167",
@@ -9264,14 +9232,17 @@
     "sha1": "4612bf33308df1156f2e3726719fb63613ed501c",
     "from_pc": true,
     "created": "2026-12-24",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798125988,
-    "why": "Picked on the PC",
+    "why": "Held: needs the full video, too dark to follow, too weak",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_MrRoflWaffles_4612bf3330.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_MrRoflWaffles_4612bf3330_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_MrRoflWaffles_4612bf3330_cover.jpg",
+    "watch_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-24_pc_Mr-Boss-FTW_d0952de806",
@@ -9318,6 +9289,31 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2949540970_3835_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2949540970_3835_630ea7.mp4",
+    "namehook": true
+  },
+  {
+    "id": "2026-12-07_tw_caseoh__v2949540970_2871_630ea7",
+    "video_id": "2949540970",
+    "source": "https://www.twitch.tv/videos/2949540970",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 2865.0,
+    "end": 2909.1,
+    "kind": "Funny moment",
+    "score": 29,
+    "why": "Past stream: 29 views on a viewer clip",
+    "caption": "CaseOh did what? 😂\n“Okay, relax, relax just a little bit.”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "CaseOh did what?",
+    "created": "2026-12-07",
+    "made_at": 1796602729,
+    "fresh": false,
+    "hook": "CaseOh did what?",
+    "posted": {},
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2949540970_2871_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2949540970_2871_630ea7.mp4",
     "namehook": true
   }
 ]
