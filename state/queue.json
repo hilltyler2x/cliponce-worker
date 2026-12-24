@@ -1,42 +1,5 @@
 [
   {
-    "id": "2026-12-18_tw_Juicy_Tao_ImpartialBumblingApe",
-    "video_id": "2961439675",
-    "source": "https://www.twitch.tv/videos/2961439675",
-    "creator": "Juicy_Tao",
-    "handle": "Juicy_Tao",
-    "start": 14226.51,
-    "end": 14244.58,
-    "kind": "Clutch play",
-    "score": 179,
-    "why": "Clutch play: said “Let's go”; 179 views on the viewer clip (2.9 h old)",
-    "reason": {
-      "type": "clutch",
-      "kind": "Clutch play",
-      "proof": "said “Let's go”; 179 views on the viewer clip",
-      "score": 3
-    },
-    "viral": 37,
-    "viral_why": "views +14, payoff +12, speed +9",
-    "caption": "Nobody thought Juicy Tao would make this 🔥\nJuicy Tao pulls off something that should not have worked\n🎥 Credit: Juicy Tao (twitch.tv/juicy_tao)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Nobody thought Juicy Tao would make this",
-    "desc": "Juicy Tao pulls off something that should not have worked",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-18",
-    "made_at": 1797559160,
-    "fresh": true,
-    "hook": "NO WAY THAT WORKED",
-    "posted": {
-      "threads": "threads post 18137000725881717",
-      "instagram": "instagram media 17984023937915681",
-      "facebook": "https://www.facebook.com/reel/4713214875601807"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_Juicy_Tao_ImpartialBumblingApe_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_Juicy_Tao_ImpartialBumblingApe.mp4",
-    "sha1": "05d3d68bbd03c5c6cad90b39f751b20d2b38c46f"
-  },
-  {
     "id": "2026-12-18_tw_stableronaldo_TenderRenownedRuffOS_fd5a88",
     "video_id": "2961593268",
     "source": "https://www.twitch.tv/videos/2961593268",
@@ -9308,5 +9271,37 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-30/2026-11-30_tw_ohnePixel_WildDeliciousStarVot.mp4",
     "namehook": true,
     "sha1": "f250798bb58d2ba5508b7b2c478aa4d5f66dadf0"
+  },
+  {
+    "id": "2026-12-24_tw_TeaWithMandy_TacitTemperedAntelop",
+    "video_id": "2963733130",
+    "source": "https://www.twitch.tv/videos/2963733130",
+    "creator": "TeaWithMandy",
+    "handle": "TeaWithMandy",
+    "start": 16974.6,
+    "end": 16986.6,
+    "kind": "Highlight",
+    "score": 716,
+    "why": "Four police officers stand motionless behind a brick wall, seemingly unaware the player is nearby. (7.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A player searches for police officers near a car. They find a group of four officers standing still behind a brick wall, which surprises the player.",
+      "score": 7.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "caption": "Four police officers stand motionless behind a brick wall\nThey’re just standing there like statues\n🎥 Credit: TeaWithMandy (twitch.tv/teawithmandy)\n#GTA6 #GTAVI #Gaming",
+    "title": "Four police officers stand motionless behind a brick wall",
+    "desc": "They’re just standing there like statues",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-24",
+    "made_at": 1798124547,
+    "fresh": true,
+    "hook": "OFFICERS STAND STILL BEHIND WALL",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_TeaWithMandy_TacitTemperedAntelop_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_TeaWithMandy_TacitTemperedAntelop_out.mp4"
   }
 ]
