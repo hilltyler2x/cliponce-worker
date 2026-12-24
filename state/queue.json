@@ -1,46 +1,5 @@
 [
   {
-    "id": "2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88",
-    "video_id": "2966105307",
-    "source": "https://www.twitch.tv/videos/2966105307",
-    "creator": "Jynxzi",
-    "handle": "Jynxzi",
-    "start": 4803.0,
-    "end": 4818.0,
-    "kind": "Insane moment",
-    "score": 28,
-    "why": "Past stream, Insane moment: said “bro”; 28 views on the viewer clip",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "said “bro”; 28 views on the viewer clip",
-      "score": 3
-    },
-    "viral": 24,
-    "viral_why": "payoff +12, views +9, reaction +3",
-    "caption": "Jynxzi had to see this twice 🤯\nJynxzi reacts to something nobody expected\n🎥 Jynxzi (twitch.tv/jynxzi)\n#Gaming #Twitch #Gaming",
-    "title": "Jynxzi had to see this twice",
-    "desc": "Jynxzi reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-23",
-    "made_at": 1797989677,
-    "fresh": false,
-    "hook": "NOBODY EXPECTED THIS",
-    "posted": {
-      "instagram": "instagram media 18125067484960271",
-      "facebook": "https://www.facebook.com/reel/1703452534810592"
-    },
-    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88.mp4",
-    "sha1": "37f3e21ba0a857cb8e13fff498635ccf4b14aa8a",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-23_tw_Jynxzi_v2966105307_1730_fd5a88",
     "video_id": "2966105307",
     "source": "https://www.twitch.tv/videos/2966105307",
@@ -5385,7 +5344,7 @@
     "end": 19974.0,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "",
+    "why": "Held: the streamer's face is not in it",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -5407,11 +5366,12 @@
     "remade_from": "2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean.mp4",
-    "held": false,
+    "held": true,
     "popups_held": false,
     "clean_edit": true,
     "plain_edit": true,
-    "air_checked": true
+    "air_checked": true,
+    "panel_checked": true
   },
   {
     "id": "2026-12-15_tw_caseoh__HandsomeStrongHorser_630ea7",
@@ -6474,7 +6434,7 @@
     "end": 3623.0,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "The man in the Santa suit reacts with a huge, surprised expression after looking at his phone. (7.0/10)",
+    "why": "Held: the streamer's face is not in it",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -6497,7 +6457,9 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_Lacy_ArtisticPatientSnail_fd5a88_w_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_Lacy_ArtisticPatientSnail_fd5a88_w_out.mp4",
     "air_checked": true,
-    "sha1": "beb466eeccd39e68a19aa9afd7073e9d231b0b41"
+    "sha1": "beb466eeccd39e68a19aa9afd7073e9d231b0b41",
+    "panel_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-08_tw_hillty1er_v2945450527_19840_3e0e2f",
@@ -7983,7 +7945,7 @@
     "end": 4811.6,
     "kind": "Highlight",
     "score": 2857,
-    "why": "The streamer laughs and covers his mouth in surprise after making a move that puts the opponent's king in check. (7.0/10)",
+    "why": "Held: the streamer's face is not in it",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -8007,7 +7969,10 @@
     "game": "Chess",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_DeterminedFurtiveEgg_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_DeterminedFurtiveEgg_fd5a88_out.mp4",
-    "sha1": "2fd1013dbfee3fb4dc6cb44d062e5dc83a82eabb"
+    "sha1": "2fd1013dbfee3fb4dc6cb44d062e5dc83a82eabb",
+    "air_checked": true,
+    "panel_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-22_tw_kyootbot_BumblingDarkBorkMrDe",
@@ -9059,7 +9024,7 @@
     "end": 7717.0,
     "kind": "Highlight",
     "score": 662,
-    "why": "The screen turns black and white. (8.5/10)",
+    "why": "Held: the streamer's face is not in it",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -9083,7 +9048,10 @@
     "game": "Just Chatting",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_stableronaldo_TenuousKitschyFennel_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_stableronaldo_TenuousKitschyFennel_fd5a88_out.mp4",
-    "sha1": "bff4e37d5a11c3c7be4a64427a12adf7db782412"
+    "sha1": "bff4e37d5a11c3c7be4a64427a12adf7db782412",
+    "air_checked": true,
+    "panel_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-20_tw_Lacy_BovineHelpfulWrenchS_fd5a88",
@@ -9838,6 +9806,42 @@
     "game": "Just Chatting",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_KaiCenat_ConcernedResoluteBat_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_KaiCenat_ConcernedResoluteBat_fd5a88.mp4",
+    "held": true,
+    "remake": false
+  },
+  {
+    "id": "2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88",
+    "video_id": "2965240304",
+    "source": "https://www.twitch.tv/videos/2965240304",
+    "creator": "stableronaldo",
+    "handle": "stableronaldo",
+    "start": 27800.82,
+    "end": 27821.04,
+    "kind": "Insane moment",
+    "score": 153,
+    "why": "Held: no payoff, only talked about, ordinary play, too weak",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "said “What the”; 153 views on the viewer clip",
+      "score": 6
+    },
+    "viral": 27,
+    "viral_why": "payoff +24, views +13, speed +5",
+    "caption": "Stable Ronaldo could not believe what just happened 🤯\nStable Ronaldo reacts to something nobody expected\n🎥 Credit: Stable Ronaldo (twitch.tv/stableronaldo)\n#Gaming #Twitch #Gaming",
+    "title": "Stable Ronaldo could not believe what just happened",
+    "desc": "Stable Ronaldo reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-23",
+    "made_at": 1797989639,
+    "fresh": true,
+    "hook": "HOW DID THIS HAPPEN?",
+    "posted": {},
+    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "game": "Just Chatting",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88.mp4",
     "held": true,
     "remake": false
   }
