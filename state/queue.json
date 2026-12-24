@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-11-19_tw_Joe_Bartolozzi_RudeSilkyHerdNotLike",
-    "video_id": "2933806710",
-    "source": "https://www.twitch.tv/videos/2933806710",
-    "creator": "Joe_Bartolozzi",
-    "handle": "Joe_Bartolozzi",
-    "start": 8152.0,
-    "end": 8210.0,
-    "kind": "Funny moment",
-    "score": 323,
-    "why": "323 views in 1.4 h on the Twitch clip of this moment: JOE MEETS MANDY",
-    "caption": "What did Joe Bartolozzi just do? 😂\n“That was not a bug plug that looked like a phone for fixing my thing. Oh, I appreciate tha”\n🎥 Credit: Joe Bartolozzi (twitch.tv/joe_bartolozzi)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did Joe Bartolozzi just do?",
-    "created": "2026-11-19",
-    "made_at": 1795117157,
-    "fresh": true,
-    "hook": "What did Joe Bartolozzi just do?",
-    "posted": {
-      "instagram": "instagram media 18105279428359233",
-      "threads": "threads post 18025402655722504"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_Joe_Bartolozzi_RudeSilkyHerdNotLike_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_Joe_Bartolozzi_RudeSilkyHerdNotLike.mp4",
-    "namehook": true,
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-11-19_tw_Dahlia_HeadstrongCovertStap",
     "video_id": "",
     "source": "https://www.twitch.tv/dahlia/clip/HeadstrongCovertStapleTebowing-xZYzJwl58p-UGJGn",
@@ -2254,7 +2227,7 @@
     "end": 8569.5,
     "kind": "Highlight",
     "score": 815,
-    "why": "",
+    "why": "The character is killed by an explosion after the gas nozzle is ejected. (8.5/10)",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -2269,16 +2242,16 @@
     "headline_by": "judge",
     "namehook": true,
     "created": "2026-12-22",
-    "made_at": 1798141985,
+    "made_at": 1797966305,
     "fresh": true,
     "hook": "GAS NOZZLE EXPLODES, KILLS CHARACTER",
     "posted": {},
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-22_tw_kyootbot_BumblingDarkBorkMrDe_clean_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-22_tw_kyootbot_BumblingDarkBorkMrDe_clean.mp4",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_kyootbot_BumblingDarkBorkMrDe_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_kyootbot_BumblingDarkBorkMrDe_out.mp4",
     "face_checked": true,
     "clean_edit": true,
-    "held": false,
-    "popups_held": false,
+    "held": true,
+    "popups_held": true,
     "plain_edit": true,
     "air_checked": true
   },
@@ -3489,7 +3462,7 @@
     "end": 1829.0,
     "kind": "Insane moment",
     "score": 3229,
-    "why": "Insane moment: said “bro”; 3229 views on the viewer clip (20.5 h old)",
+    "why": "Held: made again as 2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_w",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -3513,7 +3486,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-23_tw_KaiCenat_PoorMoralWatercressS_fd5a88",
@@ -6120,7 +6093,7 @@
     "end": 12781.0,
     "kind": "Insane moment",
     "score": 1018,
-    "why": "Past stream, Insane moment: viewers titled it “OH LAWWWWD Caseoh falling in the toilet 😂😂🤣🤣”; 1018 views on the viewer clip",
+    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -6145,7 +6118,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-23_tw_Chloe__IRL_TsundereUnsightlyHer",
@@ -6438,7 +6411,7 @@
     "end": 28.0,
     "kind": "Highlight",
     "score": 528,
-    "why": "",
+    "why": "The scooter flips and the rider is thrown into the air, landing on the ground. (8.5/10)",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -6453,16 +6426,16 @@
     "headline_by": "judge",
     "namehook": true,
     "created": "2026-12-23",
-    "made_at": 1798142064,
+    "made_at": 1798045060,
     "fresh": true,
     "hook": "SCOOTER FLIPS, RIDER THROWN",
     "posted": {},
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_Sweet_Anita_HonestRelievedPotato_clean_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_Sweet_Anita_HonestRelievedPotato_clean.mp4",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Sweet_Anita_HonestRelievedPotato_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Sweet_Anita_HonestRelievedPotato_out.mp4",
     "face_checked": true,
     "clean_edit": true,
-    "held": false,
-    "popups_held": false,
+    "held": true,
+    "popups_held": true,
     "plain_edit": true,
     "air_checked": true
   },
@@ -6946,7 +6919,7 @@
     "end": 7226.799999999999,
     "kind": "Trick",
     "score": 375,
-    "why": "Trick: said “You can”; 375 views on the viewer clip (19.0 h old)",
+    "why": "Held: no payoff, only talked about, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "tip",
       "kind": "Trick",
@@ -6970,7 +6943,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
@@ -6982,7 +6955,7 @@
     "end": 9969.53,
     "kind": "Insane moment",
     "score": 56,
-    "why": "Insane moment: said “no way”; 56 views on the viewer clip (21.8 h old)",
+    "why": "Held: nothing happens on screen for seconds",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -7006,7 +6979,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-24_tw_stableronaldo_ProtectiveGoodChowde_fd5a88",
@@ -9473,7 +9446,7 @@
     "end": 1293.0,
     "kind": "Highlight",
     "score": 571,
-    "why": "",
+    "why": "The truck catches fire and burns. (7.0/10)",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -9488,16 +9461,16 @@
     "headline_by": "judge",
     "namehook": true,
     "created": "2026-12-24",
-    "made_at": 1798142120,
+    "made_at": 1798137918,
     "fresh": true,
     "hook": "TRUCK CATCHES FIRE AT GAS STATION",
     "posted": {},
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_clean_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_clean.mp4",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_out.mp4",
     "face_checked": true,
     "clean_edit": true,
-    "held": false,
-    "popups_held": false,
+    "held": true,
+    "popups_held": true,
     "plain_edit": true,
     "air_checked": true
   },
@@ -9539,7 +9512,7 @@
     "end": 9973.5,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "CaseOh's horrified facial reaction to the monster. (8.5/10)",
+    "why": "Held: nothing happens on screen for seconds",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -9563,7 +9536,7 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_out.mp4",
     "clean_edit": true,
     "held": true,
-    "popups_held": true,
+    "popups_held": false,
     "plain_edit": true
   },
   {
@@ -9837,5 +9810,40 @@
     "namehook": true,
     "held": true,
     "popups_held": true
+  },
+  {
+    "video_id": "2965527003",
+    "source": "https://www.twitch.tv/videos/2965527003",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "game": "Just Chatting",
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "id": "2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_w",
+    "start": 1797.5,
+    "end": 1809.5,
+    "kind": "Highlight",
+    "picked_by": "judge",
+    "why": "A small car merges into the driver's vehicle at an intersection. (7.5/10)",
+    "watch_checked": true,
+    "face_checked": true,
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A driver is stopped at an intersection and a small car merges into them. The driver reacts with surprise and frustration.",
+      "score": 7.5
+    },
+    "caption": "A small car merges into the driver's vehicle at an intersection\nAlways look before merging, buddy\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#Twitch #Gaming",
+    "title": "A small car merges into the driver's vehicle at an intersection",
+    "desc": "Always look before merging, buddy",
+    "headline_by": "judge",
+    "namehook": true,
+    "hook": "SMALL CAR MERGES INTO DRIVER",
+    "created": "2026-12-24",
+    "made_at": 1798143544,
+    "fresh": false,
+    "posted": {},
+    "remade_from": "2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_w_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_w_out.mp4"
   }
 ]
