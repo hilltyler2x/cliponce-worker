@@ -3253,7 +3253,7 @@
     "end": 697.28,
     "kind": "Stream moment",
     "score": 7.8,
-    "why": "His car is wrecked after crashing into a truck. (judge 7.8/10)",
+    "why": "Disliked: nothing happens; button test",
     "reason": {
       "type": "judge",
       "kind": "Stream moment",
@@ -3278,7 +3278,13 @@
     "game": "",
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-22_tw_hillty1er_o2953915125_685_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-22_tw_hillty1er_o2953915125_685_3e0e2f.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-22_tw_hillty1er_o2953915125_685_3e0e2f.mp4",
+    "held": true,
+    "disliked": true,
+    "disliked_at": 1798144064,
+    "needs_watch": false,
+    "remake": false,
+    "popups_held": false
   },
   {
     "id": "2026-12-23_tw_caseoh__BigFastCasetteShazBo_630ea7",
