@@ -729,6 +729,56 @@
       "why_not": "",
       "title": "A stranger's truck catches fire at a gas station",
       "at_time": 1798137816
+    },
+    {
+      "id": "ShyZealousPizzaGrammarKing-rz1dITqQx9QVYIjx",
+      "ok": false,
+      "score": 5.0,
+      "what": "A shirtless man enters a red-lit room and approaches a woman in a trench coat. She reacts with disgust and threatens him with a weapon, then physically attacks him, pinning him down on the bed.",
+      "payoff": "The woman attacks the shirtless man with a weapon, then pins him down on the bed.",
+      "why_not": "nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798142455
+    },
+    {
+      "id": "TangibleLightWrenchCeilingCat-hQDoHU4N8eD8z4xb",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player drives a light blue car with gold rims down a city street. The car is visibly damaged, with its front end crumpled and hood bent. The player is talking to someone in the car, and the streamer",
+      "payoff": "The car is badly damaged, with its front end crumpled and hood bent.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798142690
+    },
+    {
+      "id": "AgitatedPreciousWrenchDoggo-cWegK2YWn8_BjV7h",
+      "ok": false,
+      "score": 2.5,
+      "what": "A streamer is talking about a game mechanic where killing a character causes a car to instantly die. He then reacts with frustration and confusion when he realizes he can't kill a cat in the game.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798142945
+    },
+    {
+      "id": "NeighborlyCautiousRamenRickroll-aR_sagEFqPFY_n6R",
+      "ok": false,
+      "score": 0.0,
+      "what": "A shirtless man in a club is told to 'grab that ass' while dancing. The scene cuts to a map showing a heist mission called 'Afternoon Delight' at 'Delights Cabaret'.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, needs the full video, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798143176
+    },
+    {
+      "id": "EsteemedRelatedHareLitty-O8rK31fakGH559fH",
+      "ok": false,
+      "score": 5.5,
+      "what": "A man is in a red-lit room with a woman in a studded outfit. He tries to open curtains, but she attacks him, choking him and eventually throwing him down. He ends up on the floor, struggling and askin",
+      "payoff": "The woman chokes the man and throws him down, then asks him if he's 'catfish' while he's on the floor.",
+      "why_not": "nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798143533
     }
   ]
 }
