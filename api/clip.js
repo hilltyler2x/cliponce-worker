@@ -142,8 +142,11 @@ module.exports = async (req, res) => {
       if (!/^[\w.-]{1,140}$/.test(id)) return send(res, 400, { error: 'Bad clip id' });
       const chk = await brands.tiktokCheck(q, u, b);
       if (chk.status !== 200) return send(res, chk.status, { error: chk.error });
-      const qr = await gh('/contents/state/queue.json?ref=main', { headers: { Accept: 'application/vnd.github.raw+json' } });
+      // The worker repo is public: read the same queue file the account page shows (the dispatch token may not read contents).
+      let qr = await fetch('https://raw.githubusercontent.com/' + REPO + '/main/state/queue.json', { cache: 'no-store' }).catch(() => null);
+      if (!qr || !qr.ok) qr = await gh('/contents/state/queue.json?ref=main', { headers: { Accept: 'application/vnd.github.raw+json' } });
       const list = qr.ok ? await qr.json().catch(() => []) : [];
+      if (!Array.isArray(list) || !list.length) return send(res, 502, { error: 'Could not load your clips right now. Try again in a minute.' });
       const item = (Array.isArray(list) ? list : []).find(c => c && c.id === id);
       const want = chk.brand.legacy ? 'default' : chk.brand.id;
       if (!item || (item.brand || 'default') !== want) return send(res, 404, { error: 'That clip is not one of this brand\'s clips.' });

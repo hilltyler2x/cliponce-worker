@@ -393,7 +393,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
         '<label>Who can see this post<select id="tt_privacy">'+opts+'</select></label>'+
         '<div class="ckgrp"><span class="k">Let viewers</span>'+box('comment','Comment',c.commentOff)+box('duet','Duet',c.duetOff)+box('stitch','Stitch',c.stitchOff)+'</div>'+
         '<label class="ck"><input type="checkbox" id="tt_disc"> This video promotes a brand, product or service</label>'+
-        '<div id="tt_discBox" hidden class="ckgrp sub">'+
+        '<div id="tt_discBox" hidden style="display:none" class="ckgrp sub">'+
           '<label class="ck"><input type="checkbox" id="tt_yourBrand"> <span>Your brand<small>You are promoting yourself or your own business. The video gets a "Promotional content" label.</small></span></label>'+
           '<label class="ck"><input type="checkbox" id="tt_branded"> <span>Branded content<small>You are promoting another brand or a third party. The video gets a "Paid partnership" label.</small></span></label></div>'+
         '<label class="ck consent"><input type="checkbox" id="tt_consent"> <span id="tt_consentTxt"></span></label>'+
@@ -404,7 +404,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
   function ttConsent(){var el=$('tt_consentTxt');if(!el)return;var br=$('tt_disc').checked&&$('tt_branded').checked;
     el.innerHTML='By posting, you agree to TikTok\'s '+(br?'<a href="https://www.tiktok.com/legal/page/global/bc-policy/en" target="_blank" rel="noopener">Branded Content Policy</a> and ':'')+'<a href="https://www.tiktok.com/legal/page/global/music-usage-confirmation/en" target="_blank" rel="noopener">Music Usage Confirmation</a>.';
     var priv=$('tt_privacy'),self=priv.querySelector('option[value="SELF_ONLY"]');if(self){self.disabled=br;if(br&&priv.value==='SELF_ONLY')priv.value=''}}
-  document.addEventListener('change',function(e){if(e.target.id==='tt_disc'){$('tt_discBox').hidden=!e.target.checked;ttConsent()}if(e.target.id==='tt_branded')ttConsent()});
+  document.addEventListener('change',function(e){if(e.target.id==='tt_disc'){var on=e.target.checked;$('tt_discBox').hidden=!on;$('tt_discBox').style.display=on?'':'none';if(!on){$('tt_yourBrand').checked=false;$('tt_branded').checked=false}ttConsent()}if(e.target.id==='tt_branded')ttConsent()});
   document.addEventListener('click',function(e){var t=e.target.closest('[data-ttpost],[data-ttsave]');if(!t)return;
     if(t.hasAttribute('data-ttpost'))return ttModal(t.getAttribute('data-ttpost'));
     var b=activeBrand(),cid=t.getAttribute('data-ttsave'),g=function(id){var x=$(id);return !!(x&&x.checked&&!x.disabled)};$('ttErr').textContent='';t.disabled=true;
