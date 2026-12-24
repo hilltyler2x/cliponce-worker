@@ -9,7 +9,8 @@
     "threads": 1798133842,
     "facebook": 1798133874,
     "instagram:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 1798137596,
-    "facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 1798137631
+    "facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 1798137631,
+    "tiktok:630ea7df-a90e-4c28-a057-7222c094c13d": 1798152904
   },
   "2026-11-20": {
     "threads": 1,
@@ -190,6 +191,7 @@
     "facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 5,
     "instagram": 5,
     "threads": 5,
-    "facebook": 5
+    "facebook": 5,
+    "tiktok:630ea7df-a90e-4c28-a057-7222c094c13d": 1
   }
 }
