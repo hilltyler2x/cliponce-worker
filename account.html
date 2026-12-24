@@ -301,7 +301,7 @@ select{padding:12px;border-radius:12px;border:1px solid var(--hair2);background:
       list.sort(function(a,b){return (b.made_at||0)-(a.made_at||0)||String(b.created||'').localeCompare(String(a.created||''))});
       list=list.slice(0,24);AUTO={};list.forEach(function(c){AUTO[c.id]=c});
       var gm=(ab&&ab.game)||'GTA 6';$('autoNote').textContent=list.length?'Clips for '+(ab?ab.name:'this brand')+'. The cloud checks for fresh '+gm+' moments every 30 minutes, with your PC off. Newest first.':(ab&&!ab.legacy&&!ab.game&&!ab.creators?'Add a game or creators above and the cloud starts making clips for this brand.':'Clips for this brand show up here after the next cloud run.');
-      var own=USER&&USER.plan==='owner',ttOn=!!(ab&&ab.connections&&ab.connections.tiktok&&ab.connections.tiktok.state==='connected');
+      var own=USER&&USER.plan==='owner',ttOn=!!(ab&&!ab.legacy&&ab.connections&&ab.connections.tiktok&&ab.connections.tiktok.state==='connected');
       $('autoList').innerHTML=list.map(function(c){var p=c.posted||{};
         var done=['youtube','tiktok','instagram','threads','facebook'].filter(function(k){return p[k]&&p[k]!=='skip'});
         var tags=done.length?done.map(function(k){var v=p[k];return /^https?:/.test(v)?'<a class="ok" href="'+esc(v)+'" target="_blank" rel="noopener">'+k+' \u2713</a>':'<span class="ok">'+k+' \u2713</span>'}).join(''):'<span>Not posted yet</span>';
