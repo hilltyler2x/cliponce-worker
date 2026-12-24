@@ -519,6 +519,86 @@
       "why_not": "",
       "title": "Vinesauce jumps from a rooftop and dies after landing on train tracks",
       "at_time": 1798118430
+    },
+    {
+      "id": "AliveFunKimchi4Head-LuvysrYMg0m2nqdM",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character is doing strength training on a beach. Another character approaches and they have a conversation about catfishing.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798123209
+    },
+    {
+      "id": "GenerousBigDinosaurTBTacoLeft-uGwtYNuleVnidXmp",
+      "ok": false,
+      "score": 7.5,
+      "what": "The player opens a notification from 'GeorgeSquirrel' showing an image. The image is a blurry, low-quality photo of a man on a gym machine laughing. The streamer reacts with visible amusement.",
+      "payoff": "A blurry, low-quality photo of a man on a gym machine laughing, which the streamer finds too funny.",
+      "why_not": "other game or a menu",
+      "title": "",
+      "at_time": 1798123431
+    },
+    {
+      "id": "ProductiveGoldenMallardWoofer-CVsstAME9TLFhH1y",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman in a revealing outfit is in a dimly lit room. She walks down a long, brightly lit hallway, then stops at a door.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798123560
+    },
+    {
+      "id": "WildSpikyAmazonLitFam-tJbvuVTuU7O6yQUB",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player is in the Photo Studio menu, then a character appears naked in a scene. The player reacts with surprise and calls it 'Game of the year'.",
+      "payoff": "A character appears naked in a scene, surprising the player.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798123691
+    },
+    {
+      "id": "AggressiveSilkyReubenDAESuppy-dgZcKqQrZUlgjvFw",
+      "ok": false,
+      "score": 2.5,
+      "what": "A shirtless man with a 'Buvat' tattoo talks about his lobster haul. A woman in a red dress reacts with surprise and then delivers motivational lines about grinding and never resting.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798123858
+    },
+    {
+      "id": "GiftedTriumphantTubersCclamChamp-KFmW2ztjMvjtvXlQ",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer holds up a bag of 'Cookie Pals' snack and reads the ingredients aloud while reacting to chat comments.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798124004
+    },
+    {
+      "id": "UnsightlyDaintyHummingbirdGivePLZ-1zPD-PyBsmOBnOr-",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player drives a red sports car on a highway, weaving between traffic and talking to a passenger. The car gets damaged after a collision with a truck.",
+      "payoff": "The car crashes into a truck, causing visible damage and a dramatic spin.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798124143
+    },
+    {
+      "id": "TacitTemperedAntelopePRChase-MNiydAnwSmqdPNuo",
+      "ok": true,
+      "score": 7.5,
+      "what": "A player searches for police officers near a car. They find a group of four officers standing still behind a brick wall, which surprises the player.",
+      "payoff": "Four police officers stand motionless behind a brick wall, seemingly unaware the player is nearby.",
+      "why_not": "",
+      "title": "Four police officers stand motionless behind a brick wall",
+      "at_time": 1798124458
     }
   ]
 }
