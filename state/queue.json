@@ -1,37 +1,5 @@
 [
   {
-    "id": "2026-12-07_tw_hillty1er_v2950354167_9790_3e0e2f",
-    "video_id": "2950354167",
-    "source": "https://www.twitch.tv/videos/2950354167",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 9784.0,
-    "end": 9822.0,
-    "kind": "Insane moment",
-    "score": 0,
-    "why": "Past stream: big reaction (7.21x louder than usual)",
-    "caption": "How did this even happen? 🎮\nA moment from Hillty1er's GTA 6 stream that escalated quickly\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "How did this even happen?",
-    "created": "2026-12-07",
-    "made_at": 1796602393,
-    "fresh": false,
-    "hook": "IT ONLY GOT WORSE",
-    "posted": {
-      "youtube": "submitted (unconfirmed)",
-      "tiktok": "submitted (unconfirmed)"
-    },
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-07_tw_hillty1er_v2950354167_9790_3e0e2f_h2_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-07_tw_hillty1er_v2950354167_9790_3e0e2f_h2.mp4",
-    "namehook": true,
-    "desc": "A moment from Hillty1er's GTA 6 stream that escalated quickly",
-    "headline_by": "local",
-    "rehead": true,
-    "own_checked": true
-  },
-  {
     "id": "2026-12-07_tw_hillty1er_v2950354167_1964_3e0e2f",
     "video_id": "2950354167",
     "source": "https://www.twitch.tv/videos/2950354167",
@@ -9299,5 +9267,47 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_stableronaldo_TenderRenownedRuffOS_fd5a88_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_stableronaldo_TenderRenownedRuffOS_fd5a88.mp4",
     "sha1": "74900e6e6ca9e85970234005e8921e8f151cfe12"
+  },
+  {
+    "id": "2026-12-18_tw_KaiCenat_v2956741889_5232_fd5a88",
+    "video_id": "2956741889",
+    "source": "https://www.twitch.tv/videos/2956741889",
+    "creator": "KaiCenat",
+    "handle": "KaiCenat",
+    "start": 5269.0,
+    "end": 5284.0,
+    "kind": "Insane moment",
+    "score": 39578,
+    "why": "Past stream, Insane moment: viewers titled it “Kevin Feige, the President of Marvel Studios pulls up to Kai”; 39578 views on the viewer clip",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "viewers titled it “Kevin Feige, the President of Marvel Studios pulls up to Kai”; 39578 views on the viewer clip",
+      "score": 2
+    },
+    "viral": 42,
+    "viral_why": "views +24, viewer title +10, payoff +8",
+    "caption": "Chat could not believe this 🤯\nKai Cenat reacts to something nobody expected\n🎥 Kai Cenat (twitch.tv/kaicenat)\n#Gaming #Twitch #Gaming",
+    "title": "Chat could not believe this",
+    "desc": "Kai Cenat reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-18",
+    "made_at": 1797560599,
+    "fresh": false,
+    "hook": "CHAT CALLED IT",
+    "posted": {
+      "instagram": "instagram media 18159675730539171",
+      "facebook": "https://www.facebook.com/reel/1683425846850239",
+      "threads": "pending",
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_KaiCenat_v2956741889_5232_fd5a88_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_KaiCenat_v2956741889_5232_fd5a88.mp4",
+    "sha1": "850d3d48fbaf524c1c8a577b3204bf8dcaa10292"
   }
 ]
