@@ -1,34 +1,5 @@
 [
   {
-    "id": "2026-12-15_tw_hillty1er_v2943424733_3048_3e0e2f",
-    "video_id": "2943424733",
-    "source": "https://www.twitch.tv/videos/2943424733",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 3042.0,
-    "end": 3084.0,
-    "kind": "Funny moment",
-    "score": 6,
-    "why": "Past stream: 6 views on a viewer clip",
-    "caption": "Nobody saw this coming 😂\nHillty1er reacts live on stream\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "Nobody saw this coming",
-    "desc": "Hillty1er reacts live on stream",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-15",
-    "made_at": 1797293238,
-    "fresh": false,
-    "hook": "HOW DID THIS HAPPEN?",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_hillty1er_v2943424733_3048_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_hillty1er_v2943424733_3048_3e0e2f.mp4",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-15_tw_hillty1er_v2943424733_9556_3e0e2f",
     "video_id": "2943424733",
     "source": "https://www.twitch.tv/videos/2943424733",
@@ -9365,5 +9336,29 @@
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_out.mp4"
+  },
+  {
+    "id": "2026-12-14_pc_Dattrax_05903ba1b7",
+    "creator": "Dattrax",
+    "handle": "@Dattraxplays",
+    "kind": "Hack / trick",
+    "source": "I Busted 69 Myths in GTA 6!",
+    "caption": "Do this in GTA 6 right now 💡 Found by Dattrax 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Dattrax did what?",
+    "hook": "Dattrax did what?",
+    "namehook": true,
+    "sha1": "05903ba1b7f007282051bfe4ec1c1d4f3f18fa0d",
+    "from_pc": true,
+    "created": "2026-12-14",
+    "made_at": 1797270067,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-14/2026-12-14_pc_Dattrax_05903ba1b7.mp4",
+    "posted": {
+      "youtube": "skip",
+      "instagram": "instagram media 18141541321752208",
+      "threads": "threads post 18115057703264392",
+      "facebook": "https://www.facebook.com/reel/1650380619412803"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-14/2026-12-14_pc_Dattrax_05903ba1b7_cover.jpg"
   }
 ]

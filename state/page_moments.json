@@ -719,6 +719,16 @@
       "why_not": "",
       "title": "A white horse pops out of the car's trunk",
       "at_time": 1798132749
+    },
+    {
+      "id": "AmericanPoorHamPanicBasket-iO9QAgIHBu0Ke5Ha",
+      "ok": true,
+      "score": 7.0,
+      "what": "A stranger at a gas station starts a fire in his truck. The player runs away as the truck burns.",
+      "payoff": "The truck catches fire and burns.",
+      "why_not": "",
+      "title": "A stranger's truck catches fire at a gas station",
+      "at_time": 1798137816
     }
   ]
 }
