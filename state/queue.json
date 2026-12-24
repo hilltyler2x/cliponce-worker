@@ -1,81 +1,5 @@
 [
   {
-    "id": "2026-12-17_tw_caseoh__v2951684585_9044_630ea7",
-    "video_id": "2951684585",
-    "source": "https://www.twitch.tv/videos/2951684585",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 9038.0,
-    "end": 9096.0,
-    "kind": "Rage moment",
-    "score": 1244,
-    "why": "Past stream, Rage moment: said “What is this”; 1244 views on the viewer clip",
-    "reason": {
-      "type": "rage",
-      "kind": "Rage moment",
-      "proof": "said “What is this”; 1244 views on the viewer clip",
-      "score": 4
-    },
-    "caption": "“This is creepy bro” 😤\nCaseOh is pushed right to the edge\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "“This is creepy bro”",
-    "desc": "CaseOh is pushed right to the edge",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-17",
-    "made_at": 1797467307,
-    "fresh": false,
-    "hook": "THIS IS CREEPY BRO",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2951684585_9044_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2951684585_9044_630ea7.mp4",
-    "held": true,
-    "popups_held": true
-  },
-  {
-    "id": "2026-12-17_tw_caseoh__v2951684585_2857_630ea7",
-    "video_id": "2951684585",
-    "source": "https://www.twitch.tv/videos/2951684585",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 2851.0,
-    "end": 2893.0,
-    "kind": "Insane moment",
-    "score": 416,
-    "why": "Past stream, Insane moment: said “Dude”; 416 views on the viewer clip",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "said “Dude”; 416 views on the viewer clip",
-      "score": 3
-    },
-    "caption": "CaseOh was not ready for this 🤯\nCaseOh reacts to something nobody expected\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh was not ready for this",
-    "desc": "CaseOh reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-17",
-    "made_at": 1797467406,
-    "fresh": false,
-    "hook": "IT ONLY GOT WORSE",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2951684585_2857_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2951684585_2857_630ea7.mp4",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-17_tw_Jerma985_TsundereBoringEagleK",
     "video_id": "2960443448",
     "source": "https://www.twitch.tv/videos/2960443448",
@@ -1512,7 +1436,7 @@
     "end": 12781.0,
     "kind": "Insane moment",
     "score": 1018,
-    "why": "Past stream, Insane moment: viewers titled it “OH LAWWWWD Caseoh falling in the toilet 😂😂🤣🤣”; 1018 views on the viewer clip",
+    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -1537,7 +1461,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__v2966444449_12764_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-23_tw_Chloe__IRL_TsundereUnsightlyHer",
@@ -2338,7 +2262,7 @@
     "end": 7226.799999999999,
     "kind": "Trick",
     "score": 375,
-    "why": "Trick: said “You can”; 375 views on the viewer clip (19.0 h old)",
+    "why": "Held: no payoff, only talked about, too dark to follow, too weak",
     "reason": {
       "type": "tip",
       "kind": "Trick",
@@ -2362,7 +2286,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
@@ -2374,7 +2298,7 @@
     "end": 9969.53,
     "kind": "Insane moment",
     "score": 56,
-    "why": "Insane moment: said “no way”; 56 views on the viewer clip (21.8 h old)",
+    "why": "Held: no payoff, ordinary play, too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -2398,7 +2322,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-24_tw_stableronaldo_ProtectiveGoodChowde_fd5a88",
@@ -8960,7 +8884,7 @@
     "end": 1829.0,
     "kind": "Insane moment",
     "score": 3229,
-    "why": "Insane moment: said “bro”; 3229 views on the viewer clip (20.5 h old)",
+    "why": "Held: not really visible, needs explaining, not interesting",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -8984,7 +8908,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-23_tw_KaiCenat_PoorMoralWatercressS_fd5a88",
@@ -9846,5 +9770,79 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_v2938637190_6828_3e0e2f.mp4",
     "own_checked": true,
     "held": true
+  },
+  {
+    "id": "2026-12-17_tw_caseoh__ImportantBovineLapto_630ea7",
+    "video_id": "2960051141",
+    "source": "https://www.twitch.tv/videos/2960051141",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 13330.0,
+    "end": 13357.9,
+    "kind": "Insane moment",
+    "score": 5029,
+    "why": "Insane moment: viewers titled it “Caseoh walks into a dookie explosion 💩🤢🤣🤣”; 5029 views on the viewer clip (17.6 h old)",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "viewers titled it “Caseoh walks into a dookie explosion 💩🤢🤣🤣”; 5029 views on the viewer clip",
+      "score": 2
+    },
+    "caption": "CaseOh had to see this twice 🤯\nCaseOh reacts to something nobody expected\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#ShiftatMidnight #Twitch #Gaming",
+    "title": "CaseOh had to see this twice",
+    "desc": "CaseOh reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-17",
+    "made_at": 1797466946,
+    "fresh": true,
+    "hook": "WAIT FOR IT",
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "Shift at Midnight",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__ImportantBovineLapto_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__ImportantBovineLapto_630ea7.mp4",
+    "held": true,
+    "popups_held": true
+  },
+  {
+    "id": "2026-12-17_tw_caseoh__FrailIncredulousJayR_630ea7",
+    "video_id": "2960051141",
+    "source": "https://www.twitch.tv/videos/2960051141",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 7382.0,
+    "end": 7440.0,
+    "kind": "Trick",
+    "score": 1490,
+    "why": "Trick: said “you can”; 1490 views on the viewer clip (9.4 h old)",
+    "reason": {
+      "type": "tip",
+      "kind": "Trick",
+      "proof": "said “you can”; 1490 views on the viewer clip",
+      "score": 3
+    },
+    "caption": "CaseOh found the smart way to do it 🧠\nCaseOh shows a trick worth remembering\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#NoMoreSeats #Twitch #Gaming",
+    "title": "CaseOh found the smart way to do it",
+    "desc": "CaseOh shows a trick worth remembering",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-17",
+    "made_at": 1797467099,
+    "fresh": true,
+    "hook": "SMART TRICK",
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "No More Seats",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__FrailIncredulousJayR_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__FrailIncredulousJayR_630ea7.mp4",
+    "held": true,
+    "popups_held": true
   }
 ]
