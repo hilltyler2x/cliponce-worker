@@ -87,19 +87,19 @@ def face_check(queue):
     """Tyler 2026-12-24: "the streamer face should always be present". Watched clips still waiting that do not show
     the streamer's face cam are held (never deleted)."""
     for q in queue:
-        if not (main_page(q) and q.get("url") and not q.get("held") and not q.get("air_checked")
+        if not (main_page(q) and q.get("url") and not q.get("held") and not q.get("panel_checked")
                 and not posted_elsewhere(q.get("posted") or {}, "") and str(q.get("id", "")).find("_tw_") > 0):
             continue
         with tempfile.TemporaryDirectory() as d:
             f = Path(d) / "c.mp4"
             try:
                 run(["curl", "-sSL", "--fail", "-o", str(f), q["url"]], timeout=600)
-                ok = render.face_shown(f)
+                ok = render.face_in_panel(f)
                 still = render.still_seconds(f)
             except Exception as e:
                 log("face check failed", q["id"], str(e)[-150:])
                 continue
-        q.update(face_checked=True, air_checked=True)
+        q.update(face_checked=True, air_checked=True, panel_checked=True)
         if not ok:
             q.update(held=True, why="Held: the streamer's face is not in it")
             log("held, no streamer face:", q["id"], "|", q.get("title"))
@@ -261,7 +261,7 @@ def new_clips(queue, seen, report, end):
         meta = {"id": name, "video_id": c.get("video_id"), "source": url, "creator": who, "handle": who.replace(" ", ""), "start": start,
                 "end": start + length, "kind": "Highlight", "score": c.get("view_count"), "why": f"{v['payoff']} ({v['score']}/10)"[:160],
                 "reason": {"type": "judge", "kind": "Highlight", "proof": v["what_happens"][:150], "score": v["score"]}, "picked_by": "judge",
-                "watch_checked": True, "face_checked": True, "caption": caption(t, f"{pname} (twitch.tv/{who.replace(' ', '').lower()})", cgame),
+                "watch_checked": True, "face_checked": True, "panel_checked": True, "caption": caption(t, f"{pname} (twitch.tv/{who.replace(' ', '').lower()})", cgame),
                 "title": t["title"][:95],
                 "desc": t["take"], "headline_by": "judge", "namehook": True, "created": today(), "made_at": int(time.time()), "fresh": True,
                 "hook": t["hook"], "posted": {}, **({"brand": BRAND["id"], "game": cgame} if BRAND else {})}
@@ -309,7 +309,7 @@ def rerender_waiting(queue, end):
                 q["url"] = host(f, "clips-" + today())
                 if cover:
                     q["thumb"] = host(cover, "clips-" + today())
-            q.update(clean_edit=True, plain_edit=True, face_checked=True, air_checked=True, made_at=int(time.time()))
+            q.update(clean_edit=True, plain_edit=True, face_checked=True, air_checked=True, panel_checked=True, made_at=int(time.time()))
             if q.get("popups_held"):  # False, not pop: sync_state.py merges keys, so a popped key comes back
                 q.update(held=False, popups_held=False, why="")
             log("made again without pop-ups:", q["id"])
@@ -362,7 +362,7 @@ def remake(queue, report, end):
         handle = who.replace(" ", "")
         meta = {**{k: q.get(k) for k in ("video_id", "source", "creator", "handle", "game", "brand")}, "id": name,
                 "start": round(s0 + a, 1), "end": round(s0 + a + length, 1), "kind": "Highlight", "picked_by": "judge",
-                "why": f"{v['payoff']} ({v['score']}/10)"[:160], "watch_checked": True, "face_checked": True,
+                "why": f"{v['payoff']} ({v['score']}/10)"[:160], "watch_checked": True, "face_checked": True, "panel_checked": True,
                 "reason": {"type": "judge", "kind": "Highlight", "proof": v["what_happens"][:150], "score": v["score"]},
                 "caption": caption(t, f"{pname} (twitch.tv/{handle.lower()})", q.get("game") or ""), "title": t["title"][:95],
                 "desc": t["take"], "headline_by": "judge", "namehook": True, "hook": t["hook"], "created": today(),

@@ -214,6 +214,27 @@ def face_shown(video, samples=8):
     return got > 0 and seen >= max(2, got * .5)
 
 
+def face_in_panel(video, samples=8) -> bool:
+    """True when the face cam panel under the title (y TOP..TOP+CAM_H) shows a face in at least 3 of 4 sampled frames.
+    The face detector sometimes picks a gift box, a chess board or a crowd as the "cam" (Dec 24 clips): those fail here."""
+    import cv2
+    det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    cap = cv2.VideoCapture(str(video))
+    n = cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0
+    seen = got = 0
+    for i in range(samples):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, int(n * (i + .5) / samples))
+        ok, fr = cap.read()
+        if not ok:
+            continue
+        got += 1
+        g = cv2.equalizeHist(cv2.cvtColor(fr[TOP:TOP + CAM_H], cv2.COLOR_BGR2GRAY))
+        if len(det.detectMultiScale(g, 1.1, 5, minSize=(80, 80))):
+            seen += 1
+    cap.release()
+    return got > 0 and seen >= got * .75
+
+
 def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", game="GTA 6", brand="DailyGTA6Info",
            context="", seed=None, lines=None, peak=None, need_face=False):
     """Gameplay zoomed to fill the middle (no blurred bands), dark hook band on top, credit band below,
@@ -271,6 +292,8 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", 
     # or end card on any clip: the face cam layout, the title band and the captions are the edit. config clip_popups
     # true brings the old remix edit back.
     from .common import CONFIG
+    if need_face and not face_in_panel(out):
+        raise NoFace("the face cam panel does not show the streamer's face")
     if need_face:  # the source, not the finished clip: its captions change even when nothing happens
         still = still_seconds(src, length)
         if still >= float(CONFIG.get("dead_air_max", 2.0)):
