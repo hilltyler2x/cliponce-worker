@@ -499,6 +499,26 @@
       "why_not": "",
       "title": "The man crashes his scooter into a car",
       "at_time": 1798051775
+    },
+    {
+      "id": "EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character enters a diner, then walks out and runs down a road. He is seen running past a man who is on the ground.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798117884
+    },
+    {
+      "id": "RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx",
+      "ok": true,
+      "score": 8.5,
+      "what": "A character climbs a ladder to a rooftop, opens a parachute, and jumps. He lands on a train track and dies.",
+      "payoff": "The character dies after parachuting onto a train track.",
+      "why_not": "",
+      "title": "Vinesauce jumps from a rooftop and dies after landing on train tracks",
+      "at_time": 1798118430
     }
   ]
 }
