@@ -1,29 +1,5 @@
 [
   {
-    "id": "2026-12-07_tw_caseoh__ConcernedInexpensive_630ea7",
-    "video_id": "2949540970",
-    "source": "https://www.twitch.tv/videos/2949540970",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 11325.0,
-    "end": 11367.0,
-    "kind": "Funny moment",
-    "score": 1,
-    "why": "1 views in 0.3 h on the Twitch clip of this moment: lol",
-    "caption": "CaseOh was NOT ready 😂\n“I said no. Would you be willing to take a life? It depends the situation, but sometimes yo”\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh was NOT ready",
-    "created": "2026-12-07",
-    "made_at": 1796602515,
-    "fresh": true,
-    "hook": "CaseOh was NOT ready",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__ConcernedInexpensive_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__ConcernedInexpensive_630ea7.mp4",
-    "namehook": true
-  },
-  {
     "id": "2026-12-07_tw_caseoh__ZanyPlainStarlingDen_630ea7",
     "video_id": "2937666104",
     "source": "https://www.twitch.tv/videos/2937666104",
@@ -9320,5 +9296,27 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_hillty1er_o2934275468_10175_3e0e2f_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_hillty1er_o2934275468_10175_3e0e2f.mp4"
+  },
+  {
+    "id": "2026-12-24_pc_Robbin-Rams_edc4cbd14c",
+    "creator": "Robbin Rams",
+    "handle": "@RobbinRams",
+    "kind": "Easter egg",
+    "source": "How To Get INSIDE The SECRET RATFACE BASEMENT in GTA 6",
+    "caption": "What do you make of this GTA 6 find? 🥚 Found by Robbin Rams 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Robbin Rams found what?",
+    "hook": "Robbin Rams found what?",
+    "namehook": true,
+    "sha1": "edc4cbd14cfc1347b3bf9a7213f995c11c32bc22",
+    "from_pc": true,
+    "created": "2026-12-24",
+    "needs_watch": true,
+    "made_at": 1798125986,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_Robbin-Rams_edc4cbd14c.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_Robbin-Rams_edc4cbd14c_cover.jpg"
   }
 ]
