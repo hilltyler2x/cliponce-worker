@@ -1,29 +1,5 @@
 [
   {
-    "id": "2026-12-14_pc_Dattrax_05903ba1b7",
-    "creator": "Dattrax",
-    "handle": "@Dattraxplays",
-    "kind": "Hack / trick",
-    "source": "I Busted 69 Myths in GTA 6!",
-    "caption": "Do this in GTA 6 right now 💡 Found by Dattrax 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
-    "title": "Dattrax did what?",
-    "hook": "Dattrax did what?",
-    "namehook": true,
-    "sha1": "05903ba1b7f007282051bfe4ec1c1d4f3f18fa0d",
-    "from_pc": true,
-    "created": "2026-12-14",
-    "made_at": 1797270067,
-    "why": "Picked on the PC",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-14/2026-12-14_pc_Dattrax_05903ba1b7.mp4",
-    "posted": {
-      "youtube": "skip",
-      "instagram": "instagram media 18141541321752208",
-      "threads": "threads post 18115057703264392",
-      "facebook": "https://www.facebook.com/reel/1650380619412803"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-14/2026-12-14_pc_Dattrax_05903ba1b7_cover.jpg"
-  },
-  {
     "id": "2026-12-15_tw_hillty1er_v2943424733_3048_3e0e2f",
     "video_id": "2943424733",
     "source": "https://www.twitch.tv/videos/2943424733",
@@ -9357,5 +9333,37 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-11/2026-12-11_tw_caseoh__v2953496345_7186_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-11/2026-12-11_tw_caseoh__v2953496345_7186_630ea7.mp4"
+  },
+  {
+    "id": "2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic",
+    "video_id": "2967218956",
+    "source": "https://www.twitch.tv/videos/2967218956",
+    "creator": "PaigeTheWitch",
+    "handle": "PaigeTheWitch",
+    "start": 1281.0,
+    "end": 1293.0,
+    "kind": "Highlight",
+    "score": 571,
+    "why": "The truck catches fire and burns. (7.0/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A stranger at a gas station starts a fire in his truck. The player runs away as the truck burns.",
+      "score": 7.0
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "caption": "A stranger's truck catches fire at a gas station\nThat’s the most dramatic gas station scene ever\n🎥 Credit: PaigeTheWitch (twitch.tv/paigethewitch)\n#GTA6 #GTAVI #Gaming",
+    "title": "A stranger's truck catches fire at a gas station",
+    "desc": "That’s the most dramatic gas station scene ever",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-24",
+    "made_at": 1798137918,
+    "fresh": true,
+    "hook": "TRUCK CATCHES FIRE AT GAS STATION",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_out.mp4"
   }
 ]
