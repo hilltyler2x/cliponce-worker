@@ -9473,7 +9473,7 @@
     "end": 1293.0,
     "kind": "Highlight",
     "score": 571,
-    "why": "The truck catches fire and burns. (7.0/10)",
+    "why": "",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -9488,16 +9488,18 @@
     "headline_by": "judge",
     "namehook": true,
     "created": "2026-12-24",
-    "made_at": 1798137918,
+    "made_at": 1798142120,
     "fresh": true,
     "hook": "TRUCK CATCHES FIRE AT GAS STATION",
     "posted": {},
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_out.mp4",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_clean_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic_clean.mp4",
     "face_checked": true,
     "clean_edit": true,
-    "held": true,
-    "popups_held": true
+    "held": false,
+    "popups_held": false,
+    "plain_edit": true,
+    "air_checked": true
   },
   {
     "id": "2026-12-14_pc_Dattrax_05903ba1b7",
