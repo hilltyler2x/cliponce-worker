@@ -2709,6 +2709,46 @@
       "why_not": "",
       "title": "Lacy shouts 'Oh shit!' as he tubes down the slope",
       "at_time": 1798225357
+    },
+    {
+      "id": "PolishedMiniatureBananaNerfRedBlaster-dnH5Lz_jmiVkKQRN",
+      "ok": false,
+      "score": 2.0,
+      "what": "A player drives a blue car through city streets, passing traffic and underpasses. The driver is shown in a small window, reacting with surprise and excitement.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798231778
+    },
+    {
+      "id": "TawdrySuaveSandwichPJSalt-ueB1OpqMoKEHytzY",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player-controlled helicopter takes off from a rooftop and flies low over a city street. It crashes into a car, causing an explosion and the 'wasted' death screen.",
+      "payoff": "The helicopter crashes into a car, exploding and showing the 'wasted' death screen.",
+      "why_not": "",
+      "title": "The helicopter crashes into a car and explodes",
+      "at_time": 1798232079
+    },
+    {
+      "id": "BombasticDiligentHerdOMGScoots-GMnw8kr6o4FJSNri",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player steals a car on a highway, then drives it recklessly while a streamer reacts in the corner. The car crashes into a barrier, and the player drives away.",
+      "payoff": "The car crashes into a concrete barrier, and the player drives away.",
+      "why_not": "",
+      "title": "The player crashes the car into a concrete barrier",
+      "at_time": 1798232525
+    },
+    {
+      "id": "AssiduousFreezingGerbilRiPepperonis-OFCt2zzW-efolcxQ",
+      "ok": false,
+      "score": 4.5,
+      "what": "A character directs a group of naked people to pose for a photo. The group poses awkwardly by the pool while a streamer reacts.",
+      "payoff": "A group of naked people pose for a photo by the pool.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798232801
     }
   ]
 }
