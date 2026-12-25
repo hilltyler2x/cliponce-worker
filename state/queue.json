@@ -1,42 +1,5 @@
 [
   {
-    "id": "2026-12-18_tw_hillty1er_v2937670989_12135_3e0e2f",
-    "video_id": "2937670989",
-    "source": "https://www.twitch.tv/videos/2937670989",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 12129.0,
-    "end": 12144.0,
-    "kind": "Trick",
-    "score": 0,
-    "why": "Past stream, Trick: said “how to”; 5.56x louder than usual",
-    "reason": {
-      "type": "tip",
-      "kind": "Trick",
-      "proof": "said “how to”; 5.56x louder than usual",
-      "score": 5
-    },
-    "viral": 35,
-    "viral_why": "payoff +20, loud +15",
-    "caption": "Hillty1er shows a trick most people miss 🧠\nHillty1er shows a trick worth remembering\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "Hillty1er shows a trick most people miss",
-    "desc": "Hillty1er shows a trick worth remembering",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-18",
-    "made_at": 1797552947,
-    "fresh": false,
-    "hook": "REMEMBER THIS",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_hillty1er_v2937670989_12135_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-18/2026-12-18_tw_hillty1er_v2937670989_12135_3e0e2f.mp4",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-18_tw_hillty1er_v2937670989_8214_3e0e2f",
     "video_id": "2937670989",
     "source": "https://www.twitch.tv/videos/2937670989",
@@ -9502,7 +9465,7 @@
     "end": 8665.7,
     "kind": "First ever",
     "score": 733,
-    "why": "Past stream: 733 views on a viewer clip",
+    "why": "Held: not really visible, needs explaining, not interesting",
     "caption": "What did CaseOh just do? 🎮\n“Oh, so he knows the officer on a first name basis.”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
     "title": "What did CaseOh just do?",
     "created": "2026-12-06",
@@ -9517,7 +9480,7 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-06/2026-12-06_tw_caseoh__v2949540970_8621_630ea7.mp4",
     "namehook": true,
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-06_tw_caseoh__v2949540970_6747_630ea7",
@@ -9867,6 +9830,35 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_Anjelica_Asa_AnnoyingHelpfulIcecr.mp4",
     "namehook": true,
     "sha1": "db3c30009daeeda8d53aa87e393d1d80539979f5",
+    "held": true,
+    "popups_held": true
+  },
+  {
+    "id": "2026-11-29_tw_saber2080_PricklyVibrantPlumbe",
+    "video_id": "2944304766",
+    "source": "https://www.twitch.tv/videos/2944304766",
+    "creator": "saber2080",
+    "handle": "saber2080",
+    "start": 10221.0,
+    "end": 10240.5,
+    "kind": "Insane moment",
+    "score": 412,
+    "why": "412 views in 1.2 h on the Twitch clip of this moment: COMO SE DICE IM TRYNA FOCKKK",
+    "caption": "Saber2080 can't believe this 🎮\n“Oh yeah, we're gonna low low, oh yeah”\n🎥 Credit: Saber2080 (twitch.tv/saber2080)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Saber2080 can't believe this",
+    "created": "2026-11-29",
+    "made_at": 1795974910,
+    "fresh": true,
+    "hook": "Saber2080 can't believe this",
+    "posted": {
+      "threads": "threads post 18290579233290691",
+      "instagram": "instagram media 18099842012404225",
+      "facebook": "https://www.facebook.com/reel/1822447322277559"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_saber2080_PricklyVibrantPlumbe_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_saber2080_PricklyVibrantPlumbe.mp4",
+    "namehook": true,
+    "sha1": "f3304e79e3311351a585026b88bcde7de6c51857",
     "held": true,
     "popups_held": true
   }
