@@ -2749,6 +2749,16 @@
       "why_not": "nudity or sexual, too weak",
       "title": "",
       "at_time": 1798232801
+    },
+    {
+      "id": "TentativeDistinctLettuceDatSheffy-n9j5NXpPMcwOcKu0",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer shows a friend how to assemble a chair by pointing to parts and giving instructions. The friend tries to follow along while the streamer gestures and talks.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798235622
     }
   ]
 }
