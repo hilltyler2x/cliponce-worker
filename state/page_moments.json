@@ -2091,6 +2091,26 @@
       "at_time": 1798161994
     },
     {
+      "id": "2026-12-18_tw_caseoh__v2960941087_4155_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is talking to his audience while wearing a hoodie and headphones. He makes a joke about not needing cake and then says he hates cake, but later says cake is good.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798165103
+    },
+    {
+      "id": "2026-12-18_tw_caseoh__v2960941087_6794_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer enters a room and sees a TV with a menu. He then walks into what appears to be a bedroom with a woman sitting on the bed.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798165261
+    },
+    {
       "id": "SmallExpensiveTubersFunRun-af_NMqPiiHIkQDMl",
       "ok": false,
       "score": 7.0,
@@ -2099,6 +2119,176 @@
       "why_not": "not really visible, needs explaining, not interesting",
       "title": "",
       "at_time": 1798165438
+    },
+    {
+      "id": "2026-12-07_tw_caseoh__v2948595916_1539_630ea7",
+      "ok": true,
+      "score": 7.0,
+      "what": "Players compete in a voice-matching game called 'Make That Sound!'. CaseOhh's character, 'Da Mango', wins the first round with 770 points, but the streamer reacts with disbelief and frustration at the",
+      "payoff": "CaseOhh's character 'Da Mango' wins the game with 770 points, shown on the results screen.",
+      "why_not": "",
+      "title": "CaseOhh's character 'Da Mango' wins the voice-matching game with 770 points",
+      "at_time": 1798165702
+    },
+    {
+      "id": "2026-12-07_tw_caseoh__v2948595916_1236_630ea7",
+      "ok": false,
+      "score": 5.5,
+      "what": "Players take turns singing into a microphone in a game called 'Make That Sound!'. After each performance, a scoreboard shows scores, and the streamer selects a player to sabotage.",
+      "payoff": "The streamer wins a sabotage round and gets to choose a victim.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798165935
+    },
+    {
+      "id": "2026-12-07_tw_caseoh__v2949540970_2871_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is driving a car and talks calmly to himself. He approaches a large white semi-truck at an intersection.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798166107
+    },
+    {
+      "id": "2026-12-07_tw_caseoh__v2949540970_3835_630ea7",
+      "ok": false,
+      "score": 2.0,
+      "what": "The streamer is standing in a game menu, looking at the camera and talking. He gestures and laughs while talking about a song or name he finds funny.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798166306
+    },
+    {
+      "id": "2026-12-06_tw_caseoh__v2949540970_2967_630ea7",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer watches a video of a man hugging another man. The streamer then shows a phone with a drug ad on it. The streamer then shows a dashcam video of a car driving at night.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798166467
+    },
+    {
+      "id": "2026-12-06_tw_caseoh__v2949540970_1735_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is driving at night and reacts to cars around him. He comments on the traffic and the situation.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798166661
+    },
+    {
+      "id": "2026-12-06_tw_caseoh__v2949540970_6747_630ea7",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer receives a pizza delivery in a game. He then discovers the pizza was delivered to the wrong house and the character he's playing is actually the one who ordered it, leading to a comedic m",
+      "payoff": "The streamer's shocked reaction as he realizes he's the one who ordered the pizza.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798166882
+    },
+    {
+      "id": "2026-12-06_tw_caseoh__v2949540970_8621_630ea7",
+      "ok": false,
+      "score": 8.5,
+      "what": "Two characters stand outside a house. A car suddenly appears and crashes into them, flattening them.",
+      "payoff": "A car crashes into two characters, flattening them.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798167209
+    },
+    {
+      "id": "2026-12-06_tw_caseoh__BoredCautiousChoughW_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a game where a character stands holding a giant pizza box. The streamer comments on being 'clean' and 'chill' while comparing himself to movie extras.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798167394
+    },
+    {
+      "id": "2026-12-06_tw_caseoh__AbrasivePlacidZucchi_630ea7",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is playing a horror game where a character named Sam is startled by an older man. The man apologizes for scaring Sam and says he wanted to stay for moral support.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798167567
+    },
+    {
+      "id": "AthleticComfortableKangarooBrainSlug-m03xXBnbuvh7EVJs",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is at the main menu of a game called 'Midnight Diner'. The screen shows options like 'New Shift' and 'Settings'.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798167691
+    },
+    {
+      "id": "FrailJoyousBananaDAESuppy-SEzgbKzeasMGxRzO",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player walks through a dimly lit, procedurally generated hallway. They encounter a figure standing in a distant doorway, which they react to with shock and fear.",
+      "payoff": "The player sees a figure standing in a distant doorway, which they react to with shock and fear.",
+      "why_not": "",
+      "title": "The player spots a figure standing in a distant doorway",
+      "at_time": 1798168124
+    },
+    {
+      "id": "LachrymoseAcceptablePorpoise4Head-4QpLYVVjeQ_HgWJ9",
+      "ok": false,
+      "score": 7.0,
+      "what": "The streamer walks down a long, dimly lit hallway with a glowing yellow dashed line on the floor. He approaches a brightly lit doorway and steps into a blinding white light.",
+      "payoff": "The streamer steps into a blinding white light.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798168573
+    },
+    {
+      "id": "AmericanHyperZebraThunBeast-NtaiBjKUQlPdOowo",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is reading chat messages while a viewer named Trevor Phillips is being referenced. The streamer says 'So you look at it.'",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798168704
+    },
+    {
+      "id": "DifferentStupidJackalMingLee-IdzJf76T6cYf_XtS",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is hiding in a hallway and slowly reveals a giant spider monster in the distance. He reacts with shock and disbelief as he describes it.",
+      "payoff": "The streamer's horrified facial reaction to the giant spider monster.",
+      "why_not": "",
+      "title": "CaseOh sees a giant spider monster in the hallway",
+      "at_time": 1798169104
+    },
+    {
+      "id": "CalmAbstemiousGrouseCoolCat-BCSXAjlqCXPsNlM2",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer walks down a dimly lit hallway, stops, and looks at a figure standing in a doorway ahead. He then aims his weapon at the figure.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798169331
+    },
+    {
+      "id": "IcyScrumptiousZebraUnSane-57rhYbBxXC6nB2Z6",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer finds a Valentine's Day letter while moving out. He reacts with confusion and frustration.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798169472
     }
   ]
 }
