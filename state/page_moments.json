@@ -2321,6 +2321,16 @@
       "at_time": 1798175989
     },
     {
+      "id": "BlushingCuriousCardPeteZaroll-AXu2Ptd-aXUW89rl",
+      "ok": false,
+      "score": 1.5,
+      "what": "Jynxzi is on a video call with a friend. He puts on a Santa hat and asks who should be 'Mary and Jodie' in a game.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798176102
+    },
+    {
       "id": "AdventurousDiligentKaleSeemsGood-XVD-Ccmwnc7x3bat",
       "ok": false,
       "score": 1.5,
@@ -2351,6 +2361,56 @@
       "at_time": 1798176749
     },
     {
+      "id": "BillowingHonestHabaneroPlanking-TKo95IFWhTTwgwxd",
+      "ok": true,
+      "score": 7.0,
+      "what": "The streamer holds up his phone to show a video call with a man who looks like Jake Paul. The streamer laughs and gestures excitedly as he talks to the man on the phone.",
+      "payoff": "The streamer shows a video call with a man who looks like Jake Paul, who is laughing and reacting to the streamer's comm",
+      "why_not": "",
+      "title": "The streamer shows a video call with a man who looks like Jake Paul",
+      "at_time": 1798176990
+    },
+    {
+      "id": "SaltyHungryElephantYouDontSay-6OSUYXnJwn4sKf9W",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is playing chess online and makes a move that puts his opponent in checkmate. He reacts with extreme frustration and anger, yelling at his chat.",
+      "payoff": "The streamer's face shows a huge, angry overreaction to his own checkmate move.",
+      "why_not": "",
+      "title": "Streamer explodes in anger after opponent checkmates him",
+      "at_time": 1798177985
+    },
+    {
+      "id": "NicePopularWrenchChocolateRain--y9kW4y-G23H1zn2",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is talking to someone off-screen, asking 'Why are you?' and then 'Yo are you?'. He reacts with laughter and disbelief as he looks around.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798178402
+    },
+    {
+      "id": "BeautifulAverageChamoisPartyTime-i4jlNo2zwqMu95Yv",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is reacting to chat while playing a game, making jokes about 'Claude' and asking for in-game items. He says 'dead' and 'do xqc yo' while laughing.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798178661
+    },
+    {
+      "id": "DifficultOptimisticScallionTheRinger-SYiJ2mI0fpv22ECy",
+      "ok": true,
+      "score": 8.5,
+      "what": "Kai Cenat holds up a red toy gun with a snow globe attached. He then fires it, releasing a cloud of smoke that fills the room and knocks him to the ground.",
+      "payoff": "A cloud of smoke erupts from the toy gun, filling the room and knocking Kai Cenat to the ground.",
+      "why_not": "",
+      "title": "Kai Cenat fires a toy gun that knocks him to the ground with smoke",
+      "at_time": 1798179482
+    },
+    {
       "id": "FragilePrettiestCodArsonNoSexy-RT8xwqm8766Szb6s",
       "ok": false,
       "score": 2.5,
@@ -2361,6 +2421,16 @@
       "at_time": 1798179682
     },
     {
+      "id": "AlluringDelightfulCormorantPJSugar-cRG8jEtBCQ3BlZIE",
+      "ok": false,
+      "score": 2.5,
+      "what": "A streamer asks a group of people if they like porn. One person answers yes, and another says pawns are the souls of chess. The group laughs and reacts to the answers.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798179956
+    },
+    {
       "id": "FineNeighborlyDunlinNerfBlueBlaster-RzDqx-af0Swf9R-S",
       "ok": false,
       "score": 2.5,
@@ -2369,6 +2439,16 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798179993
+    },
+    {
+      "id": "BlitheEvilOrcaRuleFive-a8reMoOWqRA7E74w",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man is playing a keyboard attached to the trunk of a purple car. He is talking to someone named Ron and mentions Christmas. He then says 'Hey Jinx' and 'I'm in a golf cart right now' while continuin",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798180318
     }
   ]
 }
