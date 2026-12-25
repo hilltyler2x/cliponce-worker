@@ -2752,7 +2752,7 @@
     "end": 19974.0,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "Held: made with pop-up cards (2026-12-24)",
+    "why": "",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -2774,8 +2774,8 @@
     "remade_from": "2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean.mp4",
-    "held": true,
-    "popups_held": true,
+    "held": false,
+    "popups_held": false,
     "clean_edit": true,
     "plain_edit": true,
     "air_checked": true,
@@ -4695,7 +4695,7 @@
     "end": 7354.0,
     "kind": "Funny moment",
     "score": 357,
-    "why": "Past stream: 357 views on a viewer clip",
+    "why": "Held: too dark to follow",
     "caption": "“Bro that is perfect man” 😂\nCaseOh pulls something off in GTA 6 that should not have worked\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
     "title": "“Bro that is perfect man”",
     "desc": "CaseOh pulls something off in GTA 6 that should not have worked",
@@ -4712,7 +4712,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2952581724_7302_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2952581724_7302_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-09_tw_everybodyh8zlee_AltruisticAgileTofuT",
@@ -7938,7 +7938,7 @@
     "end": 12897.0,
     "kind": "Insane moment",
     "score": 2684,
-    "why": "Past stream, Insane moment: viewers titled it “GET OFF MY PROPERTY‼️🔫👹👹”; 2684 views on the viewer clip",
+    "why": "Held: too weak",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -7961,7 +7961,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2960051141_12876_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2960051141_12876_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-17_tw_caseoh__v2960051141_10995_630ea7",
