@@ -2681,6 +2681,16 @@
       "at_time": 1798224785
     },
     {
+      "id": "ApatheticShortDaikonPhilosoraptor-AzzQ02Gtzg7Z0O3m",
+      "ok": false,
+      "score": 2.5,
+      "what": "Lacy, in a green elf costume, is talking to a man in a Santa costume at an indoor ice rink. He laughs and gestures as they talk, then turns and walks away while the other man looks at his phone.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798224785
+    },
+    {
       "id": "ObliviousPeacefulRavenUncleNox--AhmNIl71P4R1sLQ",
       "ok": false,
       "score": 2.0,
@@ -2689,6 +2699,16 @@
       "why_not": "ordinary play, too dark to follow, too weak",
       "title": "",
       "at_time": 1798225093
+    },
+    {
+      "id": "PerfectResourcefulLasagnaRaccAttack-AfjCia8sT1WYzgMk",
+      "ok": true,
+      "score": 7.0,
+      "what": "Lacy is tubing down a snowy indoor slope. He shouts 'Oh shit!' as he goes down.",
+      "payoff": "Lacy shouts 'Oh shit!' as he goes down the slope.",
+      "why_not": "",
+      "title": "Lacy shouts 'Oh shit!' as he tubes down the slope",
+      "at_time": 1798225357
     }
   ]
 }
