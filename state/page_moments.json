@@ -2559,6 +2559,26 @@
       "why_not": "no payoff, only talked about, needs the full video, too weak",
       "title": "",
       "at_time": 1798206312
+    },
+    {
+      "id": "2026-12-25_pc_Mr-Dalek-JD_729c89ea4a",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player explores a cave, picks up mushrooms for money, and finds a hole with a blue light behind it.",
+      "payoff": "A blue light shines from a hole in a cave wall.",
+      "why_not": "too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798211107
+    },
+    {
+      "id": "MagnificentFairTarsierSoonerLater-atNwJx7bcPYhp1KU",
+      "ok": false,
+      "score": 5.5,
+      "what": "A woman on a phone calls someone named Lou, asking if they committed terrorism. She hangs up and walks away, then is suddenly told by the streamer that Lou just committed terrorism. The woman is then ",
+      "payoff": "The woman is told she committed terrorism and is praised for it.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798211263
     }
   ]
 }
