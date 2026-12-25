@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-12-07_tw_caseoh__v2948595916_1236_630ea7",
-    "video_id": "2948595916",
-    "source": "https://www.twitch.tv/videos/2948595916",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 1230.0,
-    "end": 1286.8,
-    "kind": "Insane moment",
-    "score": 5943,
-    "why": "Held: too weak",
-    "caption": "CaseOh did what? 🎮\n“Who was that that just went a second ago? Was it you? You did good. Oh”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh did what?",
-    "created": "2026-12-07",
-    "made_at": 1796604443,
-    "fresh": false,
-    "hook": "CaseOh did what?",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2948595916_1236_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2948595916_1236_630ea7.mp4",
-    "namehook": true,
-    "held": true,
-    "remake": false
-  },
-  {
     "id": "2026-12-22_tw_fuslie_TenuousProtectiveTig",
     "video_id": "2965370494",
     "source": "https://www.twitch.tv/fuslie/clip/TenuousProtectiveTigerSwiftRage-Y9jY9J5OT2Isp0O0",
@@ -877,7 +850,7 @@
     "end": 2909.1,
     "kind": "Funny moment",
     "score": 29,
-    "why": "Past stream: 29 views on a viewer clip",
+    "why": "Held: no payoff, ordinary play, too weak",
     "caption": "CaseOh did what? 😂\n“Okay, relax, relax just a little bit.”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
     "title": "CaseOh did what?",
     "created": "2026-12-07",
@@ -892,7 +865,7 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2949540970_2871_630ea7.mp4",
     "namehook": true,
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-07_tw_hillty1er_v2950354167_6998_3e0e2f",
@@ -9864,5 +9837,39 @@
     "sha1": "2f99425ab6adb9277b5c5b9cc31468f656108544",
     "held": true,
     "popups_held": true
+  },
+  {
+    "id": "2026-12-22_tw_Stormfall33_FrailPoliteSnakeTooS",
+    "video_id": "2965170062",
+    "source": "https://www.twitch.tv/videos/2965170062",
+    "creator": "Stormfall33",
+    "handle": "Stormfall33",
+    "start": 20976.0,
+    "end": 20996.7,
+    "kind": "Insane moment",
+    "score": 352,
+    "why": "Insane moment: viewers titled it “Storm out of context”; 352 views on the viewer clip (0.6 h old)",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "viewers titled it “Storm out of context”; 352 views on the viewer clip",
+      "score": 2
+    },
+    "viral": 47,
+    "viral_why": "views +15, speed +14, viewer title +10",
+    "caption": "Stormfall33 could not believe what just happened 🤯\nStormfall33 reacts to something nobody expected\n🎥 Credit: Stormfall33 (twitch.tv/stormfall33)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Stormfall33 could not believe what just happened",
+    "desc": "Stormfall33 reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-22",
+    "made_at": 1797904920,
+    "fresh": true,
+    "hook": "NO WAY",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_Stormfall33_FrailPoliteSnakeTooS_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_Stormfall33_FrailPoliteSnakeTooS.mp4",
+    "watch_checked": true,
+    "held": true
   }
 ]
