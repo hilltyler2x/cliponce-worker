@@ -9579,14 +9579,17 @@
     "sha1": "c9227540e6c013eb782a3ccc238305ddf3e02445",
     "from_pc": true,
     "created": "2026-12-25",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798210733,
-    "why": "Picked on the PC",
+    "why": "Held: too weak",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-25/2026-12-25_pc_TmarTn2_c9227540e6.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-25/2026-12-25_pc_TmarTn2_c9227540e6_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-25/2026-12-25_pc_TmarTn2_c9227540e6_cover.jpg",
+    "watch_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-25_pc_Mr-Boss-FTW_ba3a756cd0",
