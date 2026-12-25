@@ -2752,7 +2752,7 @@
     "end": 19974.0,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "Held: made with pop-up cards (2026-12-24)",
+    "why": "",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -2774,8 +2774,8 @@
     "remade_from": "2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean.mp4",
-    "held": true,
-    "popups_held": true,
+    "held": false,
+    "popups_held": false,
     "clean_edit": true,
     "plain_edit": true,
     "air_checked": true,
@@ -4571,7 +4571,7 @@
     "end": 6892.0,
     "kind": "Funny moment",
     "score": 1537,
-    "why": "Past stream: 1537 views on a viewer clip",
+    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
     "caption": "The funniest moment from CaseOh's stream 😂\nA moment on CaseOh's stream that nobody could keep a straight face through\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
     "title": "The funniest moment from CaseOh's stream",
     "desc": "A moment on CaseOh's stream that nobody could keep a straight face through",
@@ -4588,7 +4588,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2952581724_6881_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2952581724_6881_630ea7.mp4",
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-09_tw_caseoh__v2952581724_1540_630ea7",
