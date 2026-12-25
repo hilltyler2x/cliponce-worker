@@ -2449,6 +2449,26 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798180318
+    },
+    {
+      "id": "GlamorousTriangularWrenGingerPower-agvhvRIW4ioylhQ9",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer shows off a collection of colorful, themed trading cards. He reveals a SpongeBob card and then a card with a cartoon character holding a sign that says 'I'm so gay'.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798185010
+    },
+    {
+      "id": "AliveDarlingCobblerHotPokket-L5M3vMFxnetkI4fb",
+      "ok": false,
+      "score": 5.5,
+      "what": "The streamer plays chess and makes a series of moves that lead to checkmate. He reacts with increasing surprise and amusement as the game progresses.",
+      "payoff": "The streamer covers his mouth in shock and amusement as he realizes he has just delivered checkmate.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798185224
     }
   ]
 }
