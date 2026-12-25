@@ -1391,6 +1391,26 @@
       "at_time": 1798153030
     },
     {
+      "id": "PunchyObliqueBoarPhilosoraptor-H545FiIxCXVtC9qJ",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is driving a car and talking to his audience about his gaming habits, specifically his attitude toward playing Fortnite. He jokes about not trolling anymore and how he doesn't put effort ",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798153038
+    },
+    {
+      "id": "VastSwissKittenJebaited-eaZ5_RveoyLAiSgD",
+      "ok": false,
+      "score": 8.5,
+      "what": "Three people are in a Target store aisle. One man reveals he's dating his friend Ron, who is gay. The woman laughs and covers her face. The man then asks if the viewer ships them, and the other man co",
+      "payoff": "The woman laughs and covers her face after hearing the revelation.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798153240
+    },
+    {
       "id": "AdorableOddDeerCclamChamp-O-ttdFJZ1W9B-DjI",
       "ok": true,
       "score": 7.5,
@@ -1401,6 +1421,26 @@
       "at_time": 1798153377
     },
     {
+      "id": "AgreeableThirstyHamsterRickroll-2FLvV0xh2_7re9pb",
+      "ok": false,
+      "score": 1.5,
+      "what": "Kai Cenat is walking down a street, looking at his phone and talking. He reacts with surprise and gestures as he walks past parked cars and pedestrians.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798153412
+    },
+    {
+      "id": "AnnoyingMildKoupreyBibleThump-8L9fX3nnv011Np9q",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer clicks on a stream, then says 'Hey, Cammy, I have no clue' while in a game lobby. He continues talking about not caring about viewers.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798153527
+    },
+    {
       "id": "UgliestYawningCaribouDatSheffy-Mt-k2PtY8QQuXVuZ",
       "ok": false,
       "score": 1.5,
@@ -1409,6 +1449,116 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798153611
+    },
+    {
+      "id": "PopularQuaintSwanCoolStoryBro-6pJcDp6pwpX3aX9T",
+      "ok": false,
+      "score": 2.5,
+      "what": "Two men in costumes play a game involving signing cards. One man signs a card while the other watches, then they switch roles.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798153682
+    },
+    {
+      "id": "FunnyLaconicEggnogDerp-VIHw1HPzFmCIpS1d",
+      "ok": true,
+      "score": 8.5,
+      "what": "Kai Cenat walks into a jewelry store and talks to a salesperson. He laughs loudly and excitedly after the salesperson hands him a small item.",
+      "payoff": "Kai Cenat laughs loudly and excitedly after receiving a small item from the salesperson.",
+      "why_not": "",
+      "title": "Kai Cenat laughs after talking to a jewelry store salesperson",
+      "at_time": 1798154162
+    },
+    {
+      "id": "ViscousTrappedWolverinePoooound-jBo0WDg58U2Tdt_g",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer answers a trivia question about cockroaches being scavengers. He then searches Google to verify if cockroaches can survive a nuclear explosion, finds a result, and reacts with surprise.",
+      "payoff": "The streamer finds a Google result stating cockroaches can survive a nuclear explosion, then reacts with shock.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798154844
+    },
+    {
+      "id": "LitigiousPerfectOkapiPrimeMe-DATZf8oejvogfbh3",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer guides a player to shoot at an opponent on a wooden structure. The player successfully hits the opponent, and the streamer celebrates the successful shot.",
+      "payoff": "The player successfully shoots and hits the opponent, causing a visible reaction on screen.",
+      "why_not": "",
+      "title": "The player successfully shoots and hits the opponent",
+      "at_time": 1798155214
+    },
+    {
+      "id": "VainGlamorousBobaNomNom-N_FVDCzul4CqbVi4",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a party chat, looking at the party overlay. He turns on the party overlay, and the screen goes dark as the game starts loading.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798155434
+    },
+    {
+      "id": "AuspiciousCleverTraySSSsss-r43DuuPJVhhLjCIp",
+      "ok": false,
+      "score": 5.5,
+      "what": "A man in a Santa costume is sitting on a throne. Another man in a green elf costume points at him and gestures angrily while talking.",
+      "payoff": "The man in the green elf costume points at the Santa and gestures angrily.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798155586
+    },
+    {
+      "id": "TastyLittlePeanutKappa-XjvwLmmSo8unF2Ca",
+      "ok": true,
+      "score": 8.5,
+      "what": "Three men are talking outside. One man in a red jacket is shocked and laughs after hearing a story about someone going to jail.",
+      "payoff": "The man in the red jacket screams and laughs in disbelief after hearing the story.",
+      "why_not": "",
+      "title": "A man screams and laughs after hearing a story about someone going to jail",
+      "at_time": 1798156009
+    },
+    {
+      "id": "TentativePlayfulScorpionHassaanChop-7yxQRn0ncYNuoUJQ",
+      "ok": false,
+      "score": 4.0,
+      "what": "The streamer plays a competitive shooter, loses a round, and his team is eliminated. He then reacts with frustration and disbelief while looking at the post-match stats.",
+      "payoff": "The streamer's team loses the round and he is visibly upset.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798156277
+    },
+    {
+      "id": "BlushingDeadWasabiCurseLit-XWDqbnMzooRMNuOq",
+      "ok": false,
+      "score": 8.0,
+      "what": "Kai Cenat is in the back of a van with a friend who is eating a burger. Kai reacts with surprise and laughter as his friend says 'whoever did this a fat bitch'.",
+      "payoff": "Kai Cenat laughs hysterically after his friend says 'whoever did this a fat bitch'.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798156658
+    },
+    {
+      "id": "SpunkyStormyPterodactylDBstyle-MJUS70bG3wR8r22o",
+      "ok": true,
+      "score": 7.0,
+      "what": "Lacy asks someone to 'smack' a car's trunk, which jiggles. He then walks away, confused, as the car's trunk continues to jiggle.",
+      "payoff": "The car's trunk jiggles after being hit.",
+      "why_not": "",
+      "title": "The car's trunk jiggles after being hit",
+      "at_time": 1798156993
+    },
+    {
+      "id": "CleanResourcefulDelicataDxCat-T3h6Ng2NaGe5RHTF",
+      "ok": false,
+      "score": 8.5,
+      "what": "A man in a green elf costume holds up a sign saying 'O FNCS WINS' while another man in a Santa costume sits on a throne. A third man in a hoodie hands the Santa a photo of a woman in a revealing outfi",
+      "payoff": "The man in the green elf costume holds up a photo of a woman in a revealing outfit, causing the man in the Santa costume",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798157221
     }
   ]
 }
