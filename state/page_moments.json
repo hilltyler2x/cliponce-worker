@@ -2511,6 +2511,16 @@
       "at_time": 1798204901
     },
     {
+      "id": "HeadstrongComfortableMinkBCouch-fdnGa5hj256Dnps8",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer finds a note in the trunk of a purple car. He reads it and laughs loudly, looking at the camera.",
+      "payoff": "The streamer laughs with a huge, genuine smile after reading the note.",
+      "why_not": "",
+      "title": "Streamer laughs after reading a note in the car trunk",
+      "at_time": 1798205146
+    },
+    {
       "id": "EnticingSmellyBadgerBatChest-B1LiCU9gWoTzJZfs",
       "ok": false,
       "score": 1.5,
@@ -2529,6 +2539,26 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798205507
+    },
+    {
+      "id": "EndearingStupidJamDoubleRainbow-iEglJGZoQt42vIQz",
+      "ok": true,
+      "score": 7.0,
+      "what": "Kai Cenat and his friends are singing and dancing together in a festive, holiday-themed setting. They perform a synchronized, joyful song with exaggerated movements and expressions.",
+      "payoff": "The group sings and dances together with exaggerated, joyful expressions and movements.",
+      "why_not": "",
+      "title": "Kai Cenat and friends celebrate Christmas with a joyful dance and song",
+      "at_time": 1798205929
+    },
+    {
+      "id": "KitschyArbitraryMeatloafBrainSlug-9Ane1QlwDEvryVNO",
+      "ok": false,
+      "score": 2.5,
+      "what": "Kai Cenat, dressed as Spider-Man, stands in front of a whiteboard listing gift rewards. He talks to the camera, then walks to his bed where a person is lying down. He returns to the whiteboard, gestur",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798206312
     }
   ]
 }
