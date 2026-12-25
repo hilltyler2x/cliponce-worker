@@ -2579,6 +2579,26 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798211263
+    },
+    {
+      "id": "2026-12-25_pc_TmarTn2_c9227540e6",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player shows a phone recording a UFO appearing and zapping a character. They then equip and showcase a sniper rifle, praising its silent capabilities.",
+      "payoff": "A UFO zaps a character on screen.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798211973
+    },
+    {
+      "id": "2026-12-25_pc_Mr-Boss-FTW_ba3a756cd0",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player walks through a swamp with a female NPC. The NPC is shown submerged in water, then says she's clearing her neurological gateways with pure oxygen.",
+      "payoff": "The NPC is revealed to be Lucia, and she's submerged in the swamp water.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798212565
     }
   ]
 }
