@@ -1,34 +1,5 @@
 [
   {
-    "id": "2026-11-29_tw_Anjelica_Asa_AnnoyingHelpfulIcecr",
-    "video_id": "2944221981",
-    "source": "https://www.twitch.tv/videos/2944221981",
-    "creator": "Anjelica_Asa",
-    "handle": "Anjelica_Asa",
-    "start": 6393.0,
-    "end": 6417.2,
-    "kind": "Insane moment",
-    "score": 309,
-    "why": "309 views in 2.3 h on the Twitch clip of this moment: Flying Car",
-    "caption": "Anjelica Asa did what? 🎮\n“Apple's arriving in pollution from another. How is it possible? Is it possible? I don't”\n🎥 Credit: Anjelica Asa (twitch.tv/anjelica_asa)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Anjelica Asa did what?",
-    "created": "2026-11-29",
-    "made_at": 1795967714,
-    "fresh": true,
-    "hook": "Anjelica Asa did what?",
-    "posted": {
-      "threads": "threads post 17995037759859714",
-      "instagram": "instagram media 17992769433073840",
-      "facebook": "https://www.facebook.com/reel/1839106730464591"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_Anjelica_Asa_AnnoyingHelpfulIcecr_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_Anjelica_Asa_AnnoyingHelpfulIcecr.mp4",
-    "namehook": true,
-    "sha1": "db3c30009daeeda8d53aa87e393d1d80539979f5",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-11-29_tw_saber2080_PricklyVibrantPlumbe",
     "video_id": "2944304766",
     "source": "https://www.twitch.tv/videos/2944304766",
@@ -9614,7 +9585,7 @@
     "end": 1783.8,
     "kind": "Funny moment",
     "score": 280,
-    "why": "Past stream: 280 views on a viewer clip",
+    "why": "Held: no payoff, ordinary play, too weak",
     "caption": "CaseOh did what? 😂\n“funny huh why are they giving me those by the way like hello this is the 5 we”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
     "title": "CaseOh did what?",
     "created": "2026-12-06",
@@ -9629,7 +9600,7 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-06/2026-12-06_tw_caseoh__v2949540970_1735_630ea7.mp4",
     "namehook": true,
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-06_tw_caseoh__v2949540970_2967_630ea7",
@@ -9860,5 +9831,43 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_fuslie_TenuousProtectiveTig.mp4",
     "watch_checked": true,
     "held": true
+  },
+  {
+    "id": "2026-12-16_tw_caseoh__v2951684585_4539_630ea7",
+    "video_id": "2951684585",
+    "source": "https://www.twitch.tv/videos/2951684585",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 4533.0,
+    "end": 4585.2,
+    "kind": "Fail",
+    "score": 1431,
+    "why": "Past stream, Fail: said “it's over”; 1431 views on the viewer clip",
+    "reason": {
+      "type": "fail",
+      "kind": "Fail",
+      "proof": "said “it's over”; 1431 views on the viewer clip",
+      "score": 5
+    },
+    "caption": "CaseOh watched it all fall apart 💀\nIt goes wrong for CaseOh, fast\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "CaseOh watched it all fall apart",
+    "desc": "It goes wrong for CaseOh, fast",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-16",
+    "made_at": 1797385737,
+    "fresh": false,
+    "hook": "IT ALL WENT WRONG",
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2951684585_4539_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2951684585_4539_630ea7.mp4",
+    "held": true,
+    "popups_held": true
   }
 ]
