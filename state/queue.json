@@ -1,43 +1,5 @@
 [
   {
-    "id": "2026-12-24_tw_Vinesauce_StrangeNiceMagpieGra",
-    "video_id": "2966387840",
-    "source": "https://www.twitch.tv/videos/2966387840",
-    "creator": "Vinesauce",
-    "handle": "Vinesauce",
-    "start": 12291.2,
-    "end": 12303.2,
-    "kind": "Highlight",
-    "score": 554,
-    "why": "A white horse with long hair pops out of the car's trunk. (8.5/10)",
-    "reason": {
-      "type": "judge",
-      "kind": "Highlight",
-      "proof": "A character opens the trunk of a car at night. A white horse with long hair emerges from the trunk.",
-      "score": 8.5
-    },
-    "picked_by": "judge",
-    "watch_checked": true,
-    "caption": "A white horse pops out of the car's trunk\nHorse out of trunk, not a glitch, just a weird car feature\n🎥 Credit: Vinesauce (twitch.tv/vinesauce)\n#GTA6 #GTAVI #Gaming",
-    "title": "A white horse pops out of the car's trunk",
-    "desc": "Horse out of trunk, not a glitch, just a weird car feature",
-    "headline_by": "judge",
-    "namehook": true,
-    "created": "2026-12-24",
-    "made_at": 1798132913,
-    "fresh": true,
-    "hook": "WHITE HORSE EMERGES FROM TRUNK",
-    "posted": {
-      "threads": "threads post 17923572090503255",
-      "facebook": "https://www.facebook.com/reel/4800956490134602"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_StrangeNiceMagpieGra_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_StrangeNiceMagpieGra_out.mp4",
-    "sha1": "48e12aabf574e898f2a267f2cb0b3f9a218cf8d9",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-11_tw_caseoh__v2953496345_7186_630ea7",
     "video_id": "2953496345",
     "source": "https://www.twitch.tv/videos/2953496345",
@@ -9888,5 +9850,32 @@
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_DizzyKitten_AdorableTardyMoonPJS_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_DizzyKitten_AdorableTardyMoonPJS_out.mp4"
+  },
+  {
+    "id": "2026-12-07_tw_caseoh__v2948595916_1539_630ea7",
+    "video_id": "2948595916",
+    "source": "https://www.twitch.tv/videos/2948595916",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 1533.0,
+    "end": 1591.0,
+    "kind": "Insane moment",
+    "score": 5153,
+    "why": "Held: made again as 2026-12-07_tw_caseoh__v2948595916_1539_630ea7_w",
+    "caption": "CaseOh did what? 🎮\n“A sports team inside Niskooper, who was that?”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "CaseOh did what?",
+    "created": "2026-12-07",
+    "made_at": 1796604550,
+    "fresh": false,
+    "hook": "CaseOh did what?",
+    "posted": {},
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2948595916_1539_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2948595916_1539_630ea7.mp4",
+    "namehook": true,
+    "held": true,
+    "remake": false
   }
 ]

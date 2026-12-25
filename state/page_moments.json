@@ -2759,6 +2759,66 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798235622
+    },
+    {
+      "id": "LittleNaiveLocustCopyThis-HceZ4gLHijPHgXkD",
+      "ok": false,
+      "score": 5.0,
+      "what": "A player character kills a dog, then tries to pick up its body. After walking away, they approach a statue and start interacting with it.",
+      "payoff": "The player character stands next to a statue and begins to interact with it, seemingly trying to 'wank' it as suggested ",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798239022
+    },
+    {
+      "id": "SweetBreakableThymeDerp-JH_PXhRXDiTiPn-2",
+      "ok": false,
+      "score": 0.0,
+      "what": "A streamer is watching a video while her game downloads. She reacts with frustration and disbelief to a streamer's comment about 'nutting' to her for 10 hours.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798239182
+    },
+    {
+      "id": "AdorableTardyMoonPJSalt-nN0OKCyh26F_pD3B",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player drives a red car and crashes into a pole, flipping it over. They get out and run to a nearby car, then get inside.",
+      "payoff": "The car flips over and lands upside down on the sidewalk.",
+      "why_not": "",
+      "title": "The player's car flips over and lands upside down on the sidewalk",
+      "at_time": 1798239565
+    },
+    {
+      "id": "PleasantKathishMeatloafStrawBeary-19auQIuai08xWD7W",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player character is playing mini-golf indoors. A woman named Lucia appears and walks toward him. She then bends over to pick something up from the water.",
+      "payoff": "Lucia bends over to pick something up from the water.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798239905
+    },
+    {
+      "id": "UninterestedPricklyWalrusChocolateRain-4bNBRFPisZTyZ-Rk",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player drives a convertible on a highway. The car flips upside down after hitting a barrier.",
+      "payoff": "The car flips completely upside down.",
+      "why_not": "",
+      "title": "The car flips upside down after hitting a barrier",
+      "at_time": 1798240263
+    },
+    {
+      "id": "AmazingBloodyLlamaWoofer-eE2UKkZ2DicIflpk",
+      "ok": false,
+      "score": 2.5,
+      "what": "A man talks on the phone while a woman in an orange jumpsuit talks on a payphone. The woman says something rude to the man, who then says 'Fuck you.'",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798240586
     }
   ]
 }
