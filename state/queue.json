@@ -9814,9 +9814,12 @@
     "made_at": 1798232633,
     "fresh": true,
     "hook": "CAR CRASHES INTO BARRIER",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18366777448217153"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_Avery_BombasticDiligentHer_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_Avery_BombasticDiligentHer_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_Avery_BombasticDiligentHer_out.mp4",
+    "sha1": "784b1d05300e3b2e44644b4d95976d67a7ca4be1"
   },
   {
     "id": "2026-12-07_tw_caseoh__v2949540970_2871_630ea7",
