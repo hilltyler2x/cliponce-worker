@@ -1,45 +1,5 @@
 [
   {
-    "id": "2026-12-24_tw_Lacy_PoliteSplendidNighti_fd5a88",
-    "video_id": "2966152181",
-    "source": "https://www.twitch.tv/videos/2966152181",
-    "creator": "Lacy",
-    "handle": "Lacy",
-    "start": 6945.0,
-    "end": 6960.0,
-    "kind": "Clutch play",
-    "score": 94,
-    "why": "Clutch play: said “Let's go”; 94 views on the viewer clip (23.3 h old)",
-    "reason": {
-      "type": "clutch",
-      "kind": "Clutch play",
-      "proof": "said “Let's go”; 94 views on the viewer clip",
-      "score": 6
-    },
-    "viral": 45,
-    "viral_why": "payoff +24, views +12, reaction +6",
-    "caption": "Nobody thought Lacy would make this 🔥\nLacy pulls off something that should not have worked\n🎥 Credit: Lacy (twitch.tv/lacy)\n#Gaming #Twitch #Gaming",
-    "title": "Nobody thought Lacy would make this",
-    "desc": "Lacy pulls off something that should not have worked",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-24",
-    "made_at": 1798081918,
-    "fresh": true,
-    "hook": "WATCH THE REACTION",
-    "posted": {
-      "instagram": "instagram media 18191115982415667",
-      "facebook": "https://www.facebook.com/reel/2274809156784059"
-    },
-    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
-    "game": "Just Chatting",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Lacy_PoliteSplendidNighti_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Lacy_PoliteSplendidNighti_fd5a88.mp4",
-    "sha1": "d8daa5b0ec031f848f4d9acbc26e8c441c6c525f",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-24_tw_Vinesauce_RespectfulAffluentPo",
     "video_id": "",
     "source": "https://www.twitch.tv/vinesauce/clip/RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx",
@@ -9869,5 +9829,27 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88.mp4",
     "held": true,
     "remake": false
+  },
+  {
+    "id": "2026-12-25_pc_Mr-Dalek-JD_729c89ea4a",
+    "creator": "Mr Dalek JD",
+    "handle": "@MrDalekJD",
+    "kind": "Easter egg",
+    "source": "30 SECRET UNMARKED GTA 6 Loot Locations You DIDN'T KNOW Existed!",
+    "caption": "Take a look at this in GTA 6 🥚 Found by Mr Dalek JD 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Mr Dalek JD spotted this in GTA 6",
+    "hook": "Mr Dalek JD spotted this in GTA 6",
+    "namehook": true,
+    "sha1": "729c89ea4a910c7f89a3e9b86e786bfce15293e8",
+    "from_pc": true,
+    "created": "2026-12-25",
+    "needs_watch": true,
+    "made_at": 1798210726,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-25/2026-12-25_pc_Mr-Dalek-JD_729c89ea4a.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-25/2026-12-25_pc_Mr-Dalek-JD_729c89ea4a_cover.jpg"
   }
 ]
