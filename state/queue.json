@@ -4419,7 +4419,7 @@
     "end": 2524.1,
     "kind": "Funny moment",
     "score": 3391,
-    "why": "Held: made again as 2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7_w",
+    "why": "3391 views in 20.6 h on the Twitch clip of this moment: help lol",
     "caption": "GTA 6 showed CaseOh no mercy 😂\nThings end badly, and fast, for CaseOh in GTA 6\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
     "title": "GTA 6 showed CaseOh no mercy",
     "desc": "Things end badly, and fast, for CaseOh in GTA 6",
@@ -4435,7 +4435,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-09_tw_caseoh__v2948595916_2306_630ea7",
@@ -6048,7 +6048,7 @@
     "end": 2514.0,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "A car crashes into a ditch, sending up sparks and debris. (8.5/10)",
+    "why": "A car crashes into a barrier, sending up sparks and debris. (8.5/10)",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -6057,19 +6057,19 @@
       "proof": "The streamer is driving at night and sees a car crash ahead. He reacts with shock and horror.",
       "score": 8.5
     },
-    "caption": "A blue truck crashes into a ditch, sending up sparks\nThat truck had a bad night\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#Twitch #Gaming",
-    "title": "A blue truck crashes into a ditch, sending up sparks",
-    "desc": "That truck had a bad night",
+    "caption": "A blue truck crashes into a barrier, sending up sparks\nThat truck didn't see the barrier coming\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#Twitch #Gaming",
+    "title": "A blue truck crashes into a barrier, sending up sparks",
+    "desc": "That truck didn't see the barrier coming",
     "headline_by": "judge",
     "namehook": true,
-    "hook": "BLUE TRUCK CRASHES INTO DITCH",
-    "created": "2026-12-25",
-    "made_at": 1798159483,
+    "hook": "BLUE TRUCK CRASHES INTO BARRIER",
+    "created": "2026-12-24",
+    "made_at": 1798150937,
     "fresh": false,
     "posted": {},
     "remade_from": "2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7_w_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7_w_out.mp4",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7_w_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7_w_out.mp4",
     "air_checked": true,
     "panel_checked": true
   },
@@ -7160,7 +7160,7 @@
     "end": 29785.6,
     "kind": "Highlight",
     "score": 556,
-    "why": "The player is killed and the screen turns red with the word 'wasted'. (8.5/10)",
+    "why": "Held: the streamer's face is not in it",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -7181,7 +7181,10 @@
     "hook": "PLAYER CRASHES INTO BUILDING",
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_parkenharbor_DarkZanyCarabeefPast_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_parkenharbor_DarkZanyCarabeefPast_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_parkenharbor_DarkZanyCarabeefPast_out.mp4",
+    "air_checked": true,
+    "panel_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-23_tw_KaiCenat_ConcernedResoluteBat_fd5a88",
@@ -7526,7 +7529,9 @@
     "hook": "TOILET CRASHES AFTER BUMP",
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Elina_AdorableOddDeerCclam_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Elina_AdorableOddDeerCclam_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Elina_AdorableOddDeerCclam_out.mp4",
+    "air_checked": true,
+    "panel_checked": true
   },
   {
     "id": "2026-12-17_tw_hillty1er_v2938637190_7355_3e0e2f",
