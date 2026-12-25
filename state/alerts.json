@@ -6,7 +6,7 @@
       "live": [
         "tiktok"
       ],
-      "at": 1798210061
+      "at": 1798210912
     },
     "630ea7df-a90e-4c28-a057-7222c094c13d": {
       "name": "caseoh_",
@@ -14,18 +14,20 @@
       "live": [
         "tiktok"
       ],
-      "at": 1798166705
+      "at": 1798210912
     },
     "fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
       "name": "HeyTyClips",
-      "platforms": {},
+      "platforms": {
+        "threads": "Sign-in problem, reconnect this account: Threads sign-in problem (needs a new THREADS_TOKEN): {'error': {'message': 'Error validating access token: Session has e"
+      },
       "live": [
         "tiktok",
         "instagram",
         "threads",
         "facebook"
       ],
-      "at": 1798166705
+      "at": 1798210912
     }
   }
 }
