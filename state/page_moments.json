@@ -2479,6 +2479,16 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
       "title": "",
       "at_time": 1798192149
+    },
+    {
+      "id": "AmorphousRenownedDeerPipeHype-Xi9uKK0LoTbCyXgH",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is playing a first-person shooter, aiming down sights and firing at enemies. He loses the round and reacts with a huge scream of frustration.",
+      "payoff": "The streamer screams in frustration after losing the round.",
+      "why_not": "",
+      "title": "The player gets one-shot after a firefight",
+      "at_time": 1798196802
     }
   ]
 }
