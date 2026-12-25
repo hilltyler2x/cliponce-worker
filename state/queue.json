@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-12-24_pc_MrRoflWaffles_4612bf3330",
-    "creator": "MrRoflWaffles",
-    "handle": "@MrRoflWaffles",
-    "kind": "Easter egg",
-    "source": "30 INSANE Police Details in GTA 6!",
-    "caption": "What do you make of this GTA 6 find? 🥚 Found by MrRoflWaffles 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
-    "title": "MrRoflWaffles spotted this in GTA 6",
-    "hook": "MrRoflWaffles spotted this in GTA 6",
-    "namehook": true,
-    "sha1": "4612bf33308df1156f2e3726719fb63613ed501c",
-    "from_pc": true,
-    "created": "2026-12-24",
-    "needs_watch": false,
-    "made_at": 1798125988,
-    "why": "Held: needs the full video, too dark to follow, too weak",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_MrRoflWaffles_4612bf3330.mp4",
-    "posted": {
-      "youtube": "skip"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-24/2026-12-24_pc_MrRoflWaffles_4612bf3330_cover.jpg",
-    "watch_checked": true,
-    "picked_by": "judge",
-    "held": true
-  },
-  {
     "id": "2026-12-24_pc_Mr-Boss-FTW_d0952de806",
     "creator": "Mr Boss FTW",
     "handle": "@MrBossFTW",
@@ -9857,5 +9832,41 @@
     "sha1": "850d3d48fbaf524c1c8a577b3204bf8dcaa10292",
     "held": true,
     "popups_held": true
+  },
+  {
+    "id": "2026-12-25_tw_KaiCenat_CrazyConsiderateCobr_fd5a88",
+    "video_id": "2967878539",
+    "source": "https://www.twitch.tv/videos/2967878539",
+    "creator": "KaiCenat",
+    "handle": "KaiCenat",
+    "start": 9264.2,
+    "end": 9276.2,
+    "kind": "Highlight",
+    "score": 160,
+    "why": "He pulls out a red sock from the gift box. (8.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "Kai Cenat opens a Christmas gift and pulls out a red sock. He reacts with shock and disbelief.",
+      "score": 8.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "Kai Cenat pulled a red sock out of a Christmas gift\nGifts don't come with socks like this\n🎥 Credit: Kai Cenat (twitch.tv/kaicenat)\n#Twitch #Gaming",
+    "title": "Kai Cenat pulled a red sock out of a Christmas gift",
+    "desc": "Gifts don't come with socks like this",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-25",
+    "made_at": 1798216169,
+    "fresh": true,
+    "hook": "HE PULLED A RED SOCK FROM A GIFT",
+    "posted": {},
+    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "game": "Just Chatting",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_KaiCenat_CrazyConsiderateCobr_fd5a88_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_KaiCenat_CrazyConsiderateCobr_fd5a88_out.mp4"
   }
 ]
