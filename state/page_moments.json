@@ -1869,6 +1869,76 @@
       "why_not": "not really visible, needs explaining",
       "title": "",
       "at_time": 1798159615
+    },
+    {
+      "id": "BreakablePhilanthropicSpindleDxAbomb-cv0EJnODSPwInKzy",
+      "ok": true,
+      "score": 8.5,
+      "what": "A character jumps down into a dark hole. The player character falls far below and dies.",
+      "payoff": "The player character dies after falling far below the jumping character.",
+      "why_not": "",
+      "title": "The player falls into a hole and dies",
+      "at_time": 1798159865
+    },
+    {
+      "id": "VenomousYummyTofuBrokeBack-nQZG0cdH3FO5Vk1v",
+      "ok": false,
+      "score": 4.0,
+      "what": "A character rides a bicycle down a street, weaving between traffic and narrowly avoiding collisions. The streamer reacts with excitement and laughter as the character performs the stunt.",
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798160176
+    },
+    {
+      "id": "WittySilkyBaguetteYouWHY-Y1H3XUC1h92xqPjw",
+      "ok": false,
+      "score": 5.5,
+      "what": "A woman walks out of a hotel and bumps into a scooter with two men on it. She then walks over to a police car and gets in with a man in a pink jersey.",
+      "payoff": "The woman gets into a police car with a man in a pink jersey.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798160343
+    },
+    {
+      "id": "DistinctCharmingJayFreakinStinkin-BYFfDGGgxA0dE24S",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player drives a pink car toward a parked military jeep. A character in the game shouts at the driver to stop and get out.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798160549
+    },
+    {
+      "id": "PeppyObeseWolverineDoggo-qL5FTMTicaMF8XEB",
+      "ok": false,
+      "score": 5.5,
+      "what": "A character walks down a hallway and enters an elevator. The character is wearing shoes, but they fall off before the elevator doors close. The character is then seen standing in the elevator with bar",
+      "payoff": "The character's shoes fall off before the elevator doors close, and they are later seen standing in the elevator with ba",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798160727
+    },
+    {
+      "id": "CourteousFuriousFlyPermaSmug-Nhu_vAI5rDMAxvs3",
+      "ok": false,
+      "score": 4.0,
+      "what": "Two characters walk hand-in-hand on a beach. The player character then enters a photo studio menu, where the image of the couple becomes distorted with colorful glitch effects.",
+      "payoff": "The image of the couple glitches with colorful, distorted effects in the photo studio.",
+      "why_not": "needs the full video, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798160923
+    },
+    {
+      "id": "GlamorousUgliestGoldfishOhMyDog-mr-ZSa2eR6Upa0mo",
+      "ok": false,
+      "score": 7.5,
+      "what": "The player character is in a nightclub and starts dancing with a woman. The character removes his shirt and then his pants, becoming fully nude while dancing.",
+      "payoff": "The player character dances naked in the nightclub.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798161145
     }
   ]
 }
