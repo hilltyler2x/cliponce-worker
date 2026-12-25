@@ -7973,13 +7973,13 @@
     "at": "2026-12-25T14:17:22Z"
   },
   "eb5f96242bf78dfdc48c2ebcbf0834121865f88e:facebook": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/2302664167131759",
     "by": "cloud schedule",
     "id": "2026-12-25_tw_TeaWithMandy_BreakablePhilanthrop",
     "moment": [
       "2965601342",
       20240.5
     ],
-    "at": "2026-12-25T14:17:24Z"
+    "at": "2026-12-25T14:17:57Z"
   }
 }
