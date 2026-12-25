@@ -1779,6 +1779,96 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798157383
+    },
+    {
+      "id": "SteamyFaintLeopardEagleEye-HnhYbfu8Ja5i6KyL",
+      "ok": true,
+      "score": 8.5,
+      "what": "The driver asks the passenger if they can order a water at the drive-thru. The passenger reacts with extreme shock and covers their face, then laughs.",
+      "payoff": "The passenger's over-the-top shocked reaction to the driver's request.",
+      "why_not": "",
+      "title": "Passenger goes full shock mode when driver asks for water",
+      "at_time": 1798157617
+    },
+    {
+      "id": "EsteemedWiseTriangleGrammarKing-1AnSG-1ORqJt9yRq",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer says he's replacing someone and asks if he's ended. He then realizes he's being trolled and reacts with shock and amusement.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798157842
+    },
+    {
+      "id": "DeliciousCrepuscularBeeTebowing-IJJ31PkIAoDkV5HI",
+      "ok": true,
+      "score": 8.5,
+      "what": "Kai Cenat holds a large red toy gun labeled 'VIVET' and fires it in a Christmas-decorated room. He is thrown backward by the blast and lands on the floor, then stands up and reacts with shock.",
+      "payoff": "Kai Cenat is thrown backward by the blast from the toy gun and lands on the floor.",
+      "why_not": "",
+      "title": "Kai Cenat gets blasted backward by a toy gun",
+      "at_time": 1798158181
+    },
+    {
+      "id": "ModernFunLardFloof-Zyr8hooJHPOidwD7",
+      "ok": false,
+      "score": 2.5,
+      "what": "A man in a Santa costume sits in a throne while a man in an elf costume talks to him. Another man approaches and reacts with surprise and disbelief.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798158547
+    },
+    {
+      "id": "SplendidLazyLaptopTBTacoRight-RHARNCJYD3eEU16w",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is playing chess and says he wants to mate his opponent. He then says he wants to find a way out of mate.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798158655
+    },
+    {
+      "id": "SecretiveIronicSashimiVoteYea-gaqMrIJBBVeAg_yk",
+      "ok": true,
+      "score": 7.5,
+      "what": "Lacy and a friend are in a store aisle with a young boy. Lacy asks the boy if he wants to take a picture, and they pose together for a photo.",
+      "payoff": "Lacy and the boy smile and pose for a photo together.",
+      "why_not": "",
+      "title": "Lacy and a young boy smile and pose for a photo together in a store",
+      "at_time": 1798158988
+    },
+    {
+      "id": "MushyVenomousKumquatPanicBasket-lesqiqKMg-q07GWC",
+      "ok": false,
+      "score": 2.5,
+      "what": "Kai Cenat, wearing a Santa hat and festive sweater, walks outside at night while talking. He then runs away from the camera down a lit path.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798159162
+    },
+    {
+      "id": "MiniatureBelovedKuduTwitchRaid-rN94GoE_1_1_YT5K",
+      "ok": false,
+      "score": 1.5,
+      "what": "Two people are lying flat on a gym floor, spread out along a line. A third person approaches, interacts with one of them, and then walks away.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798159304
+    },
+    {
+      "id": "TemperedCalmKangarooPartyTime-xpbqIe2r3BzsS58G",
+      "ok": false,
+      "score": 8.5,
+      "what": "A man opens a large box to reveal a giant, glowing green video game controller. He reacts with shock and excitement, raising his arms in triumph as others around him cheer and react.",
+      "payoff": "The man reveals a giant, glowing green video game controller inside the box.",
+      "why_not": "not really visible, needs explaining",
+      "title": "",
+      "at_time": 1798159615
     }
   ]
 }
