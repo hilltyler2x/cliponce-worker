@@ -9884,8 +9884,11 @@
     "made_at": 1798232177,
     "fresh": true,
     "hook": "HELICOPTER CRASHES INTO CAR",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18124206113046559"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_Marzzzzy_TawdrySuaveSandwichP_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_Marzzzzy_TawdrySuaveSandwichP_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_Marzzzzy_TawdrySuaveSandwichP_out.mp4",
+    "sha1": "448e46332b6978931788b15cef0e261c4a8854e4"
   }
 ]
