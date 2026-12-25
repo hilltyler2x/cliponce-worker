@@ -2599,6 +2599,26 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798212565
+    },
+    {
+      "id": "CrazyConsiderateCobraOSsloth-8klYrITs1eULDmKt",
+      "ok": true,
+      "score": 8.5,
+      "what": "Kai Cenat opens a Christmas gift and pulls out a red sock. He reacts with shock and disbelief.",
+      "payoff": "He pulls out a red sock from the gift box.",
+      "why_not": "",
+      "title": "Kai Cenat pulled a red sock out of a Christmas gift",
+      "at_time": 1798216029
+    },
+    {
+      "id": "SmellySpoopyJamRlyTho-VKtbYZAU7s0kVB4w",
+      "ok": false,
+      "score": 2.5,
+      "what": "A fan named Claire sends the streamer a letter and two paintings. The streamer reads the letter, which praises his content and includes compliments.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798216499
     }
   ]
 }
