@@ -1,39 +1,5 @@
 [
   {
-    "id": "2026-12-22_tw_fuslie_TenuousProtectiveTig",
-    "video_id": "2965370494",
-    "source": "https://www.twitch.tv/fuslie/clip/TenuousProtectiveTigerSwiftRage-Y9jY9J5OT2Isp0O0",
-    "creator": "fuslie",
-    "handle": "fuslie",
-    "start": 4.84,
-    "end": 21.9,
-    "kind": "Insane moment",
-    "score": 262,
-    "why": "Insane moment: said “bro”; 262 views on the viewer clip (0.2 h old)",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "said “bro”; 262 views on the viewer clip",
-      "score": 4
-    },
-    "viral": 31,
-    "viral_why": "payoff +16, speed +15, views +15",
-    "caption": "Fuslie had to see this twice 🤯\nFuslie reacts to something nobody expected\n🎥 Credit: Fuslie (twitch.tv/fuslie)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Fuslie had to see this twice",
-    "desc": "Fuslie reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-22",
-    "made_at": 1797908838,
-    "fresh": true,
-    "hook": "DID THAT HAPPEN?",
-    "posted": {},
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_fuslie_TenuousProtectiveTig_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_fuslie_TenuousProtectiveTig.mp4",
-    "watch_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-16_tw_caseoh__v2951684585_4539_630ea7",
     "video_id": "2951684585",
     "source": "https://www.twitch.tv/videos/2951684585",
@@ -823,7 +789,7 @@
     "end": 3887.0,
     "kind": "Insane moment",
     "score": 33,
-    "why": "Past stream: 33 views on a viewer clip",
+    "why": "Held: no payoff, only talked about, ordinary play, too weak",
     "caption": "CaseOh can't believe this 🎮\n“I'm talking generational bomb. Tell you that's copyrighted. That's a crazy name. Thank you”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
     "title": "CaseOh can't believe this",
     "created": "2026-12-07",
@@ -838,7 +804,7 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2949540970_3835_630ea7.mp4",
     "namehook": true,
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-07_tw_caseoh__v2949540970_2871_630ea7",
@@ -9871,5 +9837,32 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_Stormfall33_FrailPoliteSnakeTooS.mp4",
     "watch_checked": true,
     "held": true
+  },
+  {
+    "id": "2026-12-07_tw_caseoh__v2948595916_1236_630ea7",
+    "video_id": "2948595916",
+    "source": "https://www.twitch.tv/videos/2948595916",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 1230.0,
+    "end": 1286.8,
+    "kind": "Insane moment",
+    "score": 5943,
+    "why": "Held: too weak",
+    "caption": "CaseOh did what? 🎮\n“Who was that that just went a second ago? Was it you? You did good. Oh”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "CaseOh did what?",
+    "created": "2026-12-07",
+    "made_at": 1796604443,
+    "fresh": false,
+    "hook": "CaseOh did what?",
+    "posted": {},
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2948595916_1236_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-07/2026-12-07_tw_caseoh__v2948595916_1236_630ea7.mp4",
+    "namehook": true,
+    "held": true,
+    "remake": false
   }
 ]
