@@ -7943,13 +7943,13 @@
     "at": "2026-12-25T13:01:56Z"
   },
   "1858c1632448f1179b9f3e1b5880887ee8df2b62:threads": {
-    "ref": "pending",
+    "ref": "threads post 18135421555901935",
     "by": "cloud schedule",
     "id": "2026-12-25_tw_PatStaresAt_ImportantEndearingDi",
     "moment": [
       "2967828408",
       8229.5
     ],
-    "at": "2026-12-25T13:01:58Z"
+    "at": "2026-12-25T13:02:37Z"
   }
 }
