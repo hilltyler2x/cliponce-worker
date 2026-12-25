@@ -8202,7 +8202,7 @@
     "at": "2026-12-25T17:25:01Z"
   },
   "2fadbfad3e179df35c17cae0b3a328caba89e7b7:tiktok:630ea7df-a90e-4c28-a057-7222c094c13d": {
-    "ref": "pending",
+    "ref": "tiktok publish v_pub_file~v2-1.7723306969460672525",
     "by": "user approved TikTok post",
     "id": "2026-12-07_tw_caseoh__v2948595916_1539_630ea7_w",
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
@@ -8210,6 +8210,6 @@
       "2948595916",
       1565.0
     ],
-    "at": "2026-12-25T18:15:37Z"
+    "at": "2026-12-25T18:15:51Z"
   }
 }

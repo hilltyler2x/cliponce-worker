@@ -8991,10 +8991,13 @@
     "created": "2026-12-25",
     "made_at": 1798165729,
     "fresh": false,
-    "posted": {},
+    "posted": {
+      "tiktok": "tiktok publish v_pub_file~v2-1.7723306969460672525"
+    },
     "remade_from": "2026-12-07_tw_caseoh__v2948595916_1539_630ea7",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-07_tw_caseoh__v2948595916_1539_630ea7_w_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-07_tw_caseoh__v2948595916_1539_630ea7_w_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-07_tw_caseoh__v2948595916_1539_630ea7_w_out.mp4",
+    "edited_at": 1798222536
   },
   {
     "id": "2026-12-22_tw_KaiCenat_v2963591977_798_fd5a88",
