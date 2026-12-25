@@ -2669,6 +2669,26 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798220215
+    },
+    {
+      "id": "SassyTrustworthyBottleYouDontSay-LYCmRgJ_dRZztRFl",
+      "ok": false,
+      "score": 7.0,
+      "what": "A player character grabs a woman's dog and runs off. The woman chases him, trips over a curb, and falls. The player then walks away, leaving her on the ground.",
+      "payoff": "The woman trips and falls after chasing the player, who then walks away.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798224785
+    },
+    {
+      "id": "ObliviousPeacefulRavenUncleNox--AhmNIl71P4R1sLQ",
+      "ok": false,
+      "score": 2.0,
+      "what": "The player character walks down a ramp and lands on a person lying on the ground. The player then loots the body.",
+      "payoff": "The player lands on a person who is already lying on the ground, not a surprise or glitch.",
+      "why_not": "ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798225093
     }
   ]
 }
