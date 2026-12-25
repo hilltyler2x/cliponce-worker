@@ -2289,6 +2289,16 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798169472
+    },
+    {
+      "id": "ImportantEndearingDinosaurKeyboardCat-WdetaYtrULV4vSI8",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player drives a car on a highway at night. The car crashes into a barrier and explodes in flames.",
+      "payoff": "The car explodes in a fiery crash after hitting a barrier.",
+      "why_not": "",
+      "title": "The car crashes into a barrier and explodes in flames",
+      "at_time": 1798173010
     }
   ]
 }
