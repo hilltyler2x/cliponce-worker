@@ -1,34 +1,5 @@
 [
   {
-    "id": "2026-11-29_tw_saber2080_PricklyVibrantPlumbe",
-    "video_id": "2944304766",
-    "source": "https://www.twitch.tv/videos/2944304766",
-    "creator": "saber2080",
-    "handle": "saber2080",
-    "start": 10221.0,
-    "end": 10240.5,
-    "kind": "Insane moment",
-    "score": 412,
-    "why": "412 views in 1.2 h on the Twitch clip of this moment: COMO SE DICE IM TRYNA FOCKKK",
-    "caption": "Saber2080 can't believe this 🎮\n“Oh yeah, we're gonna low low, oh yeah”\n🎥 Credit: Saber2080 (twitch.tv/saber2080)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Saber2080 can't believe this",
-    "created": "2026-11-29",
-    "made_at": 1795974910,
-    "fresh": true,
-    "hook": "Saber2080 can't believe this",
-    "posted": {
-      "threads": "threads post 18290579233290691",
-      "instagram": "instagram media 18099842012404225",
-      "facebook": "https://www.facebook.com/reel/1822447322277559"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_saber2080_PricklyVibrantPlumbe_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_saber2080_PricklyVibrantPlumbe.mp4",
-    "namehook": true,
-    "sha1": "f3304e79e3311351a585026b88bcde7de6c51857",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-18_tw_hillty1er_v2937670989_12135_3e0e2f",
     "video_id": "2937670989",
     "source": "https://www.twitch.tv/videos/2937670989",
@@ -9558,7 +9529,7 @@
     "end": 6799.0,
     "kind": "Insane moment",
     "score": 496,
-    "why": "Past stream: 496 views on a viewer clip",
+    "why": "Held: too dark to follow",
     "caption": "What did CaseOh just do? 🎮\n“Don't think anyone here ordered pizza. So that being said you can go ahead and give it tha”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
     "title": "What did CaseOh just do?",
     "created": "2026-12-06",
@@ -9573,7 +9544,7 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-06/2026-12-06_tw_caseoh__v2949540970_6747_630ea7.mp4",
     "namehook": true,
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-06_tw_caseoh__v2949540970_1735_630ea7",
@@ -9867,6 +9838,35 @@
     "past": true,
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2951684585_4539_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2951684585_4539_630ea7.mp4",
+    "held": true,
+    "popups_held": true
+  },
+  {
+    "id": "2026-11-29_tw_Anjelica_Asa_AnnoyingHelpfulIcecr",
+    "video_id": "2944221981",
+    "source": "https://www.twitch.tv/videos/2944221981",
+    "creator": "Anjelica_Asa",
+    "handle": "Anjelica_Asa",
+    "start": 6393.0,
+    "end": 6417.2,
+    "kind": "Insane moment",
+    "score": 309,
+    "why": "309 views in 2.3 h on the Twitch clip of this moment: Flying Car",
+    "caption": "Anjelica Asa did what? 🎮\n“Apple's arriving in pollution from another. How is it possible? Is it possible? I don't”\n🎥 Credit: Anjelica Asa (twitch.tv/anjelica_asa)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Anjelica Asa did what?",
+    "created": "2026-11-29",
+    "made_at": 1795967714,
+    "fresh": true,
+    "hook": "Anjelica Asa did what?",
+    "posted": {
+      "threads": "threads post 17995037759859714",
+      "instagram": "instagram media 17992769433073840",
+      "facebook": "https://www.facebook.com/reel/1839106730464591"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_Anjelica_Asa_AnnoyingHelpfulIcecr_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-29/2026-11-29_tw_Anjelica_Asa_AnnoyingHelpfulIcecr.mp4",
+    "namehook": true,
+    "sha1": "db3c30009daeeda8d53aa87e393d1d80539979f5",
     "held": true,
     "popups_held": true
   }
