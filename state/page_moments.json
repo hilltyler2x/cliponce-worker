@@ -2499,6 +2499,36 @@
       "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798199416
+    },
+    {
+      "id": "ManlyLachrymoseBadgerPlanking-p6UBH4lpWkrB3cSY",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character in a clown mask takes a photo of another character sitting in a club. The player then walks through the club, passing people and neon signs, before exiting.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798204901
+    },
+    {
+      "id": "EnticingSmellyBadgerBatChest-B1LiCU9gWoTzJZfs",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman in a pink shirt argues with a driver in a purple car. After she gets out, the player switches to the map and sells a vehicle for $38,760, then buys a new plushie.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798205214
+    },
+    {
+      "id": "PatientRenownedPigDansGame-VWYosoBA714OFHgd",
+      "ok": false,
+      "score": 7.0,
+      "what": "A player drives a snowplow at night and crashes into a woman, knocking her down. The player then loots her body for items.",
+      "payoff": "The player loots a dead woman for a pistol and ammo.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798205507
     }
   ]
 }
