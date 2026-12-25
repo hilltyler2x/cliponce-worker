@@ -1,43 +1,5 @@
 [
   {
-    "id": "2026-12-16_tw_caseoh__v2951684585_4539_630ea7",
-    "video_id": "2951684585",
-    "source": "https://www.twitch.tv/videos/2951684585",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 4533.0,
-    "end": 4585.2,
-    "kind": "Fail",
-    "score": 1431,
-    "why": "Past stream, Fail: said “it's over”; 1431 views on the viewer clip",
-    "reason": {
-      "type": "fail",
-      "kind": "Fail",
-      "proof": "said “it's over”; 1431 views on the viewer clip",
-      "score": 5
-    },
-    "caption": "CaseOh watched it all fall apart 💀\nIt goes wrong for CaseOh, fast\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh watched it all fall apart",
-    "desc": "It goes wrong for CaseOh, fast",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-16",
-    "made_at": 1797385737,
-    "fresh": false,
-    "hook": "IT ALL WENT WRONG",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2951684585_4539_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2951684585_4539_630ea7.mp4",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-11-29_tw_Anjelica_Asa_AnnoyingHelpfulIcecr",
     "video_id": "2944221981",
     "source": "https://www.twitch.tv/videos/2944221981",
@@ -9679,7 +9641,7 @@
     "end": 2992.4,
     "kind": "Insane moment",
     "score": 37,
-    "why": "Past stream: 37 views on a viewer clip",
+    "why": "Held: no payoff, ordinary play, needs the full video, too weak",
     "caption": "What did CaseOh just do? 🎮\n“uma”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
     "title": "What did CaseOh just do?",
     "created": "2026-12-06",
@@ -9694,7 +9656,7 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-06/2026-12-06_tw_caseoh__v2949540970_2967_630ea7.mp4",
     "namehook": true,
     "held": true,
-    "remake": true
+    "remake": false
   },
   {
     "id": "2026-12-06_tw_Juicy_Tao_ExpensiveBoringLyreb",
@@ -9864,5 +9826,39 @@
     "namehook": true,
     "held": true,
     "remake": false
+  },
+  {
+    "id": "2026-12-22_tw_fuslie_TenuousProtectiveTig",
+    "video_id": "2965370494",
+    "source": "https://www.twitch.tv/fuslie/clip/TenuousProtectiveTigerSwiftRage-Y9jY9J5OT2Isp0O0",
+    "creator": "fuslie",
+    "handle": "fuslie",
+    "start": 4.84,
+    "end": 21.9,
+    "kind": "Insane moment",
+    "score": 262,
+    "why": "Insane moment: said “bro”; 262 views on the viewer clip (0.2 h old)",
+    "reason": {
+      "type": "shock",
+      "kind": "Insane moment",
+      "proof": "said “bro”; 262 views on the viewer clip",
+      "score": 4
+    },
+    "viral": 31,
+    "viral_why": "payoff +16, speed +15, views +15",
+    "caption": "Fuslie had to see this twice 🤯\nFuslie reacts to something nobody expected\n🎥 Credit: Fuslie (twitch.tv/fuslie)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Fuslie had to see this twice",
+    "desc": "Fuslie reacts to something nobody expected",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-22",
+    "made_at": 1797908838,
+    "fresh": true,
+    "hook": "DID THAT HAPPEN?",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_fuslie_TenuousProtectiveTig_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_fuslie_TenuousProtectiveTig.mp4",
+    "watch_checked": true,
+    "held": true
   }
 ]
