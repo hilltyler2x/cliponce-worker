@@ -1,44 +1,5 @@
 [
   {
-    "id": "2026-12-24_tw_Vinesauce_RespectfulAffluentPo",
-    "video_id": "",
-    "source": "https://www.twitch.tv/vinesauce/clip/RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx",
-    "creator": "Vinesauce",
-    "handle": "Vinesauce",
-    "start": 15.0,
-    "end": 28.0,
-    "kind": "Highlight",
-    "score": 1112,
-    "why": "The character dies after parachuting onto a train track. (8.5/10)",
-    "reason": {
-      "type": "judge",
-      "kind": "Highlight",
-      "proof": "A character climbs a ladder to a rooftop, opens a parachute, and jumps. He lands on a train track and dies.",
-      "score": 8.5
-    },
-    "picked_by": "judge",
-    "watch_checked": true,
-    "caption": "Vinesauce jumps from a rooftop and dies after landing on train tracks\nParachute jump turned into a death jump\n🎥 Credit: Vinesauce (twitch.tv/vinesauce)\n#GTA6 #GTAVI #Gaming",
-    "title": "Vinesauce jumps from a rooftop and dies after landing on train tracks",
-    "desc": "Parachute jump turned into a death jump",
-    "headline_by": "judge",
-    "namehook": true,
-    "created": "2026-12-24",
-    "made_at": 1798118476,
-    "fresh": true,
-    "hook": "PARACHUTE JUMP ENDS IN DEATH",
-    "posted": {
-      "threads": "threads post 18136953697691625",
-      "facebook": "https://www.facebook.com/reel/1915897072878310",
-      "instagram": "instagram media 17984715720172229"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_RespectfulAffluentPo_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Vinesauce_RespectfulAffluentPo_out.mp4",
-    "sha1": "caed0a59aae2ff203ee760d09e98adaf1813efca",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-11-30_tw_ohnePixel_WildDeliciousStarVot",
     "video_id": "2945234870",
     "source": "https://www.twitch.tv/ohnepixel/clip/WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg",
@@ -9851,5 +9812,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-25/2026-12-25_pc_Mr-Dalek-JD_729c89ea4a_cover.jpg"
+  },
+  {
+    "id": "2026-12-25_pc_TmarTn2_c9227540e6",
+    "creator": "TmarTn2",
+    "handle": "@TmarTn2",
+    "kind": "Easter egg",
+    "source": "GTA 6 - 10 Secret Weapons You NEED to Get (Hidden Buffs)",
+    "caption": "Take a look at this in GTA 6 🥚 Found by TmarTn2 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "TmarTn2 spotted this in GTA 6",
+    "hook": "TmarTn2 spotted this in GTA 6",
+    "namehook": true,
+    "sha1": "c9227540e6c013eb782a3ccc238305ddf3e02445",
+    "from_pc": true,
+    "created": "2026-12-25",
+    "needs_watch": true,
+    "made_at": 1798210733,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-25/2026-12-25_pc_TmarTn2_c9227540e6.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-25/2026-12-25_pc_TmarTn2_c9227540e6_cover.jpg"
   }
 ]
