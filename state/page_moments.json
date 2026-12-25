@@ -1791,6 +1791,16 @@
       "at_time": 1798157617
     },
     {
+      "id": "2026-12-17_tw_caseoh__v2960051141_12876_630ea7",
+      "ok": false,
+      "score": 4.0,
+      "what": "The streamer enters a store, finds a token, and then reads a note on the counter.",
+      "payoff": "Token Found!",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798157730
+    },
+    {
       "id": "EsteemedWiseTriangleGrammarKing-1AnSG-1ORqJt9yRq",
       "ok": false,
       "score": 2.5,
@@ -1801,6 +1811,16 @@
       "at_time": 1798157842
     },
     {
+      "id": "2026-12-09_tw_caseoh__v2952581724_7302_630ea7",
+      "ok": false,
+      "score": 8.5,
+      "what": "CaseOh is playing a game where he must clean up a shop. He opens a locker, and a character appears and says he was scared by CaseOh. CaseOh reacts with excitement and praise for the moment.",
+      "payoff": "A character in the game says 'What the hell Josh, you scared me!' after CaseOh opens a locker.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798158005
+    },
+    {
       "id": "DeliciousCrepuscularBeeTebowing-IJJ31PkIAoDkV5HI",
       "ok": true,
       "score": 8.5,
@@ -1809,6 +1829,26 @@
       "why_not": "",
       "title": "Kai Cenat gets blasted backward by a toy gun",
       "at_time": 1798158181
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__v2952581724_1540_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is watching a dark, grainy video feed. At 23s, the feed cuts to a close-up of a person's face in a dimly lit room. At 31s, the feed shows two people, one with glasses, looking startled.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798158220
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__v2952581724_6881_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a coffee shop game, trying to make hot chocolate by gathering ingredients. He picks up cocoa powder and milk, then questions how to combine them into a cup.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798158446
     },
     {
       "id": "ModernFunLardFloof-Zyr8hooJHPOidwD7",
@@ -1829,6 +1869,26 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798158655
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__v2948595916_1713_630ea7",
+      "ok": false,
+      "score": 2.5,
+      "what": "CaseOhh and other players take turns performing sound challenges in a Roblox game. The streamer reacts with surprise and amusement as the game's scoring system reveals unexpectedly low scores for some",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798158660
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__v2948595916_2306_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer sets up a game lobby with 'Normal' difficulty. He enters a house, finds a knife, and then walks to a door where a text prompt says 'Answer the stranger'.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798158911
     },
     {
       "id": "SecretiveIronicSashimiVoteYea-gaqMrIJBBVeAg_yk",
@@ -1861,6 +1921,16 @@
       "at_time": 1798159304
     },
     {
+      "id": "2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is driving at night and sees a car crash ahead. He reacts with shock and horror.",
+      "payoff": "A car crashes into a ditch, sending up sparks and debris.",
+      "why_not": "",
+      "title": "A blue truck crashes into a ditch, sending up sparks",
+      "at_time": 1798159456
+    },
+    {
       "id": "TemperedCalmKangarooPartyTime-xpbqIe2r3BzsS58G",
       "ok": false,
       "score": 8.5,
@@ -1869,6 +1939,16 @@
       "why_not": "not really visible, needs explaining",
       "title": "",
       "at_time": 1798159615
+    },
+    {
+      "id": "2026-12-09_tw_caseoh__ComfortableHyperHare_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer drives a car on a highway, complaining about other drivers and using strong language. The video cuts to a night scene with a truck ahead.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798159762
     },
     {
       "id": "BreakablePhilanthropicSpindleDxAbomb-cv0EJnODSPwInKzy",
@@ -1891,6 +1971,16 @@
       "at_time": 1798160176
     },
     {
+      "id": "2026-12-08_tw_caseoh__v2948595916_6398_630ea7",
+      "ok": false,
+      "score": 7.5,
+      "what": "The streamer is working as a waiter in a restaurant, serving drinks and food. He checks the restroom and finds it locked from the inside, then discovers a customer is inside.",
+      "payoff": "The streamer discovers a customer is inside the locked restroom.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798160258
+    },
+    {
       "id": "WittySilkyBaguetteYouWHY-Y1H3XUC1h92xqPjw",
       "ok": false,
       "score": 5.5,
@@ -1899,6 +1989,16 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798160343
+    },
+    {
+      "id": "2026-12-08_tw_caseoh__v2948595916_2863_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer finishes a race and gets a silver medal. He then moves to the garage menu and starts talking to his friends.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798160524
     },
     {
       "id": "DistinctCharmingJayFreakinStinkin-BYFfDGGgxA0dE24S",
@@ -1921,6 +2021,16 @@
       "at_time": 1798160727
     },
     {
+      "id": "2026-12-08_tw_caseoh__v2948595916_1622_630ea7",
+      "ok": false,
+      "score": 2.0,
+      "what": "Players take turns singing into a microphone in a game called 'Make That Sound!'. The streamer CaseOh and others are in character, and a score bar at the bottom shows their performance.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798160751
+    },
+    {
       "id": "CourteousFuriousFlyPermaSmug-Nhu_vAI5rDMAxvs3",
       "ok": false,
       "score": 4.0,
@@ -1931,6 +2041,16 @@
       "at_time": 1798160923
     },
     {
+      "id": "2026-12-08_tw_caseoh__v2948595916_2769_630ea7",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer is driving a truck at night, trying to drift around corners. He gets stuck in traffic and then crashes into a building, sending debris flying.",
+      "payoff": "The truck crashes into a building, sending debris flying.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798161073
+    },
+    {
       "id": "GlamorousUgliestGoldfishOhMyDog-mr-ZSa2eR6Upa0mo",
       "ok": false,
       "score": 7.5,
@@ -1939,6 +2059,36 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798161145
+    },
+    {
+      "id": "2026-12-08_tw_caseoh__AgileObedientIguanaB_630ea7",
+      "ok": false,
+      "score": 1.5,
+      "what": "CaseOh is in a dark room, holding a lighter and lighting a match. He then turns to the camera and says 'Bro, you knew what was going on, car.'",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798161292
+    },
+    {
+      "id": "2026-12-08_tw_caseoh__LittleMildPorpoiseCo_630ea7",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer is playing a game with a cartoon house and a blue character. He repeatedly tells the character to 'stick your leg out' and 'get cut off', then reacts with surprise and laughter when the c",
+      "payoff": "The blue character's leg gets stuck in a pole, causing the streamer to laugh and react with surprise.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798161744
+    },
+    {
+      "id": "2026-12-07_tw_caseoh__v2948595916_1826_630ea7",
+      "ok": false,
+      "score": 2.5,
+      "what": "Players take turns singing into a microphone in a game called 'Make That Sound!'. They are judged on their performance with scores displayed.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798161994
     }
   ]
 }
