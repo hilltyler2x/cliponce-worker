@@ -2752,7 +2752,7 @@
     "end": 19974.0,
     "kind": "Highlight",
     "picked_by": "judge",
-    "why": "",
+    "why": "Held: made with pop-up cards (2026-12-24)",
     "watch_checked": true,
     "face_checked": true,
     "reason": {
@@ -2774,8 +2774,8 @@
     "remade_from": "2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Jynxzi_AggressiveGiftedDove_fd5a88_w_clean.mp4",
-    "held": false,
-    "popups_held": false,
+    "held": true,
+    "popups_held": true,
     "clean_edit": true,
     "plain_edit": true,
     "air_checked": true,
@@ -7938,7 +7938,7 @@
     "end": 12897.0,
     "kind": "Insane moment",
     "score": 2684,
-    "why": "Held: too weak",
+    "why": "Past stream, Insane moment: viewers titled it “GET OFF MY PROPERTY‼️🔫👹👹”; 2684 views on the viewer clip",
     "reason": {
       "type": "shock",
       "kind": "Insane moment",
@@ -7961,7 +7961,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2960051141_12876_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2960051141_12876_630ea7.mp4",
     "held": true,
-    "remake": false
+    "remake": true
   },
   {
     "id": "2026-12-17_tw_caseoh__v2960051141_10995_630ea7",
@@ -8199,7 +8199,8 @@
     "hook": "PLAYER LANDS A HEADSHOT",
     "posted": {
       "instagram": "instagram media 17918281173589289",
-      "facebook": "https://www.facebook.com/reel/1814277569859097"
+      "facebook": "https://www.facebook.com/reel/1814277569859097",
+      "threads": "pending"
     },
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
     "game": "Fortnite",
