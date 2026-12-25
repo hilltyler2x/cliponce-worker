@@ -2089,6 +2089,16 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798161994
+    },
+    {
+      "id": "SmallExpensiveTubersFunRun-af_NMqPiiHIkQDMl",
+      "ok": false,
+      "score": 7.0,
+      "what": "The streamer is in Fortnite, wearing a banana skin, and instructs viewers to 'look at something and shoot' to learn how to aim. He demonstrates by aiming at a patch of grass and firing his shotgun.",
+      "payoff": "The streamer successfully shoots the grass patch with his shotgun, demonstrating the 'look at something and shoot' techn",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798165438
     }
   ]
 }
