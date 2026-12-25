@@ -2299,6 +2299,56 @@
       "why_not": "",
       "title": "The car crashes into a barrier and explodes in flames",
       "at_time": 1798173010
+    },
+    {
+      "id": "MoralSmokyCaribouOSkomodo-v3UFQtPUibCpZasI",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a game room with a large door. He says he thought the streamer was shirtless, so he came to the location, but is now disappointed and questions why he would be 'that pink'.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798175860
+    },
+    {
+      "id": "CoyPoisedFinchPrimeMe-KgVtdEZAQTvdWKvw",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer walks through a building, finds a photo developing station, and then enters a glowing blue doorway.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798175989
+    },
+    {
+      "id": "AdventurousDiligentKaleSeemsGood-XVD-Ccmwnc7x3bat",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is talking to a viewer named Ali about a driving situation where the vehicle's camera view is obstructed. He explains that even if it were a big truck, the same issue would occur.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798176125
+    },
+    {
+      "id": "UnusualEnticingBeeWow-J67BMhQ3pwXEUWBp",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer navigates a room with chairs and a desk, then enters a control room where a person in a hazmat suit is at a computer. He reacts with shock and shouts as he sees the person.",
+      "payoff": "The streamer screams in shock as he sees a person in a hazmat suit at a computer.",
+      "why_not": "",
+      "title": "CaseOh screams when he sees a person in a hazmat suit at a computer",
+      "at_time": 1798176506
+    },
+    {
+      "id": "BoringTardyTireAllenHuhu-FfOAvfWcVDtGdFP_",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is talking about how ridiculous it is to play chess on Christmas. He describes a scenario where someone brings out a chessboard during a Christmas gathering, causing him to immediately le",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798176749
     }
   ]
 }
