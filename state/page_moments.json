@@ -1,56 +1,6 @@
 {
   "moments": [
     {
-      "id": "EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character enters a diner, then walks out and runs down a road. He is seen running past a man who is on the ground.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798117884
-    },
-    {
-      "id": "RespectfulAffluentPotatoMVGame-7zv-VTInmXQiDFBx",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character climbs a ladder to a rooftop, opens a parachute, and jumps. He lands on a train track and dies.",
-      "payoff": "The character dies after parachuting onto a train track.",
-      "why_not": "",
-      "title": "Vinesauce jumps from a rooftop and dies after landing on train tracks",
-      "at_time": 1798118430
-    },
-    {
-      "id": "AliveFunKimchi4Head-LuvysrYMg0m2nqdM",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character is doing strength training on a beach. Another character approaches and they have a conversation about catfishing.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798123209
-    },
-    {
-      "id": "GenerousBigDinosaurTBTacoLeft-uGwtYNuleVnidXmp",
-      "ok": false,
-      "score": 7.5,
-      "what": "The player opens a notification from 'GeorgeSquirrel' showing an image. The image is a blurry, low-quality photo of a man on a gym machine laughing. The streamer reacts with visible amusement.",
-      "payoff": "A blurry, low-quality photo of a man on a gym machine laughing, which the streamer finds too funny.",
-      "why_not": "other game or a menu",
-      "title": "",
-      "at_time": 1798123431
-    },
-    {
-      "id": "ProductiveGoldenMallardWoofer-CVsstAME9TLFhH1y",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman in a revealing outfit is in a dimly lit room. She walks down a long, brightly lit hallway, then stops at a door.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798123560
-    },
-    {
       "id": "WildSpikyAmazonLitFam-tJbvuVTuU7O6yQUB",
       "ok": false,
       "score": 8.5,
@@ -2999,6 +2949,56 @@
       "why_not": "no payoff, only talked about, needs the full video, too weak",
       "title": "",
       "at_time": 1798324138
+    },
+    {
+      "id": "FurtiveFlirtyLapwingUWot-ZG3i8fEKEAq_gZ-7",
+      "ok": true,
+      "score": 9.0,
+      "what": "A player walks into a room and is suddenly attacked by a tiger that spawns on top of them. The player is killed and the screen shows 'wasted'.",
+      "payoff": "A tiger spawns on top of the player and kills them, with 'wasted' appearing on screen.",
+      "why_not": "",
+      "title": "A tiger spawned on top of the player and killed them",
+      "at_time": 1798324163
+    },
+    {
+      "id": "ProtectiveTenderCroissantDoubleRainbow-TYxD_22a7rk6oi5Z",
+      "ok": false,
+      "score": 2.5,
+      "what": "A man is in a dimly lit strip club with a dancer. He interacts with her, and she expresses surprise and amusement at his actions.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798324531
+    },
+    {
+      "id": "BumblingBusySkirretTakeNRG-W0X1Gh3bg_MRM-zM",
+      "ok": false,
+      "score": 2.0,
+      "what": "A woman is sitting on a couch talking to the camera. She gestures and says she's going for something.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798324961
+    },
+    {
+      "id": "DeafImportantTardigradeKappaClaus-DkFgHgd2-prfqYf8",
+      "ok": false,
+      "score": 1.5,
+      "what": "An anime-style character speaks directly to the camera, talking about panicking, leaving, and studying a stream. She expresses uncertainty and ends by saying she should use her free will.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798325136
+    },
+    {
+      "id": "ThankfulGlamorousPorcupineStinkyCheese-mG6z5SN26KFLhwS9",
+      "ok": false,
+      "score": 2.0,
+      "what": "The streamer is navigating the GTA 6 map, expressing frustration and fear about the game. They mention spending $100 on it and feeling overwhelmed.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798325375
     }
   ]
 }
