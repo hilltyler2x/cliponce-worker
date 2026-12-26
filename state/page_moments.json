@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "BitterSourPicklesTF2John-PuyH_kKGLDXEoNiQ",
-      "ok": true,
-      "score": 7.0,
-      "what": "A player rides a scooter on a highway and crashes into a van, ejecting the driver. The player then gets up and walks away.",
-      "payoff": "The player crashes into a van and ejects the driver, who lands on the ground.",
-      "why_not": "",
-      "title": "The player crashes into a van and ejects the driver",
-      "at_time": 1798047542
-    },
-    {
-      "id": "FlirtyBlightedAppleAMPTropPunch-jJstrkyUa36hSLdo",
-      "ok": true,
-      "score": 7.0,
-      "what": "A man in a pink shirt punches a woman, then runs after her on a scooter down a busy street. He crashes into a car and continues running.",
-      "payoff": "The man crashes his scooter into a car.",
-      "why_not": "",
-      "title": "The man crashes his scooter into a car",
-      "at_time": 1798051775
-    },
-    {
       "id": "EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
       "ok": false,
       "score": 1.5,
@@ -2999,6 +2979,26 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798318681
+    },
+    {
+      "id": "HeadstrongBoxyCasettePermaSmug-W7H6I7tQuF8freOS",
+      "ok": false,
+      "score": 5.5,
+      "what": "The streamer plays a chess game and explains a move that leads to a forced stalemate. He reacts with surprise and frustration when the game ends in a draw.",
+      "payoff": "The streamer's shocked face as the game ends in a draw after his planned move leads to a stalemate.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798323890
+    },
+    {
+      "id": "SourGeniusSalsifyFreakinStinkin-f2p3ZUVaBDhVb5R1",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer recounts a story about a friend who vanished after playing Minecraft together. He describes how the friend went offline during a game and never returned, even after days of waiting.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798324138
     }
   ]
 }
