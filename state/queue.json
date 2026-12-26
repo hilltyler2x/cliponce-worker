@@ -9781,9 +9781,12 @@
     "made_at": 1798239688,
     "fresh": true,
     "hook": "CAR FLIPS AND LANDS UPSIDE DOWN",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18023709497977243"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_DizzyKitten_AdorableTardyMoonPJS_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_DizzyKitten_AdorableTardyMoonPJS_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_DizzyKitten_AdorableTardyMoonPJS_out.mp4",
+    "sha1": "f86485af9c9838d5ef8d322798342cbbfd2daee5"
   },
   {
     "id": "2026-12-07_tw_caseoh__v2948595916_1539_630ea7",
