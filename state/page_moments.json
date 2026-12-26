@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "AggressiveTiredAuberginePJSugar-nS2zXoJFylX30Oty",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player is driving a car at night and crashes into a parked vehicle, causing a large explosion and the player's character to be killed.",
-      "payoff": "The player's character is killed and the word 'wasted' appears on screen.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798046569
-    },
-    {
-      "id": "ElatedInspiringAsparagusNerfRedBlaster--Epd_RNf1J5VXpT2",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player drives a pickup truck and intentionally crashes into a parked sports car, then gets out and punches the driver. The driver is thrown out of the car and lands on the road.",
-      "payoff": "The driver is violently thrown out of the car and lands on the road after being punched.",
-      "why_not": "not really visible, needs explaining",
-      "title": "",
-      "at_time": 1798046903
-    },
-    {
-      "id": "ObeseExquisiteMarrowWoofer-0NlQFXRS3-2garfy",
-      "ok": false,
-      "score": 1.5,
-      "what": "Two people are sitting by a campfire at night near a lake with tents. They are talking while the streamer's chat scrolls on the right.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798047104
-    },
-    {
       "id": "BitterSourPicklesTF2John-PuyH_kKGLDXEoNiQ",
       "ok": true,
       "score": 7.0,
@@ -2999,6 +2969,36 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
       "title": "",
       "at_time": 1798312440
+    },
+    {
+      "id": "PiercingGenerousChickenRiPepperonis-WM5c-VwQd12GF3Lo",
+      "ok": false,
+      "score": 2.5,
+      "what": "A woman in a sparkly dress and sunglasses enters a room, then crawls onto a bed. She looks at the camera and says 'banned?' while holding up her hand.",
+      "payoff": "none",
+      "why_not": "no payoff, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798318381
+    },
+    {
+      "id": "CarefulRamshackleCobraRickroll-v9zkI2zY5SfMwIBe",
+      "ok": false,
+      "score": 2.0,
+      "what": "A woman in a white top and grey skirt is in a cluttered warehouse. She turns to see a man in a red shirt running past her. She reacts with surprise and then walks away.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798318524
+    },
+    {
+      "id": "UglyWanderingSpindleRedCoat-iIMtWvRYMMtWuZ7O",
+      "ok": false,
+      "score": 2.0,
+      "what": "A woman explains she used to think boys were 'freaks' because she had no male relatives to look up to. She reveals she once believed boys liked 'booby' because of stress, a belief she held until age 1",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798318681
     }
   ]
 }
