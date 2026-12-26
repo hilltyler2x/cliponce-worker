@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj",
-      "ok": true,
-      "score": 8.5,
-      "what": "The player flies a small plane through a forested area. The plane crashes into trees and lands upside down on a dirt road.",
-      "payoff": "The plane crashes and lands upside down on a dirt road.",
-      "why_not": "",
-      "title": "The plane crashes and lands upside down on a dirt road",
-      "at_time": 1797974136
-    },
-    {
-      "id": "CoweringScaryBadgerDoritosChip-16C6XRLcTIcvzyfT",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman in a yoga class stands up and starts talking about her son being a 'cougar fan' and paying for tickets. Another woman in the class reacts with shock and calls her a 'peach bitch'.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1797974524
-    },
-    {
       "id": "IgnorantVastJuiceKlappa-3FJAuAXBElMjjhj2",
       "ok": true,
       "score": 8.5,
@@ -2999,6 +2979,26 @@
       "why_not": "",
       "title": "The fox tells the raccoon he's adorable and blames him if the gun jams",
       "at_time": 1798261256
+    },
+    {
+      "id": "SavageWildSmoothieCharlietheUnicorn-TjbsSxZVd2s_jOb7",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character interacts with a cat in a dark alley. The player character says 'Got green eyes' and 'you're not zombies' while the cat is nearby.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798264235
+    },
+    {
+      "id": "PlainDarlingPidgeonTwitchRaid-9xQ-ZsYAcn5FNJ_4",
+      "ok": false,
+      "score": 4.0,
+      "what": "A character enters a bathroom, puts a bike inside, and then tries to turn on a light switch. The light doesn't turn on, and the character is left in darkness.",
+      "payoff": "The character turns on the light switch, but the room remains dark.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798264406
     }
   ]
 }
