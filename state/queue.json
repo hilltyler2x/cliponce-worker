@@ -1,34 +1,5 @@
 [
   {
-    "id": "2026-12-15_tw_hillty1er_v2943424733_9556_3e0e2f",
-    "video_id": "2943424733",
-    "source": "https://www.twitch.tv/videos/2943424733",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 9550.0,
-    "end": 9588.0,
-    "kind": "Insane moment",
-    "score": 0,
-    "why": "Past stream: big reaction (8.19x louder than usual)",
-    "caption": "Hillty1er on a chaotic day in the game 🎮\nHillty1er reacts live on stream\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "Hillty1er on a chaotic day in the game",
-    "desc": "Hillty1er reacts live on stream",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-15",
-    "made_at": 1797293407,
-    "fresh": false,
-    "hook": "WATCH THE REACTION",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_hillty1er_v2943424733_9556_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_hillty1er_v2943424733_9556_3e0e2f.mp4",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "video_id": "2967033049",
     "source": "https://www.twitch.tv/videos/2967033049",
     "creator": "Jynxzi",
@@ -9864,5 +9835,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Arekkz-Gaming_55d5555df6_cover.jpg"
+  },
+  {
+    "id": "2026-12-26_pc_Hazardous-HDTV_2e665c028f",
+    "creator": "Hazardous HDTV",
+    "handle": "@HazardousHDTV",
+    "kind": "Easter egg",
+    "source": "15 Things I Wish I Knew Sooner in GTA 6 (300 Hours)",
+    "caption": "Take a look at this in GTA 6 🥚 Found by Hazardous HDTV 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Hazardous HDTV found what?",
+    "hook": "Hazardous HDTV found what?",
+    "namehook": true,
+    "sha1": "2e665c028f0ecdc10325aba8e85651ecdc115625",
+    "from_pc": true,
+    "created": "2026-12-26",
+    "needs_watch": true,
+    "made_at": 1798297942,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Hazardous-HDTV_2e665c028f.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Hazardous-HDTV_2e665c028f_cover.jpg"
   }
 ]
