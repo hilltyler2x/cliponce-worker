@@ -9171,14 +9171,17 @@
     "sha1": "2e665c028f0ecdc10325aba8e85651ecdc115625",
     "from_pc": true,
     "created": "2026-12-26",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798297942,
-    "why": "Picked on the PC",
+    "why": "Held: needs the full video",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Hazardous-HDTV_2e665c028f.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Hazardous-HDTV_2e665c028f_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Hazardous-HDTV_2e665c028f_cover.jpg",
+    "watch_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "video_id": "2965527003",
