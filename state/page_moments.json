@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "TemperedImpossibleFlyUncleNox-LSVKWaDGI6fP_Fxq",
-      "ok": false,
-      "score": 5.0,
-      "what": "The player drives a golf cart on a beach, then gets out and walks toward a dead animal. The player approaches the animal and a 'PICK UP' prompt appears.",
-      "payoff": "The player finds a dead animal on the beach and can pick it up.",
-      "why_not": "nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798043674
-    },
-    {
       "id": "SingleCaringHippoTheTarFu-TvOWhuDRWW81soCP",
       "ok": false,
       "score": 2.5,
@@ -2999,6 +2989,16 @@
       "why_not": "",
       "title": "The player crashes into a gate and dies, then falls from a height",
       "at_time": 1798302752
+    },
+    {
+      "id": "ClumsyClumsyStrawberryOneHand-eCe7nz4WjUbZXfLm",
+      "ok": false,
+      "score": 2.0,
+      "what": "A streamer is reacting with frustration and confusion to a chat message. She repeatedly asks 'what am I?' and 'know you are' while gesturing and covering her face, clearly flustered by the interaction",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798304031
     }
   ]
 }
