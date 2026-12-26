@@ -11,5 +11,5 @@ for k, q in enumerate(todo):
     f = pathlib.Path("c.mp4"); subprocess.run(["curl", "-sSfL", "-o", str(f), q["url"]], check=True)
     s = time.time(); v = {"what_happens": q["reason"]["proof"], "payoff": q["why"].rsplit(" (", 1)[0]}
     no = page_judge.special(f, seconds(f), transcribe(f), v)
-    print("SP", json.dumps({"id": q["id"], "title": q["title"], "no": no, "named": page_judge.named(q["title"], q["creator"]), "sec": round(time.time() - s), **v["special"]}), flush=True)
+    print("SP", json.dumps({"id": q["id"], "title": q["title"], "no": no, "sec": round(time.time() - s), **v["special"]}), flush=True)
 judge.stop()

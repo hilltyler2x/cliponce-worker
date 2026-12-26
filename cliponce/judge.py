@@ -51,13 +51,14 @@ def stop():
 
 
 def frames(video, length, n=10, width=512, a=0.0, b=None):
-    """n evenly spaced frames of [a, b] as (second, base64 jpeg)."""
+    """n evenly spaced frames of [a, b] as (second, base64 jpeg). Finished upright clips are kept small too: at full
+    width they are three times the pixels, and 12 of them took the model over 15 minutes."""
     out, b = [], length if b is None else b
     with tempfile.TemporaryDirectory() as d:
         for i in range(n):
             p, t = Path(d) / f"{i}.jpg", a + (b - a) * (i + .5) / n
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1",
-                            "-vf", f"scale={width}:-2", "-q:v", "4", str(p)])
+                            "-vf", f"scale='if(gt(iw,ih),{width},-2)':'if(gt(iw,ih),-2,640)'", "-q:v", "4", str(p)])
             if p.exists():
                 out.append((t, base64.b64encode(p.read_bytes()).decode()))
     return out

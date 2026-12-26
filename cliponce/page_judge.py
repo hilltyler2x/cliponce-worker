@@ -115,7 +115,7 @@ first_second and last_second: where a clip has to start and end so the lead-up a
 def special(video, length, cues, v):
     """Why this clip is NOT worth posting on the GTA page, or "" when it stands out from everyday crashes and deaths."""
     judge.start()
-    c = ask(_pics(video, length, n=12) + [{"type": "text", "text": f"""This is a short GTA 6 clip, frames in order. In this game cars crash, flip and explode and characters die, fall, fight and get shot every minute. The page has already shown hundreds of those, and viewers complain that they are a waste of time.
+    c = ask(_pics(video, length, n=10) + [{"type": "text", "text": f"""This is a short GTA 6 clip, frames in order. In this game cars crash, flip and explode and characters die, fall, fight and get shot every minute. The page has already shown hundreds of those, and viewers complain that they are a waste of time.
 What was noted about it: {v['what_happens']} Payoff: {v['payoff']}
 Words said (streamer and game mixed):
 {transcript(cues)}
@@ -131,16 +131,6 @@ stranger_laughs_or_gasps 0-10: 3 a normal crash or death, 5 a slightly odd one, 
                            ("seen a hundred times", c["same_as_a_hundred_other_clips"]),
                            ("nobody would share it", c["stranger_laughs_or_gasps"] < CONFIG.get("page_min_special", 7))) if bad]
     return ", ".join(no)
-
-
-def named(text, name, limit=95):
-    """The streamer's plain name instead of "the player", so a viewer sees whose stream it is in the title itself."""
-    if name.lower() in text.lower():
-        return text
-    out = re.sub(r"\b(the|a) (player character|player|streamer)\b", name, text, count=1, flags=re.I)
-    if out == text:
-        out = f"{text} on {name}'s stream"
-    return out if len(out) <= limit else text
 
 
 def title(video, length, cues, v, name, recent=(), who=None, disliked=()):

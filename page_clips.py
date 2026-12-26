@@ -66,6 +66,9 @@ def look(f, length, creator, queue, report, cid):
         return {"ok": False, "why_not": "adult or unsafe talk", "score": 0, "what_happens": "", "payoff": ""}, cues, None
     who, mine = page_judge.streamer(thumb.pretty_name(creator)) if BRAND else None, BRAND["id"] if BRAND else "default"
     v = page_judge.watch(f, length, cues, who, dislikes.bad_picks(mine))
+    if v["ok"] and not BRAND:  # "What a waste of a video" (a viewer, 2026-12-26): a plain crash or death is not enough
+        v["why_not"] = page_judge.special(f, length, cues, v)
+        v["ok"] = not v["why_not"]
     t = page_judge.title(f, length, cues, v, thumb.pretty_name(creator), recent(queue), who, dislikes.bad_titles(mine)) if v["ok"] else None
     if v["ok"] and not t:
         v.update(ok=False, why_not="no true title")
@@ -109,6 +112,30 @@ def face_check(queue):
     keep(queue)
 
 
+def recheck_waiting(queue):
+    """Clips of the GTA page that passed before page_judge.special existed and still have somewhere to post: same bar.
+    Held, never deleted. What is already posted stays up."""
+    for q in queue:
+        st = q.get("posted") or {}
+        if BRAND or not (main_page(q) and q.get("picked_by") == "judge" and q.get("url")) or q.get("held") or q.get("special_checked") \
+                or time.time() - float(q.get("made_at") or 0) > 4 * 86400:
+            continue
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "c.mp4"
+            try:
+                run(["curl", "-sSL", "--fail", "-o", str(f), q["url"]], timeout=600)
+                v = {"what_happens": (q.get("reason") or {}).get("proof") or q.get("title") or "", "payoff": str(q.get("why") or "").rsplit(" (", 1)[0]}
+                no = page_judge.special(f, seconds(f), transcribe(f), v)
+            except Exception as e:
+                log("recheck failed", q["id"], str(e)[-150:])
+                continue
+        q["special_checked"] = True
+        if no:
+            q.update(held=True, why=f"Held: {no}"[:160])
+        log("recheck", q["id"], "held: " + no if no else "stays", "|", list(st))
+        keep(queue)
+
+
 def hold_old_picks(queue):
     """A streamer brand's clips from the old picker that have not gone out anywhere: held, then made again here."""
     n, out = 0, {v.get("id") for v in load("posted_ledger.json", {}).values()}  # the PC's posts are only in the ledger
@@ -139,7 +166,7 @@ def watch_waiting(queue, report):
                     q.update(needs_watch=False, watch_checked=True, held=True, why="Held: could not be watched")
                 keep(queue)
                 continue
-        q.update(needs_watch=False, watch_checked=True, picked_by="judge", why=(f"{v['payoff']} ({v['score']}/10)" if v["ok"] else f"Held: {v['why_not']}")[:160])
+        q.update(needs_watch=False, watch_checked=True, special_checked=True, picked_by="judge", why=(f"{v['payoff']} ({v['score']}/10)" if v["ok"] else f"Held: {v['why_not']}")[:160])
         if v["ok"]:
             q.update(title=t["title"][:95], desc=t["take"], caption=caption(t, thumb.pretty_name(q.get("creator") or ""), q.get("game") or ""))
         else:
@@ -261,7 +288,7 @@ def new_clips(queue, seen, report, end):
         meta = {"id": name, "video_id": c.get("video_id"), "source": url, "creator": who, "handle": who.replace(" ", ""), "start": start,
                 "end": start + length, "kind": "Highlight", "score": c.get("view_count"), "why": f"{v['payoff']} ({v['score']}/10)"[:160],
                 "reason": {"type": "judge", "kind": "Highlight", "proof": v["what_happens"][:150], "score": v["score"]}, "picked_by": "judge",
-                "watch_checked": True, "face_checked": True, "panel_checked": True, "caption": caption(t, f"{pname} (twitch.tv/{who.replace(' ', '').lower()})", cgame),
+                "watch_checked": True, "special_checked": True, "face_checked": True, "panel_checked": True, "caption": caption(t, f"{pname} (twitch.tv/{who.replace(' ', '').lower()})", cgame),
                 "title": t["title"][:95],
                 "desc": t["take"], "headline_by": "judge", "namehook": True, "created": today(), "made_at": int(time.time()), "fresh": True,
                 "hook": t["hook"], "posted": {}, **({"brand": BRAND["id"], "game": cgame} if BRAND else {})}
@@ -396,6 +423,7 @@ def main():
         if BRAND:
             hold_old_picks(queue)
         face_check(queue)
+        recheck_waiting(queue)
         rerender_waiting(queue, end)
         if BRAND:
             remake(queue, report["moments"], end)
