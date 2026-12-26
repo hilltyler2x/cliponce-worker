@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "BlightedHilariousHabaneroRuleFive-iYuzPGOUPcnG29zF",
-      "ok": false,
-      "score": 2.5,
-      "what": "Two characters walk down a street at night, then stop to talk and share a brief, awkward kiss before parting ways.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798038931
-    },
-    {
       "id": "AmorphousPlacidFrogSmoocherZ-xDg36MaV8iEUW9kJ",
       "ok": false,
       "score": 2.5,
@@ -2999,6 +2989,16 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798272971
+    },
+    {
+      "id": "InexpensiveSecretiveNewtVoteNay-rrbEd5-waohTXmlu",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer types 'bear Bob' into a game prompt asking for a toy name. He then gets a 'NOTHING LANDED' error message after typing 'bob the'.",
+      "payoff": "The streamer screams in frustration after the game rejects his 'bear Bob' input.",
+      "why_not": "other game or a menu",
+      "title": "",
+      "at_time": 1798275348
     }
   ]
 }
