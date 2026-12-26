@@ -9839,9 +9839,12 @@
     "made_at": 1798261374,
     "fresh": true,
     "hook": "FOX SAYS RACCOON IS ADORABLE",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18036997970680994"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_salmmus_PuzzledBlithePudding_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_salmmus_PuzzledBlithePudding_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_salmmus_PuzzledBlithePudding_out.mp4",
+    "sha1": "1658708fbfe02cf20ffe7d7ce4c23f4299138dbc"
   },
   {
     "id": "2026-12-11_tw_caseoh__v2953496345_7186_630ea7",
