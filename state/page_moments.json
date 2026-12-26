@@ -1,46 +1,6 @@
 {
   "moments": [
     {
-      "id": "TsundereUnsightlyHerringTheRinger-e5E9RaT_GFyo9fx0",
-      "ok": true,
-      "score": 7.5,
-      "what": "A character walks toward a railroad crossing at night. The crossing lights turn red, but the character doesn't stop and continues walking.",
-      "payoff": "The character walks right through the active railroad crossing lights.",
-      "why_not": "",
-      "title": "The character walks straight through the active railroad crossing lights",
-      "at_time": 1798031830
-    },
-    {
-      "id": "PluckyCoyFlyTinyFace-n5rNf6PcdcfRBBsa",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman walks down a hallway and enters a room where a man is standing. They stand facing each other, talking.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798038516
-    },
-    {
-      "id": "BlatantPunchyDonutAliens-RYnPQMQjY_nwpkZD",
-      "ok": false,
-      "score": 0.0,
-      "what": "A streamer with red hair sits in a chair, talking into a microphone while a chat window is visible on screen. She announces she is about to make a clip for viewers who can't watch live.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798038635
-    },
-    {
-      "id": "OpenHelpfulHedgehogGingerPower-ZpGj3eByxGW6qHJi",
-      "ok": false,
-      "score": 5.5,
-      "what": "The player fails a mission, and the screen shows 'Failed' with a message about the cartel being alerted. The player then drives a car to find a target named Nicole, and after a short drive, the car cr",
-      "payoff": "The car crashes into a curb.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798038770
-    },
-    {
       "id": "BlightedHilariousHabaneroRuleFive-iYuzPGOUPcnG29zF",
       "ok": false,
       "score": 2.5,
@@ -2999,6 +2959,46 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798264786
+    },
+    {
+      "id": "BreakableEncouragingDaikonHeyGirl-55BACK7GrK4Gsb4-",
+      "ok": false,
+      "score": 5.0,
+      "what": "A character is shown in a red-lit room, then moves to a balcony. The player takes a photo of the character from outside, and the character is seen on a monitor inside the room.",
+      "payoff": "The player takes a photo of the character from outside, and the character is seen on a monitor inside the room.",
+      "why_not": "nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798271664
+    },
+    {
+      "id": "FairFlirtyFriseeYee-MSsKr5nnxSjUGrFD",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player is on a yacht with locals who are annoyed. The player tries to pick up a man, but the man falls overboard and the player struggles to get him back on the boat.",
+      "payoff": "The player accidentally drops a man overboard and has to struggle to retrieve him.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798271990
+    },
+    {
+      "id": "CleverSmokyMangoKlappa-fA7-9EOzjZkeKtqd",
+      "ok": false,
+      "score": 7.0,
+      "what": "A player dives underwater and finds a Christmas-themed boat. They surface and find the boat is empty, then try to use a weapon to get back in.",
+      "payoff": "The player finds a giant inflatable snowman on the boat and tries to use a weapon on it.",
+      "why_not": "needs explaining",
+      "title": "",
+      "at_time": 1798272656
+    },
+    {
+      "id": "DrabUgliestSkunkSwiftRage-ftgtC9aGV4J4gGBf",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player is in the robbery menu, planning to rob Vicki's boss at Delights. The player is hungry and mentions being hungry.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798272971
     }
   ]
 }
