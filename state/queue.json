@@ -9146,14 +9146,17 @@
     "sha1": "55d5555df6b55ef2268c2ff2820f1120fadec47f",
     "from_pc": true,
     "created": "2026-12-26",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798297935,
-    "why": "Picked on the PC",
+    "why": "Held: too dark to follow",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Arekkz-Gaming_55d5555df6.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Arekkz-Gaming_55d5555df6_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Arekkz-Gaming_55d5555df6_cover.jpg",
+    "watch_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-26_pc_Hazardous-HDTV_2e665c028f",
