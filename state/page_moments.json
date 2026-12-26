@@ -1,66 +1,6 @@
 {
   "moments": [
     {
-      "id": "CuriousHealthyAyeayeJKanStyle-uD14lhpVUL9KO0zk",
-      "ok": false,
-      "score": 4.0,
-      "what": "A character walks toward a burning car. The character opens their inventory and expresses frustration about the game destroying them.",
-      "payoff": "A car is on fire on the street.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1797958588
-    },
-    {
-      "id": "ProudHomelyPuddingThunBeast-Tlz0y_17QJqsjJSt",
-      "ok": true,
-      "score": 7.0,
-      "what": "A player character opens a car door for a woman named Lucia. The woman then gets into the car, but the player character is suddenly knocked down by a truck that drives past. The player character lies ",
-      "payoff": "The player character is knocked down by a truck while trying to help Lucia into the car.",
-      "why_not": "",
-      "title": "A truck hits the player character while they're on the ground",
-      "at_time": 1797959382
-    },
-    {
-      "id": "ObedientEasyOrcaBCWarrior-Mn2Sjqzz5w8rjT7k",
-      "ok": false,
-      "score": 2.5,
-      "what": "Two people are kissing on a couch. The man then stands up and walks away as the woman follows him.",
-      "payoff": "none",
-      "why_not": "no payoff, needs the full video, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1797964984
-    },
-    {
-      "id": "ConcernedCalmIguanaAliens-jd3PZ1pBRYX5D7C6",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character in a dimly lit room with red lighting interacts with another person. The interaction escalates into a physical struggle involving a bed, with one person being slammed down.",
-      "payoff": "A character is slammed down onto a bed during a physical struggle.",
-      "why_not": "nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1797965334
-    },
-    {
-      "id": "BumblingDarkBorkMrDestructoid-3rbZf63PnW-vUisS",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character is filling gas at a pump. The gas nozzle is suddenly ejected, causing an explosion that kills the character.",
-      "payoff": "The character is killed by an explosion after the gas nozzle is ejected.",
-      "why_not": "",
-      "title": "The gas nozzle exploded and killed the character",
-      "at_time": 1797966119
-    },
-    {
-      "id": "FurryIntelligentCoffeeSeemsGood-Pd8SjCM8eOvDWw5b",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman in a revealing black outfit and headphones sits in a dimly lit room, talking to the camera. She gestures with her hands while speaking.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1797966648
-    },
-    {
       "id": "WiseBlushingBisonPermaSmug-2H6-qNZ-uhhflT8S",
       "ok": false,
       "score": 2.5,
@@ -2999,6 +2939,66 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798252133
+    },
+    {
+      "id": "ScaryWittyNeanderthalPRChase-HCC9a4A1VpCAhybm",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer opens a Christmas present to reveal a creepy, face-like plush worm. He reacts with shock and laughter.",
+      "payoff": "The streamer screams and laughs hysterically at the bizarre plush toy.",
+      "why_not": "",
+      "title": "Streamer screams at creepy worm plush toy",
+      "at_time": 1798255397
+    },
+    {
+      "id": "VenomousCuteSamosaDancingBaby-CSgpqq3M7PB6yR2h",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer answers a trivia question about a US state with an ocean coastline. He types 'New Hampshire' and gets a 'ONE IN A KRILLION' rare reward.",
+      "payoff": "The screen displays 'ONE IN A KRILLION' for 'New Hampshire' with +150 PTS and a 1,000x multiplier.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798255571
+    },
+    {
+      "id": "LaconicVictoriousCoffeeCharlieBitMe-32x6_NQJBxW2CdJr",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer makes a bold chess move sacrificing a piece. He reacts with shock and then bursts into laughter and excitement as he realizes how brilliant the move was.",
+      "payoff": "The streamer laughs hysterically after making a brilliant sacrificial move.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798255790
+    },
+    {
+      "id": "PerfectTenuousSnakeKappaWealth-Mi7c5ayGwFF7s_Jw",
+      "ok": false,
+      "score": 4.0,
+      "what": "The streamer plays Fortnite, runs into a building, and gets shot by an enemy. The game then crashes, and the streamer is disconnected. He returns to the Twitch homepage.",
+      "payoff": "The game crashes and the streamer is disconnected.",
+      "why_not": "needs the full video, too weak",
+      "title": "",
+      "at_time": 1798255916
+    },
+    {
+      "id": "ThirstyAmazonianTrayImGlitch-MvqW3mi55oDiTigF",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer asks viewers to make him not red and why he's tiny. He then asks if they want a Christmas bonus, and a viewer responds with 'Yeah, this dude'.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798256040
+    },
+    {
+      "id": "WrongColdDaikonOSfrog-wFNFJPQeEWApvx0v",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer plays a flag identification game, selecting answers and reacting to his own mistakes. He gets a question wrong and says 'Barundo' for a country that doesn't exist.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798256153
     }
   ]
 }
