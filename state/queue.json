@@ -1,37 +1,5 @@
 [
   {
-    "id": "2026-12-11_tw_caseoh__v2953496345_7186_630ea7",
-    "video_id": "2953496345",
-    "source": "https://www.twitch.tv/videos/2953496345",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 7180.0,
-    "end": 7206.1,
-    "kind": "Insane moment",
-    "score": 263,
-    "why": "Past stream: 263 views on a viewer clip",
-    "caption": "CaseOh had one of those moments in GTA 6 🎮\nA moment from CaseOh's GTA 6 stream that escalated quickly\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh had one of those moments in GTA 6",
-    "desc": "A moment from CaseOh's GTA 6 stream that escalated quickly",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-11",
-    "made_at": 1796950380,
-    "fresh": false,
-    "hook": "IT ONLY GOT WORSE",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-11/2026-12-11_tw_caseoh__v2953496345_7186_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-11/2026-12-11_tw_caseoh__v2953496345_7186_630ea7.mp4",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-24_tw_PaigeTheWitch_AmericanPoorHamPanic",
     "video_id": "2967218956",
     "source": "https://www.twitch.tv/videos/2967218956",
@@ -9877,5 +9845,39 @@
     "namehook": true,
     "held": true,
     "remake": false
+  },
+  {
+    "id": "2026-12-26_tw_salmmus_PuzzledBlithePudding",
+    "video_id": "2967535231",
+    "source": "https://www.twitch.tv/videos/2967535231",
+    "creator": "salmmus",
+    "handle": "salmmus",
+    "start": 5055.7,
+    "end": 5067.7,
+    "kind": "Highlight",
+    "score": 341,
+    "why": "The fox character says the raccoon is 'adorable' and that if the gun jams while trying to 'clip a pig,' it's the raccoon's fault. (8.0/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "Two anthropomorphic animal characters are in a van. One, a fox, is holding a gun and talking to the other, a raccoon, who is trying to take the gun. T",
+      "score": 8.0
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "The fox tells the raccoon he's adorable and blames him if the gun jams\nThe fox is basically saying 'you're cute, but don't touch my weapon.'\n🎥 Credit: Salmmus (twitch.tv/salmmus)\n#GTA6 #GTAVI #Gaming",
+    "title": "The fox tells the raccoon he's adorable and blames him if the gun jams",
+    "desc": "The fox is basically saying 'you're cute, but don't touch my weapon.'",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-26",
+    "made_at": 1798261374,
+    "fresh": true,
+    "hook": "FOX SAYS RACCOON IS ADORABLE",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_salmmus_PuzzledBlithePudding_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_salmmus_PuzzledBlithePudding_out.mp4"
   }
 ]
