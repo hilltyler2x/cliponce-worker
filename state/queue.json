@@ -1,42 +1,5 @@
 [
   {
-    "id": "2026-12-16_tw_caseoh__CoyHumbleBeaverSMOrc_630ea7",
-    "video_id": "2959157269",
-    "source": "https://www.twitch.tv/videos/2959157269",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 3058.0,
-    "end": 3100.0,
-    "kind": "Insane moment",
-    "score": 876,
-    "why": "Insane moment: viewers titled it “fallout new vegas”; 876 views on the viewer clip (20.2 h old)",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "viewers titled it “fallout new vegas”; 876 views on the viewer clip",
-      "score": 2
-    },
-    "caption": "This Just Chatting moment escalated fast 🤯\nCaseOh reacts to something nobody expected\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "This Just Chatting moment escalated fast",
-    "desc": "CaseOh reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-16",
-    "made_at": 1797379890,
-    "fresh": true,
-    "hook": "DID THAT HAPPEN?",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "Just Chatting",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__CoyHumbleBeaverSMOrc_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__CoyHumbleBeaverSMOrc_630ea7.mp4",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-16_tw_caseoh__v2959157269_1422_630ea7",
     "video_id": "2959157269",
     "source": "https://www.twitch.tv/videos/2959157269",
@@ -9884,5 +9847,39 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-15/2026-12-15_pc_TJRH_87a0779370_cover.jpg",
     "held": true,
     "popups_held": true
+  },
+  {
+    "id": "2026-12-26_tw_Emm3D_CrowdedEndearingYaki",
+    "video_id": "2968071202",
+    "source": "https://www.twitch.tv/videos/2968071202",
+    "creator": "Emm3D",
+    "handle": "Emm3D",
+    "start": 12748.9,
+    "end": 12760.9,
+    "kind": "Highlight",
+    "score": 300,
+    "why": "The player is killed by the person they just shot. (8.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "The player enters a building, selects a heavy pistol, and then shoots at a person outside the door. The person is killed, and the player is immediatel",
+      "score": 8.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "The player shoots someone and instantly gets killed by them\nShot first, died first. Classic\n🎥 Credit: Emm3D (twitch.tv/emm3d)\n#GTA6 #GTAVI #Gaming",
+    "title": "The player shoots someone and instantly gets killed by them",
+    "desc": "Shot first, died first. Classic",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-26",
+    "made_at": 1798312163,
+    "fresh": true,
+    "hook": "SHOT THEN KILLED BY SAME PERSON",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_Emm3D_CrowdedEndearingYaki_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_Emm3D_CrowdedEndearingYaki_out.mp4"
   }
 ]
