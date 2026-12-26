@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "EphemeralPlayfulBillMingLee-AUm0l1Hrs-1bckCa",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer in a pink outfit talks about her pink Ferrari. She drives the pink car through a city street.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798040015
-    },
-    {
-      "id": "SmoggyCreativeJellyfishPRChase-jaQuk310C5PiIdTA",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character is in a dimly lit room with a woman in a revealing outfit. The player character is interacting with her, and she moves around the space.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798040149
-    },
-    {
-      "id": "InterestingUnsightlyBaboonAliens-Wsf1bGUc-mfOXXmI",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer reads comments about a burger challenge. Someone mentions a 'pedophile' in a comment about a 'punch the monkey' video.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798040275
-    },
-    {
       "id": "BoldCrackyAubergineBatChest-0umqhpqDid9gP4Uf",
       "ok": false,
       "score": 8.5,
@@ -2999,6 +2969,36 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798279578
+    },
+    {
+      "id": "ModernGleamingDragonfruitTooSpicy-li8tRiQhEb7PaFuI",
+      "ok": false,
+      "score": 0.0,
+      "what": "A player is in a red-lit club with a nude woman. The player tips her and interacts with her while she moves around.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798284115
+    },
+    {
+      "id": "StylishKathishChimpanzeeTTours-9JORJpzdYUsxbaob",
+      "ok": false,
+      "score": 2.5,
+      "what": "A character is in a dressing room, looking at a mirror while wearing a revealing pink outfit. A streamer in a separate window is talking and gesturing.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798284251
+    },
+    {
+      "id": "FunnyZanyApePupper-mNnekNLSgIVKoNjS",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman is sitting in front of a camera, talking and reacting to something on screen. She smiles, laughs, and makes various facial expressions while speaking.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798284449
     }
   ]
 }
