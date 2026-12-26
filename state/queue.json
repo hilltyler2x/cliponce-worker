@@ -1,31 +1,5 @@
 [
   {
-    "id": "2026-12-14_pc_Dattrax_05903ba1b7",
-    "creator": "Dattrax",
-    "handle": "@Dattraxplays",
-    "kind": "Hack / trick",
-    "source": "I Busted 69 Myths in GTA 6!",
-    "caption": "Do this in GTA 6 right now 💡 Found by Dattrax 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
-    "title": "Dattrax did what?",
-    "hook": "Dattrax did what?",
-    "namehook": true,
-    "sha1": "05903ba1b7f007282051bfe4ec1c1d4f3f18fa0d",
-    "from_pc": true,
-    "created": "2026-12-14",
-    "made_at": 1797270067,
-    "why": "Picked on the PC",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-14/2026-12-14_pc_Dattrax_05903ba1b7.mp4",
-    "posted": {
-      "youtube": "skip",
-      "instagram": "instagram media 18141541321752208",
-      "threads": "threads post 18115057703264392",
-      "facebook": "https://www.facebook.com/reel/1650380619412803"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-14/2026-12-14_pc_Dattrax_05903ba1b7_cover.jpg",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "video_id": "2965527003",
     "source": "https://www.twitch.tv/videos/2965527003",
     "creator": "caseoh_",
@@ -9885,5 +9859,27 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-11/2026-12-11_tw_caseoh__v2953496345_7186_630ea7.mp4",
     "held": true,
     "popups_held": true
+  },
+  {
+    "id": "2026-12-26_pc_Dub-Step-Zz_1842848823",
+    "creator": "Dub Step Zz",
+    "handle": "@DubStepZz",
+    "kind": "Hack / trick",
+    "source": "GTA 6 DLSS 5 - Photorealistic Open World Graphics & Free Roam Exploration in 4K 60FPS",
+    "caption": "A GTA 6 tip to look at 💡 Found by Dub Step Zz 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Dub Step Zz can't believe this",
+    "hook": "Dub Step Zz can't believe this",
+    "namehook": true,
+    "sha1": "1842848823409598af2b33032eb73137ae177d9e",
+    "from_pc": true,
+    "created": "2026-12-26",
+    "needs_watch": true,
+    "made_at": 1798297896,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Dub-Step-Zz_1842848823.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Dub-Step-Zz_1842848823_cover.jpg"
   }
 ]
