@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "SingleCaringHippoTheTarFu-TvOWhuDRWW81soCP",
-      "ok": false,
-      "score": 2.5,
-      "what": "The player is driving a truck with a safe in the back, following a delivery route. They pass a group of bikers and then drive through a cemetery to evade pursuers.",
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798043885
-    },
-    {
       "id": "CorrectEmpathicDuckHassanChop-m1Ttk6dIJC9_j4Gv",
       "ok": false,
       "score": 8.5,
@@ -2999,6 +2989,16 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798304031
+    },
+    {
+      "id": "CarefulDepressedReindeerM4xHeh-zK-R9htb1COYO0oZ",
+      "ok": false,
+      "score": 5.5,
+      "what": "Two men walk through a store aisle. One man in a Grinch sweater reacts with surprise as a woman walks by looking at her phone.",
+      "payoff": "The man in the Grinch sweater looks shocked and says 'She got taste' after seeing the woman.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798304120
     }
   ]
 }
