@@ -9535,9 +9535,12 @@
     "made_at": 1798300261,
     "fresh": true,
     "hook": "PLAYER CRASHES INTO PICKUP TRUCK",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18094153433286285"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_Nexzou_SpicyCogentOryxHotPo_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_Nexzou_SpicyCogentOryxHotPo_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_Nexzou_SpicyCogentOryxHotPo_out.mp4",
+    "sha1": "47fb32f13fb54f4752e635be9146253fc4315e00"
   },
   {
     "id": "2026-11-19_tw_xQc_FurryLittleBunnyCool",
