@@ -48,8 +48,15 @@ def streamer(name):
 CONFIRM = _obj(what_the_frames_show=S, really_visible=B, clear_without_explaining=B, interesting_to_strangers=B, wrong_game_or_menu=B, nudity_or_sexual=B,
                first_second={"type": "integer", "minimum": 0, "maximum": 90}, last_second={"type": "integer", "minimum": 0, "maximum": 90})
 
+# A viewer on a plain car flip, 2026-12-26: "What a waste of a video". Crashes and deaths happen every minute in this
+# game, and the first two looks score nearly all of them 8.5, so a third question asks what sets this one apart.
+SPECIAL = _obj(what_led_to_it=S, twist=S, moment={"type": "string", "enum": [
+    "plain crash, flip or explosion", "plain death or fall", "plain fight or shooting", "something standing or walking around",
+    "visible game glitch", "absurd or unlucky chain of events", "funny character or animal behaviour", "skilful stunt that works",
+    "useful trick or hidden thing", "big streamer reaction"]}, same_as_a_hundred_other_clips=B, stranger_laughs_or_gasps=N)
+
 TITLE = _obj(event=S, screen_title=S, post_title=S, our_take=S, look_again=S)
-CHECK = _obj(what_is_wrong=S, title_is_true=B, says_what_happens=B)
+CHECK = _obj(what_is_wrong=S, title_is_true=B, says_what_happens=B, names_the_payoff=B)
 # Lines that fit any video say nothing about this one.
 STOCK = re.compile(r"\b(remember this|worth (knowing|remembering|watching)|wait for it|you won'?t believe|did what|did that happen|had to see|"
                    r"saw this coming|says it all|what (just )?happened|nobody (noticed|expected|knows)|missed this|watch this|this trick|"
@@ -105,6 +112,37 @@ first_second and last_second: where a clip has to start and end so the lead-up a
     return v
 
 
+def special(video, length, cues, v):
+    """Why this clip is NOT worth posting on the GTA page, or "" when it stands out from everyday crashes and deaths."""
+    judge.start()
+    c = ask(_pics(video, length, n=12) + [{"type": "text", "text": f"""This is a short GTA 6 clip, frames in order. In this game cars crash, flip and explode and characters die, fall, fight and get shot every minute. The page has already shown hundreds of those, and viewers complain that they are a waste of time.
+What was noted about it: {v['what_happens']} Payoff: {v['payoff']}
+Words said (streamer and game mixed):
+{transcript(cues)}
+Ignore headlines drawn on the video. Decide what kind of moment it really is.
+what_led_to_it: what the player was trying to do just before, one sentence.
+twist: the one detail a viewer has not seen before and would tell a friend about, or "none". "The car flips over", "it explodes", "the player dies" and "wasted" are not twists.
+moment: the kind that fits best. Pick a plain kind unless the twist is clearly visible. A crash with a normal surprised face is still a plain crash. Big streamer reaction means screaming, crying with laughter or jumping up.
+same_as_a_hundred_other_clips: true when any player could record the same thing within an hour.
+stranger_laughs_or_gasps 0-10: 3 a normal crash or death, 5 a slightly odd one, 8 people replay it and send it on."""}], SPECIAL, 500)
+    v["special"] = c
+    no = [k for k, bad in ((c["moment"], c["moment"].startswith(("plain", "something"))),
+                           ("no twist", c["twist"].strip().lower().strip(".") in ("", "none")),
+                           ("seen a hundred times", c["same_as_a_hundred_other_clips"]),
+                           ("nobody would share it", c["stranger_laughs_or_gasps"] < CONFIG.get("page_min_special", 7))) if bad]
+    return ", ".join(no)
+
+
+def named(text, name, limit=95):
+    """The streamer's plain name instead of "the player", so a viewer sees whose stream it is in the title itself."""
+    if name.lower() in text.lower():
+        return text
+    out = re.sub(r"\b(the|a) (player character|player|streamer)\b", name, text, count=1, flags=re.I)
+    if out == text:
+        out = f"{text} on {name}'s stream"
+    return out if len(out) <= limit else text
+
+
 def title(video, length, cues, v, name, recent=(), who=None, disliked=()):
     """{hook, title, take, look} that say what is in this clip, or None when no true title comes out."""
     who = who or GTA
@@ -140,8 +178,9 @@ Comment: {take}
 Replay note: {look}
 what_is_wrong: anything these claim that the frames and words do not show, or "nothing".
 title_is_true: true only when all of it really happens in the clip.
-says_what_happens: true when a stranger who reads only the titles knows what the clip shows."""}], CHECK, 400)
-        if c["title_is_true"] and c["says_what_happens"]:
+says_what_happens: true when a stranger who reads only the titles knows what the clip shows.
+names_the_payoff: true when the post title tells this: {v['payoff']} False when it only tells what came before or after."""}], CHECK, 400)
+        if c["title_is_true"] and c["says_what_happens"] and c["names_the_payoff"]:
             return {"hook": hook.upper(), "title": post, "take": take, "look": look, "by": "judge"}
         wrong = f"\nThe last try was turned down: {c['what_is_wrong'][:200]}"
         log("title turned down:", hook, "|", post, "|", c["what_is_wrong"][:150])
