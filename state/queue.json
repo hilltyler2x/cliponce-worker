@@ -9840,9 +9840,12 @@
     "made_at": 1798312163,
     "fresh": true,
     "hook": "SHOT THEN KILLED BY SAME PERSON",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18459310399121198"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_Emm3D_CrowdedEndearingYaki_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_Emm3D_CrowdedEndearingYaki_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_Emm3D_CrowdedEndearingYaki_out.mp4",
+    "sha1": "6e277d6bff95aaefcc3219fcaaae447e48b343e6"
   },
   {
     "id": "2026-12-16_tw_caseoh__CoyHumbleBeaverSMOrc_630ea7",
