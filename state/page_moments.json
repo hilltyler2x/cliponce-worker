@@ -1,66 +1,6 @@
 {
   "moments": [
     {
-      "id": "WiseBlushingBisonPermaSmug-2H6-qNZ-uhhflT8S",
-      "ok": false,
-      "score": 2.5,
-      "what": "A woman in a red bikini is in a hotel room. A man in underwear walks in and sits on the couch, then starts using his phone.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1797967002
-    },
-    {
-      "id": "FaintMagnificentHeronLitty-0goJQkkJ3QjcesuX",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is talking about finding a restaurant for a friend. They mention an Austrian restaurant, send the info, and the friend gets schnitzel with berry jam.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1797967299
-    },
-    {
-      "id": "CorrectTenaciousLemurWTRuck-swNkFzW8fIj84JZg",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character shoots someone in a room, then runs down a hallway to a door. She opens it and is immediately blown up by an explosion.",
-      "payoff": "The character is blown up by an explosion after opening a door.",
-      "why_not": "",
-      "title": "Nadia gets blown up after opening the door",
-      "at_time": 1797968067
-    },
-    {
-      "id": "BlitheFaintTardigradeTBCheesePull-VtJSfFpAYZb5kA_H",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer reacts with surprise as a character in GTA 6 walks out onto a balcony. The character then turns around and walks back inside.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1797972836
-    },
-    {
-      "id": "TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character rides a scooter while holding a gun. She then gets launched into the air and crashes through a parking garage, ending with a 'wasted' screen.",
-      "payoff": "The character is launched into the air and crashes through a parking garage, ending with a 'wasted' screen.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1797973036
-    },
-    {
-      "id": "ImportantFastBurritoPMSTwin-ZkuxxRsXUE76IPs2",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character walks up to a row of scooters, tries to jump on one, and then launches himself into the air, flying over the street. He crashes down and dies.",
-      "payoff": "The character flies high into the air after jumping on a scooter, then crashes and dies.",
-      "why_not": "",
-      "title": "The character jumps on a scooter and soars into the sky",
-      "at_time": 1797973501
-    },
-    {
       "id": "TallBoringVultureChocolateRain-smecMn2Qcp1Fz6Kj",
       "ok": true,
       "score": 8.5,
@@ -2999,6 +2939,66 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798256153
+    },
+    {
+      "id": "PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p",
+      "ok": false,
+      "score": 5.5,
+      "what": "A character stands on a rooftop holding a skateboard. He opens the inventory and selects a cap, then jumps off the roof. He lands and is immediately killed, showing 'wasted'. He walks to his car, gets",
+      "payoff": "The character dies instantly after jumping off the roof.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798258944
+    },
+    {
+      "id": "CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character in a pool is hit by a green object, causing them to violently jiggle and splash. The streamer reacts with shock and amazement at the physics.",
+      "payoff": "A character violently jiggles and splashes after being hit by a green object.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798259386
+    },
+    {
+      "id": "AlertMoralPigTBCheesePull-Vm00_0a5ALFr1uZy",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player browses tattoo options for their right arm, then switches to their left leg, showing off various designs including anime girls and robots. They briefly show a 'Man's Ruin' tattoo outline.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798259617
+    },
+    {
+      "id": "ComfortableAcceptableTermiteNotLikeThis-90p5Q5ox8kDLhvoL",
+      "ok": false,
+      "score": 8.5,
+      "what": "Two shirtless men are sitting on a bench in a backyard. One is holding a phone and talking to a third man standing nearby.",
+      "payoff": "One man is completely nude while sitting on a bench, holding a phone and talking to another man.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798259864
+    },
+    {
+      "id": "ColdbloodedMildPepperKreygasm-pz6SYADcQnE2S6Qh",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player runs down a street and gets shot, dying instantly. The streamer reacts with shock and then comments on the number of banks robbed.",
+      "payoff": "The player dies instantly after running down the street, shown by the 'wasted' screen.",
+      "why_not": "",
+      "title": "The player dies instantly after running down the street",
+      "at_time": 1798260423
+    },
+    {
+      "id": "PuzzledBlithePuddingFutureMan-8LJ92YT_xxNlr4vb",
+      "ok": true,
+      "score": 8.0,
+      "what": "Two anthropomorphic animal characters are in a van. One, a fox, is holding a gun and talking to the other, a raccoon, who is trying to take the gun. The fox says the raccoon is 'adorable' and that if ",
+      "payoff": "The fox character says the raccoon is 'adorable' and that if the gun jams while trying to 'clip a pig,' it's the raccoon",
+      "why_not": "",
+      "title": "The fox tells the raccoon he's adorable and blames him if the gun jams",
+      "at_time": 1798261256
     }
   ]
 }
