@@ -1,44 +1,5 @@
 [
   {
-    "video_id": "2965527003",
-    "source": "https://www.twitch.tv/videos/2965527003",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "game": "The Backrooms: Threshold",
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "id": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w",
-    "start": 9961.5,
-    "end": 9973.5,
-    "kind": "Highlight",
-    "picked_by": "judge",
-    "why": "CaseOh's horrified facial reaction to the monster. (8.5/10)",
-    "watch_checked": true,
-    "face_checked": true,
-    "reason": {
-      "type": "judge",
-      "kind": "Highlight",
-      "proof": "CaseOh is hiding behind a wall, watching a large, spider-like monster in a hallway. He reacts with shock and horror as the monster remains motionless.",
-      "score": 8.5
-    },
-    "caption": "CaseOh stares in horror at a giant spider monster\nThat's not cute, that's terrifying\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#TheBackroomsThreshold #Twitch #Gaming",
-    "title": "CaseOh stares in horror at a giant spider monster",
-    "desc": "That's not cute, that's terrifying",
-    "headline_by": "judge",
-    "namehook": true,
-    "hook": "CASEOH SEES GIANT SPIDER MONSTER",
-    "created": "2026-12-24",
-    "made_at": 1798140408,
-    "fresh": false,
-    "posted": {},
-    "remade_from": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7_w_out.mp4",
-    "clean_edit": true,
-    "held": true,
-    "popups_held": true,
-    "plain_edit": true
-  },
-  {
     "id": "2026-12-15_tw_hillty1er_v2943424733_9556_3e0e2f",
     "video_id": "2943424733",
     "source": "https://www.twitch.tv/videos/2943424733",
@@ -9881,5 +9842,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Dub-Step-Zz_1842848823_cover.jpg"
+  },
+  {
+    "id": "2026-12-26_pc_Arekkz-Gaming_55d5555df6",
+    "creator": "Arekkz Gaming",
+    "handle": "@ArekkzGaming",
+    "kind": "Easter egg",
+    "source": "GTA 6 - 17 Incredible Things You Didn't Know You Could Do!",
+    "caption": "What do you make of this GTA 6 find? 🥚 Found by Arekkz Gaming 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Arekkz Gaming spotted this in GTA 6",
+    "hook": "Arekkz Gaming spotted this in GTA 6",
+    "namehook": true,
+    "sha1": "55d5555df6b55ef2268c2ff2820f1120fadec47f",
+    "from_pc": true,
+    "created": "2026-12-26",
+    "needs_watch": true,
+    "made_at": 1798297935,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Arekkz-Gaming_55d5555df6.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-26/2026-12-26_pc_Arekkz-Gaming_55d5555df6_cover.jpg"
   }
 ]
