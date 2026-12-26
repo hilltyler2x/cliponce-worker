@@ -2819,6 +2819,76 @@
       "why_not": "no payoff, ordinary play, too dark to follow, too weak",
       "title": "",
       "at_time": 1798240586
+    },
+    {
+      "id": "PopularCleanPresidentSSSsss-CW-62Pn5nRDroP6v",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer types 'balenciaga' into a search bar, then searches for 'snowboard' and 'snowboard gear'. He watches a video about snowboarding and expresses his desire to learn.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798244506
+    },
+    {
+      "id": "ClearCrepuscularAnacondaDogFace-5Xir2BImWLA4j3g0",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is playing a first-person shooter game, moving through various environments including outdoor areas and indoor spaces. He is actively aiming his weapon and navigating the map.",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798244796
+    },
+    {
+      "id": "ThankfulSpeedyBoarDAESuppy-UwCoqOUTQM4MKSl5",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is jokingly asking a viewer to send him a Christmas card, but then realizes he can't receive mail or be on a mailing list. He gets confused and starts arguing with the viewer, who is name",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798245093
+    },
+    {
+      "id": "MiniatureBoxyBatBuddhaBar-Jut3WJge9I0DXvkE",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer shows off a gift he received, including a candy cane, Parrish jeans, and a Chick-fil-A gift card. He then transitions to showing off a watch and a bag on his social media, lamenting that ",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798245327
+    },
+    {
+      "id": "StupidAuspiciousBottleANELE-fMzTPxRMcADLDfbb",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is looking at a 3D model of a tennis court with a star in the middle, talking about buying the house it's on. He asks viewers if they think they should buy it, then gets shocked when he l",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798245568
+    },
+    {
+      "id": "AwkwardFineHamsterNinjaGrumpy-Hvk-mbJUabF-2dNs",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer plays a game where he must type answers to trivia questions. He correctly guesses 'The Resistance' for a Drake song and 'Komodo dragon' for a cold-blooded animal, both triggering rare rew",
+      "payoff": "The screen displays 'RARE \"Komodo dragon\"' with a glowing red dragon icon after the correct answer is typed.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798245843
+    },
+    {
+      "id": "TubularConsiderateSkunkCopyThis-zsxy_BgVQwiICbZN",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is explaining a keyboard shortcut to fix a game issue. He then asks the other player what they just did, implying something went wrong.",
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798246074
     }
   ]
 }
