@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "BoldCrackyAubergineBatChest-0umqhpqDid9gP4Uf",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character enters a jewelry store and opens a safe. After exiting, they are confronted by a man on a scooter who attacks them. The character is shot, falls to the ground, and the scooter crashes into",
-      "payoff": "The character is shot and falls to the ground, then the scooter crashes into a wall.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798040798
-    },
-    {
       "id": "OriginalBoldWombatPlanking-V7iqmi4KyjHFlzFA",
       "ok": false,
       "score": 1.5,
@@ -2999,6 +2989,16 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798284449
+    },
+    {
+      "id": "OutstandingAlertGoatFailFish-cw5pS2BqGQq7ffOa",
+      "ok": true,
+      "score": 8.5,
+      "what": "A person in a bright green furry costume is being pulled and hugged by others in a room. The person in the costume struggles and looks around as others laugh and film.",
+      "payoff": "The person in the green costume is pulled out of their costume, revealing they are wearing a yellow onesie underneath.",
+      "why_not": "",
+      "title": "The green costume was ripped off to reveal a yellow onesie underneath",
+      "at_time": 1798295387
     }
   ]
 }
