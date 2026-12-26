@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "FunnyIcyGalagoKeepo--B__oyEPjagmwpX8",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character is standing under a shower, wet and nude from behind. The camera stays still as they remain in the same position.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798042950
-    },
-    {
-      "id": "MiniatureDistinctStapleResidentSleeper-ZxCuJmHr55_GE3Sz",
-      "ok": false,
-      "score": 7.0,
-      "what": "A character in a red hoodie is kicked off a chair. A man in a black jacket sits down. A shirtless man appears and says 'It's been a long time.'",
-      "payoff": "A shirtless man appears and says 'It's been a long time.'",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798043156
-    },
-    {
-      "id": "FunnyPiercingLampKreygasm-uE9FcomvYpxNbmpO",
-      "ok": false,
-      "score": 8.0,
-      "what": "The streamer is watching an anime. The scene shifts to a snowy landscape with blood, then to a group of naked anime characters in a room.",
-      "payoff": "A group of naked anime characters are shown together.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798043376
-    },
-    {
       "id": "TemperedImpossibleFlyUncleNox-LSVKWaDGI6fP_Fxq",
       "ok": false,
       "score": 5.0,
@@ -2999,6 +2969,36 @@
       "why_not": "",
       "title": "The player crashes into a pickup truck",
       "at_time": 1798300224
+    },
+    {
+      "id": "2026-12-26_pc_Arekkz-Gaming_55d5555df6",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player enters a house using a code, finds a room with spooky music, collects jewelry and a unique knife, then shows a machine that can drain a lake.",
+      "payoff": "The player finds a unique knife with an ornate handle.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798301149
+    },
+    {
+      "id": "2026-12-26_pc_Hazardous-HDTV_2e665c028f",
+      "ok": false,
+      "score": 7.0,
+      "what": "A player walks into a motel room where two bodies lie on the floor. The player then walks to a door, opens it, and reveals a bloody scene with a hanging body. The video cuts to a clip from Scarface, t",
+      "payoff": "The player opens a door to reveal a bloody scene with a hanging body.",
+      "why_not": "needs the full video",
+      "title": "",
+      "at_time": 1798301937
+    },
+    {
+      "id": "SingleThoughtfulBottleHumbleLife-F2rrmsYu7Rhom8Ad",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player rides a bike into a lowered gate, crashes, and is killed. The camera then cuts to an aerial view of the player falling from a height.",
+      "payoff": "The player is killed and the screen says 'wasted'.",
+      "why_not": "",
+      "title": "The player crashes into a gate and dies, then falls from a height",
+      "at_time": 1798302752
     }
   ]
 }
