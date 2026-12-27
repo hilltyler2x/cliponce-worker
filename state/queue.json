@@ -9722,7 +9722,8 @@
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_Emm3D_CrowdedEndearingYaki_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_Emm3D_CrowdedEndearingYaki_out.mp4",
-    "sha1": "6e277d6bff95aaefcc3219fcaaae447e48b343e6"
+    "sha1": "6e277d6bff95aaefcc3219fcaaae447e48b343e6",
+    "special_checked": true
   },
   {
     "id": "2026-12-16_tw_caseoh__CoyHumbleBeaverSMOrc_630ea7",
