@@ -1,56 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-20_tw_caseoh__PhilanthropicCallous_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "CaseOh is talking to his audience, warning them that something spooky is about to happen. He then talks about a game he's playing, mentioning its positive reviews.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798147492
-    },
-    {
-      "id": "2026-12-23_tw_Lacy_v2966152181_1617_fd5a88",
-      "ok": false,
-      "score": 2.5,
-      "what": "Lacy drives up to a group of people outside a store. She and her friends, dressed in holiday costumes, are in the car and react with shock and excitement to the people outside.",
-      "payoff": "none",
-      "why_not": "no payoff, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798147585
-    },
-    {
-      "id": "2026-12-19_tw_caseoh__v2946779841_10177_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is paused in a game and laughs at something funny. He then asks viewers to show him how to find a specific in-game item.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798147710
-    },
-    {
-      "id": "2026-12-23_tw_Lacy_JoyousBloodyPresiden_fd5a88",
-      "ok": false,
-      "score": 5.5,
-      "what": "A young man in a green elf costume is holding a phone and talking to someone off-screen. He then hands the phone to another man dressed as Santa, who looks at it and reacts with surprise.",
-      "payoff": "Santa looks at the phone with a shocked expression.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798147762
-    },
-    {
-      "id": "2026-12-18_tw_caseoh__v2960941087_4155_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "CaseOh is talking to his audience while wearing a hoodie and headphones in a dimly lit room. He makes facial expressions and gestures as he speaks about cake and a raid.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798147935
-    },
-    {
       "id": "2026-12-18_tw_caseoh__v2960941087_6794_630ea7",
       "ok": false,
       "score": 1.5,
@@ -3046,6 +2996,61 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798403254
+    },
+    {
+      "id": "PlayfulSlickMageOptimizePrime-9ZzNZSXT1u_3IKA1",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer orders a large meal with fries and a fish filet, then asks for a McRib and an Oreo McFlurry. He is shocked when the total comes to $80.96 and realizes he forgot the Big Mac.",
+      "special": null,
+      "payoff": "The streamer's shocked face when he sees the $80.96 total.",
+      "why_not": "",
+      "title": "He saw the $80.96 total and realized he forgot the Big Mac",
+      "at_time": 1798403992
+    },
+    {
+      "id": "NastySplendidCarabeefAliens-eCVaQv5R9ZtnC8mu",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is ordering food in a car with a friend. He gets confused by the menu and ends up ordering multiple meals, including a large ten-piece chicken nugget meal and two quarter pounder meals.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798404548
+    },
+    {
+      "id": "EnergeticClumsyMuleCharlieBitMe-gnaKqYW5tQz0vaJu",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer, wearing a Santa hat and pajama pants, bends over a car's open trunk. He reacts with surprise and laughter as he realizes his pants are down.",
+      "special": null,
+      "payoff": "The streamer’s pants are down, revealing his underwear.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798404842
+    },
+    {
+      "id": "EagerPiliableKoalaPeoplesChamp-Jv4XBTNJaLAVEGml",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy is at a store checkout, talking to a cashier about not wanting to 'target' something. The cashier hands him a red box, and Lacy smiles at the camera.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798405114
+    },
+    {
+      "id": "TallAuspiciousShrimpDoubleRainbow-cAbqsjxC3D9COgFC",
+      "ok": true,
+      "score": 8.5,
+      "what": "Lacy's character runs up a steep, unstable staircase in Fortnite. She loses her footing and falls down the structure.",
+      "special": null,
+      "payoff": "Lacy's character falls down a collapsing staircase.",
+      "why_not": "",
+      "title": "Lacy's character tumbles down a collapsing staircase",
+      "at_time": 1798405729
     }
   ]
 }
