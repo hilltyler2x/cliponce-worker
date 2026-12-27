@@ -1,0 +1,36 @@
+name: Retitle posted clips
+# Posted clips of Tyler's own brands that went out with an old stock title are watched by the free local model and
+# get a title that says what is on screen (state/retitles.json; the PC renames the YouTube Shorts). Free, no Claude.
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "How long to keep watching"
+        required: false
+        default: "300"
+permissions:
+  contents: write
+concurrency:
+  group: retitle
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      EXTRA_PIP: faster-whisper numpy
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: bash .github/workflows/setup.sh
+      - run: bash .github/workflows/judge_setup.sh
+      - run: python retitle_posted.py ${{ inputs.minutes }}
+      - name: Save state
+        if: always()
+        env:
+          SYNC_ONLY: queue.json,retitles.json
+        run: python sync_state.py "retitles $(date -u +%F)"

@@ -249,6 +249,15 @@ REASON_POOL = {
               "{n} reacts to something nobody expected."),
 }
 
+# Tyler 2026-12-27 ("You shouldn't be making these mistakes still"), after "CaseOh shows a trick most people miss" went
+# out on a clip that only showed a pickup truck: words like "you can" or "how to" do not prove a trick or a secret is
+# shown, so those lines promise what the clip may not deliver. They are never used now (kept for retitle_posted.py).
+REASON_POOL_ALL = dict(REASON_POOL)
+for _k in ("secret", "tip"):
+    REASON_POOL.pop(_k, None)
+    REASON_TOPIC.pop(_k, None)
+TOPICS = [t for t in TOPICS if "secret|hidden" not in t[0]]
+
 
 def _local(text, n, game, seed, recent, cues, stream=True, reason=""):
     rnd = random.Random(seed)
