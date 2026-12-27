@@ -1,66 +1,6 @@
 {
   "moments": [
     {
-      "id": "AmericanPoorHamPanicBasket-iO9QAgIHBu0Ke5Ha",
-      "ok": true,
-      "score": 7.0,
-      "what": "A stranger at a gas station starts a fire in his truck. The player runs away as the truck burns.",
-      "payoff": "The truck catches fire and burns.",
-      "why_not": "",
-      "title": "A stranger's truck catches fire at a gas station",
-      "at_time": 1798137816
-    },
-    {
-      "id": "ShyZealousPizzaGrammarKing-rz1dITqQx9QVYIjx",
-      "ok": false,
-      "score": 5.0,
-      "what": "A shirtless man enters a red-lit room and approaches a woman in a trench coat. She reacts with disgust and threatens him with a weapon, then physically attacks him, pinning him down on the bed.",
-      "payoff": "The woman attacks the shirtless man with a weapon, then pins him down on the bed.",
-      "why_not": "nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798142455
-    },
-    {
-      "id": "2026-12-24_tw_caseoh__SavoryRudeLadiesPani_630ea7",
-      "ok": true,
-      "score": 8.5,
-      "what": "CaseOh is hiding behind a wall, watching a large, spider-like monster in a hallway. He reacts with shock and horror as the monster remains motionless.",
-      "payoff": "CaseOh's horrified facial reaction to the monster.",
-      "why_not": "",
-      "title": "CaseOh stares in horror at a giant spider monster",
-      "at_time": 1798142495
-    },
-    {
-      "id": "TangibleLightWrenchCeilingCat-hQDoHU4N8eD8z4xb",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player drives a light blue car with gold rims down a city street. The car is visibly damaged, with its front end crumpled and hood bent. The player is talking to someone in the car, and the streamer",
-      "payoff": "The car is badly damaged, with its front end crumpled and hood bent.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798142690
-    },
-    {
-      "id": "2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is talking about a long-term relationship and how cheating feels, using the phrase 'four years' to emphasize the time. He contrasts it with a hypothetical 'ten years' to show the differen",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798142744
-    },
-    {
-      "id": "2026-12-24_tw_KaiCenat_PerfectCooperativeSp_fd5a88",
-      "ok": true,
-      "score": 8.5,
-      "what": "Kai Cenat, wearing a Santa hat and apron, is in a store with two children and a woman. He holds up a phone and the children react with surprise and laughter.",
-      "payoff": "The children react with exaggerated surprise and laughter to something Kai Cenat shows on his phone.",
-      "why_not": "",
-      "title": "Kai Cenat shows kids something on his phone that makes them laugh",
-      "at_time": 1798142843
-    },
-    {
       "id": "AgitatedPreciousWrenchDoggo-cWegK2YWn8_BjV7h",
       "ok": false,
       "score": 2.5,
@@ -3013,6 +2953,72 @@
       "why_not": "no payoff, needs the full video, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798351663
+    },
+    {
+      "id": "KindHandsomeCougarPrimeMe-7l-0ZAKjf16BhzKv",
+      "ok": false,
+      "score": 4.0,
+      "what": "Jynxzi plays a chess game and makes a move that removes an opponent's rook. He reacts with loud, exaggerated excitement and disbelief at his own move.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798354498
+    },
+    {
+      "id": "DistinctDreamyGazelleBibleThump-HBEX8MDijt_nbVrL",
+      "ok": false,
+      "score": 7.5,
+      "what": "The streamer is sitting in his chair when he suddenly stands up, revealing his underwear. He reacts with shock and then thanks someone for a gift.",
+      "special": null,
+      "payoff": "The streamer's shocked reaction after revealing his underwear.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798354721
+    },
+    {
+      "id": "PluckyRudeSalsifySMOrc-dwJkwrq1Y_sDAURW",
+      "ok": false,
+      "score": 4.0,
+      "what": "The streamer plays a chess game and loses after a series of moves. He then reviews the game, where a chat message appears saying 'An inaccuracy is a small move which isn't good in the end game.'",
+      "special": null,
+      "payoff": "The streamer loses the chess game and a chat message appears saying 'An inaccuracy is a small move which isn't good in t",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798354961
+    },
+    {
+      "id": "AntsyConcernedPieKlappa-Vm0Fb28TTBp69fR4",
+      "ok": false,
+      "score": 2.5,
+      "what": "Two men are sitting at a table covered in pizza boxes and wrapping paper. One man in a black hoodie is trying to make a gingerbread house stand up while the other man in a Santa hat watches him. The man in the hoodie keeps trying to get the gingerbread house to stand up, but it keeps falling over. The man in the Santa hat asks how the other man's gingerbread house is doing, and the man in the hood",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798355199
+    },
+    {
+      "id": "ConfidentAttractiveSandwichVoteYea-SAFly1twstjodmrN",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy just woke up and says 'Right? My shot the fuck up' while looking at the camera.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798355388
+    },
+    {
+      "id": "SeductiveSassyWeaselHumbleLife-mpiGuFpfoByMAu4i",
+      "ok": false,
+      "score": 4.0,
+      "what": "The streamer is talking to chat and gets a message asking if he likes gay people. He responds with a loud, enthusiastic 'I love gay people!' while smiling and gesturing.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798355563
     }
   ]
 }
