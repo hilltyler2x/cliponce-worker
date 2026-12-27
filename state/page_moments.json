@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7",
-      "ok": true,
-      "score": 7.5,
-      "what": "A driver is stopped at an intersection and a small car merges into them. The driver reacts with surprise and frustration.",
-      "payoff": "A small car merges into the driver's vehicle at an intersection.",
-      "why_not": "",
-      "title": "A small car merges into the driver's vehicle at an intersection",
-      "at_time": 1798143514
-    },
-    {
-      "id": "EsteemedRelatedHareLitty-O8rK31fakGH559fH",
-      "ok": false,
-      "score": 5.5,
-      "what": "A man is in a red-lit room with a woman in a studded outfit. He tries to open curtains, but she attacks him, choking him and eventually throwing him down. He ends up on the floor, struggling and askin",
-      "payoff": "The woman chokes the man and throws him down, then asks him if he's 'catfish' while he's on the floor.",
-      "why_not": "nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798143533
-    },
-    {
       "id": "2026-12-23_tw_caseoh__BigFastCasetteShazBo_630ea7",
       "ok": false,
       "score": 2.5,
@@ -3023,6 +3003,28 @@
       "why_not": "no payoff, ordinary play, too dark to follow, too weak",
       "title": "",
       "at_time": 1798363988
+    },
+    {
+      "id": "TemperedMotionlessOpossumVoHiYo-x4Kdfsda8utQ5P0U",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter on a highway, following navigation prompts. They crash into a barrier and fall off, then die.",
+      "special": null,
+      "payoff": "The player crashes and dies, with 'wasted' appearing on screen.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798370807
+    },
+    {
+      "id": "ResourcefulPrettyGrasshopperDoubleRainbow-oUcRZzPwAH0Wlsqh",
+      "ok": false,
+      "score": 2.5,
+      "what": "Players are racing on a giant, twisting green track high in the sky. They're navigating sharp turns and loops while shouting reactions.",
+      "special": null,
+      "payoff": "None",
+      "why_not": "no payoff, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798371000
     }
   ]
 }
