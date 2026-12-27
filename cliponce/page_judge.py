@@ -48,8 +48,10 @@ def streamer(name):
 CONFIRM = _obj(what_the_frames_show=S, really_visible=B, clear_without_explaining=B, interesting_to_strangers=B, wrong_game_or_menu=B, nudity_or_sexual=B,
                first_second={"type": "integer", "minimum": 0, "maximum": 90}, last_second={"type": "integer", "minimum": 0, "maximum": 90})
 
+# A viewer on a plain car flip, 2026-12-26: "What a waste of a video". Crashes and deaths happen every minute in this
+# game, and the first two looks score nearly all of them 8.5, so a third question asks what sets this one apart.
 TITLE = _obj(event=S, screen_title=S, post_title=S, our_take=S, look_again=S)
-CHECK = _obj(what_is_wrong=S, title_is_true=B, says_what_happens=B)
+CHECK = _obj(what_is_wrong=S, title_is_true=B, says_what_happens=B, names_the_payoff=B)
 # Lines that fit any video say nothing about this one.
 STOCK = re.compile(r"\b(remember this|worth (knowing|remembering|watching)|wait for it|you won'?t believe|did what|did that happen|had to see|"
                    r"saw this coming|says it all|what (just )?happened|nobody (noticed|expected|knows)|missed this|watch this|this trick|"
@@ -105,6 +107,19 @@ first_second and last_second: where a clip has to start and end so the lead-up a
     return v
 
 
+def special(what_happens):
+    """(score, why not) for a clip that passed both looks. The looks call every crash and death a payoff, and a viewer who
+    has seen hundreds of them calls it a waste of a video. The model is bad at scoring that and good at choosing, so it
+    picks the viewer's reaction, twice with the answers swapped. It reads only the plain description of the first look:
+    asked about the video itself it talks everything up. On 27 posted clips, plain crashes, deaths and fights got -4.5 to -17"""
+    judge.start()
+    bored, amazed = '"seen it, waste of a video"', '"haha, what just happened, I have to send this to a friend"'
+    q = lambda a, b: (f"GTA 6 clip: {what_happens}\nA viewer who has already seen hundreds of GTA crashes, deaths, explosions and "
+                      f"fights watches this. Is their reaction A) {a} or B) {b}? Answer A or B.")
+    s = round(judge.odds(q(bored, amazed), "B", "A") + judge.odds(q(amazed, bored), "A", "B"), 1)
+    return s, "" if s >= CONFIG.get("page_min_special", -4) else f"viewers have seen this a hundred times ({s})"
+
+
 def title(video, length, cues, v, name, recent=(), who=None, disliked=()):
     """{hook, title, take, look} that say what is in this clip, or None when no true title comes out."""
     who = who or GTA
@@ -140,8 +155,9 @@ Comment: {take}
 Replay note: {look}
 what_is_wrong: anything these claim that the frames and words do not show, or "nothing".
 title_is_true: true only when all of it really happens in the clip.
-says_what_happens: true when a stranger who reads only the titles knows what the clip shows."""}], CHECK, 400)
-        if c["title_is_true"] and c["says_what_happens"]:
+says_what_happens: true when a stranger who reads only the titles knows what the clip shows.
+names_the_payoff: true when the post title tells this: {v['payoff']} False when it only tells what came before or after."""}], CHECK, 400)
+        if c["title_is_true"] and c["says_what_happens"] and (c["names_the_payoff"] or who is not GTA):
             return {"hook": hook.upper(), "title": post, "take": take, "look": look, "by": "judge"}
         wrong = f"\nThe last try was turned down: {c['what_is_wrong'][:200]}"
         log("title turned down:", hook, "|", post, "|", c["what_is_wrong"][:150])
