@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-24_pc_Robbin-Rams_edc4cbd14c",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character enters an elevator and goes to the second floor. After exiting, he walks into a luxurious room.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798126472
-    },
-    {
-      "id": "2026-12-24_pc_MrRoflWaffles_4612bf3330",
-      "ok": false,
-      "score": 5.0,
-      "what": "A player runs past a security guard, then tackles him to the ground. The player then walks to a police station and looks at a car parked on a pedestal.",
-      "payoff": "A police car is parked on a pedestal outside the police station.",
-      "why_not": "needs the full video, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798126875
-    },
-    {
-      "id": "HonorableTangibleWaterCurseLit-7fBQ5K1YdKgKrLT2",
-      "ok": true,
-      "score": 8.5,
-      "what": "A player jumps from a helicopter and opens a parachute to land on a beach. They land awkwardly and fall over.",
-      "payoff": "The player crashes and falls onto the beach after landing.",
-      "why_not": "",
-      "title": "The player lands awkwardly on the beach after a parachute jump",
-      "at_time": 1798127328
-    },
-    {
       "id": "2026-12-24_pc_Mr-Boss-FTW_d0952de806",
       "ok": false,
       "score": 2.5,
@@ -3001,6 +2971,39 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798334407
+    },
+    {
+      "id": "WrongObeseGullPanicBasket-8V9ZWVg6sLL9I6O1",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer reacts with delight to a series of funny or cute images sent by chat, including a puppy, a person lying down, and a shirt with the number 7. He then switches to his video editing software and discusses options with his co-streamer.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798334645
+    },
+    {
+      "id": "TenaciousIcyMuleKeepo-0hsi55HwkCWUuSs3",
+      "ok": false,
+      "score": 3.5,
+      "what": "Kai Cenat reads a long, emotional letter from a fan. He reacts with surprise and emotion as he reads the contents, including the fan's message about meeting him halfway and his dream of seeing him.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798334850
+    },
+    {
+      "id": "GentleTriumphantAntelopeImGlitch-bsQsDQ9JH2Y9iMt_",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer types 'sonar goggles' into a game prompt, then 'glasses low key', then 'golf simulator room', and finally 'fatterer' for a Swiss city. He reacts with increasing excitement and surprise as each answer is accepted.",
+      "special": null,
+      "payoff": "The game accepts 'golf simulator room' as a valid answer for 'Name a room in a house', and the streamer screams in delig",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798335052
     }
   ]
 }
