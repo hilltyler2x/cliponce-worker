@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-26",
-  "taken_at": "2026-12-26T13:00:25Z",
+  "date": "2026-12-27",
+  "taken_at": "2026-12-27T13:00:23Z",
   "platforms": {
     "instagram": {
       "handle": "@dailygta6info",
       "followers": 0,
-      "posts": 144
+      "posts": 147
     },
     "facebook": {
       "handle": "Dailygta6Info",
-      "followers": 6,
-      "likes": 6
+      "followers": 7,
+      "likes": 7
     },
     "threads": {
       "handle": "@dailygta6info",
@@ -25,7 +25,7 @@
       "handle": "@dailygta6info6",
       "followers": 0,
       "likes": 12,
-      "posts": 136
+      "posts": 140
     },
     "x": {
       "handle": "@DailyGTA6Info",
@@ -228,6 +228,11 @@
       "facebook": 3,
       "tiktok:630ea7df-a90e-4c28-a057-7222c094c13d": 2
     },
-    "2026-12-26": {}
+    "2026-12-26": {
+      "instagram": 3,
+      "threads": 5,
+      "facebook": 3
+    },
+    "2026-12-27": {}
   }
 }
