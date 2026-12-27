@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-23_tw_caseoh__BigFastCasetteShazBo_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer navigates a room with multiple branching paths, using a tool to mark routes. He discovers a circular interface that shows different areas he can access.",
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798143792
-    },
-    {
-      "id": "2026-12-22_tw_caseoh__v2965527003_11492_630ea7",
-      "ok": false,
-      "score": 5.5,
-      "what": "The streamer is in a creepy, empty hallway with a bed in one room. He walks forward, then pulls out a camera and starts taking pictures, but the monster he was chasing is gone.",
-      "payoff": "The streamer takes a picture of the empty hallway, unaware the monster has vanished.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798144022
-    },
-    {
       "id": "2026-12-24_tw_stableronaldo_KitschySlipperySnail_fd5a88",
       "ok": true,
       "score": 8.5,
@@ -3025,6 +3005,28 @@
       "why_not": "no payoff, too dark to follow, too weak",
       "title": "",
       "at_time": 1798371000
+    },
+    {
+      "id": "BoredStrongCheetahYee-g5zc_oysn053BCO7",
+      "ok": false,
+      "score": 2.5,
+      "what": "Streamer Lacy reacts with shock and disbelief as chat spamming comments about his son being gay and autistic. He then turns to the camera, visibly confused and defensive, asking 'What about me?' and gesturing with his arms.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798374314
+    },
+    {
+      "id": "YummyColdbloodedNigiriNononoCat-eOT9ywI7YbG3ZIgM",
+      "ok": true,
+      "score": 8.5,
+      "what": "A man finishes decorating a gingerbread house and announces he's done. He then laughs hysterically, clearly amused by his own work or the situation.",
+      "special": null,
+      "payoff": "The man's sudden, huge laugh after declaring he's done.",
+      "why_not": "",
+      "title": "The man laughs after finishing his gingerbread house",
+      "at_time": 1798374623
     }
   ]
 }
