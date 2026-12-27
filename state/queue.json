@@ -9837,15 +9837,19 @@
     "sha1": "36e6e6af9aac5e87e31c3c16044c343900ca721c",
     "from_pc": true,
     "created": "2026-12-27",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798382872,
-    "why": "Picked on the PC",
+    "why": "Held: no payoff, only talked about, needs the full video, too weak",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-27/2026-12-27_pc_Hazardous-HDTV_36e6e6af9a.mp4",
     "posted": {
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-27/2026-12-27_pc_Hazardous-HDTV_36e6e6af9a_cover.jpg",
-    "watch_tries": 1
+    "watch_tries": 1,
+    "watch_checked": true,
+    "special_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-08_tw_hillty1er_v2945450527_19840_3e0e2f",
