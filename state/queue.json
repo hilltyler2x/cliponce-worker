@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-12-08_tw_caseoh__v2948595916_2769_630ea7",
-    "video_id": "2948595916",
-    "source": "https://www.twitch.tv/videos/2948595916",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 2763.0,
-    "end": 2820.9,
-    "kind": "Insane moment",
-    "score": 1551,
-    "why": "Held: too dark to follow",
-    "caption": "CaseOh can't believe this 🎮\n“I need better call after you got to say, oh, we got code for this.”\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh can't believe this",
-    "created": "2026-12-08",
-    "made_at": 1796689370,
-    "fresh": false,
-    "hook": "CaseOh can't believe this",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-08_tw_caseoh__v2948595916_2769_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-08_tw_caseoh__v2948595916_2769_630ea7.mp4",
-    "namehook": true,
-    "held": true,
-    "remake": false
-  },
-  {
     "id": "2026-12-08_tw_caseoh__v2948595916_1622_630ea7",
     "video_id": "2948595916",
     "source": "https://www.twitch.tv/videos/2948595916",
@@ -9918,5 +9891,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-27/2026-12-27_pc_M3RKMUS1C_72643e1e54_cover.jpg"
+  },
+  {
+    "id": "2026-12-27_pc_gameranx-TV_f33c17850e",
+    "creator": "gameranx TV",
+    "handle": "@gameranxTV",
+    "kind": "First ever",
+    "source": "GTA 6: 30 Details That Go WAY Too Far",
+    "caption": "Take a look at this in GTA 6 👀 Found by gameranx TV 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Gameranx TV can't believe this",
+    "hook": "Gameranx TV can't believe this",
+    "namehook": true,
+    "sha1": "f33c17850e6e5d739641bec1959c4c7fd040e043",
+    "from_pc": true,
+    "created": "2026-12-27",
+    "needs_watch": true,
+    "made_at": 1798382893,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-27/2026-12-27_pc_gameranx-TV_f33c17850e.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-27/2026-12-27_pc_gameranx-TV_f33c17850e_cover.jpg"
   }
 ]
