@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-20_tw_caseoh__BlightedCooperativeF_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "A man stands in the middle of a road next to a white car. The streamer in the corner reacts with shock as a black car drives past and then a white van drives past.",
-      "payoff": "none",
-      "why_not": "no payoff, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798147266
-    },
-    {
       "id": "2026-12-20_tw_caseoh__PhilanthropicCallous_630ea7",
       "ok": false,
       "score": 1.5,
@@ -3045,6 +3035,17 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798398173
+    },
+    {
+      "id": "TenderStupidDotterelFunRun-AI-iYiCr_wWDO7Eo",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player drives a teal car on a highway, passing trucks and barriers. They are talking about not being able to buy 'meat and missiles' and what they can tell from outside training.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798403254
     }
   ]
 }
