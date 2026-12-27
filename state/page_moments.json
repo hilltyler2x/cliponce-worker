@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "UnsightlyDaintyHummingbirdGivePLZ-1zPD-PyBsmOBnOr-",
-      "ok": false,
-      "score": 5.5,
-      "what": "The player drives a red sports car on a highway, weaving between traffic and talking to a passenger. The car gets damaged after a collision with a truck.",
-      "payoff": "The car crashes into a truck, causing visible damage and a dramatic spin.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798124143
-    },
-    {
-      "id": "TacitTemperedAntelopePRChase-MNiydAnwSmqdPNuo",
-      "ok": true,
-      "score": 7.5,
-      "what": "A player searches for police officers near a car. They find a group of four officers standing still behind a brick wall, which surprises the player.",
-      "payoff": "Four police officers stand motionless behind a brick wall, seemingly unaware the player is nearby.",
-      "why_not": "",
-      "title": "Four police officers stand motionless behind a brick wall",
-      "at_time": 1798124458
-    },
-    {
       "id": "2026-12-24_pc_Robbin-Rams_edc4cbd14c",
       "ok": false,
       "score": 0.0,
@@ -2999,6 +2979,28 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798332289
+    },
+    {
+      "id": "VibrantBlueKathyTF2John-au5IeoMWuFaz-KVJ",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player browses Lucia's weapon locker, selecting a pink pistol with 'Shoot your load' written on it. They then select a different revolver, and the camera cuts to them standing in a store with a man.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798334273
+    },
+    {
+      "id": "MushyDepressedYakWoofer-BDgizP5XieMbg02-",
+      "ok": false,
+      "score": 5.5,
+      "what": "A man in a red shirt runs down a sidewalk and tackles another man, sending him to the ground. The man in red then stands over him, kicking him repeatedly.",
+      "special": null,
+      "payoff": "The man in red kicks the downed man repeatedly after the tackle.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798334407
     }
   ]
 }
