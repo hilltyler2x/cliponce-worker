@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-18_tw_caseoh__v2960941087_6794_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player enters a room and finds a TV with a menu. They then enter a bedroom where a woman is sitting on the bed.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798148170
-    },
-    {
-      "id": "2026-12-23_tw_KaiCenat_PoorMoralWatercressS_fd5a88",
-      "ok": true,
-      "score": 7.0,
-      "what": "Kai Cenat is in a restaurant and gets annoyed by a customer who bumps into him. The customer then tries to explain himself, but Kai is already mad and starts yelling at him.",
-      "payoff": "Kai Cenat is yelling at the customer who bumped into him.",
-      "why_not": "",
-      "title": "Kai Cenat talks to a customer while holding an orange bag",
-      "at_time": 1798148301
-    },
-    {
       "id": "2026-12-18_tw_caseoh__VainSpeedyStapleKeep_630ea7",
       "ok": false,
       "score": 7.0,
@@ -3051,6 +3031,28 @@
       "why_not": "",
       "title": "Lacy's character tumbles down a collapsing staircase",
       "at_time": 1798405729
+    },
+    {
+      "id": "ConsideratePlainCurryDendiFace-FbXAdPqKc-j1UCHq",
+      "ok": false,
+      "score": 0.0,
+      "what": "A player character is in a dimly lit room with a nude woman. The player interacts with her using a controller, and the woman moves her hands and body in response. The player talks about 'trigger finger' and 'left controller' while doing so.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798410544
+    },
+    {
+      "id": "BashfulElegantDragonPipeHype-grlVCATao1-M8Dbr",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player character walks up to a man, then turns and runs away. The man chases her briefly before she stops and talks to him. The player then opens the map and looks at a location.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798410749
     }
   ]
 }
