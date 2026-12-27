@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "BoringPleasantCougarCclamChamp-Di5XotG8p2nuwG4R",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player rides a scooter down a city street while a streamer in a Santa hat talks. The streamer says the player 'over exaggerated' and 'scratched the game' for it.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798131910
-    },
-    {
-      "id": "PoorPoisedMetalTakeNRG-8oVdhUKO86Y_WsyM",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman in a revealing outfit is in a dimly lit room with a man. She leans over him, then sits up and talks to him before he leaves.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798132197
-    },
-    {
-      "id": "StrangeNiceMagpieGrammarKing-aNESUtojp_sIFZIQ",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character opens the trunk of a car at night. A white horse with long hair emerges from the trunk.",
-      "payoff": "A white horse with long hair pops out of the car's trunk.",
-      "why_not": "",
-      "title": "A white horse pops out of the car's trunk",
-      "at_time": 1798132749
-    },
-    {
       "id": "AmericanPoorHamPanicBasket-iO9QAgIHBu0Ke5Ha",
       "ok": true,
       "score": 7.0,
@@ -3010,6 +2980,39 @@
       "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
       "title": "",
       "at_time": 1798345588
+    },
+    {
+      "id": "MoistObedientLegSSSsss-vgZza0NrMeLPBftz",
+      "ok": false,
+      "score": 7.5,
+      "what": "A player rides a scooter and crashes into a car, launching both themselves and a woman into the air. They land in a tree and the woman is left hanging.",
+      "special": null,
+      "payoff": "The player and woman are launched into the air after the crash.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798351071
+    },
+    {
+      "id": "PunchyFlirtySushiDancingBanana-FvZEiQg-GRUDZ6Hx",
+      "ok": false,
+      "score": 2.5,
+      "what": "A character walks into a gym and prepares to bench press a barbell. He performs a 'turtle peek' by lifting the barbell up to his chest before fully lowering it.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798351373
+    },
+    {
+      "id": "TangibleBenevolentUdonDoubleRainbow-esQeIxM5hvAAWPET",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is in the GTA 6 photo studio, talking about the game. The scene cuts to the player character crouching behind a truck, then shooting at a target. The streamer reacts with surprise and amusement to the action.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, needs the full video, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798351663
     }
   ]
 }
