@@ -1,46 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-21_tw_caseoh__v2940013635_12968_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is in a game's loading screen, visibly reacting with horror and pain after a jump scare. He complains about being dizzy and having torn his ACL.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798145493
-    },
-    {
-      "id": "2026-12-23_tw_KaiCenat_ConcernedResoluteBat_fd5a88",
-      "ok": false,
-      "score": 4.0,
-      "what": "Kai Cenat and his friends are reacting with exaggerated shock and laughter to something happening in one of their streamer feeds. They are all visibly amused and shouting at each other.",
-      "payoff": "none",
-      "why_not": "no payoff, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798145524
-    },
-    {
-      "id": "2026-12-21_tw_caseoh__v2940013635_4303_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "CaseOh is reacting to chat messages while sitting in his kitchen. He laughs and makes exaggerated facial expressions, including covering his face and looking down.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798145720
-    },
-    {
-      "id": "AmazonianGiftedStorkHassanChop-aV7ueIzpNLctew0X",
-      "ok": true,
-      "score": 8.5,
-      "what": "A red car crashes into a motorcycle, then flips violently into a traffic light pole. A woman in a black top climbs into the upside-down car.",
-      "payoff": "The red car flips and lands upside down on a traffic light pole.",
-      "why_not": "",
-      "title": "The car flips and ends up stuck upside down on a traffic light pole",
-      "at_time": 1798145855
-    },
-    {
       "id": "2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7",
       "ok": false,
       "score": 0.0,
@@ -3004,6 +2964,17 @@
       "at_time": 1798378937
     },
     {
+      "id": "InterestingUnsightlyGarageTooSpicy-V7CNm64fgUDsDX0W",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is waiting at Best Buy for someone named Lacey, reacting with surprise and humor to a friend named Keegan who has arrived. He is scrolling through chat and reacting to messages.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798383460
+    },
+    {
       "id": "2026-12-27_pc_M3RKMUS1C_72643e1e54",
       "ok": false,
       "score": 7.0,
@@ -3026,6 +2997,17 @@
       "at_time": 1798384083
     },
     {
+      "id": "PoliteCuteKumquatMoreCowbell-udk0pAQIa3Gcm-Zj",
+      "ok": true,
+      "score": 7.0,
+      "what": "Two streamers are in a Best Buy, joking about a 'good phone number' and a possible assault. One reacts with exaggerated shock and covers his mouth, then laughs and retracts his statement.",
+      "special": null,
+      "payoff": "The streamer covers his mouth in exaggerated shock after joking about an assault.",
+      "why_not": "",
+      "title": "He jokes about assault, then covers his mouth and laughs",
+      "at_time": 1798384086
+    },
+    {
       "id": "HonorableBoxyGrasshopperSaltBae-CrAZTg2F1MDsmcui",
       "ok": false,
       "score": 7.0,
@@ -3035,6 +3017,28 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798384287
+    },
+    {
+      "id": "SpotlessCogentBurritoBCWarrior-ZCu92jSi1YSrzi1t",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer bends over, revealing red underwear under his hoodie. He reacts with shock and then tries to downplay it.",
+      "special": null,
+      "payoff": "The streamer’s red underwear is revealed as he bends over.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798384461
+    },
+    {
+      "id": "DeliciousNaiveSashimiTebowing-P4bFQtFvCI2q_Qay",
+      "ok": false,
+      "score": 2.5,
+      "what": "Jynxzi is sitting in front of a green screen wearing a cat-eared Santa hat. He stands up and starts dancing with exaggerated arm movements.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798384692
     }
   ]
 }
