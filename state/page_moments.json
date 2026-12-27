@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is in a dark room with a game menu on screen. A character is lying motionless on the floor.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798145913
-    },
-    {
-      "id": "2026-12-21_tw_caseoh__FurrySplendidGarageY_630ea7",
-      "ok": false,
-      "score": 1.0,
-      "what": "The streamer is in a dark room, looking at a door. He says he has to check a room.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798146107
-    },
-    {
       "id": "2026-12-23_tw_stableronaldo_GiantObliqueGarlicAl_fd5a88",
       "ok": true,
       "score": 8.5,
@@ -3039,6 +3019,28 @@
       "why_not": "no payoff, too weak",
       "title": "",
       "at_time": 1798384692
+    },
+    {
+      "id": "2026-12-27_pc_Hazardous-HDTV_36e6e6af9a",
+      "ok": false,
+      "score": 2.5,
+      "what": "A player is forced to complete a bank job before getting another vault tip. After finishing, they sell the loot, go to a safehouse, and call a contact for the next job.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798384779
+    },
+    {
+      "id": "BlightedTastyMelonRuleFive-onDzJL0fa30z0thq",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character climbs into a flipped-over truck. The truck then launches into the air and lands back on its wheels.",
+      "special": null,
+      "payoff": "The truck flips into the air and lands upright.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798385060
     }
   ]
 }
