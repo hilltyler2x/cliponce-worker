@@ -8608,7 +8608,7 @@
     "end": 6159.7,
     "kind": "Highlight",
     "score": 445,
-    "why": "The helicopter crashes into a car, exploding and showing the 'wasted' death screen. (8.5/10)",
+    "why": "Held: viewers have seen this a hundred times (-11.5)",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -8635,7 +8635,9 @@
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_Marzzzzy_TawdrySuaveSandwichP_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_Marzzzzy_TawdrySuaveSandwichP_out.mp4",
-    "sha1": "448e46332b6978931788b15cef0e261c4a8854e4"
+    "sha1": "448e46332b6978931788b15cef0e261c4a8854e4",
+    "special_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-07_tw_caseoh__v2949540970_3835_630ea7",
