@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-21_tw_caseoh__v2938655753_28846_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer drives a car down a dirt road, stops, and gets out. He then drives to a parking lot and gets out again.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798145087
-    },
-    {
-      "id": "2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is talking to someone off-screen, gesturing and reacting with exaggerated expressions. He repeatedly asks for money or a check, then says he'll write one for a million dollars.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798145195
-    },
-    {
-      "id": "2026-12-21_tw_caseoh__v2940013635_7534_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer reads a letter from a game character named 'Daddy' that gives a clue about a number on a record. He then holds up a lightsaber and gestures with it while talking.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798145281
-    },
-    {
       "id": "2026-12-21_tw_caseoh__v2940013635_12968_630ea7",
       "ok": false,
       "score": 2.5,
@@ -3032,6 +3002,39 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798378937
+    },
+    {
+      "id": "2026-12-27_pc_M3RKMUS1C_72643e1e54",
+      "ok": false,
+      "score": 7.0,
+      "what": "The player registers a tank with Moses, then drives it out. Later, they use black sights to lose a wanted level and focus mode to reload faster.",
+      "special": null,
+      "payoff": "Using black sights to lose a six-star wanted level.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798383740
+    },
+    {
+      "id": "2026-12-27_pc_gameranx-TV_f33c17850e",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player is flying a plane and jets suddenly appear, flying alongside and firing on them. The player crashes into a car on the ground.",
+      "special": null,
+      "payoff": "Jets fly alongside and fire on the player's plane, causing a crash.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798384083
+    },
+    {
+      "id": "HonorableBoxyGrasshopperSaltBae-CrAZTg2F1MDsmcui",
+      "ok": false,
+      "score": 7.0,
+      "what": "A player character is in a photo studio mission with naked women. He chooses to participate, and after a blur effect, he is shown wearing a tank top with a 'Squirters' logo.",
+      "special": null,
+      "payoff": "The player character ends up wearing a tank top with the 'Squirters' logo after participating in the photo studio missio",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798384287
     }
   ]
 }
