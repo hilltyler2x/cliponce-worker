@@ -1,56 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-24_tw_stableronaldo_KitschySlipperySnail_fd5a88",
-      "ok": true,
-      "score": 8.5,
-      "what": "A person in a black hoodie tries to move a large, heavy box by pushing it. Another person watches from behind the box, reacting with surprise and laughter as the box moves unexpectedly.",
-      "payoff": "The box tips over and falls to the floor, revealing its contents.",
-      "why_not": "",
-      "title": "The box tipped over and revealed its contents",
-      "at_time": 1798144127
-    },
-    {
-      "id": "2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is in a dark, blocky room. A text box appears saying 'The box was right here...' then a yellow item appears on the floor.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798144233
-    },
-    {
-      "id": "2026-12-24_tw_stableronaldo_DepressedHumbleWalle_fd5a88",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is driving a car with a passenger in the back. The passenger laughs and reacts to something happening in the car.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798144532
-    },
-    {
-      "id": "2026-12-22_tw_caseoh__ColdChillyCrowThisIs_630ea7",
-      "ok": true,
-      "score": 8.5,
-      "what": "A Santa-like character in a game is repeatedly hit by a projectile, causing it to break apart and reassemble in a glitched, crab-like form. The streamer is shouting encouragement as the character move",
-      "payoff": "A Santa character glitches into a crab-like form after being hit.",
-      "why_not": "",
-      "title": "Santa glitches into a crab after getting hit",
-      "at_time": 1798144829
-    },
-    {
-      "id": "2026-12-24_tw_stableronaldo_ProtectiveGoodChowde_fd5a88",
-      "ok": false,
-      "score": 1.5,
-      "what": "Two men are in a car, one is laughing while holding a drink, the other is talking and gesturing. The driver then gets out and the camera pans to show the car's exterior.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798144875
-    },
-    {
       "id": "2026-12-21_tw_caseoh__v2938655753_28846_630ea7",
       "ok": false,
       "score": 1.5,
@@ -3027,6 +2977,61 @@
       "why_not": "",
       "title": "The man laughs after finishing his gingerbread house",
       "at_time": 1798374623
+    },
+    {
+      "id": "ChillyShakingTroutJebaited-fVVNltZ-RVMhGfMx",
+      "ok": false,
+      "score": 0.0,
+      "what": "A character is in a shower, scrubbing their back. A streamer's video is overlaid in the corner.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798378034
+    },
+    {
+      "id": "ArborealHilariousMuleAMPEnergy-AB4hrD2iHJt6otm7",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character fires a weapon at a car, causing an explosion that kills them. The player is then killed and shown the 'wasted' screen.",
+      "special": null,
+      "payoff": "The player character is killed by an explosion after firing a weapon.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798378255
+    },
+    {
+      "id": "PlacidRoundClintmullinsBatChest-JY4jjL-RI9dO_0F7",
+      "ok": false,
+      "score": 4.0,
+      "what": "The player enters a dark, abandoned building. They walk through a room with mannequins and find themselves in a location that looks like the game Outlast Trials.",
+      "special": null,
+      "payoff": "The player discovers they are in the Outlast Trials game, which is a surprise.",
+      "why_not": "nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798378479
+    },
+    {
+      "id": "SlickFamousClintmullinsSoBayed-G9pf2zdVkubEJ05F",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman in a Santa outfit is sitting on the floor with a dog. She talks to the camera and then stands up, reacting to chat comments about her dog 'Fluffy' and KFC.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798378710
+    },
+    {
+      "id": "SpikyObeseStrawberryWTRuck-e5J9qk36QK1vRn9p",
+      "ok": false,
+      "score": 2.5,
+      "what": "A woman in a bikini confronts a man, accusing him of not telling her the truth. He walks away into a kitchen, visibly annoyed, while watching a streamer on TV.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798378937
     }
   ]
 }
