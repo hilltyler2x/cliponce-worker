@@ -50,8 +50,6 @@ CONFIRM = _obj(what_the_frames_show=S, really_visible=B, clear_without_explainin
 
 # A viewer on a plain car flip, 2026-12-26: "What a waste of a video". Crashes and deaths happen every minute in this
 # game, and the first two looks score nearly all of them 8.5, so a third question asks what sets this one apart.
-SPECIAL = _obj(whole_story=S, unusual_part=S, most_like=S, group={"type": "string", "enum": ["A", "B"]})
-
 TITLE = _obj(event=S, screen_title=S, post_title=S, our_take=S, look_again=S)
 CHECK = _obj(what_is_wrong=S, title_is_true=B, says_what_happens=B, names_the_payoff=B)
 # Lines that fit any video say nothing about this one.
@@ -109,35 +107,17 @@ first_second and last_second: where a clip has to start and end so the lead-up a
     return v
 
 
-def special(video, length, cues, v):
-    """Why this clip is NOT worth posting on the GTA page, or "" when it stands out from everyday crashes and deaths."""
+def special(what_happens):
+    """(score, why not) for a clip that passed both looks. The looks call every crash and death a payoff, and a viewer who
+    has seen hundreds of them calls it a waste of a video. The model is bad at scoring that and good at choosing, so it
+    picks the viewer's reaction, twice with the answers swapped. It reads only the plain description of the first look:
+    asked about the video itself it talks everything up. Tried on 27 posted clips, plain crashes land under -7."""
     judge.start()
-    c = ask(_pics(video, length, n=10) + [{"type": "text", "text": f"""This is a short GTA 6 clip, frames in order. Sort it into group A or group B.
-Group A, clips people send to a friend, because something odd, unlucky or funny makes the moment different:
-- a cop tases his own partner
-- a horse climbs out of a car trunk
-- someone is stuck in a toilet cabin when it tips over
-- a parked bike throws the rider over the rooftops
-- a wild animal is suddenly inside a house and jumps on the player
-- filling up the car ends with the player on fire
-- the driver says "perfect parking" with the plane hanging in a tree
-Group B, everyday play that viewers call a waste of a video:
-- a car flips over, hits a barrier, a wall or another car
-- a car or helicopter crashes and explodes
-- the player is shot, run over, or falls and dies, and nothing else happens
-- a fight, a shooting, a burning car, people standing or walking
-What was noted about this clip: {v['what_happens']} Payoff: {v['payoff']}
-Words said (streamer and game mixed):
-{transcript(cues)}
-Ignore headlines drawn on the video. Dying or crashing does not decide it: what matters is HOW it happens.
-whole_story: what the player was doing, what happened, how it ended, two sentences.
-unusual_part: the detail that is odd, unlucky or funny, or "none".
-most_like: the example above that is closest.
-group: A or B."""}], SPECIAL, 500)
-    v["special"] = c
-    if c["group"] == "B" or c["unusual_part"].strip().lower().strip(".") in ("", "none"):
-        return f"everyday moment, like: {c['most_like'].strip('- ')}"[:120]
-    return ""
+    bored, amazed = '"seen it, waste of a video"', '"haha, what just happened, I have to send this to a friend"'
+    q = lambda a, b: (f"GTA 6 clip: {what_happens}\nA viewer who has already seen hundreds of GTA crashes, deaths, explosions and "
+                      f"fights watches this. Is their reaction A) {a} or B) {b}? Answer A or B.")
+    s = round(judge.odds(q(bored, amazed), "B", "A") + judge.odds(q(amazed, bored), "A", "B"), 1)
+    return s, "" if s >= CONFIG.get("page_min_special", -6.5) else f"viewers have seen this a hundred times ({s})"
 
 
 def title(video, length, cues, v, name, recent=(), who=None, disliked=()):
@@ -177,7 +157,7 @@ what_is_wrong: anything these claim that the frames and words do not show, or "n
 title_is_true: true only when all of it really happens in the clip.
 says_what_happens: true when a stranger who reads only the titles knows what the clip shows.
 names_the_payoff: true when the post title tells this: {v['payoff']} False when it only tells what came before or after."""}], CHECK, 400)
-        if c["title_is_true"] and c["says_what_happens"] and c["names_the_payoff"]:
+        if c["title_is_true"] and c["says_what_happens"] and (c["names_the_payoff"] or who is not GTA):
             return {"hook": hook.upper(), "title": post, "take": take, "look": look, "by": "judge"}
         wrong = f"\nThe last try was turned down: {c['what_is_wrong'][:200]}"
         log("title turned down:", hook, "|", post, "|", c["what_is_wrong"][:150])

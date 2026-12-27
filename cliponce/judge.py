@@ -3,7 +3,7 @@
 A small open vision model (Qwen3-VL, run with llama.cpp on the GitHub runner) gets what a viewer gets: frames in order
 (face cam and gameplay), what was said, and where laughing or shouting was heard. It first writes down what happens,
 then scores it, and writes a title from that. Most moments of a stream are not clips, so "no" is the normal answer."""
-import base64, json, os, re, subprocess, tempfile, time, urllib.request
+import base64, json, math, os, re, subprocess, tempfile, time, urllib.request
 from pathlib import Path
 
 import requests
@@ -70,6 +70,16 @@ def ask(content, schema, max_tokens=800):
         "response_format": {"type": "json_schema", "json_schema": {"name": "a", "strict": True, "schema": schema}}})
     r.raise_for_status()
     return json.loads(r.json()["choices"][0]["message"]["content"])
+
+
+def odds(question, a, b):
+    """How much more likely the model is to answer a than b, as log odds. Far steadier than asking it for a 0 to 10 score."""
+    r = requests.post(f"http://127.0.0.1:{PORT}/v1/chat/completions", timeout=300, json={
+        "messages": [{"role": "user", "content": question}], "temperature": 0, "max_tokens": 1, "logprobs": True, "top_logprobs": 20})
+    r.raise_for_status()
+    top = r.json()["choices"][0]["logprobs"]["content"][0]["top_logprobs"]
+    chance = lambda w: sum(math.exp(x["logprob"]) for x in top if x["token"].strip() == w) + 1e-6
+    return math.log(chance(a) / chance(b))
 
 
 def _obj(**props):
