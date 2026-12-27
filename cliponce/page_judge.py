@@ -111,13 +111,13 @@ def special(what_happens):
     """(score, why not) for a clip that passed both looks. The looks call every crash and death a payoff, and a viewer who
     has seen hundreds of them calls it a waste of a video. The model is bad at scoring that and good at choosing, so it
     picks the viewer's reaction, twice with the answers swapped. It reads only the plain description of the first look:
-    asked about the video itself it talks everything up. Tried on 27 posted clips, plain crashes land under -7."""
+    asked about the video itself it talks everything up. On 27 posted clips, plain crashes, deaths and fights got -4.5 to -17"""
     judge.start()
     bored, amazed = '"seen it, waste of a video"', '"haha, what just happened, I have to send this to a friend"'
     q = lambda a, b: (f"GTA 6 clip: {what_happens}\nA viewer who has already seen hundreds of GTA crashes, deaths, explosions and "
                       f"fights watches this. Is their reaction A) {a} or B) {b}? Answer A or B.")
     s = round(judge.odds(q(bored, amazed), "B", "A") + judge.odds(q(amazed, bored), "A", "B"), 1)
-    return s, "" if s >= CONFIG.get("page_min_special", -6.5) else f"viewers have seen this a hundred times ({s})"
+    return s, "" if s >= CONFIG.get("page_min_special", -4) else f"viewers have seen this a hundred times ({s})"
 
 
 def title(video, length, cues, v, name, recent=(), who=None, disliked=()):
