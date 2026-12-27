@@ -6573,7 +6573,7 @@
     "end": 20252.5,
     "kind": "Highlight",
     "score": 4248,
-    "why": "The player character dies after falling far below the jumping character. (8.5/10)",
+    "why": "Held: viewers have seen this a hundred times (-11.1)",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -6600,7 +6600,9 @@
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_TeaWithMandy_BreakablePhilanthrop_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_TeaWithMandy_BreakablePhilanthrop_out.mp4",
-    "sha1": "eb5f96242bf78dfdc48c2ebcbf0834121865f88e"
+    "sha1": "eb5f96242bf78dfdc48c2ebcbf0834121865f88e",
+    "special_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-02_tw_ohnePixel_OnerousAssiduousVani",
