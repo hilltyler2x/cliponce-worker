@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-20_tw_caseoh__v2945860555_1299_630ea7",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer is driving a car on a wet road and suddenly swerves into a ditch, crashing into a pole. He reacts with shock and laughter as the car comes to a stop.",
-      "payoff": "The car crashes into a pole after swerving into a ditch.",
-      "why_not": "",
-      "title": "The car crashes into a pole after swerving off the road",
-      "at_time": 1798146669
-    },
-    {
       "id": "2026-12-20_tw_caseoh__v2962715366_11014_630ea7",
       "ok": false,
       "score": 1.5,
@@ -3042,6 +3032,17 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798390840
+    },
+    {
+      "id": "SleepyExcitedCoyotePartyTime-HTuispvZQWunIwM8",
+      "ok": true,
+      "score": 7.0,
+      "what": "The streamer is talking to his girlfriend while wearing a Santa hat. He then reacts with shock and covers his mouth after she says something surprising.",
+      "special": null,
+      "payoff": "The streamer covers his mouth in shock after his girlfriend says something surprising.",
+      "why_not": "",
+      "title": "The girlfriend shocks him with her surprising order",
+      "at_time": 1798394743
     }
   ]
 }
