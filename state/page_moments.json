@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "AgitatedPreciousWrenchDoggo-cWegK2YWn8_BjV7h",
-      "ok": false,
-      "score": 2.5,
-      "what": "A streamer is talking about a game mechanic where killing a character causes a car to instantly die. He then reacts with frustration and confusion when he realizes he can't kill a cat in the game.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798142945
-    },
-    {
       "id": "2026-12-23_tw_caseoh__v2966444449_12764_630ea7",
       "ok": false,
       "score": 0.0,
@@ -3019,6 +3009,17 @@
       "why_not": "no payoff, too weak",
       "title": "",
       "at_time": 1798355563
+    },
+    {
+      "id": "OutstandingPowerfulBobaPanicBasket-0IgkMCoybi_QrB6i",
+      "ok": false,
+      "score": 7.0,
+      "what": "A man with a pool net tries to get a woman's attention by pretending to clean the pool. He then tries to get her to pose for a scene, but she gets annoyed and tells him to 'get himself in zoo'.",
+      "special": null,
+      "payoff": "The woman gets annoyed and tells the man to 'get himself in zoo'.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798358158
     }
   ]
 }
