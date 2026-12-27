@@ -1,46 +1,6 @@
 {
   "moments": [
     {
-      "id": "OilySullenAsparagusShazBotstix-75eys7vCOntIQpWI",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player is inside a large airplane flying over a city. They attempt to exit the plane but are unable to do so.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798130654
-    },
-    {
-      "id": "ImpossibleGiantYakinikuHassaanChop-S4zPGAqEw3fymzkc",
-      "ok": false,
-      "score": 7.0,
-      "what": "A character is in a shop, then runs outside and accidentally drops their gun while reloading. They walk around confused and apologizing, then continue walking through the city and a parking garage.",
-      "payoff": "The character accidentally drops their gun while reloading, then walks away confused and apologizing.",
-      "why_not": "not really visible, needs explaining",
-      "title": "",
-      "at_time": 1798131162
-    },
-    {
-      "id": "GleamingImpossibleChickenChefFrank-2Wdf2ZAP3gRXleYN",
-      "ok": false,
-      "score": 8.5,
-      "what": "A racer crashes and lands on his back, then gets up and carries a fallen racer to a truck. The carried racer complains about his broken leg and 'busted' dick.",
-      "payoff": "The racer being carried complains that his 'dong is out' and 'leg is broken' after the crash.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798131469
-    },
-    {
-      "id": "AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player drives a pink jeep to a bank, gets out, and then drives away. The player then enters a photo studio and laughs while covering their face.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798131686
-    },
-    {
       "id": "BoringPleasantCougarCclamChamp-Di5XotG8p2nuwG4R",
       "ok": false,
       "score": 1.5,
@@ -3006,6 +2966,50 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798343817
+    },
+    {
+      "id": "SoftCarefulPastaThunBeast-e4uvuxlqz0mcGprx",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer makes a bad chess move that leaves him in check. He reacts with shock and disbelief at his own mistake.",
+      "special": null,
+      "payoff": "The streamer's face contorts in shock and disbelief after making a bad move.",
+      "why_not": "",
+      "title": "The streamer moves his knight into check",
+      "at_time": 1798344064
+    },
+    {
+      "id": "AmazonianOptimisticSnakeGingerPower-s1nhelwwhD1oN2fV",
+      "ok": true,
+      "score": 7.5,
+      "what": "Lacy is sitting at a table with a gingerbread house, eating candy. Another man walks up and gestures at the house, then starts talking to him. Lacy reacts with surprise and laughter.",
+      "special": null,
+      "payoff": "Lacy laughs and points at the gingerbread house after the other man gestures at it.",
+      "why_not": "",
+      "title": "Lacy laughs after a man gestures at his gingerbread house",
+      "at_time": 1798344700
+    },
+    {
+      "id": "BombasticPlausibleSardineSSSsss-eCH521RQZX3qm5vZ",
+      "ok": true,
+      "score": 8.5,
+      "what": "Lacy is decorating a gingerbread house while his friend is building another. Lacy asks how to 'rage quit' after his friend's house collapses. Lacy then laughs hysterically and collapses onto his own house, covering his face in distress.",
+      "special": null,
+      "payoff": "Lacy collapses onto his gingerbread house and covers his face in laughter.",
+      "why_not": "",
+      "title": "Lacy laughs hysterically after his house collapses",
+      "at_time": 1798345340
+    },
+    {
+      "id": "MuddyOddWalletDxAbomb-DcORNUc5VIrXA0lJ",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer thanks viewers for their support and requests a specific item from the chat. He then announces he's going to 'make sure you don't get one sniping you', implying he's about to do something to prevent someone from sniping the item.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798345588
     }
   ]
 }
