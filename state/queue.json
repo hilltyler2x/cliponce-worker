@@ -9562,10 +9562,13 @@
     "made_at": 1798324307,
     "fresh": true,
     "hook": "TIGER KILLS PLAYER INSTANTLY",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18091466681712949"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_DarkViperAU_FurtiveFlirtyLapwing_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-26/2026-12-26_tw_DarkViperAU_FurtiveFlirtyLapwing_out.mp4",
-    "special_checked": true
+    "special_checked": true,
+    "sha1": "18acc61a5269222e6cd01395fa96cca31103a15c"
   },
   {
     "id": "2026-12-16_tw_hillty1er_v2939748134_6830_3e0e2f",
