@@ -8653,13 +8653,13 @@
     "at": "2026-12-27T13:25:50Z"
   },
   "538d16dd3b8370ed0c5594a23e9f3386d707eb88:facebook": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/1472813501684565",
     "by": "cloud schedule",
     "id": "2026-12-27_tw_TeaWithMandy_DifficultColorfulOry",
     "moment": [
       "2969086588",
       8828.5
     ],
-    "at": "2026-12-27T13:25:51Z"
+    "at": "2026-12-27T13:26:27Z"
   }
 }
