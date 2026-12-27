@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "WildSpikyAmazonLitFam-tJbvuVTuU7O6yQUB",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player is in the Photo Studio menu, then a character appears naked in a scene. The player reacts with surprise and calls it 'Game of the year'.",
-      "payoff": "A character appears naked in a scene, surprising the player.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798123691
-    },
-    {
-      "id": "AggressiveSilkyReubenDAESuppy-dgZcKqQrZUlgjvFw",
-      "ok": false,
-      "score": 2.5,
-      "what": "A shirtless man with a 'Buvat' tattoo talks about his lobster haul. A woman in a red dress reacts with surprise and then delivers motivational lines about grinding and never resting.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798123858
-    },
-    {
-      "id": "GiftedTriumphantTubersCclamChamp-KFmW2ztjMvjtvXlQ",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer holds up a bag of 'Cookie Pals' snack and reads the ingredients aloud while reacting to chat comments.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798124004
-    },
-    {
       "id": "UnsightlyDaintyHummingbirdGivePLZ-1zPD-PyBsmOBnOr-",
       "ok": false,
       "score": 5.5,
@@ -2999,6 +2969,36 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798325375
+    },
+    {
+      "id": "CharmingWealthyArugulaAliens-T8UkG6CZD__YkedO",
+      "ok": false,
+      "score": 2.5,
+      "what": "Two women are trying to secure a heavy vault door using a tool. One woman uses a borescope to look inside the lock and then inputs the combination.",
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798331129
+    },
+    {
+      "id": "DifficultColorfulOryxBIRB-HX0lOR-aOyjpzM-o",
+      "ok": true,
+      "score": 8.5,
+      "what": "A character gets into a shopping cart and crouches inside. Another character tries to push the cart, but the crouching character falls out and lands on the road.",
+      "payoff": "The character falls out of the shopping cart after crouching inside.",
+      "why_not": "",
+      "title": "The character falls out of the shopping cart after crouching inside",
+      "at_time": 1798331792
+    },
+    {
+      "id": "SassySaltyTildeDxCat-SNkMEV3w6WB8044a",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player is in a hair salon, selecting a hairstyle for their character. After picking a new look, they turn around and complain to the stylist that they didn't get the hairstyle they selected, showing",
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798332289
     }
   ]
 }
