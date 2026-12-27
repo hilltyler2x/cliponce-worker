@@ -3871,7 +3871,7 @@
     "end": 17799.7,
     "kind": "Highlight",
     "score": 494,
-    "why": "A portable toilet crashes over after being bumped. (7.5/10)",
+    "why": "Held: viewers have seen this a hundred times (-6.9)",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -3899,7 +3899,9 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Elina_AdorableOddDeerCclam_out.mp4",
     "air_checked": true,
     "panel_checked": true,
-    "sha1": "782c132f94a8b3430048bdbf69c5fc6c92e09a69"
+    "sha1": "782c132f94a8b3430048bdbf69c5fc6c92e09a69",
+    "special_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-17_tw_hillty1er_v2938637190_7355_3e0e2f",
