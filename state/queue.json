@@ -8676,7 +8676,7 @@
     "end": 6737.0,
     "kind": "Highlight",
     "score": 428,
-    "why": "The car crashes into a concrete barrier, and the player drives away. (8.5/10)",
+    "why": "Held: viewers have seen this a hundred times (-14.8)",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -8703,7 +8703,9 @@
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_Avery_BombasticDiligentHer_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-25/2026-12-25_tw_Avery_BombasticDiligentHer_out.mp4",
-    "sha1": "784b1d05300e3b2e44644b4d95976d67a7ca4be1"
+    "sha1": "784b1d05300e3b2e44644b4d95976d67a7ca4be1",
+    "special_checked": true,
+    "held": true
   },
   {
     "id": "2026-12-07_tw_caseoh__v2949540970_2871_630ea7",
