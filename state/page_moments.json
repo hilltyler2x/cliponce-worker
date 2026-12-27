@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-23_tw_caseoh__v2966444449_12764_630ea7",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is at the main menu of a game called 'Midnight Diner'. They are standing still, looking at the options.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798142945
-    },
-    {
-      "id": "NeighborlyCautiousRamenRickroll-aR_sagEFqPFY_n6R",
-      "ok": false,
-      "score": 0.0,
-      "what": "A shirtless man in a club is told to 'grab that ass' while dancing. The scene cuts to a map showing a heist mission called 'Afternoon Delight' at 'Delights Cabaret'.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, needs the full video, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798143176
-    },
-    {
-      "id": "2026-12-24_tw_KaiCenat_FineDaintyGoblinHotP_fd5a88",
-      "ok": false,
-      "score": 1.5,
-      "what": "Kai Cenat walks up to a group of people on a sidewalk at night, holding a large folder. He asks them if they're busy, and they laugh and say they are. He then walks away, still holding the folder.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798143255
-    },
-    {
       "id": "2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7",
       "ok": true,
       "score": 7.5,
@@ -3020,6 +2990,39 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798358158
+    },
+    {
+      "id": "SuaveTubularMelonCeilingCat-vW6Zm9hpAtTcD8gK",
+      "ok": false,
+      "score": 5.5,
+      "what": "The streamer is playing chess online and realizes his opponent has set up a back rank mate. He reacts with confusion and then realization as he sees the checkmate.",
+      "special": null,
+      "payoff": "The streamer's face shows a sudden realization and slight disbelief as he understands his opponent has checkmated him.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798363615
+    },
+    {
+      "id": "QuaintExquisitePheasantTBTacoLeft-ZtAmrmi0lG3u1lPJ",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer drinks from a can and reacts with exaggerated facial expressions to something he's saying.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798363788
+    },
+    {
+      "id": "HotSnappyPlumberRaccAttack-QeBR6cn39sNl8JKM",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy is sitting in a car at night, holding up a peace sign. He is talking to the camera and then starts to laugh.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798363988
     }
   ]
 }
