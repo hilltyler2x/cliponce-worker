@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-20_tw_caseoh__v2962715366_11014_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is on a phone call with Terry, who tells him to upload files. The streamer reacts with increasing disbelief and laughter as he realizes Terry is ignoring a person standing in the dark kit",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798147044
-    },
-    {
-      "id": "2026-12-23_tw_Lacy_ArtisticPatientSnail_fd5a88",
-      "ok": true,
-      "score": 7.0,
-      "what": "Two men in holiday costumes are playing a game involving phones. One man in a Santa suit reacts with surprise and excitement to something on his phone.",
-      "payoff": "The man in the Santa suit reacts with a huge, surprised expression after looking at his phone.",
-      "why_not": "",
-      "title": "Santa’s face when he saw what was on his phone",
-      "at_time": 1798147263
-    },
-    {
       "id": "2026-12-20_tw_caseoh__BlightedCooperativeF_630ea7",
       "ok": false,
       "score": 2.5,
@@ -3043,6 +3023,28 @@
       "why_not": "",
       "title": "The girlfriend shocks him with her surprising order",
       "at_time": 1798394743
+    },
+    {
+      "id": "UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a pink car and crashes into a train, then gets 'wasted'.",
+      "special": -6.3,
+      "payoff": "The player is killed by the train crash, shown by the 'wasted' screen.",
+      "why_not": "viewers have seen this a hundred times (-6.3)",
+      "title": "",
+      "at_time": 1798397948
+    },
+    {
+      "id": "UninterestedDeliciousRutabagaNerfBlueBlaster-IFk_boSzIpYUwg5T",
+      "ok": false,
+      "score": 8.5,
+      "what": "A streamer is playing GTA 6 and gets into a fight with a character at a poolside. The streamer's character takes a beating while the streamer reacts with excitement and encouragement.",
+      "special": null,
+      "payoff": "The streamer's character gets knocked down after taking a series of punches.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798398173
     }
   ]
 }
