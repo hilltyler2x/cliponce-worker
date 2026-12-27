@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-23_tw_stableronaldo_GiantObliqueGarlicAl_fd5a88",
-      "ok": true,
-      "score": 8.5,
-      "what": "Two men are playing Pokémon cards. One man pulls a card from a pack and reacts with disbelief and laughter at what he sees.",
-      "payoff": "The man pulls a rare Pokémon card from the pack.",
-      "why_not": "",
-      "title": "He pulled a rare Pokémon card from the pack",
-      "at_time": 1798146361
-    },
-    {
       "id": "2026-12-20_tw_caseoh__v2945860555_1299_630ea7",
       "ok": true,
       "score": 8.5,
@@ -3041,6 +3031,17 @@
       "why_not": "too dark to follow",
       "title": "",
       "at_time": 1798385060
+    },
+    {
+      "id": "StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt",
+      "ok": false,
+      "score": 8.5,
+      "what": "A man and a woman are in a camper van. A dodo egg hatches, revealing a baby dodo. The man checks his phone and finds an emergency alert about the dodo.",
+      "special": null,
+      "payoff": "A baby dodo hatches from an egg in the camper van.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798390840
     }
   ]
 }
