@@ -13,3 +13,4 @@ for k, q in enumerate(todo):
     no = page_judge.special(f, seconds(f), transcribe(f), v)
     print("SP", json.dumps({"id": q["id"], "title": q["title"], "no": no, "sec": round(time.time() - s), **v["special"]}), flush=True)
 judge.stop()
+# round 3

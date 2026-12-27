@@ -50,10 +50,7 @@ CONFIRM = _obj(what_the_frames_show=S, really_visible=B, clear_without_explainin
 
 # A viewer on a plain car flip, 2026-12-26: "What a waste of a video". Crashes and deaths happen every minute in this
 # game, and the first two looks score nearly all of them 8.5, so a third question asks what sets this one apart.
-SPECIAL = _obj(what_led_to_it=S, twist=S, moment={"type": "string", "enum": [
-    "plain crash, flip or explosion", "plain death or fall", "plain fight or shooting", "something standing or walking around",
-    "visible game glitch", "absurd or unlucky chain of events", "funny character or animal behaviour", "skilful stunt that works",
-    "useful trick or hidden thing", "big streamer reaction"]}, same_as_a_hundred_other_clips=B, stranger_laughs_or_gasps=N)
+SPECIAL = _obj(whole_story=S, unusual_part=S, most_like=S, group={"type": "string", "enum": ["A", "B"]})
 
 TITLE = _obj(event=S, screen_title=S, post_title=S, our_take=S, look_again=S)
 CHECK = _obj(what_is_wrong=S, title_is_true=B, says_what_happens=B, names_the_payoff=B)
@@ -115,22 +112,32 @@ first_second and last_second: where a clip has to start and end so the lead-up a
 def special(video, length, cues, v):
     """Why this clip is NOT worth posting on the GTA page, or "" when it stands out from everyday crashes and deaths."""
     judge.start()
-    c = ask(_pics(video, length, n=10) + [{"type": "text", "text": f"""This is a short GTA 6 clip, frames in order. In this game cars crash, flip and explode and characters die, fall, fight and get shot every minute. The page has already shown hundreds of those, and viewers complain that they are a waste of time.
-What was noted about it: {v['what_happens']} Payoff: {v['payoff']}
+    c = ask(_pics(video, length, n=10) + [{"type": "text", "text": f"""This is a short GTA 6 clip, frames in order. Sort it into group A or group B.
+Group A, clips people send to a friend, because something odd, unlucky or funny makes the moment different:
+- a cop tases his own partner
+- a horse climbs out of a car trunk
+- someone is stuck in a toilet cabin when it tips over
+- a parked bike throws the rider over the rooftops
+- a wild animal is suddenly inside a house and jumps on the player
+- filling up the car ends with the player on fire
+- the driver says "perfect parking" with the plane hanging in a tree
+Group B, everyday play that viewers call a waste of a video:
+- a car flips over, hits a barrier, a wall or another car
+- a car or helicopter crashes and explodes
+- the player is shot, run over, or falls and dies, and nothing else happens
+- a fight, a shooting, a burning car, people standing or walking
+What was noted about this clip: {v['what_happens']} Payoff: {v['payoff']}
 Words said (streamer and game mixed):
 {transcript(cues)}
-Ignore headlines drawn on the video. Decide what kind of moment it really is.
-what_led_to_it: what the player was trying to do just before, one sentence.
-twist: the one detail a viewer has not seen before and would tell a friend about, or "none". "The car flips over", "it explodes", "the player dies" and "wasted" are not twists.
-moment: the kind that fits best. Pick a plain kind unless the twist is clearly visible. A crash with a normal surprised face is still a plain crash. Big streamer reaction means screaming, crying with laughter or jumping up.
-same_as_a_hundred_other_clips: true when any player could record the same thing within an hour.
-stranger_laughs_or_gasps 0-10: 3 a normal crash or death, 5 a slightly odd one, 8 people replay it and send it on."""}], SPECIAL, 500)
+Ignore headlines drawn on the video. Dying or crashing does not decide it: what matters is HOW it happens.
+whole_story: what the player was doing, what happened, how it ended, two sentences.
+unusual_part: the detail that is odd, unlucky or funny, or "none".
+most_like: the example above that is closest.
+group: A or B."""}], SPECIAL, 500)
     v["special"] = c
-    no = [k for k, bad in ((c["moment"], c["moment"].startswith(("plain", "something"))),
-                           ("no twist", c["twist"].strip().lower().strip(".") in ("", "none")),
-                           ("seen a hundred times", c["same_as_a_hundred_other_clips"]),
-                           ("nobody would share it", c["stranger_laughs_or_gasps"] < CONFIG.get("page_min_special", 7))) if bad]
-    return ", ".join(no)
+    if c["group"] == "B" or c["unusual_part"].strip().lower().strip(".") in ("", "none"):
+        return f"everyday moment, like: {c['most_like'].strip('- ')}"[:120]
+    return ""
 
 
 def title(video, length, cues, v, name, recent=(), who=None, disliked=()):
