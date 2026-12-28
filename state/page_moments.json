@@ -1,66 +1,6 @@
 {
   "moments": [
     {
-      "id": "CuriousEnergeticWatermelonSaltBae-qOdJNgxzqsDk8O9E",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is talking about another streamer, Yugi, and how he enjoys watching his streams late at night. He says Yugi is 'just a go to streamer' and 'so good at streaming'.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798151411
-    },
-    {
-      "id": "FaithfulTenuousClipsdadJonCarnage-KLWsWOV9dEFRLBMU",
-      "ok": false,
-      "score": 5.5,
-      "what": "The streamer plays chess and announces a checkmate in one move. He explains his move as a 'pre-move' for maximum aura.",
-      "payoff": "The streamer's face shows a look of smug satisfaction after delivering a checkmate.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798151578
-    },
-    {
-      "id": "2026-12-08_tw_caseoh__v2948595916_6398_630ea7",
-      "ok": false,
-      "score": 5.5,
-      "what": "The streamer is working as a waiter in a restaurant, serving drinks and food. He checks the restroom and finds it locked from the inside, then hears a customer complain about being cold.",
-      "payoff": "The streamer discovers the restroom is locked from the inside.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798151584
-    },
-    {
-      "id": "TangentialGorgeousSquirrelDoritosChip-KMkA58A2Yno-55jz",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer is editing a video of a chess game where he won by checkmate. He reacts with excitement and disbelief as he watches the clip he just edited.",
-      "payoff": "The streamer screams with joy and raises his arms in celebration after seeing his edited clip.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798151888
-    },
-    {
-      "id": "DeadSwissTrollHotPokket-8p5McEg5Mtn9hfoz",
-      "ok": false,
-      "score": 2.5,
-      "what": "Kai Cenat, wearing a Santa hat, stands in front of a large, brightly lit Christmas tree. He asks the tree to give him someone named Duke Dennis to interact with, and when a woman approaches, he greets",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798152081
-    },
-    {
-      "id": "DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD",
-      "ok": true,
-      "score": 8.5,
-      "what": "A player drives a police car and runs over a pedestrian. The car crashes into a building, and the player is killed.",
-      "payoff": "The player is killed and the screen turns red with the word 'wasted'.",
-      "why_not": "",
-      "title": "The player crashes the police car into a building and dies",
-      "at_time": 1798152749
-    },
-    {
       "id": "SaltyTangentialGoblinDatSheffy-NGttZaEj7wp69Vmu",
       "ok": false,
       "score": 1.5,
@@ -3073,6 +3013,72 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
       "title": "",
       "at_time": 1798430877
+    },
+    {
+      "id": "SpicyPlayfulTarsierDBstyle-mii9muxY78PQthYv",
+      "ok": false,
+      "score": 2.0,
+      "what": "The streamer is in a game menu asking to name a classic prank. He types 'balls in friends mouth', then 'measure penis prank', then 'staple eyes shut'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798433907
+    },
+    {
+      "id": "GenerousTalentedPepperTheRinger-fKe5gcB5PHZ2NVCs",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is talking about Twitter hate threads regarding family gifts. He expresses disbelief that his dad doesn't know what a watch is, implying the dad never got nice things growing up.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798434054
+    },
+    {
+      "id": "SpinelessAmericanNoodleOneHand-YggepuD6nyUOtO_8",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer achieves a rare in-game event called 'One in a Krillion' and is then prompted to name a Katy Perry song. He types 'Ciao' and reacts with exaggerated disbelief and laughter.",
+      "special": null,
+      "payoff": "The streamer's over-the-top reaction to his own absurdly rare in-game achievement.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798434197
+    },
+    {
+      "id": "BlitheSoftBasenjiLitty-frChuqzeGbJynCXy",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player has a King and 2 of spades. The dealer reveals a 9 and King of hearts. The player's hand is clearly losing.",
+      "special": null,
+      "payoff": "The player's shocked face as he realizes he lost with a weak hand.",
+      "why_not": "",
+      "title": "Lacy loses with a king and two of spades",
+      "at_time": 1798434507
+    },
+    {
+      "id": "AnimatedFastSproutRickroll-Fz0Cv4loi0eu2XLE",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer opens a package containing a painting of himself and a character named Burger at a horse stable. He reacts with surprise and delight upon seeing the artwork.",
+      "special": null,
+      "payoff": "The streamer's genuine, joyful reaction to seeing the painting of himself and Burger at the stable.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798434881
+    },
+    {
+      "id": "SpunkyYawningStinkbugLitty-60AwZ-jCgON4gDVC",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer's character is building a structure while another player approaches. The streamer says 'Donny's coming on' and 'my back only' as they prepare to fight.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798435000
     }
   ]
 }
