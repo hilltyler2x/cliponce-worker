@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "AnnoyingMildKoupreyBibleThump-8L9fX3nnv011Np9q",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer clicks on a stream, then says 'Hey, Cammy, I have no clue' while in a game lobby. He continues talking about not caring about viewers.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798153527
-    },
-    {
-      "id": "UgliestYawningCaribouDatSheffy-Mt-k2PtY8QQuXVuZ",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player drives a white SUV through a town intersection. The streamer comments on the car's appearance and mentions 'Catalana' as a reference.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798153611
-    },
-    {
       "id": "PopularQuaintSwanCoolStoryBro-6pJcDp6pwpX3aX9T",
       "ok": false,
       "score": 2.5,
@@ -3067,6 +3047,17 @@
       "at_time": 1798454453
     },
     {
+      "id": "RudeRelievedGoldfishEleGiggle-yrbRJFt9fL5ZQ156",
+      "ok": true,
+      "score": 8.5,
+      "what": "Two men in festive costumes walk into a crowded store. They are greeted by a large crowd of fans and security.",
+      "special": null,
+      "payoff": "The men are greeted by a large, excited crowd of fans.",
+      "why_not": "",
+      "title": "Two men in festive costumes are greeted by a huge crowd of fans",
+      "at_time": 1798454479
+    },
+    {
       "id": "VainWonderfulGazelleCharlietheUnicorn-AB36Kwpp2k39tVqu",
       "ok": false,
       "score": 8.5,
@@ -3087,6 +3078,17 @@
       "why_not": "",
       "title": "A horse suddenly appears and speaks to the character",
       "at_time": 1798454914
+    },
+    {
+      "id": "TardyEnchantingYogurtKevinTurtle--_BoMC8ofd3MHf0T",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy is playing a first-person shooter game, moving through different areas and talking to his teammates. He picks up a grenade and prepares to throw it.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798455040
     }
   ]
 }
