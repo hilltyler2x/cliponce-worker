@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "SaltyTangentialGoblinDatSheffy-NGttZaEj7wp69Vmu",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character walks down a roadside carrying a long gun. She approaches a truck and tries to get inside.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798153030
-    },
-    {
       "id": "PunchyObliqueBoarPhilosoraptor-H545FiIxCXVtC9qJ",
       "ok": false,
       "score": 1.5,
@@ -3079,6 +3069,17 @@
       "why_not": "no payoff, too weak",
       "title": "",
       "at_time": 1798435000
+    },
+    {
+      "id": "HungryPeacefulPangolinSaltBae-Eg0v0MVPvS5ajV_D",
+      "ok": false,
+      "score": 4.0,
+      "what": "A character walks toward a body lying in a pool of blood. She then picks up the body and walks away with it.",
+      "special": null,
+      "payoff": "The character picks up the body and walks away with it.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798437650
     }
   ]
 }
