@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-21_tw_caseoh__v2940013635_12968_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is on a loading screen with the number 771. He reacts with horror and dizziness after a jump scare.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798155387
-    },
-    {
       "id": "VainGlamorousBobaNomNom-N_FVDCzul4CqbVi4",
       "ok": false,
       "score": 1.5,
@@ -3100,6 +3090,17 @@
       "why_not": "nudity or sexual, too dark to follow",
       "title": "",
       "at_time": 1798471725
+    },
+    {
+      "id": "LovelyFlaccidNarwhalSoBayed-xspiE3AugJxHXwo3",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer plays a tactical shooter, using a shield to block shots and then switching to a scoped rifle. He shoots an enemy, who then unexpectedly floats in the air.",
+      "special": null,
+      "payoff": "The enemy player suddenly floats in the air after being shot.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798474101
     }
   ]
 }
