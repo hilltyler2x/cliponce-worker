@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "TenuousKitschyFennelUnSane-RcGDBte0G0UticQJ",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer asks to make the screen black and white. He then says he saw every single thing open up.",
-      "payoff": "The screen turns black and white.",
-      "why_not": "",
-      "title": "The screen turned black and white just like he asked",
-      "at_time": 1798151178
-    },
-    {
-      "id": "2026-12-09_tw_caseoh__ComfortableHyperHare_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer drives a car on a highway, complaining about other drivers and using strong language. The video cuts to a night scene with a truck ahead.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798151241
-    },
-    {
       "id": "CuriousEnergeticWatermelonSaltBae-qOdJNgxzqsDk8O9E",
       "ok": false,
       "score": 1.5,
@@ -3071,6 +3051,28 @@
       "why_not": "too dark to follow",
       "title": "",
       "at_time": 1798424716
+    },
+    {
+      "id": "TalentedPreciousArmadilloChocolateRain-R1NlfTsZ3xnPPqy7",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter down a street. The scooter flips over and crashes, leaving the rider on the ground.",
+      "special": -11.9,
+      "payoff": "The scooter flips over and crashes.",
+      "why_not": "viewers have seen this a hundred times (-11.9)",
+      "title": "",
+      "at_time": 1798430637
+    },
+    {
+      "id": "QuaintFreezingBeanFunRun-hZyQYMEb8sI0l8yN",
+      "ok": false,
+      "score": 2.5,
+      "what": "A shirtless man dances on a bar while a woman in a pink chair reacts with excitement. He says 'Thank you Andy for the rain!' and then 'Oh, we got another...'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798430877
     }
   ]
 }
