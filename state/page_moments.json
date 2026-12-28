@@ -1,46 +1,6 @@
 {
   "moments": [
     {
-      "id": "VastSwissKittenJebaited-eaZ5_RveoyLAiSgD",
-      "ok": false,
-      "score": 8.5,
-      "what": "Three people are in a Target store aisle. One man reveals he's dating his friend Ron, who is gay. The woman laughs and covers her face. The man then asks if the viewer ships them, and the other man co",
-      "payoff": "The woman laughs and covers her face after hearing the revelation.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798153240
-    },
-    {
-      "id": "AdorableOddDeerCclamChamp-O-ttdFJZ1W9B-DjI",
-      "ok": true,
-      "score": 7.5,
-      "what": "Two women are walking near a truck at night. One woman tries to open a portable toilet, causing it to tip over and crash.",
-      "payoff": "A portable toilet crashes over after being bumped.",
-      "why_not": "",
-      "title": "A portable toilet crashes after being bumped by a character",
-      "at_time": 1798153377
-    },
-    {
-      "id": "2026-12-23_tw_caseoh__v2966444449_12764_630ea7",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is at the main menu of a game called 'Midnight Diner'. They are standing still, looking at the options.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798153381
-    },
-    {
-      "id": "AgreeableThirstyHamsterRickroll-2FLvV0xh2_7re9pb",
-      "ok": false,
-      "score": 1.5,
-      "what": "Kai Cenat is walking down a street, looking at his phone and talking. He reacts with surprise and gestures as he walks past parked cars and pedestrians.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798153412
-    },
-    {
       "id": "AnnoyingMildKoupreyBibleThump-8L9fX3nnv011Np9q",
       "ok": false,
       "score": 1.5,
@@ -3083,6 +3043,50 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798450332
+    },
+    {
+      "id": "SwissThoughtfulGuanacoNotATK-qea1aTV8zuJtYP-V",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer's character rolls a giant snowball over a person, then opens a car trunk to find a basket with a chicken and a gun. The streamer reacts with shock and amusement.",
+      "special": null,
+      "payoff": "The streamer finds a basket with a chicken and a gun in the car trunk.",
+      "why_not": "",
+      "title": "The character rolls a giant snowball over someone",
+      "at_time": 1798454137
+    },
+    {
+      "id": "HorribleAmazingMilkAsianGlow-WnAu2Fz-fBTHXXS4",
+      "ok": false,
+      "score": 5.5,
+      "what": "The streamer plays a game show where a character named Mia introduces herself as good at art and music. The streamer then pauses the game and restarts it, saying they were able to beat it.",
+      "special": null,
+      "payoff": "The streamer pauses the game and selects 'Main Menu', then restarts the game.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798454453
+    },
+    {
+      "id": "VainWonderfulGazelleCharlietheUnicorn-AB36Kwpp2k39tVqu",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer resumes a game after pausing. A horse appears in a hallway and speaks to him, saying he's scared and that he always told him to stop.",
+      "special": null,
+      "payoff": "A horse appears in a hallway and speaks to the streamer, saying he's scared and that he always told him to stop.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798454586
+    },
+    {
+      "id": "SingleSpoopyWebCharlieBitMe-58ei729CDY_Wgbbu",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is playing a game where a small character stands in a room. A horse suddenly appears and speaks to the character.",
+      "special": null,
+      "payoff": "A horse appears and speaks to the character.",
+      "why_not": "",
+      "title": "A horse suddenly appears and speaks to the character",
+      "at_time": 1798454914
     }
   ]
 }
