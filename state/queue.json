@@ -1,35 +1,5 @@
 [
   {
-    "id": "2026-12-08_tw_caseoh__v2948595916_6398_630ea7",
-    "video_id": "2948595916",
-    "source": "https://www.twitch.tv/videos/2948595916",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 6392.0,
-    "end": 6450.0,
-    "kind": "Insane moment",
-    "score": 599,
-    "why": "Held: not really visible, needs explaining, not interesting",
-    "caption": "Nature won this round 🎮\nCaseOh runs into some of the local wildlife in GTA 6\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "Nature won this round",
-    "created": "2026-12-08",
-    "made_at": 1796692867,
-    "fresh": false,
-    "hook": "RUN FROM IT",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-08_tw_caseoh__v2948595916_6398_630ea7_h2_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-08_tw_caseoh__v2948595916_6398_630ea7_h2.mp4",
-    "namehook": true,
-    "desc": "CaseOh runs into some of the local wildlife in GTA 6",
-    "headline_by": "local",
-    "rehead": true,
-    "held": true,
-    "remake": false
-  },
-  {
     "id": "2026-12-08_tw_hillty1er_v2945450527_16179_3e0e2f",
     "video_id": "2945450527",
     "source": "https://www.twitch.tv/videos/2945450527",
@@ -9982,5 +9952,27 @@
     "rehead": true,
     "own_checked": true,
     "held": true
+  },
+  {
+    "id": "2026-12-28_pc_More-Shadyy_29f8051719",
+    "creator": "More Shadyy",
+    "handle": "@MoreShadyy",
+    "kind": "Easter egg",
+    "source": "I Robbed GTA 6�s Secret BILLIONAIRE CULT UNDETECTED",
+    "caption": "Take a look at this in GTA 6 🥚 Found by More Shadyy 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "More Shadyy spotted this in GTA 6",
+    "hook": "More Shadyy spotted this in GTA 6",
+    "namehook": true,
+    "sha1": "29f8051719a7946e173a8902d70f7ff7000a7c48",
+    "from_pc": true,
+    "created": "2026-12-28",
+    "needs_watch": true,
+    "made_at": 1798469325,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-28/2026-12-28_pc_More-Shadyy_29f8051719.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-28/2026-12-28_pc_More-Shadyy_29f8051719_cover.jpg"
   }
 ]
