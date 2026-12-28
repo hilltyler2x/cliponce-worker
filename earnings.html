@@ -183,6 +183,8 @@ function renderAudience(a) {
       <div class="big">${num(p.followers)}</div>
       <div class="row"><span>followers</span>${delta(p.followers, (prev[k] || {}).followers)}</div>
       ${views != null ? `<div class="row"><span>views, last 24h</span><span>${num(views)}</span></div>` : ''}
+      ${p.post_views_7d != null ? `<div class="row"><span>post views, last 7 days (${num(p.posts_7d)} posts)</span><span>${num(p.post_views_7d)}</span></div>` : ''}
+      ${p.profile_views_24h != null ? `<div class="row"><span>profile views, last 24h</span><span>${num(p.profile_views_24h)}</span></div>` : ''}
       ${p.views_total != null ? `<div class="row"><span>views, all time</span><span>${num(p.views_total)}</span></div>` : ''}
       ${p.posts != null ? `<div class="row"><span>posts</span><span>${num(p.posts)}</span></div>` : ''}
       ${p.note ? `<div class="note">${esc(p.note)}</div>` : ''}</div>`;
