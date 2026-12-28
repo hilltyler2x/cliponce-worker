@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-24_tw_caseoh__LazyShyGoldfishDatBo_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "CaseOh is talking to his audience about a relationship that lasted four years. He reflects on how it feels to be cheated on after such a long time, comparing it to a 'hot little minute' versus a 'deca",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798153221
-    },
-    {
       "id": "VastSwissKittenJebaited-eaZ5_RveoyLAiSgD",
       "ok": false,
       "score": 8.5,
@@ -3082,6 +3072,17 @@
       "why_not": "no payoff, only talked about, too weak",
       "title": "",
       "at_time": 1798443250
+    },
+    {
+      "id": "OilyBlushingEyeballNotATK-BygF-Pp95VztnYQb",
+      "ok": false,
+      "score": 7.0,
+      "what": "A woman in a short dress approaches an ambulance where paramedics are working. She asks them to take pictures of the scene, then tries to climb onto the back of the ambulance to get a better view.",
+      "special": null,
+      "payoff": "The woman climbs onto the ambulance and falls off, landing on her back.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798450332
     }
   ]
 }
