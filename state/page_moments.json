@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is in a dark, blocky room. A text box appears saying 'The box was right here...' then a yellow item appears on the floor.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798154644
-    },
-    {
-      "id": "ViscousTrappedWolverinePoooound-jBo0WDg58U2Tdt_g",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer answers a trivia question about cockroaches being scavengers. He then searches Google to verify if cockroaches can survive a nuclear explosion, finds a result, and reacts with surprise.",
-      "payoff": "The streamer finds a Google result stating cockroaches can survive a nuclear explosion, then reacts with shock.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798154844
-    },
-    {
       "id": "2026-12-22_tw_caseoh__ColdChillyCrowThisIs_630ea7",
       "ok": false,
       "score": 5.5,
@@ -3094,6 +3074,28 @@
       "why_not": "viewers have seen this a hundred times (-13.0)",
       "title": "",
       "at_time": 1798463530
+    },
+    {
+      "id": "2026-12-28_pc_More-Shadyy_29f8051719",
+      "ok": false,
+      "score": 2.5,
+      "what": "A character walks toward a mansion with gates. The video shows a map of Lake Talaluku with guarded resorts. It then shows a cabin and a hidden room inside it.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798469854
+    },
+    {
+      "id": "InquisitiveStrangeWaspCharlieBitMe-XNTCYB0ClkdUIrkk",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character sets a gas can on fire and then gets blown up by an explosion. The streamer reacts with shock.",
+      "special": -7.4,
+      "payoff": "The character is blown up and the screen turns red with 'wasted'.",
+      "why_not": "viewers have seen this a hundred times (-7.4)",
+      "title": "",
+      "at_time": 1798470407
     }
   ]
 }
