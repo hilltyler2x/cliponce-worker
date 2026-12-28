@@ -1,38 +1,5 @@
 [
   {
-    "id": "2026-12-08_tw_hillty1er_v2945450527_16179_3e0e2f",
-    "video_id": "2945450527",
-    "source": "https://www.twitch.tv/videos/2945450527",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 16173,
-    "end": 16211,
-    "kind": "Insane moment",
-    "score": 0,
-    "why": "Past stream: big reaction (5.02x louder than usual)",
-    "caption": "Hillty1er vs the wildlife in GTA 6 🎮\nHillty1er runs into some of the local wildlife in GTA 6\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "Hillty1er vs the wildlife in GTA 6",
-    "created": "2026-12-08",
-    "made_at": 1796694318,
-    "fresh": false,
-    "hook": "NATURE IS UNDEFEATED",
-    "posted": {
-      "tiktok": "pending"
-    },
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-08_tw_hillty1er_v2945450527_16179_3e0e2f_h2_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-08_tw_hillty1er_v2945450527_16179_3e0e2f_h2.mp4",
-    "namehook": true,
-    "desc": "Hillty1er runs into some of the local wildlife in GTA 6",
-    "headline_by": "local",
-    "rehead": true,
-    "sha1": "120a980e95b12cde29df6b2b998890c034b5b3bf",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-08_tw_Tminnzy_CrackyEasyCamelDatSh",
     "video_id": "2952385459",
     "source": "https://www.twitch.tv/tminnzy/clip/CrackyEasyCamelDatSheffy-FNbV00LsCVEfuLoD",
@@ -9974,5 +9941,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-28/2026-12-28_pc_More-Shadyy_29f8051719_cover.jpg"
+  },
+  {
+    "id": "2026-12-28_pc_ollms_25581c6215",
+    "creator": "ollms",
+    "handle": "@ollms",
+    "kind": "Hack / trick",
+    "source": "I GLITCHED INSIDE the PERMANENTLY LOCKED Bank & Got $800,000 in GTA 6",
+    "caption": "A GTA 6 tip to look at 💡 Found by ollms 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "What did Ollms just do?",
+    "hook": "What did Ollms just do?",
+    "namehook": true,
+    "sha1": "25581c6215f28ca91d7467205b151a98a1fc977a",
+    "from_pc": true,
+    "created": "2026-12-28",
+    "needs_watch": true,
+    "made_at": 1798469346,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-28/2026-12-28_pc_ollms_25581c6215.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-28/2026-12-28_pc_ollms_25581c6215_cover.jpg"
   }
 ]
