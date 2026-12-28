@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "AuspiciousCleverTraySSSsss-r43DuuPJVhhLjCIp",
-      "ok": false,
-      "score": 5.5,
-      "what": "A man in a Santa costume is sitting on a throne. Another man in a green elf costume points at him and gestures angrily while talking.",
-      "payoff": "The man in the green elf costume points at the Santa and gestures angrily.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798155586
-    },
-    {
-      "id": "2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is in a dark room with a game menu on screen. A character is lying motionless on the floor.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798155718
-    },
-    {
       "id": "2026-12-21_tw_caseoh__FurrySplendidGarageY_630ea7",
       "ok": false,
       "score": 0.0,
@@ -3103,6 +3083,28 @@
       "why_not": "no true title",
       "title": "",
       "at_time": 1798475412
+    },
+    {
+      "id": "VictoriousUgliestSpaghettiBleedPurple-QewJ7664EM2FBQbg",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter on a highway at night. They crash into a car, are thrown off, and land on the ground.",
+      "special": -12.2,
+      "payoff": "The player is killed and the screen turns red with 'WASTED'.",
+      "why_not": "viewers have seen this a hundred times (-12.2)",
+      "title": "",
+      "at_time": 1798477587
+    },
+    {
+      "id": "GeniusLaconicBisonDogFace-jweOSwLYgQK0A7vN",
+      "ok": false,
+      "score": 2.0,
+      "what": "The player is inside a restaurant, standing near the counter. They are talking to the camera while a police officer walks in and looks around.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798477846
     }
   ]
 }
