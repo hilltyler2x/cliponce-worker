@@ -1,46 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-22_tw_caseoh__ColdChillyCrowThisIs_630ea7",
-      "ok": false,
-      "score": 5.5,
-      "what": "A Santa-like character is shown in a snowy room. It moves and interacts with another similar character.",
-      "payoff": "A Santa-like character is shown in a snowy room. It moves and interacts with another similar character.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798154870
-    },
-    {
-      "id": "2026-12-21_tw_caseoh__v2938655753_28846_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer gets out of his car and is confronted by a person in a hat who says 'Not in my car!' The streamer then drives away and later returns to the same spot to get out of the car again.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798155064
-    },
-    {
-      "id": "LitigiousPerfectOkapiPrimeMe-DATZf8oejvogfbh3",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer guides a player to shoot at an opponent on a wooden structure. The player successfully hits the opponent, and the streamer celebrates the successful shot.",
-      "payoff": "The player successfully shoots and hits the opponent, causing a visible reaction on screen.",
-      "why_not": "",
-      "title": "The player successfully shoots and hits the opponent",
-      "at_time": 1798155214
-    },
-    {
-      "id": "2026-12-21_tw_caseoh__v2940013635_7534_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer reads a letter from a game character named 'Daddy' that gives a clue about a number on a record. The streamer then holds up a lightsaber and gestures with it while reading.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798155220
-    },
-    {
       "id": "2026-12-21_tw_caseoh__v2940013635_12968_630ea7",
       "ok": false,
       "score": 2.5,
@@ -3096,6 +3056,50 @@
       "why_not": "viewers have seen this a hundred times (-7.4)",
       "title": "",
       "at_time": 1798470407
+    },
+    {
+      "id": "2026-12-28_pc_ollms_25581c6215",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character walks toward a vault, then the video cuts to a lobby where he approaches a woman. The streamer explains he's about to show a 'money duplication glitch' involving Lucia.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798470788
+    },
+    {
+      "id": "2026-12-28_pc_Fun-With-Guru_ac3e19119f",
+      "ok": false,
+      "score": 2.5,
+      "what": "A character asks if you'd try something, then jokingly suggests 'Linda' as a suspect. The player then calls a tip line and pretends to know the person involved.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798471059
+    },
+    {
+      "id": "StupidRespectfulClamMcaT-NZYh6IiyE2cRyopb",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter down a city street, passing cars and buses. They then crash into a car, causing their character to be killed.",
+      "special": -15.5,
+      "payoff": "The player's character is killed and the screen turns red with the word 'wasted'.",
+      "why_not": "viewers have seen this a hundred times (-15.5)",
+      "title": "",
+      "at_time": 1798471477
+    },
+    {
+      "id": "GracefulSmokyElephantRaccAttack-cM4V9Fx7b4p19CUt",
+      "ok": false,
+      "score": 8.5,
+      "what": "A streamer is talking about not showering and needing to poop. She then suddenly announces she pooped her pants.",
+      "special": null,
+      "payoff": "The streamer announces she pooped her pants.",
+      "why_not": "nudity or sexual, too dark to follow",
+      "title": "",
+      "at_time": 1798471725
     }
   ]
 }
