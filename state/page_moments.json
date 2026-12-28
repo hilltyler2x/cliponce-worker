@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-18_tw_caseoh__v2960941087_4155_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is talking to his audience while wearing a hoodie and headphones. He makes a joke about not needing cake and then says he hates cake, but later says cake is good.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798157025
-    },
-    {
-      "id": "2026-12-18_tw_caseoh__v2960941087_6794_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer enters a room and sees a TV with a menu. He then walks into what appears to be a bedroom with a woman sitting on the bed.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798157206
-    },
-    {
-      "id": "CleanResourcefulDelicataDxCat-T3h6Ng2NaGe5RHTF",
-      "ok": false,
-      "score": 8.5,
-      "what": "A man in a green elf costume holds up a sign saying 'O FNCS WINS' while another man in a Santa costume sits on a throne. A third man in a hoodie hands the Santa a photo of a woman in a revealing outfi",
-      "payoff": "The man in the green elf costume holds up a photo of a woman in a revealing outfit, causing the man in the Santa costume",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798157221
-    },
-    {
       "id": "2026-12-18_tw_caseoh__VainSpeedyStapleKeep_630ea7",
       "ok": false,
       "score": 7.0,
@@ -3115,6 +3085,39 @@
       "why_not": "",
       "title": "CaseOh finds his car buried under a massive snowdrift",
       "at_time": 1798493964
+    },
+    {
+      "id": "UninterestedDependableOpossumPupper-U5hTkcxdckzMoO-4",
+      "ok": true,
+      "score": 8.5,
+      "what": "A person wearing a Santa hat tries to use a vacuum cleaner. They accidentally hit a stool, fall to the floor, and then get up and complain about having a bad day.",
+      "special": null,
+      "payoff": "The person falls to the floor after hitting the stool.",
+      "why_not": "",
+      "title": "Lacy trips over a stool and falls to the floor",
+      "at_time": 1798494014
+    },
+    {
+      "id": "SuperFurryGrasshopperPJSugar-B9bN_1LtXE0NnUWN",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer in a Santa costume sits on a throne while another streamer talks to him. The second streamer gestures and speaks about a future event, mentioning 'Thug's house' and 'next year'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798494520
+    },
+    {
+      "id": "EntertainingSpotlessReindeerTBCheesePull-niZq3gqhLCJxK5LR",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer recounts a kid who knocked on his door for over an hour. He reveals the kid was lying, as the kid had tweeted he was at the streamer's house.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798494746
     }
   ]
 }
