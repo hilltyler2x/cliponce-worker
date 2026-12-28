@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-18_tw_caseoh__VainSpeedyStapleKeep_630ea7",
-      "ok": false,
-      "score": 7.0,
-      "what": "The streamer is playing a bingo game where characters react dramatically to the game's events. An old man threatens to physically confront the player for the machine not working.",
-      "payoff": "The old man's angry threat to kick the player's butt.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798157383
-    },
-    {
-      "id": "SteamyFaintLeopardEagleEye-HnhYbfu8Ja5i6KyL",
-      "ok": true,
-      "score": 8.5,
-      "what": "The driver asks the passenger if they can order a water at the drive-thru. The passenger reacts with extreme shock and covers their face, then laughs.",
-      "payoff": "The passenger's over-the-top shocked reaction to the driver's request.",
-      "why_not": "",
-      "title": "Passenger goes full shock mode when driver asks for water",
-      "at_time": 1798157617
-    },
-    {
-      "id": "2026-12-17_tw_caseoh__v2960051141_12876_630ea7",
-      "ok": false,
-      "score": 4.0,
-      "what": "The streamer enters a store, finds a token, and then reads a note on the counter.",
-      "payoff": "Token Found!",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798157730
-    },
-    {
       "id": "EsteemedWiseTriangleGrammarKing-1AnSG-1ORqJt9yRq",
       "ok": false,
       "score": 2.5,
@@ -3118,6 +3088,39 @@
       "why_not": "no payoff, only talked about, needs the full video, too weak",
       "title": "",
       "at_time": 1798494746
+    },
+    {
+      "id": "FurtivePopularTermiteDendiFace-6kd9Q6OIStRtqjs3",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player is flying a plane at night over a city. The plane suddenly catches fire and crashes into trees.",
+      "special": -11.8,
+      "payoff": "The plane explodes in a fiery crash into trees.",
+      "why_not": "viewers have seen this a hundred times (-11.8)",
+      "title": "",
+      "at_time": 1798497170
+    },
+    {
+      "id": "SquareIncredulousDolphinDoubleRainbow-pKdzBj6y2B18wEwy",
+      "ok": false,
+      "score": 4.0,
+      "what": "The player enters a room with a man, then shoots him. The player loots the body for cash and weed.",
+      "special": null,
+      "payoff": "The player shoots the man and loots his body for cash and weed.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798497326
+    },
+    {
+      "id": "DepressedMiniatureWatercressSoonerLater--0sLasBU1axe6MM6",
+      "ok": false,
+      "score": 5.0,
+      "what": "The player drives a car toward a tunnel, then turns right and drives off-road, crashing into a parked vehicle. The player then drives away, smiling.",
+      "special": null,
+      "payoff": "The car crashes into a parked vehicle.",
+      "why_not": "too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798497477
     }
   ]
 }
