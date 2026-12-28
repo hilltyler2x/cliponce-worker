@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-21_tw_caseoh__FurrySplendidGarageY_630ea7",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is in a dark room, looking at a door. He says he has to check a room.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798155867
-    },
-    {
       "id": "TastyLittlePeanutKappa-XjvwLmmSo8unF2Ca",
       "ok": true,
       "score": 8.5,
@@ -3105,6 +3095,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798477846
+    },
+    {
+      "id": "SleepyCleverSlothMrDestructoid-bcEOyagqXosN_diB",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a heavily modified car through a town, then crashes it into a building, sending debris flying and people scattering.",
+      "special": -13.9,
+      "payoff": "The car crashes into a building, causing a large explosion and scattering debris.",
+      "why_not": "viewers have seen this a hundred times (-13.9)",
+      "title": "",
+      "at_time": 1798482891
     }
   ]
 }
