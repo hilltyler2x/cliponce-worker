@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "VainGlamorousBobaNomNom-N_FVDCzul4CqbVi4",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is in a party chat, looking at the party overlay. He turns on the party overlay, and the screen goes dark as the game starts loading.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798155434
-    },
-    {
-      "id": "2026-12-21_tw_caseoh__v2940013635_4303_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is in his kitchen, reacting to chat messages. He laughs and makes exaggerated facial expressions while talking about a game he didn't win.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798155572
-    },
-    {
       "id": "AuspiciousCleverTraySSSsss-r43DuuPJVhhLjCIp",
       "ok": false,
       "score": 5.5,
@@ -3101,6 +3081,28 @@
       "why_not": "not really visible, needs explaining, not interesting",
       "title": "",
       "at_time": 1798474101
+    },
+    {
+      "id": "HeartlessAliveJellyfishKappaWealth-GFMO2DH05tQNtjsL",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer chops a tree with a mega-super axe, but the tree flies into the air and crashes into a nearby house. The streamer panics, realizing they've destroyed property and are now in danger from the angry forester.",
+      "special": null,
+      "payoff": "The tree crashes into the house, destroying it.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798474787
+    },
+    {
+      "id": "TenaciousDeadParrotWOOP-4uDBsgHbK5mr-30S",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer is peeking around a corner at a giant, spider-like monster in a game. He reacts with shock and disbelief, calling it 'cute' and warning viewers about it.",
+      "special": null,
+      "payoff": "The streamer's horrified facial reaction to the giant spider monster.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798475412
     }
   ]
 }
