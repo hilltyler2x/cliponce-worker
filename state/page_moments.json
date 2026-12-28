@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "PopularQuaintSwanCoolStoryBro-6pJcDp6pwpX3aX9T",
-      "ok": false,
-      "score": 2.5,
-      "what": "Two men in costumes play a game involving signing cards. One man signs a card while the other watches, then they switch roles.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798153682
-    },
-    {
       "id": "2026-12-23_tw_caseoh__TenuousPlayfulCasett_630ea7",
       "ok": false,
       "score": 7.0,
@@ -3089,6 +3079,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798455040
+    },
+    {
+      "id": "DullUglyOysterOpieOP-Op10EDs2iaV8KAyZ",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer is in the GTA 6 Photo Studio menu, talking to an AI agent about making TikToks and refueling a vape with 'Fruity Loops' flavor.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798458051
     }
   ]
 }
