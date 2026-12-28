@@ -1,56 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-09_tw_caseoh__v2948595916_2306_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer sets up a game lobby with 'Normal' difficulty. He enters a house, finds a knife, and then goes to answer the door.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798150339
-    },
-    {
-      "id": "BelovedPiercingCarrotMcaT-_nmRaDj4_RUrBvAD",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is playing a game that asks him to name a makeup product. He types 'SERUM' and then 'LIP LINER' before finally typing 'FOUNDATION'. He then types 'MUMBAI' for the next question about a ci",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798150472
-    },
-    {
-      "id": "HedonisticTangibleDunlinBloodTrail-XySKMeiEWSNdyREh",
-      "ok": false,
-      "score": 2.5,
-      "what": "A man in a Santa costume is talking to a boy in a wheelchair. Another man in a green elf costume approaches and interacts with them, while the boy gives a thumbs-up.",
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798150662
-    },
-    {
-      "id": "BrainyClearBatteryLitFam-i6glgSOPvF6btRYx",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is stuck on a trivia question asking for an Egyptian landmark. He tries to think of a 'niche' answer, eventually typing 'arrow Dust some' into the input box.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798150796
-    },
-    {
-      "id": "2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer is driving at night and sees a car crash ahead. He reacts with shock and horror.",
-      "payoff": "A car crashes into a barrier, sending up sparks and debris.",
-      "why_not": "",
-      "title": "A blue truck crashes into a barrier, sending up sparks",
-      "at_time": 1798150906
-    },
-    {
       "id": "TenuousKitschyFennelUnSane-RcGDBte0G0UticQJ",
       "ok": true,
       "score": 8.5,
@@ -3046,6 +2996,17 @@
       "at_time": 1798423162
     },
     {
+      "id": "AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer is playing chess online and makes a move that puts his opponent in checkmate. He reacts with a loud, excited scream.",
+      "special": null,
+      "payoff": "The streamer screams in excitement after delivering checkmate.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798423380
+    },
+    {
       "id": "GrossCovertSamosaTwitchRaid-6RTVi2BUa4cp8lRE",
       "ok": false,
       "score": 2.5,
@@ -3066,6 +3027,50 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798423609
+    },
+    {
+      "id": "SavoryBoredDadDxCat-M7hwfqh7k4xEs5VN",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer plays chess and wins the game after a dramatic sequence. He reacts with a huge, ecstatic scream and laugh when the 'White Won' screen appears.",
+      "special": null,
+      "payoff": "The streamer screams and laughs in delight as the 'White Won' screen appears, showing he won the chess game.",
+      "why_not": "",
+      "title": "The streamer wins the chess game and screams in delight",
+      "at_time": 1798424001
+    },
+    {
+      "id": "NimbleHardReubenMrDestructoid-gYYcFoeN7dOVPKZ0",
+      "ok": false,
+      "score": 5.5,
+      "what": "Two men are decorating gingerbread houses. One man is struggling to pipe icing onto his house and eventually leans over to eat the icing.",
+      "special": null,
+      "payoff": "The man eats the icing off his finger after struggling to decorate.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798424293
+    },
+    {
+      "id": "WonderfulCharmingPuffinAMPEnergy-Rp5xivwSr2Rp9op_",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is playing chess online and makes a sarcastic, aggressive comment about the opponent. He then says the opponent needs to learn face to face.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798424500
+    },
+    {
+      "id": "BelovedBlatantChowderNotATK-jKyp1LM8gEn0_mC3",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer types 'a bird' as an answer to a trivia question. He then suggests 'a horsefly' and the game confirms it as a rare answer.",
+      "special": null,
+      "payoff": "The game displays 'RARE' and 'horsefly' with a large, glowing red text effect.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798424716
     }
   ]
 }
