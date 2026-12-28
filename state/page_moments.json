@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-23_tw_caseoh__BigFastCasetteShazBo_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer navigates a room with multiple branching paths, using a tool to mark routes. He discovers a circular interface that lets him choose different directions.",
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798153903
-    },
-    {
       "id": "FunnyLaconicEggnogDerp-VIHw1HPzFmCIpS1d",
       "ok": true,
       "score": 8.5,
@@ -3091,6 +3081,17 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798462798
+    },
+    {
+      "id": "NurturingResoluteQuailNerfBlueBlaster-MRKWWN3X9RIjQ5Ao",
+      "ok": false,
+      "score": 5.5,
+      "what": "CaseOh plays a trivia game where he selects 'Foreign Language' and answers a question about the Spanish word 'leche'. He chooses 'Milk' as the answer, which is correct, and the game confirms it with a visual indicator.",
+      "special": null,
+      "payoff": "The game confirms 'Milk' is the correct answer with a visual indicator.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798462812
     }
   ]
 }
