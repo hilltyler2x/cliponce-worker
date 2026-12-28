@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "TastyLittlePeanutKappa-XjvwLmmSo8unF2Ca",
-      "ok": true,
-      "score": 8.5,
-      "what": "Three men are talking outside. One man in a red jacket is shocked and laughs after hearing a story about someone going to jail.",
-      "payoff": "The man in the red jacket screams and laughs in disbelief after hearing the story.",
-      "why_not": "",
-      "title": "A man screams and laughs after hearing a story about someone going to jail",
-      "at_time": 1798156009
-    },
-    {
-      "id": "2026-12-20_tw_caseoh__v2945860555_1299_630ea7",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer is driving a car on a wet road and talks about crashing into another car. He then drives into a large pole.",
-      "payoff": "The car crashes into a large pole.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798156165
-    },
-    {
-      "id": "TentativePlayfulScorpionHassaanChop-7yxQRn0ncYNuoUJQ",
-      "ok": false,
-      "score": 4.0,
-      "what": "The streamer plays a competitive shooter, loses a round, and his team is eliminated. He then reacts with frustration and disbelief while looking at the post-match stats.",
-      "payoff": "The streamer's team loses the round and he is visibly upset.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798156277
-    },
-    {
       "id": "2026-12-20_tw_caseoh__v2962715366_11014_630ea7",
       "ok": false,
       "score": 2.5,
@@ -3097,6 +3067,17 @@
       "at_time": 1798477846
     },
     {
+      "id": "SullenUnsightlyFlamingoOpieOP-Ge4NIAY7tO7abKVB",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is paused in a game, with a 'Paused' menu overlay. He is talking about the game and its significance, mentioning 'Christmas Tree Lover' as a key point.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798482830
+    },
+    {
       "id": "SleepyCleverSlothMrDestructoid-bcEOyagqXosN_diB",
       "ok": false,
       "score": 8.5,
@@ -3106,6 +3087,28 @@
       "why_not": "viewers have seen this a hundred times (-13.9)",
       "title": "",
       "at_time": 1798482891
+    },
+    {
+      "id": "CuriousGoodTermiteRedCoat-WcX1eaFEqRcBCxma",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer pauses the game and then walks into a house where a horse is standing on a kitchen counter. The horse is talking to the streamer, asking why he is out of breath and questioning if he is chopping the wrong tree.",
+      "special": null,
+      "payoff": "A horse standing on a kitchen counter talking to the streamer.",
+      "why_not": "",
+      "title": "CaseOh finds a horse talking to him in the kitchen",
+      "at_time": 1798483716
+    },
+    {
+      "id": "NimbleStrongIguanaOpieOP-5akT-FkBKciz3J0z",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player is looking at a string of lights wrapped around a Christmas tree. They pause the game and seem to be talking about not wanting to interact with something.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798484233
     }
   ]
 }
