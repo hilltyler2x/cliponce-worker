@@ -1,46 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-20_tw_caseoh__v2962715366_11014_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is on a phone call with Terry, who tells him to upload files. The streamer reacts with increasing disbelief and laughter as he realizes Terry is ignoring someone standing in the dark kitc",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798156342
-    },
-    {
-      "id": "2026-12-20_tw_caseoh__BlightedCooperativeF_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "A man stands in the middle of a road next to a car. The streamer yells at him to 'check the door' and asks why he jumped out.",
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798156512
-    },
-    {
-      "id": "BlushingDeadWasabiCurseLit-XWDqbnMzooRMNuOq",
-      "ok": false,
-      "score": 8.0,
-      "what": "Kai Cenat is in the back of a van with a friend who is eating a burger. Kai reacts with surprise and laughter as his friend says 'whoever did this a fat bitch'.",
-      "payoff": "Kai Cenat laughs hysterically after his friend says 'whoever did this a fat bitch'.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798156658
-    },
-    {
-      "id": "2026-12-20_tw_caseoh__PhilanthropicCallous_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "CaseOh is talking to his viewers, warning them that something spooky is about to happen. He then talks about a game he's playing, mentioning its positive reviews.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798156685
-    },
-    {
       "id": "2026-12-19_tw_caseoh__v2946779841_10177_630ea7",
       "ok": false,
       "score": 2.5,
@@ -3109,6 +3069,50 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798484233
+    },
+    {
+      "id": "BrightKitschyLEDPlanking-i9ungTbGuPkk59Oj",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player rides a bicycle down a street. The streamer is surprised and asks if they crashed.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798489888
+    },
+    {
+      "id": "SweetHedonisticElephantTwitchRPG-frYbBPfHc8rQhg4r",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player aims a sniper rifle at a pedestrian on a crosswalk. The shot kills the pedestrian, triggering a 'wasted' screen.",
+      "special": -16.2,
+      "payoff": "The pedestrian is killed by the sniper shot, shown by the 'wasted' screen.",
+      "why_not": "viewers have seen this a hundred times (-16.2)",
+      "title": "",
+      "at_time": 1798490338
+    },
+    {
+      "id": "ToughScrumptiousCrowPupper-t4EC2CXXivUPe6fQ",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a pink and black car through an urban environment. The car suddenly launches into the air, flipping over and crashing into a building.",
+      "special": null,
+      "payoff": "The car flips and crashes into a building, sending debris flying.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798490858
+    },
+    {
+      "id": "TallArtsyPrariedogPeoplesChamp-CgCJvEoUInwEJziS",
+      "ok": false,
+      "score": 4.5,
+      "what": "A character in a photo studio says 'Me gusta la verga' to another character. The player character reacts with confusion and frustration, leading to a mission failure screen.",
+      "special": null,
+      "payoff": "The player character fails the mission and is shown a menu with 'Retry Checkpoint', 'Restart Mission', and 'Quit Mission",
+      "why_not": "needs the full video, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798491130
     }
   ]
 }
