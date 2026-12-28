@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "FunnyLaconicEggnogDerp-VIHw1HPzFmCIpS1d",
-      "ok": true,
-      "score": 8.5,
-      "what": "Kai Cenat walks into a jewelry store and talks to a salesperson. He laughs loudly and excitedly after the salesperson hands him a small item.",
-      "payoff": "Kai Cenat laughs loudly and excitedly after receiving a small item from the salesperson.",
-      "why_not": "",
-      "title": "Kai Cenat laughs after talking to a jewelry store salesperson",
-      "at_time": 1798154162
-    },
-    {
-      "id": "2026-12-22_tw_caseoh__v2965527003_11492_630ea7",
-      "ok": true,
-      "score": 7.0,
-      "what": "The streamer is in a dim, empty hallway with beds. He walks forward, then turns to look behind him. A dark, spider-like creature appears in the distance. He pulls out a camera and says he's going to t",
-      "payoff": "The streamer pulls out a camera and says he's going to take a picture of the creature.",
-      "why_not": "",
-      "title": "The streamer turns around and sees a spider-like creature in the hallway",
-      "at_time": 1798154429
-    },
-    {
       "id": "2026-12-22_tw_caseoh__TawdryMushyPangolinD_630ea7",
       "ok": false,
       "score": 1.5,
@@ -3092,6 +3072,28 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798462812
+    },
+    {
+      "id": "PeppyCrepuscularSheepPhilosoraptor-71cy5512t9CbErD-",
+      "ok": false,
+      "score": 4.5,
+      "what": "A player inserts a dildo into a hole in a painting. They pull it out, revealing symbols inside, then grab another dildo from a nearby chair.",
+      "special": null,
+      "payoff": "A hand pulls a dildo out of a painting, revealing symbols inside.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798462958
+    },
+    {
+      "id": "FaithfulSuperPangolinPunchTrees-jyU1TLPfQckjgihr",
+      "ok": false,
+      "score": 8.5,
+      "what": "A rider on a scooter crashes into a railroad crossing signal. The rider is thrown into the air and lands on the ground, then gets up and walks away.",
+      "special": -13.0,
+      "payoff": "The rider is thrown into the air and lands on the ground.",
+      "why_not": "viewers have seen this a hundred times (-13.0)",
+      "title": "",
+      "at_time": 1798463530
     }
   ]
 }
