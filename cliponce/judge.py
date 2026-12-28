@@ -278,7 +278,7 @@ first_second and last_second: where a clip has to start and end so the lead-up a
 
 
 TITLE = _obj(event=S, screen_title=S, post_title=S, description=S)
-CHECK = _obj(what_is_wrong=S, title_is_true=B, stranger_understands_it=B)
+CHECK = _obj(what_is_wrong=S, title_is_true=B, stranger_understands_it=B, screen_title_spoils_ending=B)
 BANNED = re.compile(r"\b(chat (called|lost|was right|went)|went wild|wait for it|you won'?t believe|did what|goes wrong|gone wrong|insane|crazy|epic|"
                     r"gta|grand theft|vice city|character|streamer|video game|npc)\b", re.I)
 
@@ -305,7 +305,9 @@ Say it like you would tell a friend what happened, in simple words. Never descri
 Good: "She just watched me get beat up". "I stole the wrong car". "He pulled a bat on me". "The door was a trap".
 Bad: "Woman attacks man" (a caption, no feeling). "Knife kill in kitchen" (flat). "This was wild" (says nothing).
 event: the thing that happens, in one plain sentence.
-screen_title: 3 to 7 words shown on the video, under 34 letters. It makes people want to see the payoff.
+screen_title: 3 to 7 words shown on the video from its first second, under 34 letters. It makes people want to see the payoff
+  and never gives away how it ends (a viewer, 2026-12-28, on a "GONE TOO SOON" card: "diabolical foreshadowing").
+  Good: "I tried to jump the bridge", "She asked me for a ride". Bad: "I crashed into the water", "Gone too soon".
 post_title: the same moment told a little fuller, under 60 letters, a full sentence with a capital first letter.
 description: one plain sentence, as him.
 No emoji, no hashtags, no dashes, no game name, no swearing. Never vague hype like "this went wrong" or "chat went wild".
@@ -321,7 +323,14 @@ Title on the video: {hook}
 Title of the post: {post}
 what_is_wrong: anything either title claims that the frames and words do not show, or "nothing".
 title_is_true: true only when both titles say what really happens.
-stranger_understands_it: true when someone who never watched him gets what it means."""}], CHECK, 400)
+stranger_understands_it: true when someone who never watched him gets what it means.
+screen_title_spoils_ending: true when the title on the video tells or hints how it ends (a crash, a death, a win, "gone",
+  "RIP") before that happens. It is shown from the first second."""}], CHECK, 400)
+        from .page_judge import SPOILER
+        if c.get("screen_title_spoils_ending") or SPOILER.search(hook):
+            wrong = f"\nThe last try was turned down: the title on the video gives away the ending ({hook})"
+            log("title turned down, spoils the ending:", hook)
+            continue
         if c["title_is_true"] and c["stranger_understands_it"]:
             return {"hook": hook.upper(), "title": post, "line": line, "by": "judge"}
         wrong = f"\nThe last try was turned down: {c['what_is_wrong'][:200]}"
