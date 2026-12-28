@@ -9639,7 +9639,9 @@
     "made_at": 1798455011,
     "fresh": true,
     "hook": "HORSE APPEARS AND SPEAKS",
-    "posted": {},
+    "posted": {
+      "youtube": "submitted (unconfirmed)"
+    },
     "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
     "game": "Games + Demos",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-28/2026-12-28_tw_caseoh__SingleSpoopyWebCharl_630ea7_cover.jpg",
