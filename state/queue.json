@@ -1,36 +1,5 @@
 [
   {
-    "id": "2026-12-08_tw_Tminnzy_CrackyEasyCamelDatSh",
-    "video_id": "2952385459",
-    "source": "https://www.twitch.tv/tminnzy/clip/CrackyEasyCamelDatSheffy-FNbV00LsCVEfuLoD",
-    "creator": "Tminnzy",
-    "handle": "Tminnzy",
-    "start": 0,
-    "end": 34.7,
-    "kind": "Insane moment",
-    "score": 3208,
-    "why": "3208 views in 1.7 h on the Twitch clip of this moment: SWAE LEE x TMINNZY IS OFFICIALLY HAPPENING! 🌴🤝",
-    "caption": "Tminnzy's chat went wild for this 🎮\nTminnzy and the chat react to a moment in GTA 6\n🎥 Credit: Tminnzy (twitch.tv/tminnzy)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Tminnzy's chat went wild for this",
-    "desc": "Tminnzy and the chat react to a moment in GTA 6",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-08",
-    "made_at": 1796708743,
-    "fresh": true,
-    "hook": "CHAT WAS RIGHT",
-    "posted": {
-      "instagram": "instagram media 18141209572641557",
-      "threads": "threads post 18346062139276721",
-      "facebook": "https://www.facebook.com/reel/2403961980442944"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-08_tw_Tminnzy_CrackyEasyCamelDatSh_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-08/2026-12-08_tw_Tminnzy_CrackyEasyCamelDatSh.mp4",
-    "sha1": "cbcf4795c4519153217eee8d3f771c8971ba6ff9",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-09_tw_hillty1er_CreativeTenderShallo_3e0e2f",
     "video_id": "2953000307",
     "source": "https://www.twitch.tv/videos/2953000307",
@@ -9963,5 +9932,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-28/2026-12-28_pc_ollms_25581c6215_cover.jpg"
+  },
+  {
+    "id": "2026-12-28_pc_Fun-With-Guru_ac3e19119f",
+    "creator": "Fun With Guru",
+    "handle": "@FunWithGuru",
+    "kind": "Hack / trick",
+    "source": "15 Secrets I Never Found in GTA 6",
+    "caption": "A GTA 6 tip to look at 💡 Found by Fun With Guru 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Fun With Guru did what?",
+    "hook": "Fun With Guru did what?",
+    "namehook": true,
+    "sha1": "ac3e19119fe3c8ecfd810f2dac2ed628f2982947",
+    "from_pc": true,
+    "created": "2026-12-28",
+    "needs_watch": true,
+    "made_at": 1798469364,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-28/2026-12-28_pc_Fun-With-Guru_ac3e19119f.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-28/2026-12-28_pc_Fun-With-Guru_ac3e19119f_cover.jpg"
   }
 ]
