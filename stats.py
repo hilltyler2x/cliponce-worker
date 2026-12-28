@@ -89,7 +89,41 @@ def threads(tok):
     j = get(f"{TH}/{uid}/threads_insights", metric="views,likes", since=since, until=until, access_token=tok)
     if not err(j):
         t = day_total(j)
-        out["views_24h"], out["likes_24h"] = t.get("views"), t.get("likes")
+        # Meta's account-level "views" counts views of the profile, not of the posts.
+        out["profile_views_24h"], out["likes_24h"] = t.get("views"), t.get("likes")
+    out.update(threads_post_views(tok))
+    return out
+
+
+def threads_post_views(tok, days=7):
+    """Sum views and likes on this account's own Threads posts from the last `days` days (ids from the ledger)."""
+    try:
+        ledger = json.loads((STATE / "posted_ledger.json").read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    cutoff = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
+    ids = []
+    for k, v in ledger.items():
+        # Plain "<sha1>:threads" keys are the main page; other brands post with their own sign-ins.
+        if k.count(":") != 1 or not k.endswith(":threads") or not isinstance(v, dict):
+            continue
+        m = re.match(r"threads post (\d+)$", str(v.get("ref", "")))
+        if m and str(v.get("at", "")) >= cutoff:
+            ids.append(m.group(1))
+    views = likes = counted = 0
+    errors = []
+    for mid in ids:
+        j = get(f"{TH}/{mid}/insights", metric="views,likes", access_token=tok)
+        if err(j):
+            errors.append(err(j))
+            continue
+        t = day_total(j)
+        views += t.get("views") or 0
+        likes += t.get("likes") or 0
+        counted += 1
+    out = {"post_views_7d": views, "post_likes_7d": likes, "posts_7d": counted}
+    if errors:
+        out["post_views_note"] = f"{len(errors)} of {len(ids)} posts unreadable: {errors[0]}"[:160]
     return out
 
 
