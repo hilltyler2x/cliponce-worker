@@ -51,7 +51,10 @@ CONFIRM = _obj(what_the_frames_show=S, really_visible=B, clear_without_explainin
 # A viewer on a plain car flip, 2026-12-26: "What a waste of a video". Crashes and deaths happen every minute in this
 # game, and the first two looks score nearly all of them 8.5, so a third question asks what sets this one apart.
 TITLE = _obj(event=S, screen_title=S, post_title=S, our_take=S, look_again=S)
-CHECK = _obj(what_is_wrong=S, title_is_true=B, says_what_happens=B, names_the_payoff=B)
+CHECK = _obj(what_is_wrong=S, title_is_true=B, says_what_happens=B, names_the_payoff=B, screen_title_spoils_ending=B)
+# On-video titles that give away how it ends before it happens.
+SPOILER = re.compile(r"\b(gone too soon|rip|r\.i\.p|dies|died|dead|death|killed|wasted|crash(es|ed)?|wrecked|wins?|won|fails?|failed|"
+                     r"blows? up|blew up|explodes?|exploded|game over|the end)\b", re.I)
 # Lines that fit any video say nothing about this one.
 STOCK = re.compile(r"\b(remember this|worth (knowing|remembering|watching)|wait for it|you won'?t believe|did what|did that happen|had to see|"
                    r"saw this coming|says it all|what (just )?happened|nobody (noticed|expected|knows)|missed this|watch this|this trick|"
@@ -136,7 +139,10 @@ Write its text. Name the actual thing that happens, in simple words, like tellin
 Good: "The car folds in half on a trash can". "Shoot this sign for slow motion". "Cop tases his own partner".
 Bad: "Remember this", "This trick is worth knowing", "He had to see it twice": they fit any video and say nothing.
 event: the thing that happens, one plain sentence.
-screen_title: 3 to 7 words shown on the video, under 36 letters. Natural speech: "She dropped the gas nozzle", never "Wasted by fire after dropping nozzle".
+screen_title: 3 to 7 words shown on the video from its first second, under 36 letters. It sets up the moment and never gives
+  away how it ends: a viewer reads it before the payoff happens (a viewer, 2026-12-28: a "GONE TOO SOON" title card before he even
+  pulls away is "diabolical foreshadowing"). Good: "He tries to jump the gap", "She pulls up to the pump", "CaseOh meets the new boss".
+  Bad: "Car folds in half", "Gone too soon", "Wasted by fire after dropping nozzle". Natural speech.
 post_title: the same a little fuller, under 65 letters, a full sentence with a capital first letter.
 our_take: a dry, funny remark about exactly this moment, the way a friend would say it, under 60 letters. Add no facts.
   Good: "Most expensive tank of gas ever", "The trash can won". Bad: "That was a surprise, not expected".
@@ -156,7 +162,13 @@ Replay note: {look}
 what_is_wrong: anything these claim that the frames and words do not show, or "nothing".
 title_is_true: true only when all of it really happens in the clip.
 says_what_happens: true when a stranger who reads only the titles knows what the clip shows.
-names_the_payoff: true when the post title tells this: {v['payoff']} False when it only tells what came before or after."""}], CHECK, 400)
+names_the_payoff: true when the post title tells this: {v['payoff']} False when it only tells what came before or after.
+screen_title_spoils_ending: true when the title on the video tells or hints how it ends (a death, a crash, a win, "gone",
+  "RIP", "too soon") before that happens. It is shown from the first second."""}], CHECK, 400)
+        if c.get("screen_title_spoils_ending") or SPOILER.search(hook):
+            wrong = f"\nThe last try was turned down: the title on the video gives away the ending ({hook})"
+            log("title turned down, spoils the ending:", hook)
+            continue
         if c["title_is_true"] and c["says_what_happens"] and (c["names_the_payoff"] or who is not GTA):
             return {"hook": hook.upper(), "title": post, "take": take, "look": look, "by": "judge"}
         wrong = f"\nThe last try was turned down: {c['what_is_wrong'][:200]}"
