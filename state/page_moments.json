@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-09_tw_caseoh__v2952581724_6881_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is in a coffee shop game, looking at instructions for making hot chocolate. He picks up cocoa powder and milk, then tries to make a drink by scooping the powder directly into a cup.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798149832
-    },
-    {
-      "id": "2026-12-09_tw_caseoh__v2948595916_1713_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "CaseOhh and other players take turns performing sound challenges in a Roblox game. The streamer reacts with surprise and amusement as the game's scoring system reveals unexpectedly low scores for some",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798150057
-    },
-    {
-      "id": "PoliteHandsomePelicanShazBotstix-w315HwQvi0mIo6l5",
-      "ok": false,
-      "score": 7.0,
-      "what": "A group of friends are in a supermarket, interacting with a store employee. One of them, wearing a blue hoodie, tries to take a selfie with the employee, then starts talking about moving to New Jersey",
-      "payoff": "The friend in the blue hoodie says he's going to take the employee's jacket, which surprises the employee and the others",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798150308
-    },
-    {
       "id": "2026-12-09_tw_caseoh__v2948595916_2306_630ea7",
       "ok": false,
       "score": 1.5,
@@ -3063,6 +3033,39 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798418454
+    },
+    {
+      "id": "CallousWealthyHyenaCorgiDerp-HjDRxQT3HSnBozST",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character is in a steamy shower, moving their arms and body. The streamer is talking about putting bar soap between their eyes and ass.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798423162
+    },
+    {
+      "id": "GrossCovertSamosaTwitchRaid-6RTVi2BUa4cp8lRE",
+      "ok": false,
+      "score": 2.5,
+      "what": "A woman runs down a city street at night. She is wearing a short skirt and her top is pulled up, revealing her midriff.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798423392
+    },
+    {
+      "id": "DeadFurryCarabeefDatBoi-fPYeaLQ02uZ8ucPR",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character runs toward a marina while on a group call. They approach a yacht and then run past it, ending the call.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798423609
     }
   ]
 }
