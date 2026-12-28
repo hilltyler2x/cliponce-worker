@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-19_tw_caseoh__v2946779841_10177_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is paused in a game and laughs at something funny. He then asks viewers to show him how to find a specific in-game item.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798156850
-    },
-    {
-      "id": "SpunkyStormyPterodactylDBstyle-MJUS70bG3wR8r22o",
-      "ok": true,
-      "score": 7.0,
-      "what": "Lacy asks someone to 'smack' a car's trunk, which jiggles. He then walks away, confused, as the car's trunk continues to jiggle.",
-      "payoff": "The car's trunk jiggles after being hit.",
-      "why_not": "",
-      "title": "The car's trunk jiggles after being hit",
-      "at_time": 1798156993
-    },
-    {
       "id": "2026-12-18_tw_caseoh__v2960941087_4155_630ea7",
       "ok": false,
       "score": 1.5,
@@ -3113,6 +3093,28 @@
       "why_not": "needs the full video, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798491130
+    },
+    {
+      "id": "MistyJazzyFlyMcaT-41BdnPA509dXf3rG",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is paused in a dark game scene. After resuming, they enter a room where a character in a Santa suit is standing next to a couch, then the streamer wakes up from a dream and finds a cat on their bed.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, needs the full video, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798493518
+    },
+    {
+      "id": "SplendidPatientGarlicFrankerZ-4u6WMLT1-Mnp13_-",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer walks through a house, ignoring dialogue cues, and exits to find a massive snowdrift where their car was. They react with disbelief and humor at the absurdity of the situation.",
+      "special": null,
+      "payoff": "A giant snowdrift completely covers the car, with the streamer exclaiming about it being 'completely varied' and needing",
+      "why_not": "",
+      "title": "CaseOh finds his car buried under a massive snowdrift",
+      "at_time": 1798493964
     }
   ]
 }
