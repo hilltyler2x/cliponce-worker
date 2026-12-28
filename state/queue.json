@@ -9746,14 +9746,18 @@
     "sha1": "25581c6215f28ca91d7467205b151a98a1fc977a",
     "from_pc": true,
     "created": "2026-12-28",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798469346,
-    "why": "Picked on the PC",
+    "why": "Held: no payoff, only talked about, needs the full video, too weak",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-28/2026-12-28_pc_ollms_25581c6215.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-28/2026-12-28_pc_ollms_25581c6215_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-28/2026-12-28_pc_ollms_25581c6215_cover.jpg",
+    "watch_checked": true,
+    "special_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-28_pc_Fun-With-Guru_ac3e19119f",
