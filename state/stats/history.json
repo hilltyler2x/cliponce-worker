@@ -743,8 +743,11 @@
     },
     "threads": {
       "followers": 0,
-      "views_24h": 0,
-      "likes_24h": 0
+      "profile_views_24h": 0,
+      "likes_24h": 0,
+      "post_views_7d": 7,
+      "post_likes_7d": 0,
+      "posts_7d": 30
     },
     "youtube": {},
     "tiktok": {

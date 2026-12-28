@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "taken_at": "2026-12-28T13:01:14Z",
+  "taken_at": "2026-12-28T13:56:38Z",
   "platforms": {
     "instagram": {
       "handle": "@dailygta6info",
@@ -15,8 +15,11 @@
     "threads": {
       "handle": "@dailygta6info",
       "followers": 0,
-      "views_24h": 0,
-      "likes_24h": 0
+      "profile_views_24h": 0,
+      "likes_24h": 0,
+      "post_views_7d": 7,
+      "post_likes_7d": 0,
+      "posts_7d": 30
     },
     "youtube": {
       "note": "no sign-in saved in the cloud"
