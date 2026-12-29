@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-09_tw_caseoh__v2952581724_6881_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is in a coffee shop game, trying to make hot chocolate by gathering ingredients. He picks up cocoa powder and milk, then questions how to combine them into a cup.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798158446
-    },
-    {
-      "id": "ModernFunLardFloof-Zyr8hooJHPOidwD7",
-      "ok": false,
-      "score": 2.5,
-      "what": "A man in a Santa costume sits in a throne while a man in an elf costume talks to him. Another man approaches and reacts with surprise and disbelief.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798158547
-    },
-    {
-      "id": "SplendidLazyLaptopTBTacoRight-RHARNCJYD3eEU16w",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is playing chess and says he wants to mate his opponent. He then says he wants to find a way out of mate.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798158655
-    },
-    {
       "id": "2026-12-09_tw_caseoh__v2948595916_1713_630ea7",
       "ok": false,
       "score": 2.5,
@@ -3125,6 +3095,39 @@
       "why_not": "nudity or sexual, too weak",
       "title": "",
       "at_time": 1798503329
+    },
+    {
+      "id": "ElatedRepleteWheelGingerPower-lR0eIK2XrSYEPdrh",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character with green hair confronts a woman on a sidewalk, accusing her of being gay. He repeatedly shouts 'You're gay' while she stands there, and the streamer's chat is filled with reactions.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798509785
+    },
+    {
+      "id": "MoldyCogentPelicanMVGame-lD-tR6zP3wVyQ6jU",
+      "ok": false,
+      "score": 2.5,
+      "what": "A woman in a revealing dress poses for her stream, then walks away from the camera. She returns holding a pink cup and poses again.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798510015
+    },
+    {
+      "id": "ProudSmoggyHedgehogHotPokket-gBcxYu9KJ2x3L1X7",
+      "ok": false,
+      "score": 8.0,
+      "what": "A woman enters a bathroom and steps into a shower. The player character watches her from behind as she stands under the running water, naked.",
+      "special": null,
+      "payoff": "The player character watches a naked woman shower.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798510223
     }
   ]
 }
