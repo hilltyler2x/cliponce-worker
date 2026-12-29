@@ -1,96 +1,6 @@
 {
   "moments": [
     {
-      "id": "ObliviousPeacefulRavenUncleNox--AhmNIl71P4R1sLQ",
-      "ok": false,
-      "score": 2.0,
-      "what": "The player character walks down a ramp and lands on a person lying on the ground. The player then loots the body.",
-      "payoff": "The player lands on a person who is already lying on the ground, not a surprise or glitch.",
-      "why_not": "ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798225093
-    },
-    {
-      "id": "PerfectResourcefulLasagnaRaccAttack-AfjCia8sT1WYzgMk",
-      "ok": true,
-      "score": 7.0,
-      "what": "Lacy is tubing down a snowy indoor slope. He shouts 'Oh shit!' as he goes down.",
-      "payoff": "Lacy shouts 'Oh shit!' as he goes down the slope.",
-      "why_not": "",
-      "title": "Lacy shouts 'Oh shit!' as he tubes down the slope",
-      "at_time": 1798225357
-    },
-    {
-      "id": "PolishedMiniatureBananaNerfRedBlaster-dnH5Lz_jmiVkKQRN",
-      "ok": false,
-      "score": 2.0,
-      "what": "A player drives a blue car through city streets, passing traffic and underpasses. The driver is shown in a small window, reacting with surprise and excitement.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798231778
-    },
-    {
-      "id": "TawdrySuaveSandwichPJSalt-ueB1OpqMoKEHytzY",
-      "ok": true,
-      "score": 8.5,
-      "what": "A player-controlled helicopter takes off from a rooftop and flies low over a city street. It crashes into a car, causing an explosion and the 'wasted' death screen.",
-      "payoff": "The helicopter crashes into a car, exploding and showing the 'wasted' death screen.",
-      "why_not": "",
-      "title": "The helicopter crashes into a car and explodes",
-      "at_time": 1798232079
-    },
-    {
-      "id": "BombasticDiligentHerdOMGScoots-GMnw8kr6o4FJSNri",
-      "ok": true,
-      "score": 8.5,
-      "what": "A player steals a car on a highway, then drives it recklessly while a streamer reacts in the corner. The car crashes into a barrier, and the player drives away.",
-      "payoff": "The car crashes into a concrete barrier, and the player drives away.",
-      "why_not": "",
-      "title": "The player crashes the car into a concrete barrier",
-      "at_time": 1798232525
-    },
-    {
-      "id": "AssiduousFreezingGerbilRiPepperonis-OFCt2zzW-efolcxQ",
-      "ok": false,
-      "score": 4.5,
-      "what": "A character directs a group of naked people to pose for a photo. The group poses awkwardly by the pool while a streamer reacts.",
-      "payoff": "A group of naked people pose for a photo by the pool.",
-      "why_not": "nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798232801
-    },
-    {
-      "id": "TentativeDistinctLettuceDatSheffy-n9j5NXpPMcwOcKu0",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer shows a friend how to assemble a chair by pointing to parts and giving instructions. The friend tries to follow along while the streamer gestures and talks.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798235622
-    },
-    {
-      "id": "LittleNaiveLocustCopyThis-HceZ4gLHijPHgXkD",
-      "ok": false,
-      "score": 5.0,
-      "what": "A player character kills a dog, then tries to pick up its body. After walking away, they approach a statue and start interacting with it.",
-      "payoff": "The player character stands next to a statue and begins to interact with it, seemingly trying to 'wank' it as suggested ",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798239022
-    },
-    {
-      "id": "SweetBreakableThymeDerp-JH_PXhRXDiTiPn-2",
-      "ok": false,
-      "score": 0.0,
-      "what": "A streamer is watching a video while her game downloads. She reacts with frustration and disbelief to a streamer's comment about 'nutting' to her for 10 hours.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798239182
-    },
-    {
       "id": "AdorableTardyMoonPJSalt-nN0OKCyh26F_pD3B",
       "ok": true,
       "score": 8.5,
@@ -3157,6 +3067,61 @@
       "at_time": 1798558577
     },
     {
+      "id": "2026-12-29_pc_Obese-Giraffe_373853933c",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man stands on a sidewalk talking about a glitch he found in GTA 6. He explains he spent time figuring it out and that it's difficult to trigger.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798559230
+    },
+    {
+      "id": "2026-12-29_pc_Khrazegaming_fc98be96b5",
+      "ok": false,
+      "score": 7.5,
+      "what": "A player enters a jewelry store, finds a safe code in a back office, and uses a whistle to isolate a guard.",
+      "special": null,
+      "payoff": "The player uses a whistle to isolate a guard, allowing them to break into a secure area.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798559617
+    },
+    {
+      "id": "2026-12-29_pc_T5G_c0a4a06390",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player dives underwater to explore a sunken city. They discover a mysterious, unopened entrance that no one has figured out how to access.",
+      "special": 0.2,
+      "payoff": "A mysterious, unopened entrance in a sunken city that no one has figured out how to open.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798560781
+    },
+    {
+      "id": "BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB",
+      "ok": true,
+      "score": 8.5,
+      "what": "A character runs across a rainy street, grabs a scooter, and rides it up onto a building's roof. He then rides across the roof and lands on a lower level.",
+      "special": 8.4,
+      "payoff": "The character rides a scooter up onto a building's roof and lands on a lower level.",
+      "why_not": "",
+      "title": "He rides a scooter up onto a building's roof and lands on a lower level",
+      "at_time": 1798561637
+    },
+    {
+      "id": "RudeBusyAnacondaKappaClaus-bjLLOiEi8Sxi6ZUE",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player character shoots at enemies in a dark, foggy area. The player then opens the game menu, showing they failed the mission.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798561990
+    },
+    {
       "id": "ExquisiteRefinedSalamanderBIRB-GFxYTY6XIj8cG7ov",
       "ok": false,
       "score": 4.0,
@@ -3190,6 +3155,17 @@
       "at_time": 1798562287
     },
     {
+      "id": "CaringRoundHornetNotATK-SHAEp2nAJ7BCYj8v",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character enters a modern bathroom and turns on the shower. She stands under the water, scrubbing her back while wearing only a purple thong.",
+      "special": null,
+      "payoff": "The character is shown naked under the shower, scrubbing her back.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798562309
+    },
+    {
       "id": "FairAliveLobsterVoteNay-vVzoJZFWQ4Q6xVKf",
       "ok": false,
       "score": 5.5,
@@ -3201,6 +3177,28 @@
       "at_time": 1798562595
     },
     {
+      "id": "SpinelessSmallTireTebowing-7-cnmOZ9FJMiI3Q4",
+      "ok": false,
+      "score": 7.5,
+      "what": "A woman walks up to a parked truck, opens the door, and a man in the driver's seat falls out onto the ground. She then gets into the truck and drives off, leaving the man behind.",
+      "special": null,
+      "payoff": "The man falls out of the truck after the woman opens the door.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798562637
+    },
+    {
+      "id": "InventiveImpartialFriseePJSugar-PtOYrM4bNTF8Jlej",
+      "ok": false,
+      "score": 2.0,
+      "what": "A store clerk confronts the player, complaining about their behavior and saying it's too early to be playing. The player's streamer friend is visible in a small window, reacting to the situation.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798562934
+    },
+    {
       "id": "PrettyDiligentMarrowSoonerLater-26gsxN96R1LV-xSg",
       "ok": false,
       "score": 8.5,
@@ -3210,6 +3208,17 @@
       "why_not": "needs explaining",
       "title": "",
       "at_time": 1798563203
+    },
+    {
+      "id": "DeadYummyBadgerDatSheffy-j_z7-x1UbXVha9zl",
+      "ok": false,
+      "score": 8.5,
+      "what": "A man in a yellow cap punches a shirtless man in gold shorts. The punch knocks the shirtless man down, and he lies unconscious on the grass while others react.",
+      "special": null,
+      "payoff": "The shirtless man is knocked down and lies unconscious on the grass.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798563341
     }
   ]
 }
