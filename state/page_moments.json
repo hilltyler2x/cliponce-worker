@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-06_tw_caseoh__AbrasivePlacidZucchi_630ea7",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is playing a horror game where a character named Sam is startled by an older man. The man apologizes for scaring Sam and says he wanted to stay for moral support.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798167567
-    },
-    {
-      "id": "AthleticComfortableKangarooBrainSlug-m03xXBnbuvh7EVJs",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is at the main menu of a game called 'Midnight Diner'. The screen shows options like 'New Shift' and 'Settings'.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798167691
-    },
-    {
       "id": "FrailJoyousBananaDAESuppy-SEzgbKzeasMGxRzO",
       "ok": true,
       "score": 8.5,
@@ -3162,6 +3142,28 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798537466
+    },
+    {
+      "id": "JollyLazyCurryAllenHuhu-WTFxxn7Yj11X5k__",
+      "ok": false,
+      "score": 2.5,
+      "what": "A woman in a bikini stands in a kitchen while a man lies under the sink. She talks about 'ingesting' information about people, then mentions 'Mandy' and 'stalking'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798542223
+    },
+    {
+      "id": "StrangeSilkyWaterRuleFive-G7JHX3BiK9tPwF8N",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player is in a warehouse, aiming at a target. They move through a hallway and then outside, where a drone is waiting. The player beats the par time, triggering a 'PAR TIME BEATEN' notification.",
+      "special": null,
+      "payoff": "The player beats the par time, triggering a 'PAR TIME BEATEN' notification.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798542390
     }
   ]
 }
