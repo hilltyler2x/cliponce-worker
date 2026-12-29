@@ -1,38 +1,5 @@
 [
   {
-    "id": "2026-12-09_tw_hillty1er_v2952089658_309_3e0e2f",
-    "video_id": "2952089658",
-    "source": "https://www.twitch.tv/videos/2952089658",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 303.0,
-    "end": 341.0,
-    "kind": "Funny moment",
-    "score": 0,
-    "why": "Past stream: big reaction (9.56x louder than usual)",
-    "caption": "“I just got to hear bro” 😂\nA moment from Hillty1er's GTA 6 stream that escalated quickly\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "“I just got to hear bro”",
-    "desc": "A moment from Hillty1er's GTA 6 stream that escalated quickly",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-09",
-    "made_at": 1796777286,
-    "fresh": false,
-    "hook": "I JUST GOT TO HEAR BRO",
-    "posted": {
-      "tiktok": "pending",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_309_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_309_3e0e2f.mp4",
-    "sha1": "1c13ae91b70cf053d202598a8b1a35fde20aec5b",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-09_tw_hillty1er_v2952089658_900_3e0e2f",
     "video_id": "2952089658",
     "source": "https://www.twitch.tv/videos/2952089658",
@@ -9969,5 +9936,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Obese-Giraffe_373853933c_cover.jpg"
+  },
+  {
+    "id": "2026-12-29_pc_Khrazegaming_fc98be96b5",
+    "creator": "Khrazegaming",
+    "handle": "@Khrazegaming",
+    "kind": "Easter egg",
+    "source": "50+ Best Tricks I Learned In GTA 6 (After 300+ Hours)",
+    "caption": "What do you make of this GTA 6 find? 🥚 Found by Khrazegaming 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Khrazegaming spotted this in GTA 6",
+    "hook": "Khrazegaming spotted this in GTA 6",
+    "namehook": true,
+    "sha1": "fc98be96b55951f48717383c524b92894c40b82f",
+    "from_pc": true,
+    "created": "2026-12-29",
+    "needs_watch": true,
+    "made_at": 1798555105,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Khrazegaming_fc98be96b5.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Khrazegaming_fc98be96b5_cover.jpg"
   }
 ]
