@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-09_tw_caseoh__ComfortableHyperHare_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer drives a car on a highway, complaining about other drivers and using strong language. The video cuts to a night scene with a truck ahead.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798159762
-    },
-    {
       "id": "BreakablePhilanthropicSpindleDxAbomb-cv0EJnODSPwInKzy",
       "ok": true,
       "score": 8.5,
@@ -3135,6 +3125,17 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798517186
+    },
+    {
+      "id": "FairDepressedSoymilkTwitchRaid-stw1EK2n-Rhh8TTl",
+      "ok": false,
+      "score": 1.0,
+      "what": "The player drives a purple car at night, following a large truck. The streamer talks about cooking steak and prime rib.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798522356
     }
   ]
 }
