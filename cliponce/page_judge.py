@@ -30,6 +30,9 @@ nudity_or_sexual: true when any frame shows a naked or nearly naked person, a se
 strength 0-10: 0 nothing happens, 5 mildly amusing, 8 really funny, shocking or useful.
 stranger_would_share 0-10: be strict, 7 or more is rare."""
 
+SETUP = """
+setup_second: the second where the story of the payoff starts, when the thing or person that causes it is first seen or done. Someone who starts watching there understands the payoff."""
+
 GTA = {"page": "a GTA 6 page", "what": "GTA 6 clip", "game": "GTA 6",
        "ordinary": "Walking, driving normally, riding a scooter normally, menus, shopping, calm talk, story scenes and someone only TALKING about a trick are not clips. "
                    "Punching, kicking, shooting or robbing someone is ordinary play in this game, also with blood, unless something unexpected or funny comes out of it.",
@@ -79,7 +82,9 @@ def watch(video, length, cues, who=None, removed=""):
     `removed`: dislikes.bad_picks(brand), clips the owner took off this page and why."""
     who = who or GTA
     judge.start()
-    v = ask([{"type": "text", "text": RULES.format(page=who["page"], ordinary=who["ordinary"]) + (removed + "\nA moment with the same problem gets strength 4 or less." if removed else "")}] + _pics(video, length) + [{"type": "text", "text": "Words:\n" + transcript(cues)}], VERDICT)
+    # The GTA page keeps the lead-up (page_clips.trim): cut to 12 seconds, a tiger "jumps out of a van" with no van in sight.
+    lead = who is GTA
+    v = ask([{"type": "text", "text": RULES.format(page=who["page"], ordinary=who["ordinary"]) + (SETUP if lead else "") + (removed + "\nA moment with the same problem gets strength 4 or less." if removed else "")}] + _pics(video, length) + [{"type": "text", "text": "Words:\n" + transcript(cues)}], _obj(**VERDICT["properties"], setup_second=VERDICT["properties"]["payoff_second"]) if lead else VERDICT)
     v["score"] = (v["strength"] + v["stranger_would_share"]) / 2
     at = min(max(float(v["payoff_second"]), 0.0), length)
     v["light"] = round(_light(video, max(0, at - 4), min(length, at + 4)))
@@ -123,13 +128,18 @@ def special(what_happens):
     return s, "" if s >= CONFIG.get("page_min_special", -4) else f"viewers have seen this a hundred times ({s})"
 
 
-def title(video, length, cues, v, name, recent=(), who=None, disliked=()):
-    """{hook, title, take, look} that say what is in this clip, or None when no true title comes out."""
+def title(video, length, cues, v, name, recent=(), who=None, disliked=(), window=None):
+    """{hook, title, take, look} that say what is in this clip, or None when no true title comes out.
+    window: (from, to) seconds that are really posted. The titles are written and checked on those only."""
     who = who or GTA
     game_rule = ("" if who["game"] else "\nNever name a game: the clip may not be one (Tyler, 2026-12-11).")
     judge.start()
-    pics = _pics(video, length, n=6)
-    facts = f"What happens: {v['what_happens']}\nThe payoff: {v['payoff']}\nWords (streamer and game mixed):\n{transcript(cues)}"
+    a, b = window or (0.0, length)
+    pics = _pics(video, length, n=8 if window else 6, a=a, b=b)
+    if window:
+        cues = [c for c in cues if c[1] > a and c[0] < b]
+    facts = f"What happens: {v['what_happens']}\nThe payoff: {v['payoff']}\nWords (streamer and game mixed):\n{transcript(cues)}" + (
+        "\nThe clip was cut shorter: only what these frames and words show is still in it. Leave out anything else from the description." if window else "")
     tried, wrong = [], ""
     for _ in range(4):
         a = ask(pics + [{"type": "text", "text": f"""These frames are from one short {who['what']}. The player is {name}.
