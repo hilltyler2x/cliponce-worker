@@ -1,86 +1,6 @@
 {
   "moments": [
     {
-      "id": "AdorableTardyMoonPJSalt-nN0OKCyh26F_pD3B",
-      "ok": true,
-      "score": 8.5,
-      "what": "The player drives a red car and crashes into a pole, flipping it over. They get out and run to a nearby car, then get inside.",
-      "payoff": "The car flips over and lands upside down on the sidewalk.",
-      "why_not": "",
-      "title": "The player's car flips over and lands upside down on the sidewalk",
-      "at_time": 1798239565
-    },
-    {
-      "id": "PleasantKathishMeatloafStrawBeary-19auQIuai08xWD7W",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player character is playing mini-golf indoors. A woman named Lucia appears and walks toward him. She then bends over to pick something up from the water.",
-      "payoff": "Lucia bends over to pick something up from the water.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798239905
-    },
-    {
-      "id": "UninterestedPricklyWalrusChocolateRain-4bNBRFPisZTyZ-Rk",
-      "ok": true,
-      "score": 8.5,
-      "what": "The player drives a convertible on a highway. The car flips upside down after hitting a barrier.",
-      "payoff": "The car flips completely upside down.",
-      "why_not": "",
-      "title": "The car flips upside down after hitting a barrier",
-      "at_time": 1798240263
-    },
-    {
-      "id": "AmazingBloodyLlamaWoofer-eE2UKkZ2DicIflpk",
-      "ok": false,
-      "score": 2.5,
-      "what": "A man talks on the phone while a woman in an orange jumpsuit talks on a payphone. The woman says something rude to the man, who then says 'Fuck you.'",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798240586
-    },
-    {
-      "id": "PopularCleanPresidentSSSsss-CW-62Pn5nRDroP6v",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer types 'balenciaga' into a search bar, then searches for 'snowboard' and 'snowboard gear'. He watches a video about snowboarding and expresses his desire to learn.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798244506
-    },
-    {
-      "id": "PiercingOutstandingButterJonCarnage-AvNsCnvI3SZnJIwQ",
-      "ok": false,
-      "score": 2.5,
-      "what": "A man walks into a pool party where several naked women are posing for a photoshoot. He interacts with the crew, who are filming and directing the scene, and eventually walks away after a brief conver",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798244550
-    },
-    {
-      "id": "SuperAmusedCakeJKanStyle-FeFhqGMsoJgZRTkh",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player drives a car at night, stops at a roadside stand, and then drives away. The player is talking about food and why they chose to eat salsa instead of boiled peanuts.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798244773
-    },
-    {
-      "id": "ClearCrepuscularAnacondaDogFace-5Xir2BImWLA4j3g0",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is playing a first-person shooter game, moving through various environments including outdoor areas and indoor spaces. He is actively aiming his weapon and navigating the map.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798244796
-    },
-    {
       "id": "EvilBlitheClintLitFam-Eq7A_3PebNVqRp0x",
       "ok": false,
       "score": 1.5,
@@ -3219,6 +3139,94 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798563341
+    },
+    {
+      "id": "EnjoyablePrettiestCookieTheRinger-ta4_LcQf3SNk73ah",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player is in the game's menu, hovering over 'Map'. The streamer is talking about needing lubricant for something. The chat is active with viewers commenting.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798563664
+    },
+    {
+      "id": "NastyLaconicWoodpeckerYouDontSay-xCxj8r2plJiH7g5L",
+      "ok": true,
+      "score": 8.5,
+      "what": "A character in a control room says 'It's time for the cops' and then 'good night Oh'. The player character reacts with shock as a cop is seen falling from above, and the player is killed.",
+      "special": -0.6,
+      "payoff": "The player character is killed by a cop falling from above, shown by the 'wasted' screen.",
+      "why_not": "",
+      "title": "A cop falls from above and kills the player",
+      "at_time": 1798564406
+    },
+    {
+      "id": "FrozenRespectfulOrcaSmoocherZ-G4tBQcxajrVu3sY7",
+      "ok": false,
+      "score": 7.5,
+      "what": "A player throws a football for dogs on a riverbank. The dogs chase and retrieve the ball, with one dog successfully bringing it back.",
+      "special": null,
+      "payoff": "A dog retrieves the football and brings it back to the player.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798565184
+    },
+    {
+      "id": "AggressiveFrailLatteFloof-1KQgV8CxPWJcRDLq",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player drives a yellow pickup truck into a large metal beam. The truck gets stuck under it, and then a man's head pops out from under the beam.",
+      "special": -1.2,
+      "payoff": "A man's head pops out from under the truck after it crashes into a beam.",
+      "why_not": "",
+      "title": "The truck gets stuck under a beam, then a man's head pops out",
+      "at_time": 1798566013
+    },
+    {
+      "id": "MuddyNurturingCrocodileDAESuppy-u4F1q5fiFtNcX_ie",
+      "ok": false,
+      "score": 8.5,
+      "what": "A shirtless man runs toward a colorful car under an overpass. He pushes the car, which flips over and lands on its roof, then he opens the door and stands beside it.",
+      "special": -7.4,
+      "payoff": "The car flips over completely after being pushed.",
+      "why_not": "viewers have seen this a hundred times (-7.4)",
+      "title": "",
+      "at_time": 1798566711
+    },
+    {
+      "id": "BoredPhilanthropicPlumageDBstyle-JLRAKT2cdewgFOUz",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player runs down a street toward a white car. They open the door and get in, then immediately fall out onto the road.",
+      "special": -6.5,
+      "payoff": "The player falls out of the car after getting in.",
+      "why_not": "viewers have seen this a hundred times (-6.5)",
+      "title": "",
+      "at_time": 1798567238
+    },
+    {
+      "id": "OriginalDarkSheepBIRB-M_AmHEHsuPUI1Jo7",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character jumps off a tall building and opens a parachute mid-air. He lands awkwardly on a sidewalk and falls over.",
+      "special": null,
+      "payoff": "The character lands on his back, shirtless, after a parachute jump.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798567543
+    },
+    {
+      "id": "VivaciousVastSalmonPeoplesChamp-3DJ3i5N4sC4Q0iBS",
+      "ok": true,
+      "score": 8.5,
+      "what": "A character runs down a street, stops to talk to a green iguana, then picks it up and walks away holding it.",
+      "special": 10.9,
+      "payoff": "The character picks up the green iguana and walks away with it.",
+      "why_not": "",
+      "title": "She picks up the iguana and walks away with it",
+      "at_time": 1798568357
     }
   ]
 }
