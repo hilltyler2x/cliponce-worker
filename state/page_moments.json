@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "WittySilkyBaguetteYouWHY-Y1H3XUC1h92xqPjw",
-      "ok": false,
-      "score": 5.5,
-      "what": "A woman walks out of a hotel and bumps into a scooter with two men on it. She then walks over to a police car and gets in with a man in a pink jersey.",
-      "payoff": "The woman gets into a police car with a man in a pink jersey.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798160343
-    },
-    {
-      "id": "2026-12-08_tw_caseoh__v2948595916_2863_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer finishes a race and gets a silver medal. He then moves to the garage menu and starts talking to his friends.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798160524
-    },
-    {
       "id": "DistinctCharmingJayFreakinStinkin-BYFfDGGgxA0dE24S",
       "ok": false,
       "score": 1.5,
@@ -3139,6 +3119,28 @@
       "why_not": "no payoff, needs the full video, too weak",
       "title": "",
       "at_time": 1798522961
+    },
+    {
+      "id": "CrypticSmallDiamondPJSugar-DJspVuEBMeVzbbYL",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man with a mustache sits in a chair and gestures while talking. He says he used to lick fly screens.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798529663
+    },
+    {
+      "id": "GleamingObedientAlligatorDBstyle-9FtyddsVrPV__9iq",
+      "ok": false,
+      "score": 2.5,
+      "what": "A streamer holds up a salad while talking about her diet. She then suddenly reacts with surprise and laughter as if something unexpected happened.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798530002
     }
   ]
 }
