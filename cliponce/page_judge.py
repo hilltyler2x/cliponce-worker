@@ -158,12 +158,12 @@ our_take: a dry, funny remark about exactly this moment, the way a friend would 
   Good: "Most expensive tank of gas ever", "The trash can won". Bad: "That was a surprise, not expected".
 look_again: for the slow replay, what to look at, under 45 letters. Only something that is really visible.
 No emoji, hashtags, dashes or swearing.{game_rule} Do not write any of these again: {'; '.join([*list(recent)[-12:], *tried]) or 'none'}{judge.disliked_titles(disliked)}{wrong}"""}], TITLE, 500)
-        hook, post = _tidy(a["screen_title"], 40), _tidy(a["post_title"], 75)
+        hook, post = _tidy(a["screen_title"], 40), _tidy(a["post_title"], 90)
         take, look = _tidy(a["our_take"], 75), _tidy(a["look_again"], 60)
         tried += [a["screen_title"], a["post_title"]]
         # Say what was wrong with it: the model answers the same thing again otherwise, and good clips were lost over one word.
         bad = [f"{k} was {'a stock line' if STOCK.search(a[k]) else f'too long, {len(a[k])} letters, use under {most}' if len(a[k]) > most else 'too short'}: {a[k]}"
-               for k, text, most, least in (("screen_title", hook, 40, 1), ("post_title", post, 75, 12), ("our_take", take, 75, 1))
+               for k, text, most, least in (("screen_title", hook, 40, 1), ("post_title", post, 90, 12), ("our_take", take, 75, 1))
                if len(text) < least or STOCK.search(text)]
         if len(hook.split()) == 1:
             bad.append("screen_title was only one word")
