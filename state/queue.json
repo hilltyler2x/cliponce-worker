@@ -1,44 +1,5 @@
 [
   {
-    "id": "2026-12-19_tw_ZoReee_VainSeductiveKangaro",
-    "video_id": "2956071729",
-    "source": "https://www.twitch.tv/videos/2956071729",
-    "creator": "ZoReee",
-    "handle": "ZoReee",
-    "start": 7065.0,
-    "end": 7080.0,
-    "kind": "Insane moment",
-    "score": 412,
-    "why": "Insane moment: viewers titled it “I FOUND MY BABY”; 412 views on the viewer clip (0.4 h old)",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "viewers titled it “I FOUND MY BABY”; 412 views on the viewer clip",
-      "score": 2
-    },
-    "viral": 49,
-    "viral_why": "views +16, speed +15, viewer title +10",
-    "caption": "ZoReee's reaction says it all 🤯\nZoReee reacts to something nobody expected\n🎥 Credit: ZoReee (twitch.tv/zoreee)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "ZoReee's reaction says it all",
-    "desc": "ZoReee reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-19",
-    "made_at": 1797711193,
-    "fresh": true,
-    "hook": "DID THAT HAPPEN?",
-    "posted": {
-      "threads": "threads post 18092876309289276",
-      "facebook": "https://www.facebook.com/reel/1880863926259021",
-      "instagram": "instagram media 18102349784692373"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_VainSeductiveKangaro_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_VainSeductiveKangaro.mp4",
-    "sha1": "c1f8fbe412a815ed523a7df061a35edea5b75b41",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-11-20_tw_Ludwig_BeautifulDaintyMomTw",
     "video_id": "2934132437",
     "source": "https://www.twitch.tv/videos/2934132437",
@@ -9997,6 +9958,32 @@
       "threads": "threads post 18039019769899748"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-11-19/2026-11-19_pc_Lacy_ff9342d34b_cover.jpg",
+    "held": true,
+    "popups_held": true
+  },
+  {
+    "id": "2026-12-19_pc_IGN_23500a4936",
+    "creator": "IGN",
+    "handle": "@IGN",
+    "kind": "Hack / trick",
+    "source": "GTA 6 - The Best Cheats to Have a Good Time",
+    "caption": "GTA 6 trick nobody is talking about 💡 Found by IGN 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "IGN did what?",
+    "hook": "IGN did what?",
+    "namehook": true,
+    "sha1": "23500a4936c95fd9fef0d8dc15c82840ce7fbb73",
+    "from_pc": true,
+    "created": "2026-12-19",
+    "made_at": 1797699444,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-19/2026-12-19_pc_IGN_23500a4936.mp4",
+    "posted": {
+      "youtube": "skip",
+      "instagram": "instagram media 18159090139530384",
+      "threads": "threads post 18106666688374647",
+      "facebook": "https://www.facebook.com/reel/1163677413230944"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-19/2026-12-19_pc_IGN_23500a4936_cover.jpg",
     "held": true,
     "popups_held": true
   }

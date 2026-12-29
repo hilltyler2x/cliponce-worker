@@ -1,56 +1,6 @@
 {
   "moments": [
     {
-      "id": "LaconicVictoriousCoffeeCharlieBitMe-32x6_NQJBxW2CdJr",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer makes a bold chess move sacrificing a piece. He reacts with shock and then bursts into laughter and excitement as he realizes how brilliant the move was.",
-      "payoff": "The streamer laughs hysterically after making a brilliant sacrificial move.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798255790
-    },
-    {
-      "id": "PerfectTenuousSnakeKappaWealth-Mi7c5ayGwFF7s_Jw",
-      "ok": false,
-      "score": 4.0,
-      "what": "The streamer plays Fortnite, runs into a building, and gets shot by an enemy. The game then crashes, and the streamer is disconnected. He returns to the Twitch homepage.",
-      "payoff": "The game crashes and the streamer is disconnected.",
-      "why_not": "needs the full video, too weak",
-      "title": "",
-      "at_time": 1798255916
-    },
-    {
-      "id": "ThirstyAmazonianTrayImGlitch-MvqW3mi55oDiTigF",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer asks viewers to make him not red and why he's tiny. He then asks if they want a Christmas bonus, and a viewer responds with 'Yeah, this dude'.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798256040
-    },
-    {
-      "id": "WrongColdDaikonOSfrog-wFNFJPQeEWApvx0v",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer plays a flag identification game, selecting answers and reacting to his own mistakes. He gets a question wrong and says 'Barundo' for a country that doesn't exist.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798256153
-    },
-    {
-      "id": "PeacefulColdbloodedEyeballTTours-CPdu_-M3zPj8ZJ0p",
-      "ok": false,
-      "score": 5.5,
-      "what": "A character stands on a rooftop holding a skateboard. He opens the inventory and selects a cap, then jumps off the roof. He lands and is immediately killed, showing 'wasted'. He walks to his car, gets",
-      "payoff": "The character dies instantly after jumping off the roof.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798258944
-    },
-    {
       "id": "CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g",
       "ok": false,
       "score": 8.5,
@@ -3243,6 +3193,61 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798572776
+    },
+    {
+      "id": "OptimisticAbstemiousStinkbugBuddhaBar-FA-P1JKWc4gEOSjp",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer enters a room and talks to a man on a TV screen who is selling a rare, old calculator. The man says he's been chasing this model for 11 years and will top any price.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798573071
+    },
+    {
+      "id": "PoliteSmilingLegResidentSleeper-tpTvZUVmrw7Ly0IQ",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is paused in a dark room, repeatedly saying 'The boss is gonna kill me' while the game screen shows a dark void. He then says 'it's me' as he reveals himself to the camera.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798573406
+    },
+    {
+      "id": "BenevolentShortCrocodileTooSpicy-ZQr_n2Q7x3Any2un",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a dimly lit room with a cash register. He talks about a calculator he sent, then lies about it being stolen while being shot by an unseen assailant.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798573732
+    },
+    {
+      "id": "OutstandingFrozenHeronHeyGirl-ThMkNWR_bbEMcEKm",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a game where he's been robbed and shot. He complains about working three months without pay.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798574063
+    },
+    {
+      "id": "RenownedSoftFiddleheadsPartyTime-90Bs_enpxxcECE1q",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a game where he must enter a name and ID number into a ledger to purchase wedding rings. He is interacting with a character named Margaret Hale, and his dialogue is awkward and inappropriate for the context.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798574314
     }
   ]
 }
