@@ -1,33 +1,5 @@
 [
   {
-    "id": "2026-11-19_tw_DansGaming_RenownedNeighborlyWa",
-    "video_id": "2933947716",
-    "source": "https://www.twitch.tv/videos/2933947716",
-    "creator": "DansGaming",
-    "handle": "DansGaming",
-    "start": 6748.0,
-    "end": 6777.9,
-    "kind": "Insane moment",
-    "score": 450,
-    "why": "450 views in 0.6 h on the Twitch clip of this moment: ExtraDansGaming",
-    "caption": "DansGaming did what? 🎮\n“I'm sorry, I've learned my lesson though. Hey chat. How's it going? Oh my god”\n🎥 Credit: DansGaming (twitch.tv/dansgaming)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "DansGaming did what?",
-    "created": "2026-11-19",
-    "made_at": 1795120479,
-    "fresh": true,
-    "hook": "DansGaming did what?",
-    "posted": {
-      "instagram": "instagram media 18140604439628215",
-      "threads": "threads post 17890592022486487",
-      "facebook": "https://www.facebook.com/reel/2702153496878680"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_DansGaming_RenownedNeighborlyWa_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_DansGaming_RenownedNeighborlyWa.mp4",
-    "namehook": true,
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-11-19_tw_zackrawrr_JazzyOptimisticMacar",
     "video_id": "2932469290",
     "source": "https://www.twitch.tv/videos/2932469290",
@@ -9987,5 +9959,40 @@
     "air_checked": true,
     "panel_checked": true,
     "held": true
+  },
+  {
+    "id": "2026-12-29_tw_BobbyPoffGaming_CarelessModernSpaghe",
+    "video_id": "2969861111",
+    "source": "https://www.twitch.tv/videos/2969861111",
+    "creator": "BobbyPoffGaming",
+    "handle": "BobbyPoffGaming",
+    "start": 5040.5,
+    "end": 5057.0,
+    "kind": "Highlight",
+    "score": 293,
+    "why": "The player arrives at the 'Cherry Popper Ice Cream Company' truck, which is a giant, red, ice cream-themed vehicle with a giant cone on top. (8.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "The player rides a motorcycle to a location marked on the map. They arrive at a parking lot with a distinctive ice cream truck named 'The Cherry Popper Ice Cream Company'.",
+      "score": 8.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "special_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "The player finds the cherry popper ice cream truck\nThat’s the cherry popper ice cream truck, bro\n🎥 Credit: BobbyPoffGaming (twitch.tv/bobbypoffgaming)\n#GTA6 #GTAVI #Gaming",
+    "title": "The player finds the cherry popper ice cream truck",
+    "desc": "That’s the cherry popper ice cream truck, bro",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-29",
+    "made_at": 1798571774,
+    "fresh": true,
+    "hook": "LOOKING FOR CHERRY POPPER ICE CREAM",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_BobbyPoffGaming_CarelessModernSpaghe_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_BobbyPoffGaming_CarelessModernSpaghe_out.mp4"
   }
 ]
