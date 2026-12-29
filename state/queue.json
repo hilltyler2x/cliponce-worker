@@ -1,31 +1,5 @@
 [
   {
-    "id": "2026-12-19_pc_Jev_462043d7f3",
-    "creator": "Jev",
-    "handle": "@Jev",
-    "kind": "Glitch",
-    "source": "GTA 6 glitches make the game better",
-    "caption": "This GTA 6 glitch shouldn't be possible 🤯 Found by Jev 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
-    "title": "What happened to Jev?",
-    "hook": "What happened to Jev?",
-    "namehook": true,
-    "sha1": "462043d7f39a7eac2d9c69035059e7f2fed8bbf0",
-    "from_pc": true,
-    "created": "2026-12-19",
-    "made_at": 1797699391,
-    "why": "Picked on the PC",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-19/2026-12-19_pc_Jev_462043d7f3.mp4",
-    "posted": {
-      "youtube": "skip",
-      "threads": "threads post 18160076236528804",
-      "facebook": "https://www.facebook.com/reel/30072391185712202",
-      "instagram": "instagram media 17958966876281117"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-19/2026-12-19_pc_Jev_462043d7f3_cover.jpg",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-11-19_pc_Lacy_ff9342d34b",
     "creator": "Lacy",
     "handle": "@lacy",
@@ -9992,6 +9966,34 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_DansGaming_RenownedNeighborlyWa_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_DansGaming_RenownedNeighborlyWa.mp4",
     "namehook": true,
+    "held": true,
+    "popups_held": true
+  },
+  {
+    "id": "2026-11-19_tw_zackrawrr_JazzyOptimisticMacar",
+    "video_id": "2932469290",
+    "source": "https://www.twitch.tv/videos/2932469290",
+    "creator": "zackrawrr",
+    "handle": "zackrawrr",
+    "start": 14274.0,
+    "end": 14332.0,
+    "kind": "Insane moment",
+    "score": 269,
+    "why": "269 views in 1.1 h on the Twitch clip of this moment: hjhgjghjghjghj",
+    "caption": "Zackrawrr did what? 🎮\n“hjhgjghjghjghj”\n🎥 Credit: Zackrawrr (twitch.tv/zackrawrr)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "Zackrawrr did what?",
+    "created": "2026-11-19",
+    "made_at": 1795122413,
+    "fresh": true,
+    "hook": "Zackrawrr did what?",
+    "posted": {
+      "threads_fails": 3,
+      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_zackrawrr_JazzyOptimisticMacar_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_zackrawrr_JazzyOptimisticMacar.mp4",
+    "namehook": true,
+    "face_checked": true,
     "held": true,
     "popups_held": true
   }
