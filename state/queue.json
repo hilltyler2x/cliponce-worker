@@ -9225,14 +9225,18 @@
     "sha1": "c0a4a063902fc369ebdf6e925cd21122231712d8",
     "from_pc": true,
     "created": "2026-12-29",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798555141,
-    "why": "Picked on the PC",
+    "why": "Held: no true title",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_T5G_c0a4a06390.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_T5G_c0a4a06390_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_T5G_c0a4a06390_cover.jpg",
+    "watch_checked": true,
+    "special_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-09_tw_caseoh__v2948595916_1713_630ea7",
