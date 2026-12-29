@@ -9173,14 +9173,18 @@
     "sha1": "373853933c43904759cd001b247da0eae3e42518",
     "from_pc": true,
     "created": "2026-12-29",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798555117,
-    "why": "Picked on the PC",
+    "why": "Held: no payoff, only talked about, ordinary play, needs the full video, too weak",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Obese-Giraffe_373853933c.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Obese-Giraffe_373853933c_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Obese-Giraffe_373853933c_cover.jpg",
+    "watch_checked": true,
+    "special_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-29_pc_Khrazegaming_fc98be96b5",
