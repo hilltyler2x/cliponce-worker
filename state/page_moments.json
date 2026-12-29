@@ -1,96 +1,6 @@
 {
   "moments": [
     {
-      "id": "CaringDifficultFriesPrimeMe-HtApRo8a5JAStFTL",
-      "ok": false,
-      "score": 5.5,
-      "what": "A plane crashes into a field of flowers. Two men in a car discuss the crash and the pilot's questionable life choices.",
-      "payoff": "The plane crashes into a field of flowers.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798279578
-    },
-    {
-      "id": "ModernGleamingDragonfruitTooSpicy-li8tRiQhEb7PaFuI",
-      "ok": false,
-      "score": 0.0,
-      "what": "A player is in a red-lit club with a nude woman. The player tips her and interacts with her while she moves around.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798284115
-    },
-    {
-      "id": "StylishKathishChimpanzeeTTours-9JORJpzdYUsxbaob",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character is in a dressing room, looking at a mirror while wearing a revealing pink outfit. A streamer in a separate window is talking and gesturing.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798284251
-    },
-    {
-      "id": "FunnyZanyApePupper-mNnekNLSgIVKoNjS",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman is sitting in front of a camera, talking and reacting to something on screen. She smiles, laughs, and makes various facial expressions while speaking.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798284449
-    },
-    {
-      "id": "OutstandingAlertGoatFailFish-cw5pS2BqGQq7ffOa",
-      "ok": true,
-      "score": 8.5,
-      "what": "A person in a bright green furry costume is being pulled and hugged by others in a room. The person in the costume struggles and looks around as others laugh and film.",
-      "payoff": "The person in the green costume is pulled out of their costume, revealing they are wearing a yellow onesie underneath.",
-      "why_not": "",
-      "title": "The green costume was ripped off to reveal a yellow onesie underneath",
-      "at_time": 1798295387
-    },
-    {
-      "id": "2026-12-26_pc_Dub-Step-Zz_1842848823",
-      "ok": false,
-      "score": 2.5,
-      "what": "A man walks toward a red car while talking on the phone. A woman in a revealing outfit walks beside him. The man asks if the woman is with the lady who was found near missing tourists.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798298567
-    },
-    {
-      "id": "GrossMistyKiwiPanicVis-DI5gLsgOAoWeX2ya",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character in a red jumpsuit buys a soda from a vending machine. After walking away, he throws a Molotov cocktail at a parked van, which explodes.",
-      "payoff": "The character throws a Molotov cocktail at a van, causing it to explode in flames.",
-      "why_not": "",
-      "title": "The character walks toward the parked van after buying a soda",
-      "at_time": 1798299287
-    },
-    {
-      "id": "EncouragingPlumpGrouseShadyLulu-PariSOVMgKCwXPmu",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player drives a blue sports car through a city, trying to escape police. The car's rear wing detaches and flies off during the drive.",
-      "payoff": "The car's rear wing detaches and flies off during the drive.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798299697
-    },
-    {
-      "id": "SpicyCogentOryxHotPokket-7kc4BeTbBle5YQ83",
-      "ok": true,
-      "score": 7.0,
-      "what": "A player drives a car down a road while a character named Raul calls them a better driver. The player then drives into a pickup truck, causing a crash.",
-      "payoff": "The player crashes into a pickup truck.",
-      "why_not": "",
-      "title": "The player crashes into a pickup truck",
-      "at_time": 1798300224
-    },
-    {
       "id": "2026-12-26_pc_Arekkz-Gaming_55d5555df6",
       "ok": false,
       "score": 8.5,
@@ -3268,6 +3178,105 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798581036
+    },
+    {
+      "id": "TrustworthyNeighborlyLatteRitzMitz-mbjoAzzEEr2cVUGP",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer stands in a white room, looking down and rubbing his head in frustration. He then looks up and throws his arms out in a dramatic gesture.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798582022
+    },
+    {
+      "id": "CleanFaintRadicchioPogChamp-ImpUN1KPvKFHpXY8",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man is lying on the floor under a bed, covered in a white blanket. He is moving his arm and looking up.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798582252
+    },
+    {
+      "id": "BoringWonderfulSandstormOSsloth--360aXvGvQ2VBtDC",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying on the floor in a white room, seemingly asleep or resting. He occasionally moves his arms and legs slightly.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798582542
+    },
+    {
+      "id": "SquareAcceptableEggplantOMGScoots-ZqKthsBYDLYSpAqI",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is lying on the floor under a bed, pretending to sleep. He wakes up startled and reacts with confusion and self-deprecation when he realizes Freddy Fazbear is a kid, not a scary animatronic.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798582834
+    },
+    {
+      "id": "ArbitraryTangentialTurnipMrDestructoid-s-7HibisxSABYKD4",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying in bed, covered by a white blanket, and repeatedly says 'eat eat eat'. He then raises his arms and holds his head as if in distress or frustration.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798583167
+    },
+    {
+      "id": "RepleteDrabPelicanAsianGlow-RFrsFiZvsi5ltzYU",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer plays a chess game and makes a move that his opponent responds to with extreme confusion and disbelief. The streamer then reacts with shock and disbelief at his own move.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798583497
+    },
+    {
+      "id": "BraveAssiduousTapirNotATK-k-ZovuNvyBDf9vqt",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is talking about his experiences with gaming and school, mentioning being bullied in high school. He gestures with his hands while speaking.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798583815
+    },
+    {
+      "id": "ExpensiveThoughtfulSalamanderJebaited-cWA3Pm0Zq9cil6vQ",
+      "ok": false,
+      "score": 2.5,
+      "what": "Kai Cenat is leaning over a desk, talking to a man in a suit who is writing something down. Kai is yelling and gesturing while the man in the suit looks up and writes.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798584136
+    },
+    {
+      "id": "ExquisiteSpeedySwanDendiFace-VUzSreCS3-ZBMNE0",
+      "ok": true,
+      "score": 8.5,
+      "what": "Kai Cenat is in a jewelry store looking at a necklace. A salesperson shows him a very expensive, heavily jeweled necklace. Kai reacts with shock and awe, calling it 'real' and exclaiming 'Holy crap'.",
+      "special": null,
+      "payoff": "Kai Cenat's shocked reaction to the expensive, heavily jeweled necklace.",
+      "why_not": "",
+      "title": "Kai Cenat is stunned by a flashy necklace",
+      "at_time": 1798584994
     }
   ]
 }
