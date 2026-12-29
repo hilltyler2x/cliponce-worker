@@ -9934,8 +9934,11 @@
     "made_at": 1798557949,
     "fresh": true,
     "hook": "TIGER JUMPS OUT OF VAN",
-    "posted": {},
+    "posted": {
+      "instagram": "instagram media 18099984134165136"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_Lemonbun_FrailLuckyWalrusTheT_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_Lemonbun_FrailLuckyWalrusTheT_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_Lemonbun_FrailLuckyWalrusTheT_out.mp4",
+    "sha1": "4f9bc45644b48699a9cdabc976c68c3847fa7331"
   }
 ]
