@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "EsteemedWiseTriangleGrammarKing-1AnSG-1ORqJt9yRq",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer says he's replacing someone and asks if he's ended. He then realizes he's being trolled and reacts with shock and amusement.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798157842
-    },
-    {
       "id": "2026-12-09_tw_caseoh__v2952581724_7302_630ea7",
       "ok": false,
       "score": 8.5,
@@ -3121,6 +3111,17 @@
       "why_not": "too dark to follow, too weak",
       "title": "",
       "at_time": 1798497477
+    },
+    {
+      "id": "ViscousCheerfulWebCorgiDerp-hE_j_lbogWFXG6Xt",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is playing chess online and makes a move that appears to be a stalemate. He then promotes a pawn, and the opponent's next move is predictable.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798502425
     }
   ]
 }
