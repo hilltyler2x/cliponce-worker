@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-06_tw_caseoh__v2949540970_8621_630ea7",
-      "ok": false,
-      "score": 8.5,
-      "what": "Two characters stand outside a house. A car suddenly appears and crashes into them, flattening them.",
-      "payoff": "A car crashes into two characters, flattening them.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798167209
-    },
-    {
-      "id": "2026-12-06_tw_caseoh__BoredCautiousChoughW_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is in a game where a character stands holding a giant pizza box. The streamer comments on being 'clean' and 'chill' while comparing himself to movie extras.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798167394
-    },
-    {
       "id": "2026-12-06_tw_caseoh__AbrasivePlacidZucchi_630ea7",
       "ok": false,
       "score": 2.5,
@@ -3160,6 +3140,28 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798535081
+    },
+    {
+      "id": "RenownedNeighborlyChowderBigBrother-dTS1JFbvOgC4woAf",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player throws a grenade at a wall. The explosion sends a character flying through the air and crashing into a car.",
+      "special": -8.7,
+      "payoff": "A character is launched into the air by an explosion and crashes into a car.",
+      "why_not": "viewers have seen this a hundred times (-8.7)",
+      "title": "",
+      "at_time": 1798537187
+    },
+    {
+      "id": "SuaveGracefulDragonflyBatChest-w9gexJtK4K6hiS-h",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character is knocked down by a car and crawls away as the player drives past. The player then drives through traffic, ignoring pedestrians and other cars.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798537466
     }
   ]
 }
