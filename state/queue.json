@@ -9199,14 +9199,18 @@
     "sha1": "fc98be96b55951f48717383c524b92894c40b82f",
     "from_pc": true,
     "created": "2026-12-29",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798555105,
-    "why": "Picked on the PC",
+    "why": "Held: too dark to follow",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Khrazegaming_fc98be96b5.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Khrazegaming_fc98be96b5_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Khrazegaming_fc98be96b5_cover.jpg",
+    "watch_checked": true,
+    "special_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-29_pc_T5G_c0a4a06390",
