@@ -9820,9 +9820,12 @@
     "made_at": 1798558723,
     "fresh": true,
     "hook": "COW TACKLES RIDER NEAR POND",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18253617667315238"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_Berticuss_HorribleBloodyChimpa_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_Berticuss_HorribleBloodyChimpa_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_Berticuss_HorribleBloodyChimpa_out.mp4",
+    "sha1": "ab45cb31420f75fda28e422a68839c1476393cd2"
   },
   {
     "id": "2026-12-14_tw_hillty1er_v2956719922_920_3e0e2f",
