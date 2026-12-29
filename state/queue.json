@@ -1,30 +1,5 @@
 [
   {
-    "id": "2026-11-19_tw_KaiCenat_TubularAwkwardFrogPa",
-    "video_id": "2858049515",
-    "source": "https://www.twitch.tv/videos/2858049515",
-    "creator": "KaiCenat",
-    "handle": "KaiCenat",
-    "start": 2280.0,
-    "end": 2322.0,
-    "kind": "Funny moment",
-    "score": 8326,
-    "why": "8326 views on the Twitch clip of this moment: wtf is gta bro",
-    "caption": "Kai Cenat was NOT ready 😂\n“wtf is gta bro”\n🎥 Credit: Kai Cenat (twitch.tv/kaicenat)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Kai Cenat was NOT ready",
-    "created": "2026-11-19",
-    "posted": {
-      "threads_fails": 3,
-      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
-    },
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_KaiCenat_TubularAwkwardFrogPa.mp4",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_KaiCenat_TubularAwkwardFrogPa_cover.jpg",
-    "hook": "Kai Cenat was NOT ready",
-    "namehook": true,
-    "face_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-19_tw_caseoh__v2946779841_10177_630ea7",
     "video_id": "2946779841",
     "source": "https://www.twitch.tv/videos/2946779841",
@@ -9989,5 +9964,40 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-14/2026-12-14_tw_caseoh__v2954414925_3960_630ea7.mp4",
     "held": true,
     "popups_held": true
+  },
+  {
+    "id": "2026-12-29_tw_NolzWanted_NastyLaconicWoodpeck",
+    "video_id": "2971670986",
+    "source": "https://www.twitch.tv/videos/2971670986",
+    "creator": "NolzWanted",
+    "handle": "NolzWanted",
+    "start": 7321.6,
+    "end": 7349.1,
+    "kind": "Highlight",
+    "score": 324,
+    "why": "The player character is killed by a cop falling from above, shown by the 'wasted' screen. (8.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A character in a control room says 'It's time for the cops' and then 'good night Oh'. The player character reacts with shock as a cop is seen falling from above, and the player is killed.",
+      "score": 8.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "special_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "A cop falls from above and kills the player\nThe fall was the only thing that mattered\n🎥 Credit: NolzWanted (twitch.tv/nolzwanted)\n#GTA6 #GTAVI #Gaming",
+    "title": "A cop falls from above and kills the player",
+    "desc": "The fall was the only thing that mattered",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-29",
+    "made_at": 1798564627,
+    "fresh": true,
+    "hook": "COP FALLS FROM ABOVE",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_NolzWanted_NastyLaconicWoodpeck_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_NolzWanted_NastyLaconicWoodpeck_out.mp4"
   }
 ]
