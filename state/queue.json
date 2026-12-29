@@ -1,33 +1,5 @@
 [
   {
-    "id": "2026-11-19_tw_zackrawrr_JazzyOptimisticMacar",
-    "video_id": "2932469290",
-    "source": "https://www.twitch.tv/videos/2932469290",
-    "creator": "zackrawrr",
-    "handle": "zackrawrr",
-    "start": 14274.0,
-    "end": 14332.0,
-    "kind": "Insane moment",
-    "score": 269,
-    "why": "269 views in 1.1 h on the Twitch clip of this moment: hjhgjghjghjghj",
-    "caption": "Zackrawrr did what? 🎮\n“hjhgjghjghjghj”\n🎥 Credit: Zackrawrr (twitch.tv/zackrawrr)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Zackrawrr did what?",
-    "created": "2026-11-19",
-    "made_at": 1795122413,
-    "fresh": true,
-    "hook": "Zackrawrr did what?",
-    "posted": {
-      "threads_fails": 3,
-      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_zackrawrr_JazzyOptimisticMacar_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_zackrawrr_JazzyOptimisticMacar.mp4",
-    "namehook": true,
-    "face_checked": true,
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-19_pc_Jev_462043d7f3",
     "creator": "Jev",
     "handle": "@Jev",
@@ -9994,5 +9966,33 @@
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_BobbyPoffGaming_CarelessModernSpaghe_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_BobbyPoffGaming_CarelessModernSpaghe_out.mp4"
+  },
+  {
+    "id": "2026-11-19_tw_DansGaming_RenownedNeighborlyWa",
+    "video_id": "2933947716",
+    "source": "https://www.twitch.tv/videos/2933947716",
+    "creator": "DansGaming",
+    "handle": "DansGaming",
+    "start": 6748.0,
+    "end": 6777.9,
+    "kind": "Insane moment",
+    "score": 450,
+    "why": "450 views in 0.6 h on the Twitch clip of this moment: ExtraDansGaming",
+    "caption": "DansGaming did what? 🎮\n“I'm sorry, I've learned my lesson though. Hey chat. How's it going? Oh my god”\n🎥 Credit: DansGaming (twitch.tv/dansgaming)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "DansGaming did what?",
+    "created": "2026-11-19",
+    "made_at": 1795120479,
+    "fresh": true,
+    "hook": "DansGaming did what?",
+    "posted": {
+      "instagram": "instagram media 18140604439628215",
+      "threads": "threads post 17890592022486487",
+      "facebook": "https://www.facebook.com/reel/2702153496878680"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_DansGaming_RenownedNeighborlyWa_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-19/2026-11-19_tw_DansGaming_RenownedNeighborlyWa.mp4",
+    "namehook": true,
+    "held": true,
+    "popups_held": true
   }
 ]
