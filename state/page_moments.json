@@ -1,146 +1,6 @@
 {
   "moments": [
     {
-      "id": "ManlyLachrymoseBadgerPlanking-p6UBH4lpWkrB3cSY",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character in a clown mask takes a photo of another character sitting in a club. The player then walks through the club, passing people and neon signs, before exiting.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798204901
-    },
-    {
-      "id": "HeadstrongComfortableMinkBCouch-fdnGa5hj256Dnps8",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer finds a note in the trunk of a purple car. He reads it and laughs loudly, looking at the camera.",
-      "payoff": "The streamer laughs with a huge, genuine smile after reading the note.",
-      "why_not": "",
-      "title": "Streamer laughs after reading a note in the car trunk",
-      "at_time": 1798205146
-    },
-    {
-      "id": "EnticingSmellyBadgerBatChest-B1LiCU9gWoTzJZfs",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman in a pink shirt argues with a driver in a purple car. After she gets out, the player switches to the map and sells a vehicle for $38,760, then buys a new plushie.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798205214
-    },
-    {
-      "id": "PatientRenownedPigDansGame-VWYosoBA714OFHgd",
-      "ok": false,
-      "score": 7.0,
-      "what": "A player drives a snowplow at night and crashes into a woman, knocking her down. The player then loots her body for items.",
-      "payoff": "The player loots a dead woman for a pistol and ammo.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798205507
-    },
-    {
-      "id": "EndearingStupidJamDoubleRainbow-iEglJGZoQt42vIQz",
-      "ok": true,
-      "score": 7.0,
-      "what": "Kai Cenat and his friends are singing and dancing together in a festive, holiday-themed setting. They perform a synchronized, joyful song with exaggerated movements and expressions.",
-      "payoff": "The group sings and dances together with exaggerated, joyful expressions and movements.",
-      "why_not": "",
-      "title": "Kai Cenat and friends celebrate Christmas with a joyful dance and song",
-      "at_time": 1798205929
-    },
-    {
-      "id": "KitschyArbitraryMeatloafBrainSlug-9Ane1QlwDEvryVNO",
-      "ok": false,
-      "score": 2.5,
-      "what": "Kai Cenat, dressed as Spider-Man, stands in front of a whiteboard listing gift rewards. He talks to the camera, then walks to his bed where a person is lying down. He returns to the whiteboard, gestur",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798206312
-    },
-    {
-      "id": "2026-12-25_pc_Mr-Dalek-JD_729c89ea4a",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player explores a cave, picks up mushrooms for money, and finds a hole with a blue light behind it.",
-      "payoff": "A blue light shines from a hole in a cave wall.",
-      "why_not": "too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798211107
-    },
-    {
-      "id": "MagnificentFairTarsierSoonerLater-atNwJx7bcPYhp1KU",
-      "ok": false,
-      "score": 5.5,
-      "what": "A woman on a phone calls someone named Lou, asking if they committed terrorism. She hangs up and walks away, then is suddenly told by the streamer that Lou just committed terrorism. The woman is then ",
-      "payoff": "The woman is told she committed terrorism and is praised for it.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798211263
-    },
-    {
-      "id": "2026-12-25_pc_TmarTn2_c9227540e6",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player shows a phone recording a UFO appearing and zapping a character. They then equip and showcase a sniper rifle, praising its silent capabilities.",
-      "payoff": "A UFO zaps a character on screen.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798211973
-    },
-    {
-      "id": "2026-12-25_pc_Mr-Boss-FTW_ba3a756cd0",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player walks through a swamp with a female NPC. The NPC is shown submerged in water, then says she's clearing her neurological gateways with pure oxygen.",
-      "payoff": "The NPC is revealed to be Lucia, and she's submerged in the swamp water.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798212565
-    },
-    {
-      "id": "CrazyConsiderateCobraOSsloth-8klYrITs1eULDmKt",
-      "ok": true,
-      "score": 8.5,
-      "what": "Kai Cenat opens a Christmas gift and pulls out a red sock. He reacts with shock and disbelief.",
-      "payoff": "He pulls out a red sock from the gift box.",
-      "why_not": "",
-      "title": "Kai Cenat pulled a red sock out of a Christmas gift",
-      "at_time": 1798216029
-    },
-    {
-      "id": "SmellySpoopyJamRlyTho-VKtbYZAU7s0kVB4w",
-      "ok": false,
-      "score": 2.5,
-      "what": "A fan named Claire sends the streamer a letter and two paintings. The streamer reads the letter, which praises his content and includes compliments.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798216499
-    },
-    {
-      "id": "TenuousDarkCaribouShazBotstix-ZdRTX8Ezm8oNodlm",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer in a green top dances and poses near her gaming chair, then sits on her couch to talk to viewers. She wears a Santa hat and smiles at the camera.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798219250
-    },
-    {
-      "id": "BlindingScaryWasabiRaccAttack-KVsJ9DgS_DDYdJka",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character with red hair watches another man from behind as he leans over a wall into bushes. The man shouts at the character and then starts yelling at someone off-screen.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798219462
-    },
-    {
       "id": "PuzzledThirstyBarracudaCharlietheUnicorn-XDYErH-BlKCgQstk",
       "ok": false,
       "score": 1.5,
@@ -3094,6 +2954,17 @@
       "at_time": 1798554225
     },
     {
+      "id": "ExpensiveFlaccidDogeMikeHogu-516KWW91yc52LzJM",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player character crawls through a dark, ruined area. A streamer in a small inset window reacts with frustration and covers her face as the player character moves forward.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798554416
+    },
+    {
       "id": "ArbitraryFineRhinocerosCharlieBitMe-D_dEy-V0UpPlj_Fj",
       "ok": false,
       "score": 5.5,
@@ -3103,6 +2974,28 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798554522
+    },
+    {
+      "id": "WrongBrightGiraffeAsianGlow-sDV_siVQVHLWeioO",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player is in the Photo Studio mode, looking at a blurry, glitched image of a car. They repeatedly ask 'Where's the bush?' and then declare there is 'zero bush' and 'balls wiener' while the streamer reacts.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798554622
+    },
+    {
+      "id": "ScrumptiousSpinelessEggPeteZarollTie-P7yW9x_eM85UO4no",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player opens their inventory and selects a stash bag. They then climb a ladder to a rooftop, jump down onto a sidewalk, and enter a smoke shop.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798554829
     },
     {
       "id": "CallousHonestFloofBlargNaut-kFULsmmmUDQgM57V",
@@ -3127,6 +3020,17 @@
       "at_time": 1798555250
     },
     {
+      "id": "WimpyKitschyTapirThunBeast-CzfY-ERJz_diT_EK",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a motorcycle and crashes into a ditch. The player then jumps off a cliff into water, surfaces, and swims to shore.",
+      "special": -8.4,
+      "payoff": "The player crashes into a ditch and then jumps off a cliff into water, surfacing and swimming to shore.",
+      "why_not": "viewers have seen this a hundred times (-8.4)",
+      "title": "",
+      "at_time": 1798555259
+    },
+    {
       "id": "EnchantingFragileShrewHeyGuys-GSmgnhKm5VHuMDGF",
       "ok": false,
       "score": 2.5,
@@ -3136,6 +3040,17 @@
       "why_not": "no payoff, only talked about, too weak",
       "title": "",
       "at_time": 1798555562
+    },
+    {
+      "id": "DarkAssiduousElephantBIRB-J_qZSTgLOMlyhkMn",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter down a street. A car suddenly appears and hits them, launching them into the air.",
+      "special": -8.3,
+      "payoff": "The player is launched into the air after being hit by a car.",
+      "why_not": "viewers have seen this a hundred times (-8.3)",
+      "title": "",
+      "at_time": 1798555654
     },
     {
       "id": "WanderingTardyAsparagusEleGiggle-U-EVkx1NcNveVqTK",
@@ -3149,6 +3064,28 @@
       "at_time": 1798555857
     },
     {
+      "id": "RoughPluckyBobaSoonerLater-eOwIusHxcPOy5tqN",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player walks up to a scooter and pushes it over. The rider falls to the ground.",
+      "special": null,
+      "payoff": "The rider falls to the ground after the scooter is pushed over.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798555869
+    },
+    {
+      "id": "CrowdedMoralDumplingsNononoCat--rt8YfZNtXhnAPix",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character walks up to a red convertible and yells at the driver. The driver doesn't respond, so the character runs away.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798556051
+    },
+    {
       "id": "StrongSavageReubenM4xHeh-_UhTX2mKKfgR8dOe",
       "ok": false,
       "score": 4.0,
@@ -3158,6 +3095,28 @@
       "why_not": "no payoff, only talked about, too weak",
       "title": "",
       "at_time": 1798556164
+    },
+    {
+      "id": "CrackyEncouragingBubbleteaArgieB8-R_5uqBD0B3k7IESG",
+      "ok": false,
+      "score": 2.5,
+      "what": "A player character is hiding in a room, watching a man named Gustavo move around outside. The player then gets up and tries to sneak up on Gustavo, but the player is spotted and the man runs away.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798556309
+    },
+    {
+      "id": "SpineyBoredBarracudaTF2John-oFvuJyhDYgWCbFiX",
+      "ok": false,
+      "score": 4.0,
+      "what": "A character asks another to carry a person out of a car. The player then enters the Photo Studio menu and attempts to take a photo, which fails.",
+      "special": null,
+      "payoff": "Failed",
+      "why_not": "needs the full video, too weak",
+      "title": "",
+      "at_time": 1798556491
     },
     {
       "id": "NimbleHonorableCockroachRalpherZ-CE3kZKpgycX4AC88",
@@ -3171,6 +3130,17 @@
       "at_time": 1798556512
     },
     {
+      "id": "DepressedFunArugulaFrankerZ-7PahSFOS6HD3PELS",
+      "ok": false,
+      "score": 5.5,
+      "what": "A woman in a white top and black skirt confronts two other women. She kicks one down, then fights the other, who is wearing a green top and shorts.",
+      "special": null,
+      "payoff": "The woman in the white top kicks the woman in the green top, sending her flying and knocking her down.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798556730
+    },
+    {
       "id": "PlacidApatheticCheddarDxCat-webi5mOj9UtrN7DA",
       "ok": false,
       "score": 2.5,
@@ -3182,6 +3152,17 @@
       "at_time": 1798556852
     },
     {
+      "id": "InspiringHeartlessPandaWholeWheat-HHci0vueXqF3oBFY",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player character runs into a building, gets grabbed by an NPC, and is thrown to the ground. The player then opens the Photo Studio menu.",
+      "special": null,
+      "payoff": "The player is thrown to the ground by an NPC.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798556946
+    },
+    {
       "id": "YawningSlickOpossumSquadGoals-j6SzYBo0kpoV0U5z",
       "ok": false,
       "score": 1.5,
@@ -3191,6 +3172,39 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798557196
+    },
+    {
+      "id": "BombasticSmoggyOxOSfrog-4aX-hXECrklvHWdc",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player character tries to enter a building by talking to someone inside. After a long, nonsensical conversation, they ride a scooter into a narrow alley and fall through a gap into a pool, dying instantly.",
+      "special": null,
+      "payoff": "The player falls into a pool and dies, with the word 'wasted' appearing on screen.",
+      "why_not": "needs the full video",
+      "title": "",
+      "at_time": 1798557207
+    },
+    {
+      "id": "FrailLuckyWalrusTheTarFu-yorh6WNjBAKDi3Dz",
+      "ok": true,
+      "score": 9.0,
+      "what": "The player opens a van door, revealing a tiger inside. The tiger runs out and attacks the player's vehicle, knocking them down and eventually killing them.",
+      "special": 4.1,
+      "payoff": "The tiger attacks and kills the player, ending with a 'wasted' screen.",
+      "why_not": "",
+      "title": "A tiger ran out of a van and killed the player",
+      "at_time": 1798557818
+    },
+    {
+      "id": "HorribleBloodyChimpanzeeSoBayed-VGhdJOxsIp_AmyTi",
+      "ok": true,
+      "score": 7.5,
+      "what": "The player rides a scooter near cows, then gets knocked down by one. They get up, climb a fence, and ride away.",
+      "special": 5.0,
+      "payoff": "The player gets knocked down by a cow.",
+      "why_not": "",
+      "title": "The player gets knocked down by a cow",
+      "at_time": 1798558577
     }
   ]
 }
