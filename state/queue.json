@@ -1,34 +1,5 @@
 [
   {
-    "id": "2026-12-09_tw_caseoh__v2948595916_1713_630ea7",
-    "video_id": "2948595916",
-    "source": "https://www.twitch.tv/videos/2948595916",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 1707.0,
-    "end": 1729.7,
-    "kind": "Insane moment",
-    "score": 37,
-    "why": "Held: no payoff, ordinary play, too weak",
-    "caption": "CaseOh had one of those moments in GTA 6 🎮\nA moment from CaseOh's GTA 6 stream that escalated quickly\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh had one of those moments in GTA 6",
-    "desc": "A moment from CaseOh's GTA 6 stream that escalated quickly",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-09",
-    "made_at": 1796775975,
-    "fresh": false,
-    "hook": "WATCH THE REACTION",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2948595916_1713_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2948595916_1713_630ea7.mp4",
-    "held": true,
-    "remake": false
-  },
-  {
     "id": "2026-12-09_tw_hillty1er_v2952089658_309_3e0e2f",
     "video_id": "2952089658",
     "source": "https://www.twitch.tv/videos/2952089658",
@@ -9976,5 +9947,27 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__ComfortableHyperHare_630ea7.mp4",
     "held": true,
     "remake": false
+  },
+  {
+    "id": "2026-12-29_pc_Obese-Giraffe_373853933c",
+    "creator": "Obese Giraffe",
+    "handle": "@ObeseGiraffe",
+    "kind": "Glitch",
+    "source": "FAST GTA 6 MONEY GLITCH - NEW Easier Method I Just Found!",
+    "caption": "What do you make of this in GTA 6? 🤯 Found by Obese Giraffe 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Obese Giraffe found a glitch?",
+    "hook": "Obese Giraffe found a glitch?",
+    "namehook": true,
+    "sha1": "373853933c43904759cd001b247da0eae3e42518",
+    "from_pc": true,
+    "created": "2026-12-29",
+    "needs_watch": true,
+    "made_at": 1798555117,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Obese-Giraffe_373853933c.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Obese-Giraffe_373853933c_cover.jpg"
   }
 ]
