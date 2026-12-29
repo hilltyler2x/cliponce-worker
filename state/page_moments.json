@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-09_tw_caseoh__v2952581724_7302_630ea7",
-      "ok": false,
-      "score": 8.5,
-      "what": "CaseOh is playing a game where he must clean up a shop. He opens a locker, and a character appears and says he was scared by CaseOh. CaseOh reacts with excitement and praise for the moment.",
-      "payoff": "A character in the game says 'What the hell Josh, you scared me!' after CaseOh opens a locker.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798158005
-    },
-    {
-      "id": "DeliciousCrepuscularBeeTebowing-IJJ31PkIAoDkV5HI",
-      "ok": true,
-      "score": 8.5,
-      "what": "Kai Cenat holds a large red toy gun labeled 'VIVET' and fires it in a Christmas-decorated room. He is thrown backward by the blast and lands on the floor, then stands up and reacts with shock.",
-      "payoff": "Kai Cenat is thrown backward by the blast from the toy gun and lands on the floor.",
-      "why_not": "",
-      "title": "Kai Cenat gets blasted backward by a toy gun",
-      "at_time": 1798158181
-    },
-    {
-      "id": "2026-12-09_tw_caseoh__v2952581724_1540_630ea7",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is watching a dark, grainy video feed. At 23s, the feed cuts to a close-up of a person's face in a dimly lit room. At 31s, the feed shows two people, one with glasses, looking startled.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798158220
-    },
-    {
       "id": "2026-12-09_tw_caseoh__v2952581724_6881_630ea7",
       "ok": false,
       "score": 1.5,
@@ -3122,6 +3092,39 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798502425
+    },
+    {
+      "id": "PhilanthropicPluckyClipsdadMingLee-vHdCVqScyKJTc1zo",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player character applies lotion to a woman on a lounge chair. He then moves to another woman, who is lying down, and begins to rub lotion on her back. The woman protests, and the player character ignores her, continuing to rub lotion on her back.",
+      "special": null,
+      "payoff": "The player character continues rubbing lotion on the woman's back despite her protest, which is a humorous and unexpecte",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798502698
+    },
+    {
+      "id": "PatientPowerfulAmazonDoritosChip-XRaw3EQ79QsrX9g6",
+      "ok": false,
+      "score": 2.5,
+      "what": "A streamer is reacting to something she's watching, laughing and covering her mouth. She gives a thumbs-up while still laughing.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798503023
+    },
+    {
+      "id": "HandsomeOpenGoblinTheTarFu-YGulOIjYW0llKHTF",
+      "ok": false,
+      "score": 5.5,
+      "what": "A naked man in a hotel room opens a gift box and reveals a small object. The woman in the foreground reacts with surprise and asks who the man is.",
+      "special": null,
+      "payoff": "A naked man reveals a small object from a gift box while standing in a hotel room.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798503329
     }
   ]
 }
