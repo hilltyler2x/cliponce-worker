@@ -69,7 +69,8 @@ def look(f, length, creator, queue, report, cid):
     if v["ok"] and not BRAND:  # "What a waste of a video" (a viewer, 2026-12-26): a plain crash or death is not enough
         v["special"], v["why_not"] = page_judge.special(v["what_happens"])
         v["ok"] = not v["why_not"]
-    t = page_judge.title(f, length, cues, v, thumb.pretty_name(creator), recent(queue), who, dislikes.bad_titles(mine)) if v["ok"] else None
+    t = page_judge.title(f, length, cues, v, thumb.pretty_name(creator), recent(queue), who, dislikes.bad_titles(mine),
+                         None if BRAND else trim(length, v)) if v["ok"] else None
     if v["ok"] and not t:
         v.update(ok=False, why_not="no true title")
     log(f"{'YES' if v['ok'] else 'no '} {v['score']} {cid}: {v['what_happens'][:160]} | {v['payoff'][:90]} | {v['why_not'] or t['title']}")
@@ -182,6 +183,8 @@ def trim(length, v):
     c, at = v["second_look"], min(max(float(v["payoff_second"]), 1.0), length - 1)
     a = max(0.0, min(at - 5, max(float(c["first_second"]) - 1, at - 25)))
     b = min(length, max(at + 5, min(float(c["last_second"]) + 1, at + 12)))
+    if v.get("setup_second") is not None:  # the GTA page: from where the story starts, at most 25 seconds before the payoff
+        a = max(0.0, min(a, max(float(v["setup_second"]) - 1.5, at - 25)))
     if b - a < 12:
         a = max(0.0, b - 12)
         b = min(length, max(b, a + 12))
