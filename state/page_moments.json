@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "MiniatureBelovedKuduTwitchRaid-rN94GoE_1_1_YT5K",
-      "ok": false,
-      "score": 1.5,
-      "what": "Two people are lying flat on a gym floor, spread out along a line. A third person approaches, interacts with one of them, and then walks away.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798159304
-    },
-    {
-      "id": "2026-12-09_tw_caseoh__TemperedSullenDiamon_630ea7",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer is driving at night and sees a car crash ahead. He reacts with shock and horror.",
-      "payoff": "A car crashes into a ditch, sending up sparks and debris.",
-      "why_not": "",
-      "title": "A blue truck crashes into a ditch, sending up sparks",
-      "at_time": 1798159456
-    },
-    {
-      "id": "TemperedCalmKangarooPartyTime-xpbqIe2r3BzsS58G",
-      "ok": false,
-      "score": 8.5,
-      "what": "A man opens a large box to reveal a giant, glowing green video game controller. He reacts with shock and excitement, raising his arms in triumph as others around him cheer and react.",
-      "payoff": "The man reveals a giant, glowing green video game controller inside the box.",
-      "why_not": "not really visible, needs explaining",
-      "title": "",
-      "at_time": 1798159615
-    },
-    {
       "id": "2026-12-09_tw_caseoh__ComfortableHyperHare_630ea7",
       "ok": false,
       "score": 1.5,
@@ -3132,6 +3102,39 @@
       "why_not": "no payoff, only talked about, too weak",
       "title": "",
       "at_time": 1798515486
+    },
+    {
+      "id": "LongKathishElephantRlyTho-CWKXH7QXr4dwYUYH",
+      "ok": false,
+      "score": 5.5,
+      "what": "A large, shirtless man fights a group of people in a parking lot. After defeating them, he walks to a car and the player character gets in.",
+      "special": null,
+      "payoff": "The player character gets into a car after defeating a large man.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798516871
+    },
+    {
+      "id": "SuspiciousTrappedVampireAsianGlow-P1KCaWS0Hdoy3Xxn",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character is filming a scene with actors on a beach mat. The character then walks away and approaches a house, where he interacts with a woman. He later walks toward a pool area, where he is told he's 'a pool guy' for the film.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798517050
+    },
+    {
+      "id": "ImpartialWealthyButterflyHeyGirl-VIMW1SBKZ2YZXzNU",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character stands on a high building ledge, then jumps off. She falls and dies, with 'wasted' appearing on screen.",
+      "special": null,
+      "payoff": "The character falls and dies after jumping off a high ledge.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798517186
     }
   ]
 }
