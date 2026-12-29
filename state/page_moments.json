@@ -1,106 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-26_pc_Arekkz-Gaming_55d5555df6",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player enters a house using a code, finds a room with spooky music, collects jewelry and a unique knife, then shows a machine that can drain a lake.",
-      "payoff": "The player finds a unique knife with an ornate handle.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798301149
-    },
-    {
-      "id": "2026-12-26_pc_Hazardous-HDTV_2e665c028f",
-      "ok": false,
-      "score": 7.0,
-      "what": "A player walks into a motel room where two bodies lie on the floor. The player then walks to a door, opens it, and reveals a bloody scene with a hanging body. The video cuts to a clip from Scarface, t",
-      "payoff": "The player opens a door to reveal a bloody scene with a hanging body.",
-      "why_not": "needs the full video",
-      "title": "",
-      "at_time": 1798301937
-    },
-    {
-      "id": "SingleThoughtfulBottleHumbleLife-F2rrmsYu7Rhom8Ad",
-      "ok": true,
-      "score": 8.5,
-      "what": "A player rides a bike into a lowered gate, crashes, and is killed. The camera then cuts to an aerial view of the player falling from a height.",
-      "payoff": "The player is killed and the screen says 'wasted'.",
-      "why_not": "",
-      "title": "The player crashes into a gate and dies, then falls from a height",
-      "at_time": 1798302752
-    },
-    {
-      "id": "ClumsyClumsyStrawberryOneHand-eCe7nz4WjUbZXfLm",
-      "ok": false,
-      "score": 2.0,
-      "what": "A streamer is reacting with frustration and confusion to a chat message. She repeatedly asks 'what am I?' and 'know you are' while gesturing and covering her face, clearly flustered by the interaction",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798304031
-    },
-    {
-      "id": "CarefulDepressedReindeerM4xHeh-zK-R9htb1COYO0oZ",
-      "ok": false,
-      "score": 5.5,
-      "what": "Two men walk through a store aisle. One man in a Grinch sweater reacts with surprise as a woman walks by looking at her phone.",
-      "payoff": "The man in the Grinch sweater looks shocked and says 'She got taste' after seeing the woman.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798304120
-    },
-    {
-      "id": "RepleteColorfulSeahorseThunBeast-fvTMi2NMHPVoUge-",
-      "ok": false,
-      "score": 2.5,
-      "what": "A player is looking at a social media post showing a child with a pig. The player and streamers discuss how scary the pig looks and whether it might eat the child.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798311246
-    },
-    {
-      "id": "StormyGleamingChinchillaItsBoshyTime-5MZVKBZ0g9bLK1HD",
-      "ok": false,
-      "score": 5.5,
-      "what": "A woman is being arrested by police officers in a dimly lit room. She struggles and shouts for her lawyer while being subdued.",
-      "payoff": "The woman is thrown to the ground by the officers.",
-      "why_not": "too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798311479
-    },
-    {
-      "id": "CrowdedEndearingYakinikuHeyGirl-gfkARnRXYPRj2smX",
-      "ok": true,
-      "score": 8.5,
-      "what": "The player enters a building, selects a heavy pistol, and then shoots at a person outside the door. The person is killed, and the player is immediately killed by the same person.",
-      "payoff": "The player is killed by the person they just shot.",
-      "why_not": "",
-      "title": "The player shoots someone and instantly gets killed by them",
-      "at_time": 1798312035
-    },
-    {
-      "id": "RealGloriousFennelSwiftRage-YtVFepOtc9sU4TvL",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is talking about childhood memories involving a 'pat shop' and roasted insects. The game screen shows a 'NO SIGNAL' error, then transitions to a PlayStation save prompt asking to press th",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798312440
-    },
-    {
-      "id": "PiercingGenerousChickenRiPepperonis-WM5c-VwQd12GF3Lo",
-      "ok": false,
-      "score": 2.5,
-      "what": "A woman in a sparkly dress and sunglasses enters a room, then crawls onto a bed. She looks at the camera and says 'banned?' while holding up her hand.",
-      "payoff": "none",
-      "why_not": "no payoff, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798318381
-    },
-    {
       "id": "CarefulRamshackleCobraRickroll-v9zkI2zY5SfMwIBe",
       "ok": false,
       "score": 2.0,
@@ -3191,6 +3091,17 @@
       "at_time": 1798582022
     },
     {
+      "id": "PopularTrappedCheddarRickroll-dfKz0zb2-qDsNHGc",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player character punches a woman who is lying on the ground. The player then gets into a colorful orange convertible and drives away.",
+      "special": null,
+      "payoff": "The player gets a five-star wanted level after punching the woman.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798582095
+    },
+    {
       "id": "CleanFaintRadicchioPogChamp-ImpUN1KPvKFHpXY8",
       "ok": false,
       "score": 1.5,
@@ -3200,6 +3111,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798582252
+    },
+    {
+      "id": "BoldGorgeousPeafowlChocolateRain-YpPJhSR6-7R4wgwo",
+      "ok": false,
+      "score": 5.5,
+      "what": "A shirtless man with tattoos walks through a luxurious room. The streamer reacts with shock and disbelief as he moves toward a shower.",
+      "special": null,
+      "payoff": "The man walks past a large painting of a smiling, toothy face that looks like a distorted Mona Lisa.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798582424
     },
     {
       "id": "BoringWonderfulSandstormOSsloth--360aXvGvQ2VBtDC",
@@ -3213,6 +3135,17 @@
       "at_time": 1798582542
     },
     {
+      "id": "BeautifulViscousCarabeefNerfRedBlaster-qdFZoJ_AZrF6V5tj",
+      "ok": false,
+      "score": 1.5,
+      "what": "A child in a streamer's webcam repeatedly asks if a blurry, colorful object is Michael Jackson. The streamer insists it's not, despite the child's insistence.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798582761
+    },
+    {
       "id": "SquareAcceptableEggplantOMGScoots-ZqKthsBYDLYSpAqI",
       "ok": false,
       "score": 2.5,
@@ -3224,6 +3157,17 @@
       "at_time": 1798582834
     },
     {
+      "id": "HotTransparentAlfalfaNerfRedBlaster-82XWb674-C_SQ6Gu",
+      "ok": false,
+      "score": 5.5,
+      "what": "A character walks out of a building in a bikini and runs down a street. She gets into a car and drives away, then a large cat appears in the driver's seat.",
+      "special": null,
+      "payoff": "A large cat suddenly appears in the driver's seat of the car.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798583158
+    },
+    {
       "id": "ArbitraryTangentialTurnipMrDestructoid-s-7HibisxSABYKD4",
       "ok": false,
       "score": 1.5,
@@ -3233,6 +3177,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798583167
+    },
+    {
+      "id": "ReliableThankfulGoldfishRalpherZ-vCu5UFfR7xF1QcLm",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player is driving down a street, passing cars and pedestrians. A man in a white shirt walks across the road ahead.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798583466
     },
     {
       "id": "RepleteDrabPelicanAsianGlow-RFrsFiZvsi5ltzYU",
@@ -3268,6 +3223,28 @@
       "at_time": 1798584136
     },
     {
+      "id": "AbrasiveProductiveSandpiperSuperVinlin-8MVOVWqCWCSJ5W22",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player calls a car service from inside a hotel room. The car arrives and drives up to the entrance, then performs a wild, uncontrolled spin and crash into the building's structure.",
+      "special": -0.7,
+      "payoff": "The car crashes into the building's structure after a wild spin.",
+      "why_not": "",
+      "title": "The car spins wildly and crashes into the building's structure",
+      "at_time": 1798584366
+    },
+    {
+      "id": "BadInexpensiveTrayKreygasm-gXBv_WfdOYSkj4Oa",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player walks into a garage, finds a car, and shoots it. They then enter a building, find a man, and rob him.",
+      "special": null,
+      "payoff": "The player successfully robs a man after shooting up a car.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798584884
+    },
+    {
       "id": "ExquisiteSpeedySwanDendiFace-VUzSreCS3-ZBMNE0",
       "ok": true,
       "score": 8.5,
@@ -3277,6 +3254,39 @@
       "why_not": "",
       "title": "Kai Cenat is stunned by a flashy necklace",
       "at_time": 1798584994
+    },
+    {
+      "id": "PhilanthropicOnerousMageFrankerZ-Zik2fQVk-e9fh2OO",
+      "ok": false,
+      "score": 2.5,
+      "what": "Frankie announces a 'special guest' at the club. The crowd, including a woman in a pink dress, reacts with excitement as the music plays.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798585172
+    },
+    {
+      "id": "PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player is fighting a large man in a garage. The player then drives a car out of the garage and is chased by a helicopter. The player crashes the car into a wall, causing an explosion and the player's death.",
+      "special": -17.3,
+      "payoff": "The player crashes the car into a wall, causing an explosion and the player's death.",
+      "why_not": "viewers have seen this a hundred times (-17.3)",
+      "title": "",
+      "at_time": 1798585795
+    },
+    {
+      "id": "CarelessHomelyGoosePartyTime-o7tdzLxOWYQt6NYN",
+      "ok": false,
+      "score": 2.0,
+      "what": "A player character applies sunscreen to a woman in a bikini while she lies on a lounge chair. The player character talks to her and adjusts his position to get a better angle.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798586246
     }
   ]
 }
