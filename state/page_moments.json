@@ -1,16 +1,6 @@
 {
   "moments": [
     {
-      "id": "FrailJoyousBananaDAESuppy-SEzgbKzeasMGxRzO",
-      "ok": true,
-      "score": 8.5,
-      "what": "The player walks through a dimly lit, procedurally generated hallway. They encounter a figure standing in a distant doorway, which they react to with shock and fear.",
-      "payoff": "The player sees a figure standing in a distant doorway, which they react to with shock and fear.",
-      "why_not": "",
-      "title": "The player spots a figure standing in a distant doorway",
-      "at_time": 1798168124
-    },
-    {
       "id": "LachrymoseAcceptablePorpoise4Head-4QpLYVVjeQ_HgWJ9",
       "ok": false,
       "score": 7.0,
@@ -3164,6 +3154,17 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798542390
+    },
+    {
+      "id": "BlatantRacyTarsierKappaWealth-aSSV4jExyaXFnl8s",
+      "ok": false,
+      "score": 8.5,
+      "what": "CaseOh buys a can of protein noodles from Walmart. He tastes it and reacts with disgust, calling it 'filthy', 'rancid', and 'just terrible'.",
+      "special": null,
+      "payoff": "CaseOh's disgusted facial reaction after tasting the protein noodles.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798542465
     }
   ]
 }
