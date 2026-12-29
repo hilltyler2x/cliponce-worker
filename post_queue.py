@@ -413,6 +413,16 @@ def manual(queue, counts, ledger, alerts, cid, edit, brands):
     return 0
 
 
+def hold_listed_clips(queue):
+    """config hold_clips {id: why}: clips found wrong by eye before they posted. Held, not deleted; take the line out and
+    clear `held` to undo."""
+    listed = CONFIG.get("hold_clips") or {}
+    for q in queue:
+        if q.get("id") in listed and not q.get("held"):
+            q.update(held=True, why=listed[q["id"]][:160])
+            log("held by hand:", q["id"])
+
+
 def hold_popup_clips(queue):
     """Tyler 2026-12-24: "these popping up too is a no" and "every video have these two! title and subtitles nothing
     extra". Clips made before the plain edit (cards, end card, zoom-ins, credit pill) are held so they never post and the
@@ -452,6 +462,7 @@ def main(argv):
     publish_pc_brands(brands)
     sync_pc_posts(queue, ledger)
     hold_popup_clips(queue)
+    hold_listed_clips(queue)
     if "--id" in argv:
         i = argv.index("--id")
         edit = json.loads(argv[argv.index("--edit") + 1]) if "--edit" in argv else None
