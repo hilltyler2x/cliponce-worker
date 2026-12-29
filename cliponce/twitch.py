@@ -30,6 +30,20 @@ def get(path, **params):
     return r.json().get("data", [])
 
 
+def clips_down_to(min_views, most=1000, **params):
+    """Clips of one search, most viewed first, page after page until they drop under min_views. One page is 100 clips,
+    and the 100 biggest of a game hardly change in a day, so a page that only reads those runs out (2026-12-28)."""
+    out, after = [], None
+    while len(out) < most:
+        r = requests.get(API + "/clips", headers=_headers(), params={**params, "first": 100, **({"after": after} if after else {})}, timeout=30)
+        r.raise_for_status()
+        d, after = r.json().get("data", []), (r.json().get("pagination") or {}).get("cursor")
+        out += d
+        if not d or not after or (d[-1].get("view_count") or 0) < min_views:
+            break
+    return [c for c in out if (c.get("view_count") or 0) >= min_views]
+
+
 def game_ids(names=None):
     names = names or CONFIG.get("twitch_games", ["Grand Theft Auto VI"])
     ids = []
@@ -58,19 +72,22 @@ def game_name(gid):
     return _GAME_NAMES[gid]
 
 
-def top_clips(hours=36, first=100, games=None, creators=None):
-    """Most-viewed recent clips across a game category (GTA 6 by default) and/or from named creators."""
+def top_clips(hours=36, first=100, games=None, creators=None, min_views=None):
+    """Most-viewed recent clips across a game category (GTA 6 by default) and/or from named creators.
+    min_views: read every page of a game down to that many views, not only the first 100 clips."""
     since = (dt.datetime.utcnow() - dt.timedelta(hours=hours)).strftime("%Y-%m-%dT%H:%M:%SZ")
     out = []
     if games is not None or not creators:
         for gid in game_ids(games):
-            out += get("/clips", game_id=gid, started_at=since, first=min(first, 100))
+            out += (get("/clips", game_id=gid, started_at=since, first=min(first, 100)) if min_views is None
+                    else clips_down_to(min_views, game_id=gid, started_at=since))
     if creators:
         users = get("/users", login=[c.lower() for c in creators][:100])
         for u in users:
             out += get("/clips", broadcaster_id=u["id"], started_at=since, first=50)
         seen = set()
         out = [c for c in out if not (c["id"] in seen or seen.add(c["id"]))]
+    out = list({c["id"]: c for c in out}.values())
     out.sort(key=lambda c: -(c.get("view_count") or 0))
     return out
 
