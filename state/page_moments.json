@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "UnusualEnticingBeeWow-J67BMhQ3pwXEUWBp",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer navigates a room with chairs and a desk, then enters a control room where a person in a hazmat suit is at a computer. He reacts with shock and shouts as he sees the person.",
-      "payoff": "The streamer screams in shock as he sees a person in a hazmat suit at a computer.",
-      "why_not": "",
-      "title": "CaseOh screams when he sees a person in a hazmat suit at a computer",
-      "at_time": 1798176506
-    },
-    {
-      "id": "BoringTardyTireAllenHuhu-FfOAvfWcVDtGdFP_",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is talking about how ridiculous it is to play chess on Christmas. He describes a scenario where someone brings out a chessboard during a Christmas gathering, causing him to immediately le",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798176749
-    },
-    {
-      "id": "BillowingHonestHabaneroPlanking-TKo95IFWhTTwgwxd",
-      "ok": true,
-      "score": 7.0,
-      "what": "The streamer holds up his phone to show a video call with a man who looks like Jake Paul. The streamer laughs and gestures excitedly as he talks to the man on the phone.",
-      "payoff": "The streamer shows a video call with a man who looks like Jake Paul, who is laughing and reacting to the streamer's comm",
-      "why_not": "",
-      "title": "The streamer shows a video call with a man who looks like Jake Paul",
-      "at_time": 1798176990
-    },
-    {
       "id": "SaltyHungryElephantYouDontSay-6OSUYXnJwn4sKf9W",
       "ok": true,
       "score": 8.5,
@@ -3175,6 +3145,39 @@
       "why_not": "too dark to follow",
       "title": "",
       "at_time": 1798545089
+    },
+    {
+      "id": "ColorfulPiercingSparrowBatChest-StjufuYc1mq68ZtM",
+      "ok": false,
+      "score": 8.5,
+      "what": "A woman uses a razor to shave a man's head while he sits in a chair. She accidentally shaves his face, causing him to react with shock and laughter.",
+      "special": null,
+      "payoff": "The man's face is completely shaved, revealing his bald head and making him look like the Grinch.",
+      "why_not": "not really visible, needs explaining",
+      "title": "",
+      "at_time": 1798549758
+    },
+    {
+      "id": "AttractiveExcitedPuppyPupper-4nV_V5TmfCSaH2Cx",
+      "ok": false,
+      "score": 8.5,
+      "what": "A woman shaves a man's head with a razor. He reacts with shock and laughter as she finishes, then holds up the shaved hair.",
+      "special": 16.2,
+      "payoff": "The man holds up a clump of his shaved hair, laughing with the woman.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798550417
+    },
+    {
+      "id": "PoliteGenerousNightingaleFutureMan-n8SuAdZ6W2sY0lM-",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player walks up to a giant, yellow, bearded statue. They try to shoot it but realize they have no ammo.",
+      "special": null,
+      "payoff": "The player is stuck trying to shoot a giant statue with no ammo.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798550669
     }
   ]
 }
