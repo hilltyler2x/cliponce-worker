@@ -9903,9 +9903,12 @@
     "made_at": 1798568627,
     "fresh": true,
     "hook": "SHE STOPS TO TALK TO A LIZARD",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18113077697364242"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_fuslie_VivaciousVastSalmonP_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_fuslie_VivaciousVastSalmonP_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_fuslie_VivaciousVastSalmonP_out.mp4",
+    "sha1": "93fa66a256167a7df5a043543566c2c0ed0d3988"
   },
   {
     "id": "2026-12-19_tw_caseoh__v2946779841_10177_630ea7",
