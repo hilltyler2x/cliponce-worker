@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "ConsiderateEmpathicCurryTriHard-CQKjGnEP3-ZxQEgM",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman in a police-themed outfit poses and moves around her room while talking to viewers. She mentions her dogs are reacting to her outfit and hat.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798220215
-    },
-    {
-      "id": "SassyTrustworthyBottleYouDontSay-LYCmRgJ_dRZztRFl",
-      "ok": false,
-      "score": 7.0,
-      "what": "A player character grabs a woman's dog and runs off. The woman chases him, trips over a curb, and falls. The player then walks away, leaving her on the ground.",
-      "payoff": "The woman trips and falls after chasing the player, who then walks away.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798224785
-    },
-    {
-      "id": "ApatheticShortDaikonPhilosoraptor-AzzQ02Gtzg7Z0O3m",
-      "ok": false,
-      "score": 2.5,
-      "what": "Lacy, in a green elf costume, is talking to a man in a Santa costume at an indoor ice rink. He laughs and gestures as they talk, then turns and walks away while the other man looks at his phone.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798224785
-    },
-    {
       "id": "ObliviousPeacefulRavenUncleNox--AhmNIl71P4R1sLQ",
       "ok": false,
       "score": 2.0,
@@ -3198,6 +3168,17 @@
       "at_time": 1798562094
     },
     {
+      "id": "VivaciousTriangularRadicchioPeteZarollTie-pxEAswHUc-36Fq_5",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer lies motionless on the floor, eyes closed, as text overlays appear describing emotional phrases like 'fear', 'tears', and 'heart into two'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798562279
+    },
+    {
       "id": "FragileRepleteYamM4xHeh-exfswjWlDPu4tqX7",
       "ok": false,
       "score": 1.5,
@@ -3207,6 +3188,28 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798562287
+    },
+    {
+      "id": "FairAliveLobsterVoteNay-vVzoJZFWQ4Q6xVKf",
+      "ok": false,
+      "score": 5.5,
+      "what": "The streamer is playing chess online and offers a draw to his opponent. He then makes a move that results in checkmate, winning the game.",
+      "special": null,
+      "payoff": "The streamer wins the game with checkmate.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798562595
+    },
+    {
+      "id": "PrettyDiligentMarrowSoonerLater-26gsxN96R1LV-xSg",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer plays chess and makes a move that puts the opponent in checkmate. He reacts with a huge, surprised scream when the game ends.",
+      "special": null,
+      "payoff": "The streamer screams in shock as the 'White Won' screen appears, showing he just checkmated his opponent.",
+      "why_not": "needs explaining",
+      "title": "",
+      "at_time": 1798563203
     }
   ]
 }
