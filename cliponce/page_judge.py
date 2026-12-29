@@ -151,15 +151,25 @@ No emoji, hashtags, dashes or swearing.{game_rule} Do not write any of these aga
         hook, post = _tidy(a["screen_title"], 40), _tidy(a["post_title"], 75)
         take, look = _tidy(a["our_take"], 75), _tidy(a["look_again"], 60)
         tried += [a["screen_title"], a["post_title"]]
-        if len(hook.split()) < 2 or len(post) < 12 or not take or not look or any(STOCK.search(x) for x in (hook, post, take, look)):
-            log("title unusable (too long, too short or a stock line):", a["screen_title"], "|", a["post_title"], "|", a["our_take"], "|", a["look_again"])
+        # Say what was wrong with it: the model answers the same thing again otherwise, and good clips were lost over one word.
+        bad = [f"{k} was {'a stock line' if STOCK.search(a[k]) else f'too long, {len(a[k])} letters, use under {most}' if len(a[k]) > most else 'too short'}: {a[k]}"
+               for k, text, most, least in (("screen_title", hook, 40, 1), ("post_title", post, 75, 12), ("our_take", take, 75, 1))
+               if len(text) < least or STOCK.search(text)]
+        if len(hook.split()) == 1:
+            bad.append("screen_title was only one word")
+        if bad:
+            wrong = "\nThe last try was turned down. " + ". ".join(bad)
+            log("title unusable:", "; ".join(bad))
             continue
+        if STOCK.search(look):
+            look = ""
+        note = f"Replay note: {look}" if look else ""
         c = ask(pics + [{"type": "text", "text": f"""Check the text of a clip before it is posted.
 {facts}
 Title on the video: {hook}
 Title of the post: {post}
 Comment: {take}
-Replay note: {look}
+{note}
 what_is_wrong: anything these claim that the frames and words do not show, or "nothing".
 title_is_true: true only when all of it really happens in the clip.
 says_what_happens: true when a stranger who reads only the titles knows what the clip shows.
