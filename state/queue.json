@@ -9975,7 +9975,7 @@
     "end": 7349.1,
     "kind": "Highlight",
     "score": 324,
-    "why": "The player character is killed by a cop falling from above, shown by the 'wasted' screen. (8.5/10)",
+    "why": "Held: the title is not true, he dies to his own grenade and no cop falls",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -9998,6 +9998,7 @@
     "hook": "COP FALLS FROM ABOVE",
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_NolzWanted_NastyLaconicWoodpeck_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_NolzWanted_NastyLaconicWoodpeck_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-29/2026-12-29_tw_NolzWanted_NastyLaconicWoodpeck_out.mp4",
+    "held": true
   }
 ]
