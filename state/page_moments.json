@@ -1,26 +1,6 @@
 {
   "moments": [
     {
-      "id": "PuzzledThirstyBarracudaCharlietheUnicorn-XDYErH-BlKCgQstk",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer in a police officer cosplay smiles and gestures while talking to viewers. She adjusts her hat and poses for the camera.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798219660
-    },
-    {
-      "id": "CredulousAverageCheesePartyTime-1_XLrrfea5Id0tz2",
-      "ok": false,
-      "score": 2.0,
-      "what": "You're driving a boat toward a long bridge. The streamer is talking and reacting to the scenery.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798219890
-    },
-    {
       "id": "ConsiderateEmpathicCurryTriHard-CQKjGnEP3-ZxQEgM",
       "ok": false,
       "score": 1.5,
@@ -3205,6 +3185,28 @@
       "why_not": "",
       "title": "The player gets knocked down by a cow",
       "at_time": 1798558577
+    },
+    {
+      "id": "ExquisiteRefinedSalamanderBIRB-GFxYTY6XIj8cG7ov",
+      "ok": false,
+      "score": 4.0,
+      "what": "CaseOh opens his fridge, pulls out a container of chicken-flavored protein powder, then a box of protein waffles, and finally a bag of Beyond Meat steak. He reacts with surprise and amusement to each item.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798562094
+    },
+    {
+      "id": "FragileRepleteYamM4xHeh-exfswjWlDPu4tqX7",
+      "ok": false,
+      "score": 1.5,
+      "what": "CaseOh holds up a bag of beef steak and then a box of crispy quesadillas, looking at them and talking to the camera.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798562287
     }
   ]
 }
