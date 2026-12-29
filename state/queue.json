@@ -1,38 +1,5 @@
 [
   {
-    "id": "2026-12-09_tw_hillty1er_v2952089658_900_3e0e2f",
-    "video_id": "2952089658",
-    "source": "https://www.twitch.tv/videos/2952089658",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 894.0,
-    "end": 932.0,
-    "kind": "Funny moment",
-    "score": 0,
-    "why": "Past stream: big reaction (5.51x louder than usual)",
-    "caption": "Hillty1er found the best guns in GTA 6 😂\nHillty1er gears up with some serious firepower in GTA 6\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "Hillty1er found the best guns in GTA 6",
-    "desc": "Hillty1er gears up with some serious firepower in GTA 6",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-09",
-    "made_at": 1796777358,
-    "fresh": false,
-    "hook": "FULLY LOADED",
-    "posted": {
-      "tiktok": "pending",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_900_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_900_3e0e2f.mp4",
-    "sha1": "af7b1846d750c9482972981ea47a6d54eaa5dd7a",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-09_tw_caseoh__v2952581724_6881_630ea7",
     "video_id": "2952581724",
     "source": "https://www.twitch.tv/videos/2952581724",
@@ -9958,5 +9925,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_Khrazegaming_fc98be96b5_cover.jpg"
+  },
+  {
+    "id": "2026-12-29_pc_T5G_c0a4a06390",
+    "creator": "T5G",
+    "handle": "@T5G2",
+    "kind": "Glitch",
+    "source": "150+ INSANE Details In GTA 6!",
+    "caption": "Take a look at this in GTA 6 🤯 Found by T5G 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "What happened to T5G?",
+    "hook": "What happened to T5G?",
+    "namehook": true,
+    "sha1": "c0a4a063902fc369ebdf6e925cd21122231712d8",
+    "from_pc": true,
+    "created": "2026-12-29",
+    "needs_watch": true,
+    "made_at": 1798555141,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_T5G_c0a4a06390.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-29/2026-12-29_pc_T5G_c0a4a06390_cover.jpg"
   }
 ]
