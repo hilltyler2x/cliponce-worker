@@ -1,36 +1,6 @@
 {
   "moments": [
     {
-      "id": "BreakablePhilanthropicSpindleDxAbomb-cv0EJnODSPwInKzy",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character jumps down into a dark hole. The player character falls far below and dies.",
-      "payoff": "The player character dies after falling far below the jumping character.",
-      "why_not": "",
-      "title": "The player falls into a hole and dies",
-      "at_time": 1798159865
-    },
-    {
-      "id": "VenomousYummyTofuBrokeBack-nQZG0cdH3FO5Vk1v",
-      "ok": false,
-      "score": 4.0,
-      "what": "A character rides a bicycle down a street, weaving between traffic and narrowly avoiding collisions. The streamer reacts with excitement and laughter as the character performs the stunt.",
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798160176
-    },
-    {
-      "id": "2026-12-08_tw_caseoh__v2948595916_6398_630ea7",
-      "ok": false,
-      "score": 7.5,
-      "what": "The streamer is working as a waiter in a restaurant, serving drinks and food. He checks the restroom and finds it locked from the inside, then discovers a customer is inside.",
-      "payoff": "The streamer discovers a customer is inside the locked restroom.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798160258
-    },
-    {
       "id": "WittySilkyBaguetteYouWHY-Y1H3XUC1h92xqPjw",
       "ok": false,
       "score": 5.5,
@@ -3136,6 +3106,39 @@
       "why_not": "no payoff, ordinary play, too dark to follow, too weak",
       "title": "",
       "at_time": 1798522356
+    },
+    {
+      "id": "HealthyFancyBottleArgieB8--hMdzpCKsU1lauS8",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer walks outside at night, then runs toward a car while someone is chasing him. He gets in the car and the camera pans to show the street.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798522445
+    },
+    {
+      "id": "ElegantScrumptiousWallabyPRChase-rkT8p_pRB-hIJUXE",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer holds up his phone, showing clips from a game. He then looks at his friend, who is also looking at the phone, and they both react to what they see.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798522679
+    },
+    {
+      "id": "HandsomeSavageMouseANELE-UuxBoicjbUTuaie9",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer enters a room, takes off his shoes, and checks for a hidden person named Mickey. He then reveals he's in a live stream setup with multiple monitors showing the same scene.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798522961
     }
   ]
 }
