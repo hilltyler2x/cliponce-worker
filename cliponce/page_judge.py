@@ -152,6 +152,7 @@ No emoji, hashtags, dashes or swearing.{game_rule} Do not write any of these aga
         take, look = _tidy(a["our_take"], 75), _tidy(a["look_again"], 60)
         tried += [a["screen_title"], a["post_title"]]
         if len(hook.split()) < 2 or len(post) < 12 or not take or not look or any(STOCK.search(x) for x in (hook, post, take, look)):
+            log("title unusable (too long, too short or a stock line):", a["screen_title"], "|", a["post_title"], "|", a["our_take"], "|", a["look_again"])
             continue
         c = ask(pics + [{"type": "text", "text": f"""Check the text of a clip before it is posted.
 {facts}

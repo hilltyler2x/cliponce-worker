@@ -238,7 +238,8 @@ def new_clips(queue, seen, report, end):
     for q in queue:
         if main_page(q) and q.get("created") == today():
             per[q.get("creator")] = per.get(q.get("creator"), 0) + 1
-    clips = (twitch.top_clips(CONFIG.get("page_hours", 72), creators=BRAND["creators"]) if BRAND else twitch.top_clips(CONFIG.get("page_hours", 72)))
+    clips = (twitch.top_clips(CONFIG.get("page_hours", 72), creators=BRAND["creators"]) if BRAND else twitch.top_clips(CONFIG.get("page_hours", 72), min_views=CONFIG.get("page_min_views", 100)))
+    log(len(clips), "viewer clips found")
     for c in clips:
         if made >= want or watched >= CONFIG.get("page_watch_per_run", 16) or time.time() > end:
             break
