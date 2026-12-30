@@ -1,28 +1,6 @@
 {
   "moments": [
     {
-      "id": "AlluringPlumpSushiNinjaGrumpy-RLFSUYq0XHmnUYd6",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is lying in bed, pretending to sleep. He wakes up energized after what he says is a long nap, then sarcastically calls the situation 'prison'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798534210
-    },
-    {
-      "id": "HelplessOpenLorisPunchTrees-zBkgnYXmJZgT8yVQ",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer holds up a rare Pokémon card and talks about its value. Another person reacts with excitement and gestures dramatically.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798534344
-    },
-    {
       "id": "FurryAthleticCrabsCurseLit-s9IuVPYFjPkpZRXM",
       "ok": false,
       "score": 2.5,
@@ -3290,6 +3268,17 @@
       "at_time": 1798652674
     },
     {
+      "id": "YawningProductiveWallabyCopyThis-jmhGID1E0B2JQvOu",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is in a horror game, waiting for an elevator. He sees a worker in a yellow hard hat through the elevator doors and reacts with shock and panic, covering his face.",
+      "special": null,
+      "payoff": "The worker in the yellow hard hat appears through the elevator doors, startling the streamer.",
+      "why_not": "",
+      "title": "A worker in a yellow hard hat appears in the elevator, startling the streamer",
+      "at_time": 1798652695
+    },
+    {
       "id": "CreativeEvilMushroomFailFish-CtyqPhaaBrC_NBoh",
       "ok": false,
       "score": 2.5,
@@ -3299,6 +3288,17 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798652983
+    },
+    {
+      "id": "DignifiedLaconicHamsterNononoCat-MJ9KJKfotNCkPLCo",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is in a game hallway and opens his computer to search for a clip. He finds a clip of a character standing near an elevator. He plays it back, and the character stops mid-stride as the elevator door closes.",
+      "special": null,
+      "payoff": "The character stops mid-stride as the elevator door closes.",
+      "why_not": "",
+      "title": "She had time to get on but froze mid-stride",
+      "at_time": 1798653454
     }
   ]
 }
