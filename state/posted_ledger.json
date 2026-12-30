@@ -9231,13 +9231,13 @@
     "at": "2026-12-30T14:05:18Z"
   },
   "8f5922b53da1c7a4d396a211265a64881c3d0e9d:facebook": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/1729944882207869",
     "by": "cloud schedule",
     "id": "2026-12-30_tw_Jaice_SpunkyAlertTrollTBTa",
     "moment": [
       "https://www.twitch.tv/jaice/clip/spunkyalerttrolltbtacoright-lchzucjw_avrzs5f",
       13.5
     ],
-    "at": "2026-12-30T14:05:20Z"
+    "at": "2026-12-30T14:05:52Z"
   }
 }
