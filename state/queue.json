@@ -9688,14 +9688,18 @@
     "sha1": "da660292ebabd07b40ef4c1c4fa0f92f65fc5f5f",
     "from_pc": true,
     "created": "2026-12-30",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798641662,
-    "why": "Picked on the PC",
+    "why": "Held: no payoff, only talked about, needs the full video, too weak",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Nemsk_da660292eb.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Nemsk_da660292eb_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Nemsk_da660292eb_cover.jpg",
+    "watch_checked": true,
+    "special_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-15_tw_caseoh__v2958269581_13935_630ea7",
