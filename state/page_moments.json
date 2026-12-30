@@ -1,39 +1,6 @@
 {
   "moments": [
     {
-      "id": "FurryAthleticCrabsCurseLit-s9IuVPYFjPkpZRXM",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer holds up a phone showing a video of a man with a funny face. He then switches to a video of a woman, then a man in a video game, then a clip of a football game, then a clip of a person falling off a leaf. He laughs and shows a phone screen with a fish labeled 'Niggerfish'. He then walks away from the camera.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798534508
-    },
-    {
-      "id": "BlitheManlyGuanacoPJSugar-Gcvp2wlwq-m5DIv_",
-      "ok": false,
-      "score": 1.5,
-      "what": "A man in a white tank top and shorts stands in a small, white room with a bed. He speaks to the camera, explaining he's doing a 72-hour challenge with no chat, no phone, no human interaction, and no knowledge of time.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798534658
-    },
-    {
-      "id": "OddFitTrayYouWHY-FeDKCq3g3RZpbU6w",
-      "ok": false,
-      "score": 1.5,
-      "what": "Lacy is talking to his audience about wearing glasses to appear smarter and asking them not to sexualize him.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798534801
-    },
-    {
       "id": "TentativeVictoriousWrenTheTarFu-eZU9dpZZQuwvBpY9",
       "ok": false,
       "score": 1.5,
@@ -3246,6 +3213,17 @@
       "at_time": 1798652156
     },
     {
+      "id": "SpikyZanySoymilkBIRB-S1UbPFPmiDHV3Wy-",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is talking to his audience, frustrated and angry after a mistake. He yells at himself for being a 'fat idiot' and then angrily throws his phone down.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798652364
+    },
+    {
       "id": "FamousUglyMomNotATK-bLz0brVmK25PSklH",
       "ok": false,
       "score": 1.5,
@@ -3290,6 +3268,17 @@
       "at_time": 1798652983
     },
     {
+      "id": "BoldCaringCardPogChamp-ScjpSuWdUszSXYW9",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is playing chess and makes a rushed move that leads to an immediate checkmate. He reacts with shock and rage as he realizes his mistake.",
+      "special": null,
+      "payoff": "The streamer's face shows extreme shock and rage as he realizes he just lost the game due to his rushed move.",
+      "why_not": "",
+      "title": "He rushed his move and instantly checkmated himself",
+      "at_time": 1798653214
+    },
+    {
       "id": "DignifiedLaconicHamsterNononoCat-MJ9KJKfotNCkPLCo",
       "ok": true,
       "score": 8.5,
@@ -3299,6 +3288,17 @@
       "why_not": "",
       "title": "She had time to get on but froze mid-stride",
       "at_time": 1798653454
+    },
+    {
+      "id": "EnergeticConsiderateLapwingDuDudu-tqnBt12hLnOfb6T_",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is playing chess and explains a strategy called 'Luft' to give the king space. He then points out a potential mistake and questions if the queen is 'hanging'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798653640
     }
   ]
 }
