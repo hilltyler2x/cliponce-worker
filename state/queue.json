@@ -9987,8 +9987,11 @@
     "made_at": 1798642477,
     "fresh": true,
     "hook": "SHE CHASES HIM AND TACKLES HIM",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17967440649000883"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_ItsSky_SparklyOriginalGerbi_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_ItsSky_SparklyOriginalGerbi_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_ItsSky_SparklyOriginalGerbi_out.mp4",
+    "sha1": "5050ee64e027f6c7ad530d4e6eb4107d45160a0f"
   }
 ]
