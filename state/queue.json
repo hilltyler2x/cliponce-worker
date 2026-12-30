@@ -1,44 +1,5 @@
 [
   {
-    "id": "2026-12-22_tw_DizzyKitten_TallBoringVultureCho",
-    "video_id": "2963548201",
-    "source": "https://www.twitch.tv/videos/2963548201",
-    "creator": "DizzyKitten",
-    "handle": "DizzyKitten",
-    "start": 17058.1,
-    "end": 17070.1,
-    "kind": "Highlight",
-    "score": 697,
-    "why": "The plane crashes and lands upside down on a dirt road. (8.5/10)",
-    "reason": {
-      "type": "judge",
-      "kind": "Highlight",
-      "proof": "The player flies a small plane through a forested area. The plane crashes into trees and lands upside down on a dirt road.",
-      "score": 8.5
-    },
-    "picked_by": "judge",
-    "watch_checked": true,
-    "caption": "The plane crashes and lands upside down on a dirt road\nTrees got a new passenger, upside down\n🎥 Credit: DizzyKitten (twitch.tv/dizzykitten)\n#GTA6 #GTAVI #Gaming",
-    "title": "The plane crashes and lands upside down on a dirt road",
-    "desc": "Trees got a new passenger, upside down",
-    "headline_by": "judge",
-    "namehook": true,
-    "created": "2026-12-22",
-    "made_at": 1797974301,
-    "fresh": true,
-    "hook": "PLANE CRASHES UPSIDE DOWN IN FOREST",
-    "posted": {
-      "threads": "threads post 18151999816600835",
-      "facebook": "https://www.facebook.com/reel/1494799859444507",
-      "instagram": "instagram media 17926814097452573"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_DizzyKitten_TallBoringVultureCho_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_DizzyKitten_TallBoringVultureCho_out.mp4",
-    "sha1": "20769020724aaa32ab94f32a6665e30d520d990f",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-15_tw_hillty1er_v2940693939_5467_3e0e2f",
     "video_id": "2940693939",
     "source": "https://www.twitch.tv/videos/2940693939",
@@ -10001,5 +9962,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Swagg_bf8ec7135d_cover.jpg"
+  },
+  {
+    "id": "2026-12-30_pc_Nemsk_da660292eb",
+    "creator": "Nemsk",
+    "handle": "@Nemsk",
+    "kind": "Hack / trick",
+    "source": "You�re Robbing Banks Wrong in GTA 6...",
+    "caption": "A GTA 6 tip to look at 💡 Found by Nemsk 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Nemsk did what?",
+    "hook": "Nemsk did what?",
+    "namehook": true,
+    "sha1": "da660292ebabd07b40ef4c1c4fa0f92f65fc5f5f",
+    "from_pc": true,
+    "created": "2026-12-30",
+    "needs_watch": true,
+    "made_at": 1798641662,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Nemsk_da660292eb.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Nemsk_da660292eb_cover.jpg"
   }
 ]
