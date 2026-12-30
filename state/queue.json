@@ -9662,14 +9662,18 @@
     "sha1": "bf8ec7135db2b07aaa2bef2a598c57ab4a01e678",
     "from_pc": true,
     "created": "2026-12-30",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798641665,
-    "why": "Picked on the PC",
+    "why": "Held: no payoff, only talked about, needs the full video, too weak",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Swagg_bf8ec7135d.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Swagg_bf8ec7135d_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Swagg_bf8ec7135d_cover.jpg",
+    "watch_checked": true,
+    "special_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-30_pc_Nemsk_da660292eb",
