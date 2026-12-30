@@ -1,61 +1,6 @@
 {
   "moments": [
     {
-      "id": "RoughDullWatercressRalpherZ-spRWYl53_2E89wpT",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer is playing a trivia game where he must answer questions. He types 'balls in friends mouth prank' for the first question. He then laughs and screams when he answers 'Waka Waka (This Time For Africa)' for the Shakira song question.",
-      "special": null,
-      "payoff": "The streamer laughs and screams after typing 'Waka Waka (This Time For Africa)' as his answer to the Shakira song questi",
-      "why_not": "needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798443083
-    },
-    {
-      "id": "SavoryFaintBisonPJSugar-vFpM7QXSyAtJB5R4",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is playing chess online and explains a complex strategy involving threatening promotion and forcing a checkmate. He moves pieces and talks through the plan, showing the board state and potential moves.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798443250
-    },
-    {
-      "id": "OilyBlushingEyeballNotATK-BygF-Pp95VztnYQb",
-      "ok": false,
-      "score": 7.0,
-      "what": "A woman in a short dress approaches an ambulance where paramedics are working. She asks them to take pictures of the scene, then tries to climb onto the back of the ambulance to get a better view.",
-      "special": null,
-      "payoff": "The woman climbs onto the ambulance and falls off, landing on her back.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798450332
-    },
-    {
-      "id": "SwissThoughtfulGuanacoNotATK-qea1aTV8zuJtYP-V",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer's character rolls a giant snowball over a person, then opens a car trunk to find a basket with a chicken and a gun. The streamer reacts with shock and amusement.",
-      "special": null,
-      "payoff": "The streamer finds a basket with a chicken and a gun in the car trunk.",
-      "why_not": "",
-      "title": "The character rolls a giant snowball over someone",
-      "at_time": 1798454137
-    },
-    {
-      "id": "HorribleAmazingMilkAsianGlow-WnAu2Fz-fBTHXXS4",
-      "ok": false,
-      "score": 5.5,
-      "what": "The streamer plays a game show where a character named Mia introduces herself as good at art and music. The streamer then pauses the game and restarts it, saying they were able to beat it.",
-      "special": null,
-      "payoff": "The streamer pauses the game and selects 'Main Menu', then restarts the game.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798454453
-    },
-    {
       "id": "RudeRelievedGoldfishEleGiggle-yrbRJFt9fL5ZQ156",
       "ok": true,
       "score": 8.5,
@@ -3290,6 +3235,17 @@
       "at_time": 1798621488
     },
     {
+      "id": "BeautifulAssiduousDinosaurGingerPower-38Y1GulJVyKwFMS4",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is reacting to something off-screen with a look of confusion and mild distress. He puts his hand on his chest and continues to look concerned.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798621568
+    },
+    {
       "id": "ShortJoyousFriesMoreCowbell--C0wiQW35dzdBUUT",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3255,50 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798621630
+    },
+    {
+      "id": "BumblingMoralPotatoCharlietheUnicorn-hZzRx_ZB9LxLN1rp",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy announces he and his chat will plan a viral TikTok together. He asks viewers to help spread it by posting clips.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798621820
+    },
+    {
+      "id": "BelovedCrowdedSheepPeanutButterJellyTime-ZwamMR7V3LIY-gei",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer shows his gaming setup and explains his new massage chair setup. He gestures to the chair and talks about adding a mini fridge for snacks and drinks while gaming.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798622099
+    },
+    {
+      "id": "CooperativeNeighborlyOpossumRlyTho-EBDGhpUBhaLBtz84",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy is reading his New Year's resolutions on screen while talking to his viewers. He expresses his desire to become smarter and learn about various topics.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798622297
+    },
+    {
+      "id": "BoredPlumpFloofBudBlast-tENt959vb4fabWl2",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy is playing a game and reacts with a big, dramatic gesture. He then looks down and talks to himself.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798622519
     }
   ]
 }
