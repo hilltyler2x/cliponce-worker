@@ -1,171 +1,6 @@
 {
   "moments": [
     {
-      "id": "SullenUnsightlyFlamingoOpieOP-Ge4NIAY7tO7abKVB",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is paused in a game, with a 'Paused' menu overlay. He is talking about the game and its significance, mentioning 'Christmas Tree Lover' as a key point.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798482830
-    },
-    {
-      "id": "SleepyCleverSlothMrDestructoid-bcEOyagqXosN_diB",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a heavily modified car through a town, then crashes it into a building, sending debris flying and people scattering.",
-      "special": -13.9,
-      "payoff": "The car crashes into a building, causing a large explosion and scattering debris.",
-      "why_not": "viewers have seen this a hundred times (-13.9)",
-      "title": "",
-      "at_time": 1798482891
-    },
-    {
-      "id": "CuriousGoodTermiteRedCoat-WcX1eaFEqRcBCxma",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer pauses the game and then walks into a house where a horse is standing on a kitchen counter. The horse is talking to the streamer, asking why he is out of breath and questioning if he is chopping the wrong tree.",
-      "special": null,
-      "payoff": "A horse standing on a kitchen counter talking to the streamer.",
-      "why_not": "",
-      "title": "CaseOh finds a horse talking to him in the kitchen",
-      "at_time": 1798483716
-    },
-    {
-      "id": "NimbleStrongIguanaOpieOP-5akT-FkBKciz3J0z",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player is looking at a string of lights wrapped around a Christmas tree. They pause the game and seem to be talking about not wanting to interact with something.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798484233
-    },
-    {
-      "id": "BrightKitschyLEDPlanking-i9ungTbGuPkk59Oj",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player rides a bicycle down a street. The streamer is surprised and asks if they crashed.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798489888
-    },
-    {
-      "id": "SweetHedonisticElephantTwitchRPG-frYbBPfHc8rQhg4r",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player aims a sniper rifle at a pedestrian on a crosswalk. The shot kills the pedestrian, triggering a 'wasted' screen.",
-      "special": -16.2,
-      "payoff": "The pedestrian is killed by the sniper shot, shown by the 'wasted' screen.",
-      "why_not": "viewers have seen this a hundred times (-16.2)",
-      "title": "",
-      "at_time": 1798490338
-    },
-    {
-      "id": "ToughScrumptiousCrowPupper-t4EC2CXXivUPe6fQ",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player drives a pink and black car through an urban environment. The car suddenly launches into the air, flipping over and crashing into a building.",
-      "special": null,
-      "payoff": "The car flips and crashes into a building, sending debris flying.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798490858
-    },
-    {
-      "id": "TallArtsyPrariedogPeoplesChamp-CgCJvEoUInwEJziS",
-      "ok": false,
-      "score": 4.5,
-      "what": "A character in a photo studio says 'Me gusta la verga' to another character. The player character reacts with confusion and frustration, leading to a mission failure screen.",
-      "special": null,
-      "payoff": "The player character fails the mission and is shown a menu with 'Retry Checkpoint', 'Restart Mission', and 'Quit Mission",
-      "why_not": "needs the full video, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798491130
-    },
-    {
-      "id": "MistyJazzyFlyMcaT-41BdnPA509dXf3rG",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is paused in a dark game scene. After resuming, they enter a room where a character in a Santa suit is standing next to a couch, then the streamer wakes up from a dream and finds a cat on their bed.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, needs the full video, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798493518
-    },
-    {
-      "id": "SplendidPatientGarlicFrankerZ-4u6WMLT1-Mnp13_-",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer walks through a house, ignoring dialogue cues, and exits to find a massive snowdrift where their car was. They react with disbelief and humor at the absurdity of the situation.",
-      "special": null,
-      "payoff": "A giant snowdrift completely covers the car, with the streamer exclaiming about it being 'completely varied' and needing",
-      "why_not": "",
-      "title": "CaseOh finds his car buried under a massive snowdrift",
-      "at_time": 1798493964
-    },
-    {
-      "id": "UninterestedDependableOpossumPupper-U5hTkcxdckzMoO-4",
-      "ok": true,
-      "score": 8.5,
-      "what": "A person wearing a Santa hat tries to use a vacuum cleaner. They accidentally hit a stool, fall to the floor, and then get up and complain about having a bad day.",
-      "special": null,
-      "payoff": "The person falls to the floor after hitting the stool.",
-      "why_not": "",
-      "title": "Lacy trips over a stool and falls to the floor",
-      "at_time": 1798494014
-    },
-    {
-      "id": "SuperFurryGrasshopperPJSugar-B9bN_1LtXE0NnUWN",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer in a Santa costume sits on a throne while another streamer talks to him. The second streamer gestures and speaks about a future event, mentioning 'Thug's house' and 'next year'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798494520
-    },
-    {
-      "id": "EntertainingSpotlessReindeerTBCheesePull-niZq3gqhLCJxK5LR",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer recounts a kid who knocked on his door for over an hour. He reveals the kid was lying, as the kid had tweeted he was at the streamer's house.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798494746
-    },
-    {
-      "id": "FurtivePopularTermiteDendiFace-6kd9Q6OIStRtqjs3",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player is flying a plane at night over a city. The plane suddenly catches fire and crashes into trees.",
-      "special": -11.8,
-      "payoff": "The plane explodes in a fiery crash into trees.",
-      "why_not": "viewers have seen this a hundred times (-11.8)",
-      "title": "",
-      "at_time": 1798497170
-    },
-    {
-      "id": "SquareIncredulousDolphinDoubleRainbow-pKdzBj6y2B18wEwy",
-      "ok": false,
-      "score": 4.0,
-      "what": "The player enters a room with a man, then shoots him. The player loots the body for cash and weed.",
-      "special": null,
-      "payoff": "The player shoots the man and loots his body for cash and weed.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798497326
-    },
-    {
       "id": "DepressedMiniatureWatercressSoonerLater--0sLasBU1axe6MM6",
       "ok": false,
       "score": 5.0,
@@ -3279,6 +3114,17 @@
       "at_time": 1798641289
     },
     {
+      "id": "AgitatedRudeCarrotMau5-IBoyD4isYPLf-sBH",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character is revealed to be both a rat and gay. The streamer reacts with shock and disbelief.",
+      "special": null,
+      "payoff": "The character is revealed to be both a rat and gay.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798641384
+    },
+    {
       "id": "AgitatedAbstemiousFriseePermaSmug-uasqZLeGtX-Vaw4Y",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3145,160 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798641530
+    },
+    {
+      "id": "SteamyAcceptableClamCharlieBitMe-_EUuxVI65DA8yfB1",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a car on a highway and intentionally crashes into a ramp, launching into the air. After landing, they drive to a construction site and prepare to set up a dangerous stunt.",
+      "special": -7.8,
+      "payoff": "The car launches into the air after hitting a ramp, then crashes down.",
+      "why_not": "viewers have seen this a hundred times (-7.8)",
+      "title": "",
+      "at_time": 1798641627
+    },
+    {
+      "id": "BlueCarelessCoyoteOMGScoots-3SRK8-pSJsX88lEe",
+      "ok": false,
+      "score": 0.0,
+      "what": "Three people are walking through a resort pool area. One man says he just got hit up, and another woman says they have a lot going on.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798641776
+    },
+    {
+      "id": "BelovedDiligentJackalHassanChop-Todi6x7mGCljMKnV",
+      "ok": false,
+      "score": 8.0,
+      "what": "A player drives a truck and crashes into a pedestrian, knocking them down. The player then gets out and talks to the fallen person while two other naked NPCs approach and react.",
+      "special": null,
+      "payoff": "The player accidentally kills a pedestrian by crashing into them, then tries to apologize while two naked NPCs react.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798641953
+    },
+    {
+      "id": "SparklyOriginalGerbilDeIlluminati-e8yFyUiyM4Qhjvu8",
+      "ok": true,
+      "score": 7.0,
+      "what": "A woman delivers a package and takes a photo. She then chases a man who runs away, tackles him, and picks up the package.",
+      "special": 6.0,
+      "payoff": "The woman tackles the man and picks up the package.",
+      "why_not": "",
+      "title": "She chases a man, tackles him, and grabs the package",
+      "at_time": 1798642330
+    },
+    {
+      "id": "TangentialFilthyClipsdadLitty-DRJqjlrMPWWb89lR",
+      "ok": false,
+      "score": 6.5,
+      "what": "A player takes a putt on a mini-golf course. After the ball rolls, the camera follows it to reveal multiple holes and a frog statue.",
+      "special": null,
+      "payoff": "The ball rolls into a hole that wasn't visible, and the player reacts with confusion.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798642622
+    },
+    {
+      "id": "ThoughtfulFragileLorisPanicBasket-yeAVAmp8azSO3K6Q",
+      "ok": false,
+      "score": 2.5,
+      "what": "A character is in a shower with a woman. They embrace and kiss passionately. The scene cuts to them in bed together, then to the character getting dressed.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, needs the full video, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798642756
+    },
+    {
+      "id": "ShortAliveLapwingHassaanChop-U8nT0BWqstPZJf-b",
+      "ok": false,
+      "score": 0.0,
+      "what": "A character rides a bicycle down a pier while people are sitting on benches. The character passes by a statue and then continues riding.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798642863
+    },
+    {
+      "id": "SingleModernCardGivePLZ-mdClRlLzBAZW_H9W",
+      "ok": false,
+      "score": 2.5,
+      "what": "Two women are dancing on top of a car at night. A crowd watches and records them.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798642965
+    },
+    {
+      "id": "AmorphousTrustworthyCrabCoolCat-5t-DZtChusWH3Cdn",
+      "ok": false,
+      "score": 2.5,
+      "what": "The player enters a club and talks to a bouncer. A woman walks past, and the bouncer says something to her. She storms off, and the player laughs.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798643088
+    },
+    {
+      "id": "ArbitrarySpoopyVanillaNotATK-DF9_u7eKV6l7Vyqy",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character walks toward a rocky area. They trip and fall into a shallow stream, then sink into the water.",
+      "special": -8.5,
+      "payoff": "The character is shown sinking underwater, then the screen turns red with 'wasted' appearing.",
+      "why_not": "viewers have seen this a hundred times (-8.5)",
+      "title": "",
+      "at_time": 1798643320
+    },
+    {
+      "id": "HelplessKathishDragonNotLikeThis-h-wUvKO-iVsM3BNo",
+      "ok": false,
+      "score": 7.5,
+      "what": "A character is in a shower, and their clothes slowly peel off as they move. The streamer reacts with laughter and comments on the mod that caused it.",
+      "special": null,
+      "payoff": "The character's clothes peel off completely, leaving them naked under the shower.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798643482
+    },
+    {
+      "id": "AssiduousTastyConsoleMoreCowbell-qUcb6AkiKsak6UwC",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player character changes clothes in a room, then walks to a kitchen and opens a fridge to grab a drink.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798643637
+    },
+    {
+      "id": "RelatedSlipperyTardigradeOSsloth-iiSUK98L_BnheszO",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player character enters a warehouse, picks up a large pipe, and swings it wildly. After a moment of chaos, the character is suddenly engulfed in a massive explosion of fire and debris.",
+      "special": -6.5,
+      "payoff": "The character is violently blown apart by a huge explosion after swinging a pipe.",
+      "why_not": "viewers have seen this a hundred times (-6.5)",
+      "title": "",
+      "at_time": 1798643899
+    },
+    {
+      "id": "TastyWildLEDYouDontSay-MHOdnYUPRE5FSn8K",
+      "ok": false,
+      "score": 8.5,
+      "what": "A pink car drives down a highway. A green car flips into the air and crashes behind it.",
+      "special": -5.6,
+      "payoff": "A green car flips into the air and crashes behind the pink car.",
+      "why_not": "viewers have seen this a hundred times (-5.6)",
+      "title": "",
+      "at_time": 1798644148
     }
   ]
 }
