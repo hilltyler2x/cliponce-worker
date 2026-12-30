@@ -1,17 +1,6 @@
 {
   "moments": [
     {
-      "id": "BombasticWittyCrabDatBoi-216wZbOSPxDy12ar",
-      "ok": false,
-      "score": 8.5,
-      "what": "A streamer is live playing GTA 6, and his in-game character is about to perform a stunt. The streamer reacts with shock and disbelief as the stunt goes wrong, yelling 'Oh my god'.",
-      "special": null,
-      "payoff": "The in-game character's stunt fails spectacularly, causing the streamer to yell 'Oh my god'.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798418454
-    },
-    {
       "id": "CallousWealthyHyenaCorgiDerp-HjDRxQT3HSnBozST",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3288,17 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798612429
+    },
+    {
+      "id": "MagnificentReliableSalsifyBatChest-SXeI_NYIR_F3I9CJ",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer buys a 'Boozer Band' item from a character in a dark, eerie setting. After the transaction, he moves to a shop and finds a 'Wooden Hand' item on a shelf.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798612631
     }
   ]
 }
