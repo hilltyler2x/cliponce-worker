@@ -1,37 +1,5 @@
 [
   {
-    "id": "2026-12-15_tw_caseoh__v2958269581_13935_630ea7",
-    "video_id": "2958269581",
-    "source": "https://www.twitch.tv/videos/2958269581",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 13929.0,
-    "end": 13987.0,
-    "kind": "Insane moment",
-    "score": 487,
-    "why": "Past stream: 487 views on a viewer clip",
-    "caption": "“1 5 million 2004 is crazy” 🎮\nCaseOh reacts live on stream\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "“1 5 million 2004 is crazy”",
-    "desc": "CaseOh reacts live on stream",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-15",
-    "made_at": 1797295395,
-    "fresh": false,
-    "hook": "1 5 MILLION 2004 IS CRAZY",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__v2958269581_13935_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_caseoh__v2958269581_13935_630ea7.mp4",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-15_tw_hillty1er_v2940693939_4331_3e0e2f",
     "video_id": "2940693939",
     "source": "https://www.twitch.tv/videos/2940693939",
@@ -10018,5 +9986,27 @@
     "air_checked": true,
     "panel_checked": true,
     "edited_at": 1798213742
+  },
+  {
+    "id": "2026-12-30_pc_Hazardous_c26e0e9b96",
+    "creator": "Hazardous",
+    "handle": "@Hazardous",
+    "kind": "Hack / trick",
+    "source": "Can You Cross The Map In GTA 6 Without Steering?",
+    "caption": "Would you try this in GTA 6? 💡 Found by Hazardous 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "What did Hazardous just do?",
+    "hook": "What did Hazardous just do?",
+    "namehook": true,
+    "sha1": "c26e0e9b96ed3278f93faeddf1da928a53c686de",
+    "from_pc": true,
+    "created": "2026-12-30",
+    "needs_watch": true,
+    "made_at": 1798641659,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Hazardous_c26e0e9b96.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Hazardous_c26e0e9b96_cover.jpg"
   }
 ]
