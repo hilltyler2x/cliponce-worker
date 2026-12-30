@@ -1,41 +1,5 @@
 [
   {
-    "id": "2026-12-20_tw_caseoh__PhilanthropicCallous_630ea7",
-    "video_id": "2962715366",
-    "source": "https://www.twitch.tv/videos/2962715366",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 5652.5,
-    "end": 5668.5,
-    "kind": "Funny moment",
-    "score": 7794,
-    "why": "Held: no payoff, only talked about, ordinary play, too dark to follow, too weak",
-    "reason": {
-      "type": "funny",
-      "kind": "Funny moment",
-      "proof": "viewers titled it “You not going anywhere😂😂😂”; 7794 views on the viewer clip",
-      "score": 3
-    },
-    "viral": 58,
-    "viral_why": "views +23, speed +13, payoff +12",
-    "caption": "The funniest part of CaseOh's stream 😂\nSomething sends CaseOh into a laughing fit\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "The funniest part of CaseOh's stream",
-    "desc": "Something sends CaseOh into a laughing fit",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-20",
-    "made_at": 1797726208,
-    "fresh": true,
-    "hook": "COULDN'T STOP LAUGHING",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "Just Chatting",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__PhilanthropicCallous_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-20/2026-12-20_tw_caseoh__PhilanthropicCallous_630ea7.mp4",
-    "held": true,
-    "remake": false
-  },
-  {
     "id": "2026-12-20_tw_caseoh__BlightedCooperativeF_630ea7",
     "video_id": "2962715366",
     "source": "https://www.twitch.tv/videos/2962715366",
@@ -9991,5 +9955,44 @@
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_Nixstah_GleamingObeseYogurtD_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_Nixstah_GleamingObeseYogurtD_out.mp4"
+  },
+  {
+    "id": "2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi",
+    "video_id": "2956071729",
+    "source": "https://www.twitch.tv/videos/2956071729",
+    "creator": "ZoReee",
+    "handle": "ZoReee",
+    "start": 9750.05,
+    "end": 9769.3,
+    "kind": "Trick",
+    "score": 583,
+    "why": "Trick: viewers titled it “Scooter Trick Jumps”; said “trick”; 583 views on the viewer clip (0.5 h old)",
+    "reason": {
+      "type": "tip",
+      "kind": "Trick",
+      "proof": "viewers titled it “Scooter Trick Jumps”; said “trick”; 583 views on the viewer clip",
+      "score": 4
+    },
+    "viral": 58,
+    "viral_why": "views +17, payoff +16, speed +15",
+    "caption": "This trick is worth knowing 🧠\nZoReee shows a trick worth remembering\n🎥 Credit: ZoReee (twitch.tv/zoreee)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "This trick is worth knowing",
+    "desc": "ZoReee shows a trick worth remembering",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-19",
+    "made_at": 1797713599,
+    "fresh": true,
+    "hook": "REMEMBER THIS",
+    "posted": {
+      "threads": "threads post 18371702728247349",
+      "facebook": "https://www.facebook.com/reel/2494999904630646",
+      "instagram": "instagram media 17904200448611401"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi.mp4",
+    "sha1": "5b19ff62f87618eed748a349ccdaebe6ae97b84a",
+    "held": true,
+    "popups_held": true
   }
 ]

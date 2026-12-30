@@ -1,94 +1,6 @@
 {
   "moments": [
     {
-      "id": "TemperedMotionlessOpossumVoHiYo-x4Kdfsda8utQ5P0U",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter on a highway, following navigation prompts. They crash into a barrier and fall off, then die.",
-      "special": null,
-      "payoff": "The player crashes and dies, with 'wasted' appearing on screen.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798370807
-    },
-    {
-      "id": "ResourcefulPrettyGrasshopperDoubleRainbow-oUcRZzPwAH0Wlsqh",
-      "ok": false,
-      "score": 2.5,
-      "what": "Players are racing on a giant, twisting green track high in the sky. They're navigating sharp turns and loops while shouting reactions.",
-      "special": null,
-      "payoff": "None",
-      "why_not": "no payoff, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798371000
-    },
-    {
-      "id": "BoredStrongCheetahYee-g5zc_oysn053BCO7",
-      "ok": false,
-      "score": 2.5,
-      "what": "Streamer Lacy reacts with shock and disbelief as chat spamming comments about his son being gay and autistic. He then turns to the camera, visibly confused and defensive, asking 'What about me?' and gesturing with his arms.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798374314
-    },
-    {
-      "id": "YummyColdbloodedNigiriNononoCat-eOT9ywI7YbG3ZIgM",
-      "ok": true,
-      "score": 8.5,
-      "what": "A man finishes decorating a gingerbread house and announces he's done. He then laughs hysterically, clearly amused by his own work or the situation.",
-      "special": null,
-      "payoff": "The man's sudden, huge laugh after declaring he's done.",
-      "why_not": "",
-      "title": "The man laughs after finishing his gingerbread house",
-      "at_time": 1798374623
-    },
-    {
-      "id": "ChillyShakingTroutJebaited-fVVNltZ-RVMhGfMx",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character is in a shower, scrubbing their back. A streamer's video is overlaid in the corner.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798378034
-    },
-    {
-      "id": "ArborealHilariousMuleAMPEnergy-AB4hrD2iHJt6otm7",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character fires a weapon at a car, causing an explosion that kills them. The player is then killed and shown the 'wasted' screen.",
-      "special": null,
-      "payoff": "The player character is killed by an explosion after firing a weapon.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798378255
-    },
-    {
-      "id": "PlacidRoundClintmullinsBatChest-JY4jjL-RI9dO_0F7",
-      "ok": false,
-      "score": 4.0,
-      "what": "The player enters a dark, abandoned building. They walk through a room with mannequins and find themselves in a location that looks like the game Outlast Trials.",
-      "special": null,
-      "payoff": "The player discovers they are in the Outlast Trials game, which is a surprise.",
-      "why_not": "nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798378479
-    },
-    {
-      "id": "SlickFamousClintmullinsSoBayed-G9pf2zdVkubEJ05F",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman in a Santa outfit is sitting on the floor with a dog. She talks to the camera and then stands up, reacting to chat comments about her dog 'Fluffy' and KFC.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798378710
-    },
-    {
       "id": "SpikyObeseStrawberryWTRuck-e5J9qk36QK1vRn9p",
       "ok": false,
       "score": 2.5,
@@ -3299,6 +3211,94 @@
       "why_not": "viewers have seen this a hundred times (-8.6)",
       "title": "",
       "at_time": 1798600603
+    },
+    {
+      "id": "BovineBeautifulPenguinBuddhaBar-v2-Giof6PYkP_iCM",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer types 'penis acid' into a game prompt asking to name an acid. The game accepts it and displays the text '4-Methylenecyclohexane acid' before triggering a dramatic 'DEEP CUT' effect.",
+      "special": null,
+      "payoff": "The game accepts 'penis acid' and displays '4-Methylenecyclohexane acid' with a 'DEEP CUT' visual effect.",
+      "why_not": "nudity or sexual, too dark to follow",
+      "title": "",
+      "at_time": 1798601668
+    },
+    {
+      "id": "SmoothPoliteAlmondHassaanChop-qwehT5WyYgyIlScC",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer walks into a white room, then turns to face the camera with a smirk. He then turns away and walks toward a curtain, leaving the room empty.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798601832
+    },
+    {
+      "id": "TriumphantDoubtfulWrenchPrimeMe-s0mj3IZ7iiYbH2Q9",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying in bed, then sits up as he realizes he's getting morning wood. He panics, thinking it's too early, and tries to figure out the actual time based on his physical reaction.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798602026
+    },
+    {
+      "id": "AlertRacyBeaverTTours-C32ui6AllVF_K86U",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is in a white room, pretending to be angry at someone off-screen, yelling 'come down' and 'I'm out'. He then laughs and says 'just kidding' while pretending to be upset about going on Twitter.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798602209
+    },
+    {
+      "id": "VivaciousSpikyBunnyPrimeMe-CDwBzNn2ExXds2eZ",
+      "ok": false,
+      "score": 7.5,
+      "what": "A man is sleeping in a white room on a bed. He suddenly wakes up and starts flailing, then appears to be having a heart attack.",
+      "special": null,
+      "payoff": "The man wakes up and begins flailing dramatically on the bed.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798602503
+    },
+    {
+      "id": "DarlingVibrantRhinocerosMrDestructoid-z7AoUvv8kntOevel",
+      "ok": false,
+      "score": 7.5,
+      "what": "The streamer is hiding under a bed, peeking out as the camera zooms in on his face. He reacts with confusion and disbelief as viewers comment on being watched.",
+      "special": null,
+      "payoff": "The streamer's face fills the screen as he stares directly into the camera, looking bewildered and asking if he's being ",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798602712
+    },
+    {
+      "id": "InspiringHeadstrongSrirachaCoolCat-VxQ3gvK9U00vkHWJ",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying on his back under a bed, pretending to be asleep. He slowly rolls onto his side and then back, adjusting his position.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798602865
+    },
+    {
+      "id": "QuaintLovelyWebPlanking-a1xITYbHc0CA9TSI",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer plays a chess game, making a move that he believes is a strong gambit. He reacts with excitement and confidence after the move.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798603023
     }
   ]
 }
