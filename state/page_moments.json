@@ -1,83 +1,6 @@
 {
   "moments": [
     {
-      "id": "RudeRelievedGoldfishEleGiggle-yrbRJFt9fL5ZQ156",
-      "ok": true,
-      "score": 8.5,
-      "what": "Two men in festive costumes walk into a crowded store. They are greeted by a large crowd of fans and security.",
-      "special": null,
-      "payoff": "The men are greeted by a large, excited crowd of fans.",
-      "why_not": "",
-      "title": "Two men in festive costumes are greeted by a huge crowd of fans",
-      "at_time": 1798454479
-    },
-    {
-      "id": "VainWonderfulGazelleCharlietheUnicorn-AB36Kwpp2k39tVqu",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer resumes a game after pausing. A horse appears in a hallway and speaks to him, saying he's scared and that he always told him to stop.",
-      "special": null,
-      "payoff": "A horse appears in a hallway and speaks to the streamer, saying he's scared and that he always told him to stop.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798454586
-    },
-    {
-      "id": "SingleSpoopyWebCharlieBitMe-58ei729CDY_Wgbbu",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer is playing a game where a small character stands in a room. A horse suddenly appears and speaks to the character.",
-      "special": null,
-      "payoff": "A horse appears and speaks to the character.",
-      "why_not": "",
-      "title": "A horse suddenly appears and speaks to the character",
-      "at_time": 1798454914
-    },
-    {
-      "id": "TardyEnchantingYogurtKevinTurtle--_BoMC8ofd3MHf0T",
-      "ok": false,
-      "score": 1.5,
-      "what": "Lacy is playing a first-person shooter game, moving through different areas and talking to his teammates. He picks up a grenade and prepares to throw it.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798455040
-    },
-    {
-      "id": "DullUglyOysterOpieOP-Op10EDs2iaV8KAyZ",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer is in the GTA 6 Photo Studio menu, talking to an AI agent about making TikToks and refueling a vape with 'Fruity Loops' flavor.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798458051
-    },
-    {
-      "id": "AggressiveFastFriesGivePLZ-UJYXE7HIwtZ1vRsC",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is playing chess and makes a move. He then says 'I love Lithuania' and 'Come on Lithuania' while gesturing.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798462798
-    },
-    {
-      "id": "NurturingResoluteQuailNerfBlueBlaster-MRKWWN3X9RIjQ5Ao",
-      "ok": false,
-      "score": 5.5,
-      "what": "CaseOh plays a trivia game where he selects 'Foreign Language' and answers a question about the Spanish word 'leche'. He chooses 'Milk' as the answer, which is correct, and the game confirms it with a visual indicator.",
-      "special": null,
-      "payoff": "The game confirms 'Milk' is the correct answer with a visual indicator.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798462812
-    },
-    {
       "id": "PeppyCrepuscularSheepPhilosoraptor-71cy5512t9CbErD-",
       "ok": false,
       "score": 4.5,
@@ -3246,6 +3169,17 @@
       "at_time": 1798621568
     },
     {
+      "id": "WimpyVastHippoPrimeMe-H4itXwVX3CM8rEyW",
+      "ok": false,
+      "score": 8.5,
+      "what": "A man runs into a gas station where a bull suddenly appears and charges him. He gets knocked down and the screen turns red with 'wasted'.",
+      "special": -5.1,
+      "payoff": "The man is knocked down by a bull and dies, shown by the 'wasted' screen.",
+      "why_not": "viewers have seen this a hundred times (-5.1)",
+      "title": "",
+      "at_time": 1798621604
+    },
+    {
       "id": "ShortJoyousFriesMoreCowbell--C0wiQW35dzdBUUT",
       "ok": false,
       "score": 1.5,
@@ -3268,6 +3202,28 @@
       "at_time": 1798621820
     },
     {
+      "id": "WealthyGracefulChimpanzeeVoHiYo-8J25yQrwzejDyIu5",
+      "ok": false,
+      "score": 0.0,
+      "what": "You drive a golf cart toward a gas station. You get out and walk toward the store.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798621830
+    },
+    {
+      "id": "RudeDependableWrenFeelsBadMan-luYT-1VBEaRrP3nJ",
+      "ok": false,
+      "score": 0.0,
+      "what": "A streamer is talking to his audience while wearing pink headphones. He reacts to chat messages, including one that says 'J fucking nine'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798622019
+    },
+    {
       "id": "BelovedCrowdedSheepPeanutButterJellyTime-ZwamMR7V3LIY-gei",
       "ok": false,
       "score": 1.5,
@@ -3277,6 +3233,17 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798622099
+    },
+    {
+      "id": "HealthyPricklyRhinocerosMau5-ZhIRT7vNfYarleVm",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player shoots at a distant target in a field. The target says 'I'm dinner!' and then 'I'm hit I'm dinner' as they are shot.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798622174
     },
     {
       "id": "CooperativeNeighborlyOpossumRlyTho-EBDGhpUBhaLBtz84",
@@ -3290,6 +3257,17 @@
       "at_time": 1798622297
     },
     {
+      "id": "OddCleverSangDoubleRainbow-pf1h6qOOu2gfbRup",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character shoots at a passing van, then walks over to a parked sports car. The player then opens their phone to check notifications before returning to the scene.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798622376
+    },
+    {
       "id": "BoredPlumpFloofBudBlast-tENt959vb4fabWl2",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3277,28 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798622519
+    },
+    {
+      "id": "CleverRoughClintDoritosChip-SxIsi0qo4rbbiTFt",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a green Lamborghini on a highway, then drifts into a collision with another car, causing a massive crash with debris flying.",
+      "special": -11.5,
+      "payoff": "The Lamborghini crashes into a barrier and explodes in a cloud of smoke and debris.",
+      "why_not": "viewers have seen this a hundred times (-11.5)",
+      "title": "",
+      "at_time": 1798622638
+    },
+    {
+      "id": "SmallEnthusiasticMonkeyRiPepperonis-HdJBvSuUYUlUoVFO",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player sneaks into a van, opens the back, and gets trapped inside. The character inside panics and begs to be let out as the player tries to exit.",
+      "special": 2.1,
+      "payoff": "The player gets stuck inside the van after closing the door, with the trapped character yelling for help.",
+      "why_not": "",
+      "title": "The player gets stuck inside the van after closing the door",
+      "at_time": 1798623110
     }
   ]
 }
