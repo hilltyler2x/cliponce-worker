@@ -1,34 +1,5 @@
 [
   {
-    "id": "2026-12-15_tw_hillty1er_v2940693939_4331_3e0e2f",
-    "video_id": "2940693939",
-    "source": "https://www.twitch.tv/videos/2940693939",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 4325.0,
-    "end": 4363.0,
-    "kind": "Insane moment",
-    "score": 0,
-    "why": "Past stream: big reaction (3.82x louder than usual)",
-    "caption": "“I never see it” 🎮\nHillty1er reacts live on stream\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "“I never see it”",
-    "desc": "Hillty1er reacts live on stream",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-15",
-    "made_at": 1797296660,
-    "fresh": false,
-    "hook": "I NEVER SEE IT",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_hillty1er_v2940693939_4331_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_hillty1er_v2940693939_4331_3e0e2f.mp4",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-22_tw_DizzyKitten_TallBoringVultureCho",
     "video_id": "2963548201",
     "source": "https://www.twitch.tv/videos/2963548201",
@@ -10008,5 +9979,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Hazardous_c26e0e9b96_cover.jpg"
+  },
+  {
+    "id": "2026-12-30_pc_Swagg_bf8ec7135d",
+    "creator": "Swagg",
+    "handle": "@Swagg",
+    "kind": "Hack / trick",
+    "source": "He Robbed GTA 6's SECRET Billionaires and Nobody Noticed",
+    "caption": "A GTA 6 tip to look at 💡 Found by Swagg 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Swagg can't believe this",
+    "hook": "Swagg can't believe this",
+    "namehook": true,
+    "sha1": "bf8ec7135db2b07aaa2bef2a598c57ab4a01e678",
+    "from_pc": true,
+    "created": "2026-12-30",
+    "needs_watch": true,
+    "made_at": 1798641665,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Swagg_bf8ec7135d.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-30/2026-12-30_pc_Swagg_bf8ec7135d_cover.jpg"
   }
 ]
