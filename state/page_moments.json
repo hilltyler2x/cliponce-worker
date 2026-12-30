@@ -1,28 +1,6 @@
 {
   "moments": [
     {
-      "id": "PeppyCrepuscularSheepPhilosoraptor-71cy5512t9CbErD-",
-      "ok": false,
-      "score": 4.5,
-      "what": "A player inserts a dildo into a hole in a painting. They pull it out, revealing symbols inside, then grab another dildo from a nearby chair.",
-      "special": null,
-      "payoff": "A hand pulls a dildo out of a painting, revealing symbols inside.",
-      "why_not": "nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798462958
-    },
-    {
-      "id": "FaithfulSuperPangolinPunchTrees-jyU1TLPfQckjgihr",
-      "ok": false,
-      "score": 8.5,
-      "what": "A rider on a scooter crashes into a railroad crossing signal. The rider is thrown into the air and lands on the ground, then gets up and walks away.",
-      "special": -13.0,
-      "payoff": "The rider is thrown into the air and lands on the ground.",
-      "why_not": "viewers have seen this a hundred times (-13.0)",
-      "title": "",
-      "at_time": 1798463530
-    },
-    {
       "id": "2026-12-28_pc_More-Shadyy_29f8051719",
       "ok": false,
       "score": 2.5,
@@ -3299,6 +3277,28 @@
       "why_not": "",
       "title": "The player gets stuck inside the van after closing the door",
       "at_time": 1798623110
+    },
+    {
+      "id": "SaltyObeseCucumberSeemsGood-lkK5E1OvNh12xloU",
+      "ok": false,
+      "score": 4.0,
+      "what": "CaseOh is wearing a VR headset and reacts with laughter and disbelief to something he just experienced in VR. He covers his face with his hand while laughing.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798632377
+    },
+    {
+      "id": "SolidAthleticJackalPanicVis-xq-E05_5DbW8wPDl",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is saying goodbye to viewers after a stream. He mentions he'll see them tomorrow and says 'Peace out' as he ends the broadcast.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798632532
     }
   ]
 }
