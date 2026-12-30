@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-11-20_tw_PENTA_SuperOilyTeaRickroll",
-    "video_id": "2932677749",
-    "source": "https://www.twitch.tv/videos/2932677749",
-    "creator": "PENTA",
-    "handle": "PENTA",
-    "start": 20271.0,
-    "end": 20308.6,
-    "kind": "Insane moment",
-    "score": 302,
-    "why": "302 views in 0.7 h on the Twitch clip of this moment: Penta Channels MoonMoon",
-    "caption": "What did PENTA just do? 🎮\n“Okay, it's fine. Just let me fucking take my bills to fucking calm down”\n🎥 Credit: PENTA (twitch.tv/penta)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "What did PENTA just do?",
-    "created": "2026-11-20",
-    "made_at": 1795134992,
-    "fresh": true,
-    "hook": "What did PENTA just do?",
-    "posted": {
-      "threads_fails": 3,
-      "threads_error": "Threads container failed: {'error': {'message': 'Error validating access token: This Threads account needs to complete a checkpoint before it can access this app. To recover access, log in to www.threads.com and follow the instructions.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'f"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_PENTA_SuperOilyTeaRickroll_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-20/2026-11-20_tw_PENTA_SuperOilyTeaRickroll.mp4",
-    "namehook": true,
-    "face_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-22_tw_Nadia_CorrectTenaciousLemu",
     "video_id": "2963444259",
     "source": "https://www.twitch.tv/videos/2963444259",
@@ -9999,5 +9972,40 @@
     "sha1": "c1f8fbe412a815ed523a7df061a35edea5b75b41",
     "held": true,
     "popups_held": true
+  },
+  {
+    "id": "2026-12-30_tw_TallGlassOfBees_FaintBoringFoxDAESup",
+    "video_id": "2969871986",
+    "source": "https://www.twitch.tv/videos/2969871986",
+    "creator": "TallGlassOfBees",
+    "handle": "TallGlassOfBees",
+    "start": 8141.7,
+    "end": 8153.7,
+    "kind": "Highlight",
+    "score": 231,
+    "why": "A gator bites the player's leg and drags them underwater. (8.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A player character wades through swamp water. A gator suddenly lunges and bites the character's leg, dragging them down.",
+      "score": 8.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "special_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "A gator bites the player's leg and drags them underwater\nNature's way of saying 'watch where you step'\n🎥 Credit: TallGlassOfBees (twitch.tv/tallglassofbees)\n#GTA6 #GTAVI #Gaming",
+    "title": "A gator bites the player's leg and drags them underwater",
+    "desc": "Nature's way of saying 'watch where you step'",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-30",
+    "made_at": 1798591231,
+    "fresh": true,
+    "hook": "GATOR AMBUSH IN THE SWAMP",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_TallGlassOfBees_FaintBoringFoxDAESup_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_TallGlassOfBees_FaintBoringFoxDAESup_out.mp4"
   }
 ]
