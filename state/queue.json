@@ -9788,9 +9788,12 @@
     "made_at": 1798623271,
     "fresh": true,
     "hook": "PLAYER SNEAKS INTO VAN",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18104079539397818"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_NolzWanted_SmallEnthusiasticMon_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_NolzWanted_SmallEnthusiasticMon_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_NolzWanted_SmallEnthusiasticMon_out.mp4",
+    "sha1": "0ecbd513de0ec427eb7b1ce19b1306b052e7e308"
   },
   {
     "id": "2026-12-20_tw_KaiCenat_v2956017265_6914_fd5a88",
