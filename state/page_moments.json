@@ -1,17 +1,6 @@
 {
   "moments": [
     {
-      "id": "UgliestFastWaspOSfrog-H0Zvj24w8tViITgg",
-      "ok": false,
-      "score": 7.5,
-      "what": "A man in a black shirt approaches another man holding a bag and pushes him into a railing. The pushed man falls down and lands on his head. The first man walks away with the bag.",
-      "special": -11.0,
-      "payoff": "The man is knocked down and lands on his head after being pushed.",
-      "why_not": "viewers have seen this a hundred times (-11.0)",
-      "title": "",
-      "at_time": 1798418241
-    },
-    {
       "id": "BombasticWittyCrabDatBoi-216wZbOSPxDy12ar",
       "ok": false,
       "score": 8.5,
@@ -3299,6 +3288,17 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798611341
+    },
+    {
+      "id": "ScrumptiousPerfectRaccoonFreakinStinkin-gKb3dPMsDuEm8UwK",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying on his back on a white rug, looking confused and frustrated. He repeatedly says he's lost and doesn't know what to do.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798612429
     }
   ]
 }
