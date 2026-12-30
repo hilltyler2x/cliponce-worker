@@ -1,39 +1,6 @@
 {
   "moments": [
     {
-      "id": "TenaciousDeadParrotWOOP-4uDBsgHbK5mr-30S",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer is peeking around a corner at a giant, spider-like monster in a game. He reacts with shock and disbelief, calling it 'cute' and warning viewers about it.",
-      "special": null,
-      "payoff": "The streamer's horrified facial reaction to the giant spider monster.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798475412
-    },
-    {
-      "id": "VictoriousUgliestSpaghettiBleedPurple-QewJ7664EM2FBQbg",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter on a highway at night. They crash into a car, are thrown off, and land on the ground.",
-      "special": -12.2,
-      "payoff": "The player is killed and the screen turns red with 'WASTED'.",
-      "why_not": "viewers have seen this a hundred times (-12.2)",
-      "title": "",
-      "at_time": 1798477587
-    },
-    {
-      "id": "GeniusLaconicBisonDogFace-jweOSwLYgQK0A7vN",
-      "ok": false,
-      "score": 2.0,
-      "what": "The player is inside a restaurant, standing near the counter. They are talking to the camera while a police officer walks in and looks around.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798477846
-    },
-    {
       "id": "SullenUnsightlyFlamingoOpieOP-Ge4NIAY7tO7abKVB",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3266,39 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798635202
+    },
+    {
+      "id": "DiligentPlayfulStinkbugSeemsGood-5HeLWvLodxsY7tcT",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer stands in a white room, screaming in surprise. He turns and walks toward a bed, still yelling.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798641289
+    },
+    {
+      "id": "AgitatedAbstemiousFriseePermaSmug-uasqZLeGtX-Vaw4Y",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is playing a game where he must type a small-talk topic. He struggles to come up with something, then types 'how big is your penis' and submits it.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798641421
+    },
+    {
+      "id": "AbstemiousAdorablePlumageKappaRoss-rt8puvaAhsEoKvqG",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is playing chess online and makes a move that puts his opponent's king in check. He then says he's never lost in these scenarios.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798641530
     }
   ]
 }
