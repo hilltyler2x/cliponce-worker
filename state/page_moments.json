@@ -1,28 +1,6 @@
 {
   "moments": [
     {
-      "id": "SpunkyYawningStinkbugLitty-60AwZ-jCgON4gDVC",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer's character is building a structure while another player approaches. The streamer says 'Donny's coming on' and 'my back only' as they prepare to fight.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798435000
-    },
-    {
-      "id": "HungryPeacefulPangolinSaltBae-Eg0v0MVPvS5ajV_D",
-      "ok": false,
-      "score": 4.0,
-      "what": "A character walks toward a body lying in a pool of blood. She then picks up the body and walks away with it.",
-      "special": null,
-      "payoff": "The character picks up the body and walks away with it.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798437650
-    },
-    {
       "id": "RoughDullWatercressRalpherZ-spRWYl53_2E89wpT",
       "ok": false,
       "score": 8.5,
@@ -3299,6 +3277,28 @@
       "why_not": "viewers have seen this a hundred times (-10.2)",
       "title": "",
       "at_time": 1798618900
+    },
+    {
+      "id": "CloudyClearCougarWholeWheat--E_m_x6AS3sUZOvV",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer reads a quote by Philip K. Dick about reality. He then says 'birthday Haley' and the scene cuts to a dark cityscape where lights fade away.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798621488
+    },
+    {
+      "id": "ShortJoyousFriesMoreCowbell--C0wiQW35dzdBUUT",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is trying to scroll in a game but can't, then he gives instructions to hold F and press the dash. He then switches to a different app.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798621630
     }
   ]
 }
