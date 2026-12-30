@@ -1,17 +1,6 @@
 {
   "moments": [
     {
-      "id": "RoughPluckyBobaSoonerLater-eOwIusHxcPOy5tqN",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player walks up to a scooter and pushes it over. The rider falls to the ground.",
-      "special": null,
-      "payoff": "The rider falls to the ground after the scooter is pushed over.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798555869
-    },
-    {
       "id": "CrowdedMoralDumplingsNononoCat--rt8YfZNtXhnAPix",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3288,17 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798665755
+    },
+    {
+      "id": "PatientFairWolverineStrawBeary-YWRbNPOmoKcwdAD0",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy is talking to someone named Deji on a video call. He says 'Happy Hanukkah' and then 'Also Lacey Yeah'. The other person, who is on camera, reacts with a confused and annoyed expression.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798671949
     }
   ]
 }
