@@ -1,39 +1,5 @@
 [
   {
-    "id": "2026-12-22_tw_hillty1er_o2953915125_6751_3e0e2f",
-    "video_id": "2953915125",
-    "source": "https://www.twitch.tv/videos/2953915125",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 6751.7,
-    "end": 6763.7,
-    "kind": "Stream moment",
-    "score": 7.8,
-    "why": "He crashes his car into a barrier, flips into the water, and lands on his back. (judge 7.8/10)",
-    "reason": {
-      "type": "judge",
-      "kind": "Stream moment",
-      "proof": "The streamer drives a car on a highway. He crashes into a barrier, causing engine damage and sending him flying into the water.",
-      "score": 7.8
-    },
-    "picked_by": "judge",
-    "caption": "I crashed my car into a barrier and flipped into the water\nI crashed my car into a barrier and flipped into the water\n🎥 twitch.tv/hillty1er\n#Twitch #Gaming #Streamer",
-    "title": "I crashed my car into a barrier and flipped into the water",
-    "desc": "I crashed my car into a barrier and flipped into the water",
-    "headline_by": "judge",
-    "namehook": true,
-    "created": "2026-12-22",
-    "made_at": 1797983934,
-    "fresh": false,
-    "hook": "CAR CRASH INTO WATER",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_hillty1er_o2953915125_6751_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-22/2026-12-22_tw_hillty1er_o2953915125_6751_3e0e2f.mp4"
-  },
-  {
     "id": "2026-12-22_tw_hillty1er_o2953915125_685_3e0e2f",
     "video_id": "2953915125",
     "source": "https://www.twitch.tv/videos/2953915125",
@@ -9977,5 +9943,43 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_fuslie_ResilientCreativeWal_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_fuslie_ResilientCreativeWal_out.mp4",
     "sha1": "4dc507be218cbbae9099a83442c3ce2078d4e641"
+  },
+  {
+    "id": "2026-12-16_tw_caseoh__v2958269581_11658_630ea7",
+    "video_id": "2958269581",
+    "source": "https://www.twitch.tv/videos/2958269581",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 11652.0,
+    "end": 11672.3,
+    "kind": "Jump scare",
+    "score": 42,
+    "why": "Past stream, Jump scare: said “creepy”; 42 views on the viewer clip",
+    "reason": {
+      "type": "scare",
+      "kind": "Jump scare",
+      "proof": "said “creepy”; 42 views on the viewer clip",
+      "score": 2
+    },
+    "caption": "CaseOh jumped out of the chair 😱\nSomething catches CaseOh completely off guard\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "CaseOh jumped out of the chair",
+    "desc": "Something catches CaseOh completely off guard",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-16",
+    "made_at": 1797380194,
+    "fresh": false,
+    "hook": "THAT JUMP SCARE",
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2958269581_11658_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-16/2026-12-16_tw_caseoh__v2958269581_11658_630ea7.mp4",
+    "held": true,
+    "popups_held": true
   }
 ]
