@@ -1,159 +1,6 @@
 {
   "moments": [
     {
-      "id": "CarefulRamshackleCobraRickroll-v9zkI2zY5SfMwIBe",
-      "ok": false,
-      "score": 2.0,
-      "what": "A woman in a white top and grey skirt is in a cluttered warehouse. She turns to see a man in a red shirt running past her. She reacts with surprise and then walks away.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798318524
-    },
-    {
-      "id": "UglyWanderingSpindleRedCoat-iIMtWvRYMMtWuZ7O",
-      "ok": false,
-      "score": 2.0,
-      "what": "A woman explains she used to think boys were 'freaks' because she had no male relatives to look up to. She reveals she once believed boys liked 'booby' because of stress, a belief she held until age 1",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798318681
-    },
-    {
-      "id": "HeadstrongBoxyCasettePermaSmug-W7H6I7tQuF8freOS",
-      "ok": false,
-      "score": 5.5,
-      "what": "The streamer plays a chess game and explains a move that leads to a forced stalemate. He reacts with surprise and frustration when the game ends in a draw.",
-      "payoff": "The streamer's shocked face as the game ends in a draw after his planned move leads to a stalemate.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798323890
-    },
-    {
-      "id": "SourGeniusSalsifyFreakinStinkin-f2p3ZUVaBDhVb5R1",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer recounts a story about a friend who vanished after playing Minecraft together. He describes how the friend went offline during a game and never returned, even after days of waiting.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798324138
-    },
-    {
-      "id": "FurtiveFlirtyLapwingUWot-ZG3i8fEKEAq_gZ-7",
-      "ok": true,
-      "score": 9.0,
-      "what": "A player walks into a room and is suddenly attacked by a tiger that spawns on top of them. The player is killed and the screen shows 'wasted'.",
-      "payoff": "A tiger spawns on top of the player and kills them, with 'wasted' appearing on screen.",
-      "why_not": "",
-      "title": "A tiger spawned on top of the player and killed them",
-      "at_time": 1798324163
-    },
-    {
-      "id": "ProtectiveTenderCroissantDoubleRainbow-TYxD_22a7rk6oi5Z",
-      "ok": false,
-      "score": 2.5,
-      "what": "A man is in a dimly lit strip club with a dancer. He interacts with her, and she expresses surprise and amusement at his actions.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798324531
-    },
-    {
-      "id": "BumblingBusySkirretTakeNRG-W0X1Gh3bg_MRM-zM",
-      "ok": false,
-      "score": 2.0,
-      "what": "A woman is sitting on a couch talking to the camera. She gestures and says she's going for something.",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798324961
-    },
-    {
-      "id": "DeafImportantTardigradeKappaClaus-DkFgHgd2-prfqYf8",
-      "ok": false,
-      "score": 1.5,
-      "what": "An anime-style character speaks directly to the camera, talking about panicking, leaving, and studying a stream. She expresses uncertainty and ends by saying she should use her free will.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798325136
-    },
-    {
-      "id": "ThankfulGlamorousPorcupineStinkyCheese-mG6z5SN26KFLhwS9",
-      "ok": false,
-      "score": 2.0,
-      "what": "The streamer is navigating the GTA 6 map, expressing frustration and fear about the game. They mention spending $100 on it and feeling overwhelmed.",
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798325375
-    },
-    {
-      "id": "CharmingWealthyArugulaAliens-T8UkG6CZD__YkedO",
-      "ok": false,
-      "score": 2.5,
-      "what": "Two women are trying to secure a heavy vault door using a tool. One woman uses a borescope to look inside the lock and then inputs the combination.",
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798331129
-    },
-    {
-      "id": "DifficultColorfulOryxBIRB-HX0lOR-aOyjpzM-o",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character gets into a shopping cart and crouches inside. Another character tries to push the cart, but the crouching character falls out and lands on the road.",
-      "payoff": "The character falls out of the shopping cart after crouching inside.",
-      "why_not": "",
-      "title": "The character falls out of the shopping cart after crouching inside",
-      "at_time": 1798331792
-    },
-    {
-      "id": "SassySaltyTildeDxCat-SNkMEV3w6WB8044a",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player is in a hair salon, selecting a hairstyle for their character. After picking a new look, they turn around and complain to the stylist that they didn't get the hairstyle they selected, showing",
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798332289
-    },
-    {
-      "id": "VibrantBlueKathyTF2John-au5IeoMWuFaz-KVJ",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player browses Lucia's weapon locker, selecting a pink pistol with 'Shoot your load' written on it. They then select a different revolver, and the camera cuts to them standing in a store with a man.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798334273
-    },
-    {
-      "id": "MushyDepressedYakWoofer-BDgizP5XieMbg02-",
-      "ok": false,
-      "score": 5.5,
-      "what": "A man in a red shirt runs down a sidewalk and tackles another man, sending him to the ground. The man in red then stands over him, kicking him repeatedly.",
-      "special": null,
-      "payoff": "The man in red kicks the downed man repeatedly after the tackle.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798334407
-    },
-    {
-      "id": "WrongObeseGullPanicBasket-8V9ZWVg6sLL9I6O1",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer reacts with delight to a series of funny or cute images sent by chat, including a puppy, a person lying down, and a shirt with the number 7. He then switches to his video editing software and discusses options with his co-streamer.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798334645
-    },
-    {
       "id": "TenaciousIcyMuleKeepo-0hsi55HwkCWUuSs3",
       "ok": false,
       "score": 3.5,
@@ -3287,6 +3134,171 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798586246
+    },
+    {
+      "id": "TemperedReliableMinkYouDontSay-6-GxXhoe4diZd0HB",
+      "ok": false,
+      "score": 0.0,
+      "what": "A character is in a shower, washing their hair. They are completely nude.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798589043
+    },
+    {
+      "id": "BumblingEmpathicDragonfruitPartyTime-zWJZQYCg_KNmAkqs",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a white sports car on a highway. The car crashes into a ditch and flips over, ending up submerged in a river.",
+      "special": -9.8,
+      "payoff": "The white car flips into the air and lands upside down in a river.",
+      "why_not": "viewers have seen this a hundred times (-9.8)",
+      "title": "",
+      "at_time": 1798589292
+    },
+    {
+      "id": "IcyGentleSeahorseOhMyDog-PXv6TNOCrW6XXYSG",
+      "ok": false,
+      "score": 8.5,
+      "what": "A man gets into a yellow truck that is already flipped upside down. He drives it off a bridge, causing it to crash and roll over completely.",
+      "special": null,
+      "payoff": "The truck crashes and rolls over completely after being driven off a bridge.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798589558
+    },
+    {
+      "id": "BigMuddyDurianCorgiDerp-lK_nTZOQflcyAF1J",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character runs up a hill, talks about jumping with a parachute, and then falls to their death. The screen turns red and shows 'wasted'.",
+      "special": -7.0,
+      "payoff": "The character dies after attempting to jump with a parachute.",
+      "why_not": "viewers have seen this a hundred times (-7.0)",
+      "title": "",
+      "at_time": 1798589801
+    },
+    {
+      "id": "HeadstrongHappyWallabyDogFace-FwtykDD2QYA4xdLO",
+      "ok": false,
+      "score": 1.0,
+      "what": "The player drives a pink car on a highway, following a red car. The streamer comments on the heat and compares it to 'like saying not to like'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798589945
+    },
+    {
+      "id": "PleasantBloodyDragonflyBlargNaut-BmEX9RjBZLG3QuDj",
+      "ok": false,
+      "score": 0.0,
+      "what": "A streamer is driving and talking about using AI to make thumbnails for his videos.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798590047
+    },
+    {
+      "id": "WildStrongSwallowFeelsBadMan-mrEN0sHKAnXGNAsT",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player character walks out of a club and into a crowded outdoor party area. The player character is told to return to Andrés' table.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798590165
+    },
+    {
+      "id": "PerfectAmusedGarageCmonBruh-H03gD6Ft1D5CuXk7",
+      "ok": false,
+      "score": 0.0,
+      "what": "A player drives a white sports car on a city highway. They are talking about not wanting to make videos about 'night rain' or 'soul's like' games anymore.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798590345
+    },
+    {
+      "id": "NimbleObeseSquirrelHumbleLife-Mnsxw5t8UwZ5xph9",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a car through a city street, hitting a wall and crashing. The car is then shown in a narrow alley, completely destroyed with its hood and roof missing.",
+      "special": null,
+      "payoff": "The car is completely destroyed with its hood and roof missing.",
+      "why_not": "needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798590590
+    },
+    {
+      "id": "PreciousNeighborlyOrangeKappaPride-7RsHpnhCFbe3rQPe",
+      "ok": false,
+      "score": 8.5,
+      "what": "A chimp wearing a hat is released from a cage. It attacks a woman, then a man, before the man gets a sticky substance in his eye.",
+      "special": null,
+      "payoff": "The man gets a sticky substance in his eye after the chimp attacks him.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798590733
+    },
+    {
+      "id": "VibrantSavageAlmondResidentSleeper-C6v3vFk6hawIOWPA",
+      "ok": false,
+      "score": 0.0,
+      "what": "A group of people are in a room, talking and moving around. One woman in a green dress is holding a phone.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798590826
+    },
+    {
+      "id": "FaintBoringFoxDAESuppy-R3QSHUrECXlZdr0R",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player character wades through swamp water. A gator suddenly lunges and bites the character's leg, dragging them down.",
+      "special": 2.0,
+      "payoff": "A gator bites the player's leg and drags them underwater.",
+      "why_not": "",
+      "title": "A gator bites the player's leg and drags them underwater",
+      "at_time": 1798591161
+    },
+    {
+      "id": "VainFrigidCasetteDuDudu-uduviC_FnxMnJFzU",
+      "ok": false,
+      "score": 2.5,
+      "what": "A character on a phone call dramatically raises his arms while walking toward a building, shouting about coming to 'grief' someone and being fired by a 'self-insert' named Donald Ash.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798591399
+    },
+    {
+      "id": "CautiousYawningSageSquadGoals-lxsjJ5al53LxkVZ3",
+      "ok": false,
+      "score": 5.5,
+      "what": "A character throws money at a stripper dancing on a pole. The money lands on the floor around her.",
+      "special": null,
+      "payoff": "A stripper is dancing on a pole while money rains down around her.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798591559
+    },
+    {
+      "id": "ApatheticObesePartridgePeteZaroll-LG_FwI2lhYn-t5UM",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player walks through a dimly lit club with friends, commenting on the people and atmosphere. They approach a table and start talking to someone.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798591713
     }
   ]
 }
