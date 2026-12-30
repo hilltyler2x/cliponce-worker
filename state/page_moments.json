@@ -1,171 +1,6 @@
 {
   "moments": [
     {
-      "id": "SpikyObeseStrawberryWTRuck-e5J9qk36QK1vRn9p",
-      "ok": false,
-      "score": 2.5,
-      "what": "A woman in a bikini confronts a man, accusing him of not telling her the truth. He walks away into a kitchen, visibly annoyed, while watching a streamer on TV.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798378937
-    },
-    {
-      "id": "InterestingUnsightlyGarageTooSpicy-V7CNm64fgUDsDX0W",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is waiting at Best Buy for someone named Lacey, reacting with surprise and humor to a friend named Keegan who has arrived. He is scrolling through chat and reacting to messages.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798383460
-    },
-    {
-      "id": "2026-12-27_pc_M3RKMUS1C_72643e1e54",
-      "ok": false,
-      "score": 7.0,
-      "what": "The player registers a tank with Moses, then drives it out. Later, they use black sights to lose a wanted level and focus mode to reload faster.",
-      "special": null,
-      "payoff": "Using black sights to lose a six-star wanted level.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798383740
-    },
-    {
-      "id": "2026-12-27_pc_gameranx-TV_f33c17850e",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player is flying a plane and jets suddenly appear, flying alongside and firing on them. The player crashes into a car on the ground.",
-      "special": null,
-      "payoff": "Jets fly alongside and fire on the player's plane, causing a crash.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798384083
-    },
-    {
-      "id": "PoliteCuteKumquatMoreCowbell-udk0pAQIa3Gcm-Zj",
-      "ok": true,
-      "score": 7.0,
-      "what": "Two streamers are in a Best Buy, joking about a 'good phone number' and a possible assault. One reacts with exaggerated shock and covers his mouth, then laughs and retracts his statement.",
-      "special": null,
-      "payoff": "The streamer covers his mouth in exaggerated shock after joking about an assault.",
-      "why_not": "",
-      "title": "He jokes about assault, then covers his mouth and laughs",
-      "at_time": 1798384086
-    },
-    {
-      "id": "HonorableBoxyGrasshopperSaltBae-CrAZTg2F1MDsmcui",
-      "ok": false,
-      "score": 7.0,
-      "what": "A player character is in a photo studio mission with naked women. He chooses to participate, and after a blur effect, he is shown wearing a tank top with a 'Squirters' logo.",
-      "special": null,
-      "payoff": "The player character ends up wearing a tank top with the 'Squirters' logo after participating in the photo studio missio",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798384287
-    },
-    {
-      "id": "SpotlessCogentBurritoBCWarrior-ZCu92jSi1YSrzi1t",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer bends over, revealing red underwear under his hoodie. He reacts with shock and then tries to downplay it.",
-      "special": null,
-      "payoff": "The streamer’s red underwear is revealed as he bends over.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798384461
-    },
-    {
-      "id": "DeliciousNaiveSashimiTebowing-P4bFQtFvCI2q_Qay",
-      "ok": false,
-      "score": 2.5,
-      "what": "Jynxzi is sitting in front of a green screen wearing a cat-eared Santa hat. He stands up and starts dancing with exaggerated arm movements.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798384692
-    },
-    {
-      "id": "2026-12-27_pc_Hazardous-HDTV_36e6e6af9a",
-      "ok": false,
-      "score": 2.5,
-      "what": "A player is forced to complete a bank job before getting another vault tip. After finishing, they sell the loot, go to a safehouse, and call a contact for the next job.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798384779
-    },
-    {
-      "id": "BlightedTastyMelonRuleFive-onDzJL0fa30z0thq",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character climbs into a flipped-over truck. The truck then launches into the air and lands back on its wheels.",
-      "special": null,
-      "payoff": "The truck flips into the air and lands upright.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798385060
-    },
-    {
-      "id": "StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt",
-      "ok": false,
-      "score": 8.5,
-      "what": "A man and a woman are in a camper van. A dodo egg hatches, revealing a baby dodo. The man checks his phone and finds an emergency alert about the dodo.",
-      "special": null,
-      "payoff": "A baby dodo hatches from an egg in the camper van.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798390840
-    },
-    {
-      "id": "SleepyExcitedCoyotePartyTime-HTuispvZQWunIwM8",
-      "ok": true,
-      "score": 7.0,
-      "what": "The streamer is talking to his girlfriend while wearing a Santa hat. He then reacts with shock and covers his mouth after she says something surprising.",
-      "special": null,
-      "payoff": "The streamer covers his mouth in shock after his girlfriend says something surprising.",
-      "why_not": "",
-      "title": "The girlfriend shocks him with her surprising order",
-      "at_time": 1798394743
-    },
-    {
-      "id": "UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a pink car and crashes into a train, then gets 'wasted'.",
-      "special": -6.3,
-      "payoff": "The player is killed by the train crash, shown by the 'wasted' screen.",
-      "why_not": "viewers have seen this a hundred times (-6.3)",
-      "title": "",
-      "at_time": 1798397948
-    },
-    {
-      "id": "UninterestedDeliciousRutabagaNerfBlueBlaster-IFk_boSzIpYUwg5T",
-      "ok": false,
-      "score": 8.5,
-      "what": "A streamer is playing GTA 6 and gets into a fight with a character at a poolside. The streamer's character takes a beating while the streamer reacts with excitement and encouragement.",
-      "special": null,
-      "payoff": "The streamer's character gets knocked down after taking a series of punches.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798398173
-    },
-    {
-      "id": "TenderStupidDotterelFunRun-AI-iYiCr_wWDO7Eo",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player drives a teal car on a highway, passing trucks and barriers. They are talking about not being able to buy 'meat and missiles' and what they can tell from outside training.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798403254
-    },
-    {
       "id": "PlayfulSlickMageOptimizePrime-9ZzNZSXT1u_3IKA1",
       "ok": true,
       "score": 8.5,
@@ -3213,6 +3048,17 @@
       "at_time": 1798600603
     },
     {
+      "id": "RelatedRudeSpiderThunBeast-h39luDbmvLp9pY3p",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player character asks a female NPC if she's gay. She responds with confusion and then a male NPC appears and reacts angrily to the question.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798601628
+    },
+    {
       "id": "BovineBeautifulPenguinBuddhaBar-v2-Giof6PYkP_iCM",
       "ok": false,
       "score": 8.5,
@@ -3222,6 +3068,17 @@
       "why_not": "nudity or sexual, too dark to follow",
       "title": "",
       "at_time": 1798601668
+    },
+    {
+      "id": "EsteemedLightKoupreyCoolCat-MUqzGhqnrJVQeSsX",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player character in a yellow cap and tank top tries to get close to a woman in a bikini on a lounge chair. He ends up grabbing her, and she reacts with surprise and protest. The scene escalates with the player character continuing to interact with her while she resists, and another woman nearby reacts with shock.",
+      "special": null,
+      "payoff": "The player character grabs the bikini-clad woman, and she reacts with surprise and protest.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798601818
     },
     {
       "id": "SmoothPoliteAlmondHassaanChop-qwehT5WyYgyIlScC",
@@ -3235,6 +3092,17 @@
       "at_time": 1798601832
     },
     {
+      "id": "SmoothVainBillStoneLightning-AlOgnHH6eFE-J8MO",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player character runs toward a building, then falls down a staircase and dies. The player character then says 'I just died' as they lie on the ground.",
+      "special": null,
+      "payoff": "The player character dies after falling down a staircase.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798601964
+    },
+    {
       "id": "TriumphantDoubtfulWrenchPrimeMe-s0mj3IZ7iiYbH2Q9",
       "ok": false,
       "score": 1.5,
@@ -3246,6 +3114,17 @@
       "at_time": 1798602026
     },
     {
+      "id": "FaintThirstyMeatloafPunchTrees-c51ubzEEGAYER0Xq",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player is in the Photo Studio menu, looking at a blurry car. Chat messages scroll by, including one that says 'Take it to the gas station by him first' and another that says 'Free 10 seconds your game crash'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798602102
+    },
+    {
       "id": "AlertRacyBeaverTTours-C32ui6AllVF_K86U",
       "ok": false,
       "score": 2.5,
@@ -3255,6 +3134,17 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798602209
+    },
+    {
+      "id": "GleamingObeseYogurtDuDudu-ghF2urDQddfsmbGN",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player drives a blue Bugatti through a parking lot. They then drive into a white car, but the white car doesn't get damaged.",
+      "special": -2.0,
+      "payoff": "The white car remains undamaged after the Bugatti hits it.",
+      "why_not": "",
+      "title": "The Bugatti hits a car but it doesn't get damaged",
+      "at_time": 1798602470
     },
     {
       "id": "VivaciousSpikyBunnyPrimeMe-CDwBzNn2ExXds2eZ",
@@ -3279,6 +3169,17 @@
       "at_time": 1798602712
     },
     {
+      "id": "HedonisticArborealClipsdadJebaited-Fb9mJPEqsic0-Sq6",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a gold car to a gas station and parks it at a pump. The car then suddenly explodes in a fiery crash.",
+      "special": null,
+      "payoff": "The gold car explodes in a fiery crash after being parked at the gas station.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798602861
+    },
+    {
       "id": "InspiringHeadstrongSrirachaCoolCat-VxQ3gvK9U00vkHWJ",
       "ok": false,
       "score": 1.5,
@@ -3290,6 +3191,17 @@
       "at_time": 1798602865
     },
     {
+      "id": "CourageousKindSrirachaStrawBeary-HfG1xXR4mPd6ajzk",
+      "ok": false,
+      "score": 0.0,
+      "what": "A woman is sitting on a couch with a dog. She gets up and walks away.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798603003
+    },
+    {
       "id": "QuaintLovelyWebPlanking-a1xITYbHc0CA9TSI",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3211,94 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798603023
+    },
+    {
+      "id": "RamshackleShinyFloofAMPEnergyCherry-C_KcSkAUyV2Bt2dj",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter down a road and crashes into a utility box. Another person is found under the box, and a train runs over them, killing them.",
+      "special": -6.7,
+      "payoff": "The player crashes into a utility box, then a train runs over the other person, killing them.",
+      "why_not": "viewers have seen this a hundred times (-6.7)",
+      "title": "",
+      "at_time": 1798603296
+    },
+    {
+      "id": "EnchantingAmazonianPlumagePogChamp-kPR7qhoDDNkaYx2z",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player character walks up to a large tree and gets stuck inside it. After a moment, the character is pulled out and falls to the ground, then gets up and walks away.",
+      "special": null,
+      "payoff": "The character gets stuck inside a tree and is pulled out, then falls to the ground.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798603456
+    },
+    {
+      "id": "AgileConcernedSquirrelOSkomodo-u6DBu1nUND2CmxiT",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character crawls through a dark tunnel while saying 'I love fecal matter'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798603570
+    },
+    {
+      "id": "VainHandsomeChinchillaRlyTho-xXFiZ6x0LNrKr54n",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character enters a room with a glowing pool. A woman is already in the pool, and the character talks to her while another character enters and warns him.",
+      "special": null,
+      "payoff": "A woman is in a glowing pool, and the character is told to 'Lock it!'",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798603716
+    },
+    {
+      "id": "SuccessfulRenownedCardSwiftRage-bwT5zfHygE9jNDkG",
+      "ok": false,
+      "score": 4.0,
+      "what": "A character falls off a boat into the water. The player then enters the Photo Studio menu.",
+      "special": null,
+      "payoff": "The character is shown swimming away from the boat.",
+      "why_not": "needs the full video, too weak",
+      "title": "",
+      "at_time": 1798603847
+    },
+    {
+      "id": "RoughSmallGooseFloof-0x91iXhbAI85-ckW",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player is in a helicopter, looking down at a city. They fire a weapon, and the helicopter explodes mid-air.",
+      "special": -13.9,
+      "payoff": "The helicopter explodes in a fiery crash.",
+      "why_not": "viewers have seen this a hundred times (-13.9)",
+      "title": "",
+      "at_time": 1798604092
+    },
+    {
+      "id": "ArborealGoldenAsteriskRitzMitz-lGQINz3sG7NKV5M-",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player drives a pink car down a road while talking about their hacked Reddit account posting sexting content. They continue driving, saying they'll get 'in the future' after a moment of confusion.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798604341
+    },
+    {
+      "id": "SleepyBlitheSquirrelBrainSlug-TT-U24o1ggGF0O7C",
+      "ok": false,
+      "score": 1.0,
+      "what": "A Christian VTuber is speaking directly to the camera in the GTA 6 Photo Studio menu. They are delivering a message about faith, salvation, and God's love, using phrases like 'he rose from the dead' and 'you'll be saved'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798604490
     }
   ]
 }
