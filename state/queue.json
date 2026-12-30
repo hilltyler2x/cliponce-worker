@@ -1,44 +1,5 @@
 [
   {
-    "id": "2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi",
-    "video_id": "2956071729",
-    "source": "https://www.twitch.tv/videos/2956071729",
-    "creator": "ZoReee",
-    "handle": "ZoReee",
-    "start": 9750.05,
-    "end": 9769.3,
-    "kind": "Trick",
-    "score": 583,
-    "why": "Trick: viewers titled it “Scooter Trick Jumps”; said “trick”; 583 views on the viewer clip (0.5 h old)",
-    "reason": {
-      "type": "tip",
-      "kind": "Trick",
-      "proof": "viewers titled it “Scooter Trick Jumps”; said “trick”; 583 views on the viewer clip",
-      "score": 4
-    },
-    "viral": 58,
-    "viral_why": "views +17, payoff +16, speed +15",
-    "caption": "This trick is worth knowing 🧠\nZoReee shows a trick worth remembering\n🎥 Credit: ZoReee (twitch.tv/zoreee)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "This trick is worth knowing",
-    "desc": "ZoReee shows a trick worth remembering",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-19",
-    "made_at": 1797713599,
-    "fresh": true,
-    "hook": "REMEMBER THIS",
-    "posted": {
-      "threads": "threads post 18371702728247349",
-      "facebook": "https://www.facebook.com/reel/2494999904630646",
-      "instagram": "instagram media 17904200448611401"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-19/2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi.mp4",
-    "sha1": "5b19ff62f87618eed748a349ccdaebe6ae97b84a",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-20_tw_caseoh__PhilanthropicCallous_630ea7",
     "video_id": "2962715366",
     "source": "https://www.twitch.tv/videos/2962715366",
@@ -9995,5 +9956,40 @@
     "namehook": true,
     "face_checked": true,
     "held": true
+  },
+  {
+    "id": "2026-12-30_tw_Nixstah_GleamingObeseYogurtD",
+    "video_id": "2970998845",
+    "source": "https://www.twitch.tv/videos/2970998845",
+    "creator": "Nixstah",
+    "handle": "Nixstah",
+    "start": 2035.6,
+    "end": 2049.1,
+    "kind": "Highlight",
+    "score": 221,
+    "why": "The white car remains undamaged after the Bugatti hits it. (8.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "The player drives a blue Bugatti through a parking lot. They then drive into a white car, but the white car doesn't get damaged.",
+      "score": 8.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "special_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "The Bugatti hits a car but it doesn't get damaged\nMost expensive tank of gas ever\n🎥 Credit: Nixstah (twitch.tv/nixstah)\n#GTA6 #GTAVI #Gaming",
+    "title": "The Bugatti hits a car but it doesn't get damaged",
+    "desc": "Most expensive tank of gas ever",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-30",
+    "made_at": 1798602582,
+    "fresh": true,
+    "hook": "BUGATTI HITS CAR, NO DAMAGE",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_Nixstah_GleamingObeseYogurtD_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_Nixstah_GleamingObeseYogurtD_out.mp4"
   }
 ]
