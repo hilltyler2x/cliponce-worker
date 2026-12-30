@@ -1,94 +1,6 @@
 {
   "moments": [
     {
-      "id": "2026-12-28_pc_More-Shadyy_29f8051719",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character walks toward a mansion with gates. The video shows a map of Lake Talaluku with guarded resorts. It then shows a cabin and a hidden room inside it.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798469854
-    },
-    {
-      "id": "InquisitiveStrangeWaspCharlieBitMe-XNTCYB0ClkdUIrkk",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character sets a gas can on fire and then gets blown up by an explosion. The streamer reacts with shock.",
-      "special": -7.4,
-      "payoff": "The character is blown up and the screen turns red with 'wasted'.",
-      "why_not": "viewers have seen this a hundred times (-7.4)",
-      "title": "",
-      "at_time": 1798470407
-    },
-    {
-      "id": "2026-12-28_pc_ollms_25581c6215",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character walks toward a vault, then the video cuts to a lobby where he approaches a woman. The streamer explains he's about to show a 'money duplication glitch' involving Lucia.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798470788
-    },
-    {
-      "id": "2026-12-28_pc_Fun-With-Guru_ac3e19119f",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character asks if you'd try something, then jokingly suggests 'Linda' as a suspect. The player then calls a tip line and pretends to know the person involved.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798471059
-    },
-    {
-      "id": "StupidRespectfulClamMcaT-NZYh6IiyE2cRyopb",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter down a city street, passing cars and buses. They then crash into a car, causing their character to be killed.",
-      "special": -15.5,
-      "payoff": "The player's character is killed and the screen turns red with the word 'wasted'.",
-      "why_not": "viewers have seen this a hundred times (-15.5)",
-      "title": "",
-      "at_time": 1798471477
-    },
-    {
-      "id": "GracefulSmokyElephantRaccAttack-cM4V9Fx7b4p19CUt",
-      "ok": false,
-      "score": 8.5,
-      "what": "A streamer is talking about not showering and needing to poop. She then suddenly announces she pooped her pants.",
-      "special": null,
-      "payoff": "The streamer announces she pooped her pants.",
-      "why_not": "nudity or sexual, too dark to follow",
-      "title": "",
-      "at_time": 1798471725
-    },
-    {
-      "id": "LovelyFlaccidNarwhalSoBayed-xspiE3AugJxHXwo3",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer plays a tactical shooter, using a shield to block shots and then switching to a scoped rifle. He shoots an enemy, who then unexpectedly floats in the air.",
-      "special": null,
-      "payoff": "The enemy player suddenly floats in the air after being shot.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798474101
-    },
-    {
-      "id": "HeartlessAliveJellyfishKappaWealth-GFMO2DH05tQNtjsL",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer chops a tree with a mega-super axe, but the tree flies into the air and crashes into a nearby house. The streamer panics, realizing they've destroyed property and are now in danger from the angry forester.",
-      "special": null,
-      "payoff": "The tree crashes into the house, destroying it.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798474787
-    },
-    {
       "id": "TenaciousDeadParrotWOOP-4uDBsgHbK5mr-30S",
       "ok": false,
       "score": 8.5,
@@ -3290,6 +3202,17 @@
       "at_time": 1798632377
     },
     {
+      "id": "MildBelovedTrollPrimeMe-vMV1L7GjF7bgoIwL",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is in a white room, talking to himself and reacting to the idea of being alone. He tries to climb a wall, falls, and then dramatically exclaims he's 'trippin' while making a sound he doesn't recognize.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798632485
+    },
+    {
       "id": "SolidAthleticJackalPanicVis-xq-E05_5DbW8wPDl",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3222,83 @@
       "why_not": "no payoff, ordinary play, too dark to follow, too weak",
       "title": "",
       "at_time": 1798632532
+    },
+    {
+      "id": "SucculentSeductiveCoyoteDatBoi-XVOt2ZH8x2SexG0Q",
+      "ok": true,
+      "score": 8.5,
+      "what": "A man is shown on a small screen mounted on a wall. He is talking and then suddenly starts laughing hysterically while looking up at the screen.",
+      "special": null,
+      "payoff": "The man laughs hysterically after seeing himself on the small screen.",
+      "why_not": "",
+      "title": "He laughs hysterically after seeing his own face on the screen",
+      "at_time": 1798633086
+    },
+    {
+      "id": "BrainyPoisedWebDAESuppy-AcoTSKgZijUPh8q2",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is DMing a popular YouTuber named Jason Smith-Nijjda on Discord. He sends a message asking if the YouTuber would be down to do a stream with him, then sends a follow-up message saying 'I'm shooting my shot for the stars, bro.'",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798633418
+    },
+    {
+      "id": "SaltyBloodyQueleaOMGScoots-ZwOpc4fTWEIsUcc3",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a chat room with a black screen, reacting to messages from viewers. He talks about a bet with a viewer named Cooper Flag and announces they are locked in to play golf together in 2027.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798633622
+    },
+    {
+      "id": "SpineyFaintDolphinNotLikeThis-0HGShMuez40MPDBj",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is talking to Drake in a DM, thanking him for saving his life and mentioning he's down $50,000. He then suggests doing a gambling stream with Drake.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798633843
+    },
+    {
+      "id": "FaintTenaciousGoblinCharlietheUnicorn-ad4Ilabs3pzuaZ9h",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is on a golf stream, talking to his community. He says he'll do a golf stream and that his community would love it.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798634035
+    },
+    {
+      "id": "PrettiestYummyBottleStrawBeary-OtERuxUK_g9w3Ead",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer plays a slot machine game, spinning reels and hitting multiple winning combinations with large payouts. He reacts with excitement and shouts as the wins accumulate.",
+      "special": null,
+      "payoff": "The screen flashes 'EPIC WIN' with a massive payout of 1,751.04 XRC.",
+      "why_not": "",
+      "title": "He tries to jump the gap, and the slot machine pays out a massive win",
+      "at_time": 1798634871
+    },
+    {
+      "id": "RenownedPricklyCobblerFutureMan-gvLJDUSmFL3NJNBh",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer plays a chess game, making a series of moves that he claims are a 'confusing' and 'jinxy' opening. He dramatically reacts with a huge scream when he makes a move that he says 'gives all of our pieces loofed'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798635202
     }
   ]
 }
