@@ -9833,9 +9833,12 @@
     "made_at": 1798698405,
     "fresh": true,
     "hook": "HE PUNCHES THE ALLIGATOR",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18447119296176236"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-31/2026-12-31_tw_kyootbot_CallousEagerChinchil_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-31/2026-12-31_tw_kyootbot_CallousEagerChinchil_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-31/2026-12-31_tw_kyootbot_CallousEagerChinchil_out.mp4",
+    "sha1": "03f740a69e21808cf8d84f904e7908f70e868e08"
   },
   {
     "id": "2026-12-21_tw_caseoh__v2940013635_4303_630ea7",
