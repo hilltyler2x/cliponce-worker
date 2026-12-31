@@ -1,127 +1,6 @@
 {
   "moments": [
     {
-      "id": "FrailLuckyWalrusTheTarFu-yorh6WNjBAKDi3Dz",
-      "ok": true,
-      "score": 9.0,
-      "what": "The player opens a van door, revealing a tiger inside. The tiger runs out and attacks the player's vehicle, knocking them down and eventually killing them.",
-      "special": 4.1,
-      "payoff": "The tiger attacks and kills the player, ending with a 'wasted' screen.",
-      "why_not": "",
-      "title": "A tiger ran out of a van and killed the player",
-      "at_time": 1798557818
-    },
-    {
-      "id": "HorribleBloodyChimpanzeeSoBayed-VGhdJOxsIp_AmyTi",
-      "ok": true,
-      "score": 7.5,
-      "what": "The player rides a scooter near cows, then gets knocked down by one. They get up, climb a fence, and ride away.",
-      "special": 5.0,
-      "payoff": "The player gets knocked down by a cow.",
-      "why_not": "",
-      "title": "The player gets knocked down by a cow",
-      "at_time": 1798558577
-    },
-    {
-      "id": "2026-12-29_pc_Obese-Giraffe_373853933c",
-      "ok": false,
-      "score": 1.5,
-      "what": "A man stands on a sidewalk talking about a glitch he found in GTA 6. He explains he spent time figuring it out and that it's difficult to trigger.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798559230
-    },
-    {
-      "id": "2026-12-29_pc_Khrazegaming_fc98be96b5",
-      "ok": false,
-      "score": 7.5,
-      "what": "A player enters a jewelry store, finds a safe code in a back office, and uses a whistle to isolate a guard.",
-      "special": null,
-      "payoff": "The player uses a whistle to isolate a guard, allowing them to break into a secure area.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798559617
-    },
-    {
-      "id": "2026-12-29_pc_T5G_c0a4a06390",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player dives underwater to explore a sunken city. They discover a mysterious, unopened entrance that no one has figured out how to access.",
-      "special": 0.2,
-      "payoff": "A mysterious, unopened entrance in a sunken city that no one has figured out how to open.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798560781
-    },
-    {
-      "id": "BelovedNiceWaterStoneLightning-JCCW04C7MLwd6obB",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character runs across a rainy street, grabs a scooter, and rides it up onto a building's roof. He then rides across the roof and lands on a lower level.",
-      "special": 8.4,
-      "payoff": "The character rides a scooter up onto a building's roof and lands on a lower level.",
-      "why_not": "",
-      "title": "He rides a scooter up onto a building's roof and lands on a lower level",
-      "at_time": 1798561637
-    },
-    {
-      "id": "RudeBusyAnacondaKappaClaus-bjLLOiEi8Sxi6ZUE",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player character shoots at enemies in a dark, foggy area. The player then opens the game menu, showing they failed the mission.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798561990
-    },
-    {
-      "id": "ExquisiteRefinedSalamanderBIRB-GFxYTY6XIj8cG7ov",
-      "ok": false,
-      "score": 4.0,
-      "what": "CaseOh opens his fridge, pulls out a container of chicken-flavored protein powder, then a box of protein waffles, and finally a bag of Beyond Meat steak. He reacts with surprise and amusement to each item.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798562094
-    },
-    {
-      "id": "VivaciousTriangularRadicchioPeteZarollTie-pxEAswHUc-36Fq_5",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer lies motionless on the floor, eyes closed, as text overlays appear describing emotional phrases like 'fear', 'tears', and 'heart into two'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798562279
-    },
-    {
-      "id": "FragileRepleteYamM4xHeh-exfswjWlDPu4tqX7",
-      "ok": false,
-      "score": 1.5,
-      "what": "CaseOh holds up a bag of beef steak and then a box of crispy quesadillas, looking at them and talking to the camera.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798562287
-    },
-    {
-      "id": "CaringRoundHornetNotATK-SHAEp2nAJ7BCYj8v",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character enters a modern bathroom and turns on the shower. She stands under the water, scrubbing her back while wearing only a purple thong.",
-      "special": null,
-      "payoff": "The character is shown naked under the shower, scrubbing her back.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798562309
-    },
-    {
       "id": "FairAliveLobsterVoteNay-vVzoJZFWQ4Q6xVKf",
       "ok": false,
       "score": 5.5,
@@ -3299,6 +3178,127 @@
       "why_not": "",
       "title": "The truck stops just in time to avoid hitting a van",
       "at_time": 1798672984
+    },
+    {
+      "id": "OddRacyAlmondUnSane-ZHRY7ri8RCkNme9q",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character walks up to a man on a highway, shoots him, and then walks away. The man falls dead on the road.",
+      "special": -15.1,
+      "payoff": "A man is shot and killed on a highway, then the shooter walks away.",
+      "why_not": "viewers have seen this a hundred times (-15.1)",
+      "title": "",
+      "at_time": 1798676199
+    },
+    {
+      "id": "SilkySpinelessCroquetteDancingBanana-NUd-A6VzHCDUHf7m",
+      "ok": false,
+      "score": 7.5,
+      "what": "The player shoots a person through a doorway. The player then runs outside, shoots another person, and drives away in a blue convertible.",
+      "special": null,
+      "payoff": "The player drives away in a blue convertible with a large metal beam stuck on the roof.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798676790
+    },
+    {
+      "id": "SuccessfulOddCheddarHumbleLife-b6XMKuXs7wwBDehW",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer reacts to viewer comments, laughing and correcting a mispronunciation of 'Ligma' as 'Lingma'. She then thanks viewers for their gifts and mentions it's 'currently New Easy'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798677110
+    },
+    {
+      "id": "QuaintLitigiousDelicataBIRB-gOdbg54SPwT_pqAw",
+      "ok": false,
+      "score": 0.0,
+      "what": "A woman at a bar asks for a drink. She thanks the player after getting it.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798677347
+    },
+    {
+      "id": "ArtsyCrackyShrewPoooound-GQB4t1RnUvFPrIk2",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character throws a heavy object at a wooden structure. The object bounces off and explodes, killing the character.",
+      "special": -9.4,
+      "payoff": "The character is killed by an explosion after throwing an object.",
+      "why_not": "viewers have seen this a hundred times (-9.4)",
+      "title": "",
+      "at_time": 1798677935
+    },
+    {
+      "id": "SpineyWealthyUdonTinyFace-ap0Y27V4KfOg5Zzf",
+      "ok": false,
+      "score": 0.0,
+      "what": "A man stands by a pool while another person walks away. The camera pans to show a construction site with heavy machinery.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798678258
+    },
+    {
+      "id": "DifferentExpensiveOrangePicoMause-_jTH2WOaOZMbfl0-",
+      "ok": false,
+      "score": 2.5,
+      "what": "The player is driving a small airport tug truck and attempts to hook up a large cargo container to it. The driver struggles to maneuver and connect the two vehicles, with dialogue expressing frustration and disbelief.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798678594
+    },
+    {
+      "id": "SmilingCrunchyPassionfruitHumbleLife-P0TSASKYDxRSdChP",
+      "ok": false,
+      "score": 7.5,
+      "what": "A player is in a car, shooting at a police car that is driving toward them. The player's car continues to move forward as the police car approaches. The player then shoots at the police car, causing it to crash into a barrier.",
+      "special": -11.5,
+      "payoff": "The police car crashes into a barrier after being shot at by the player.",
+      "why_not": "viewers have seen this a hundred times (-11.5)",
+      "title": "",
+      "at_time": 1798679248
+    },
+    {
+      "id": "AbrasiveSwissPicklesMrDestructoid-JLjYN_AnH8Jx4tAH",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player drives a red monster truck toward an intersection. The truck stops at a red light, waiting for it to turn green.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798679554
+    },
+    {
+      "id": "TameCarefulFlamingoBlargNaut-g3DESP1XMcs7qx17",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character walks down a hallway and enters a room. He then uses a 'FRESHEN UP' interaction on a sink, which causes him to get a drink.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798679916
+    },
+    {
+      "id": "FunnySuccessfulCoffeeEagleEye-ZjO4AOMD5sUYnZnF",
+      "ok": false,
+      "score": 5.5,
+      "what": "A woman in a black top grabs and pushes another woman down. The woman in the white top gets up and starts arguing with the man who pushed her.",
+      "special": null,
+      "payoff": "A woman in a black top grabs and pushes another woman down.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798680220
     }
   ]
 }
