@@ -1,182 +1,6 @@
 {
   "moments": [
     {
-      "id": "ArbitraryTangentialTurnipMrDestructoid-s-7HibisxSABYKD4",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is lying in bed, covered by a white blanket, and repeatedly says 'eat eat eat'. He then raises his arms and holds his head as if in distress or frustration.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798583167
-    },
-    {
-      "id": "ReliableThankfulGoldfishRalpherZ-vCu5UFfR7xF1QcLm",
-      "ok": false,
-      "score": 0.0,
-      "what": "The player is driving down a street, passing cars and pedestrians. A man in a white shirt walks across the road ahead.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798583466
-    },
-    {
-      "id": "RepleteDrabPelicanAsianGlow-RFrsFiZvsi5ltzYU",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer plays a chess game and makes a move that his opponent responds to with extreme confusion and disbelief. The streamer then reacts with shock and disbelief at his own move.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798583497
-    },
-    {
-      "id": "BraveAssiduousTapirNotATK-k-ZovuNvyBDf9vqt",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is talking about his experiences with gaming and school, mentioning being bullied in high school. He gestures with his hands while speaking.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798583815
-    },
-    {
-      "id": "ExpensiveThoughtfulSalamanderJebaited-cWA3Pm0Zq9cil6vQ",
-      "ok": false,
-      "score": 2.5,
-      "what": "Kai Cenat is leaning over a desk, talking to a man in a suit who is writing something down. Kai is yelling and gesturing while the man in the suit looks up and writes.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798584136
-    },
-    {
-      "id": "AbrasiveProductiveSandpiperSuperVinlin-8MVOVWqCWCSJ5W22",
-      "ok": true,
-      "score": 8.5,
-      "what": "The player calls a car service from inside a hotel room. The car arrives and drives up to the entrance, then performs a wild, uncontrolled spin and crash into the building's structure.",
-      "special": -0.7,
-      "payoff": "The car crashes into the building's structure after a wild spin.",
-      "why_not": "",
-      "title": "The car spins wildly and crashes into the building's structure",
-      "at_time": 1798584366
-    },
-    {
-      "id": "BadInexpensiveTrayKreygasm-gXBv_WfdOYSkj4Oa",
-      "ok": false,
-      "score": 5.5,
-      "what": "The player walks into a garage, finds a car, and shoots it. They then enter a building, find a man, and rob him.",
-      "special": null,
-      "payoff": "The player successfully robs a man after shooting up a car.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798584884
-    },
-    {
-      "id": "ExquisiteSpeedySwanDendiFace-VUzSreCS3-ZBMNE0",
-      "ok": true,
-      "score": 8.5,
-      "what": "Kai Cenat is in a jewelry store looking at a necklace. A salesperson shows him a very expensive, heavily jeweled necklace. Kai reacts with shock and awe, calling it 'real' and exclaiming 'Holy crap'.",
-      "special": null,
-      "payoff": "Kai Cenat's shocked reaction to the expensive, heavily jeweled necklace.",
-      "why_not": "",
-      "title": "Kai Cenat is stunned by a flashy necklace",
-      "at_time": 1798584994
-    },
-    {
-      "id": "PhilanthropicOnerousMageFrankerZ-Zik2fQVk-e9fh2OO",
-      "ok": false,
-      "score": 2.5,
-      "what": "Frankie announces a 'special guest' at the club. The crowd, including a woman in a pink dress, reacts with excitement as the music plays.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798585172
-    },
-    {
-      "id": "PlainRacyCattleSoonerLater-IwKpH_EydnnQqx8A",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player is fighting a large man in a garage. The player then drives a car out of the garage and is chased by a helicopter. The player crashes the car into a wall, causing an explosion and the player's death.",
-      "special": -17.3,
-      "payoff": "The player crashes the car into a wall, causing an explosion and the player's death.",
-      "why_not": "viewers have seen this a hundred times (-17.3)",
-      "title": "",
-      "at_time": 1798585795
-    },
-    {
-      "id": "CarelessHomelyGoosePartyTime-o7tdzLxOWYQt6NYN",
-      "ok": false,
-      "score": 2.0,
-      "what": "A player character applies sunscreen to a woman in a bikini while she lies on a lounge chair. The player character talks to her and adjusts his position to get a better angle.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798586246
-    },
-    {
-      "id": "TemperedReliableMinkYouDontSay-6-GxXhoe4diZd0HB",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character is in a shower, washing their hair. They are completely nude.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798589043
-    },
-    {
-      "id": "BumblingEmpathicDragonfruitPartyTime-zWJZQYCg_KNmAkqs",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player drives a white sports car on a highway. The car crashes into a ditch and flips over, ending up submerged in a river.",
-      "special": -9.8,
-      "payoff": "The white car flips into the air and lands upside down in a river.",
-      "why_not": "viewers have seen this a hundred times (-9.8)",
-      "title": "",
-      "at_time": 1798589292
-    },
-    {
-      "id": "IcyGentleSeahorseOhMyDog-PXv6TNOCrW6XXYSG",
-      "ok": false,
-      "score": 8.5,
-      "what": "A man gets into a yellow truck that is already flipped upside down. He drives it off a bridge, causing it to crash and roll over completely.",
-      "special": null,
-      "payoff": "The truck crashes and rolls over completely after being driven off a bridge.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798589558
-    },
-    {
-      "id": "BigMuddyDurianCorgiDerp-lK_nTZOQflcyAF1J",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character runs up a hill, talks about jumping with a parachute, and then falls to their death. The screen turns red and shows 'wasted'.",
-      "special": -7.0,
-      "payoff": "The character dies after attempting to jump with a parachute.",
-      "why_not": "viewers have seen this a hundred times (-7.0)",
-      "title": "",
-      "at_time": 1798589801
-    },
-    {
-      "id": "HeadstrongHappyWallabyDogFace-FwtykDD2QYA4xdLO",
-      "ok": false,
-      "score": 1.0,
-      "what": "The player drives a pink car on a highway, following a red car. The streamer comments on the heat and compares it to 'like saying not to like'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798589945
-    },
-    {
       "id": "PleasantBloodyDragonflyBlargNaut-BmEX9RjBZLG3QuDj",
       "ok": false,
       "score": 0.0,
@@ -3235,6 +3059,17 @@
       "at_time": 1798700096
     },
     {
+      "id": "RacyBigHorseradishCharlietheUnicorn-qwyLjqBhA_hgh8l6",
+      "ok": false,
+      "score": 4.0,
+      "what": "A man and a woman are walking at night. The woman drops her hat, and the man picks it up and puts it on.",
+      "special": null,
+      "payoff": "The man puts on the hat he just picked up.",
+      "why_not": "too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798700871
+    },
+    {
       "id": "InventiveArborealBibimbapKreygasm-1jbiORzN9wd82Ciw",
       "ok": false,
       "score": 2.5,
@@ -3244,6 +3079,17 @@
       "why_not": "no payoff, only talked about, needs the full video, too weak",
       "title": "",
       "at_time": 1798700933
+    },
+    {
+      "id": "TrappedSavoryVanillaPermaSmug-Cj6sjqY1QaqO4pn0",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a car at night on a highway. The car hits a barrier and flips over, crashing into another vehicle.",
+      "special": null,
+      "payoff": "The car flips over and crashes into another vehicle.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798701029
     },
     {
       "id": "ToughFragilePlumHeyGuys-0eh-BSrIPE5m7o9D",
@@ -3257,6 +3103,17 @@
       "at_time": 1798701124
     },
     {
+      "id": "ToughRefinedStarDatBoi-CNa318lIfP_xcwsP",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character shoots at a heavy door, causing sparks and damage. They then enter a vault filled with stacks of cash.",
+      "special": -8.6,
+      "payoff": "The character breaks through the door and enters the vault to grab the money.",
+      "why_not": "viewers have seen this a hundred times (-8.6)",
+      "title": "",
+      "at_time": 1798701258
+    },
+    {
       "id": "CoySassyPidgeonKappa-f_VNttPHmdOG9Z6_",
       "ok": false,
       "score": 1.5,
@@ -3266,6 +3123,17 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798701350
+    },
+    {
+      "id": "BrightDreamyCrocodileWoofer-CQFpwoxTEWiAdnvh",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a car down a dirt road, stops to get out, and then gets back in. After driving away, the car flips over and lands on its roof.",
+      "special": -6.3,
+      "payoff": "The car flips over and lands on its roof.",
+      "why_not": "viewers have seen this a hundred times (-6.3)",
+      "title": "",
+      "at_time": 1798701533
     },
     {
       "id": "ShortCrackyPoxFunRun-u_JNt782ly4XAYh3",
@@ -3279,6 +3147,17 @@
       "at_time": 1798701580
     },
     {
+      "id": "OptimisticFurryFlyM4xHeh-N8LlEpq3vHgwGf9S",
+      "ok": false,
+      "score": 1.0,
+      "what": "A woman asks if her mother is okay after a man with a bloody arm enters. The woman then tells the man he can take the house, and later says she knew it was the perfect house for him.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798701704
+    },
+    {
       "id": "AmusedTallTofuM4xHeh-8aH2RdjuArAQwjCp",
       "ok": false,
       "score": 1.5,
@@ -3290,6 +3169,28 @@
       "at_time": 1798701773
     },
     {
+      "id": "AttractiveTameSageCurseLit-gunkuoNvM7MEvTt_",
+      "ok": false,
+      "score": 2.5,
+      "what": "A streamer excitedly shows off a new vintage Nike sweater he just unlocked in-game. He gestures and talks about how cool it is.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798701820
+    },
+    {
+      "id": "HappyAdventurousGnatBCouch-ovkhFZOFTfOfJOJh",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a quad bike across a wooden bridge. The bike hits a bump and flips over, throwing the rider into the water.",
+      "special": null,
+      "payoff": "The rider is thrown into the water after the quad bike flips over on the bridge.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798701956
+    },
+    {
       "id": "SassyRudeSwordCclamChamp-pVh1dwpgD60Cnjqe",
       "ok": true,
       "score": 8.5,
@@ -3299,6 +3200,105 @@
       "why_not": "",
       "title": "Santa appears behind CaseOh in the room",
       "at_time": 1798701996
+    },
+    {
+      "id": "EnticingCredulousLardMingLee-sjyiDNRCdTW5ftHR",
+      "ok": false,
+      "score": 2.5,
+      "what": "A character spreads lotion on another character's back while they lie on a bench. The character applying lotion then moves to the front of the other person.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798702118
+    },
+    {
+      "id": "HealthyIronicWhaleKAPOW-zUQ_i5UawfrxNLiL",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player rides a scooter at night, performs a stunt jump over a fence, and then gets a DastyCoin reward. They check their phone to see the coin's value and percentage gain.",
+      "special": null,
+      "payoff": "The player gets a DastyCoin reward after performing a stunt jump.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798702265
+    },
+    {
+      "id": "BumblingHealthyAlpacaDendiFace-HdXsiw7RtEFGCktZ",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player rides a scooter on a highway and crashes into a concrete barrier. The character dies and the screen shows 'wasted'.",
+      "special": -15.2,
+      "payoff": "The player crashes and dies after riding a scooter on a highway.",
+      "why_not": "viewers have seen this a hundred times (-15.2)",
+      "title": "",
+      "at_time": 1798702510
+    },
+    {
+      "id": "AlluringHonestOkapiUnSane-1FeCrOOxErz3HqAL",
+      "ok": false,
+      "score": 6.0,
+      "what": "The player looks at their phone, opens the photo gallery, and zooms in on a selfie of a shirtless man. The man in the photo has a serious expression.",
+      "special": null,
+      "payoff": "A shirtless man in a selfie, looking serious.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798702620
+    },
+    {
+      "id": "EnchantingProductiveLaptopJKanStyle-XV65ToalxKTDcIrp",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a pink car on a highway. A black car crashes into the guardrail and flips over.",
+      "special": -9.2,
+      "payoff": "A black car flips over and crashes into the guardrail.",
+      "why_not": "viewers have seen this a hundred times (-9.2)",
+      "title": "",
+      "at_time": 1798702849
+    },
+    {
+      "id": "FilthySquareLasagnaSaltBae-NrqFV3TAlY7fGyQE",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player rides a scooter down a street and crashes into a building, killing the character.",
+      "special": -11.9,
+      "payoff": "The character is killed and the screen turns red with 'wasted'.",
+      "why_not": "viewers have seen this a hundred times (-11.9)",
+      "title": "",
+      "at_time": 1798703084
+    },
+    {
+      "id": "OpenPoliteCrabMVGame-AkEIzF9v2nC3aRo7",
+      "ok": false,
+      "score": 2.5,
+      "what": "The player and a companion are in a recording studio watching a band perform. The band members start talking about explicit song lyrics, with one member suggesting a particularly crude line.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798703239
+    },
+    {
+      "id": "BlightedBrainyTitanMrDestructoid-KWuY-eoG1_6Hvj6G",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player character finds a woman with babies near a snake nest. The player then discovers a large, coiled snake in the nest.",
+      "special": null,
+      "payoff": "A large, coiled snake in a nest, revealed after finding a woman with babies.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798703404
+    },
+    {
+      "id": "EnticingIntelligentGrasshopperOptimizePrime-vTWPdaS2O9TrU2T0",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character in a suit stands in front of an elevator, raising his hands as if surrendering. Another character approaches and shoots him, causing him to fall backward. The shooter then turns and walks away.",
+      "special": -11.9,
+      "payoff": "The man in the suit falls backward after being shot.",
+      "why_not": "viewers have seen this a hundred times (-11.9)",
+      "title": "",
+      "at_time": 1798703641
     }
   ]
 }
