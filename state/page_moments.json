@@ -1,83 +1,6 @@
 {
   "moments": [
     {
-      "id": "AbstemiousAdorablePlumageKappaRoss-rt8puvaAhsEoKvqG",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is playing chess online and makes a move that puts his opponent's king in check. He then says he's never lost in these scenarios.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798641530
-    },
-    {
-      "id": "SteamyAcceptableClamCharlieBitMe-_EUuxVI65DA8yfB1",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a car on a highway and intentionally crashes into a ramp, launching into the air. After landing, they drive to a construction site and prepare to set up a dangerous stunt.",
-      "special": -7.8,
-      "payoff": "The car launches into the air after hitting a ramp, then crashes down.",
-      "why_not": "viewers have seen this a hundred times (-7.8)",
-      "title": "",
-      "at_time": 1798641627
-    },
-    {
-      "id": "BlueCarelessCoyoteOMGScoots-3SRK8-pSJsX88lEe",
-      "ok": false,
-      "score": 0.0,
-      "what": "Three people are walking through a resort pool area. One man says he just got hit up, and another woman says they have a lot going on.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798641776
-    },
-    {
-      "id": "BelovedDiligentJackalHassanChop-Todi6x7mGCljMKnV",
-      "ok": false,
-      "score": 8.0,
-      "what": "A player drives a truck and crashes into a pedestrian, knocking them down. The player then gets out and talks to the fallen person while two other naked NPCs approach and react.",
-      "special": null,
-      "payoff": "The player accidentally kills a pedestrian by crashing into them, then tries to apologize while two naked NPCs react.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798641953
-    },
-    {
-      "id": "SparklyOriginalGerbilDeIlluminati-e8yFyUiyM4Qhjvu8",
-      "ok": true,
-      "score": 7.0,
-      "what": "A woman delivers a package and takes a photo. She then chases a man who runs away, tackles him, and picks up the package.",
-      "special": 6.0,
-      "payoff": "The woman tackles the man and picks up the package.",
-      "why_not": "",
-      "title": "She chases a man, tackles him, and grabs the package",
-      "at_time": 1798642330
-    },
-    {
-      "id": "TangentialFilthyClipsdadLitty-DRJqjlrMPWWb89lR",
-      "ok": false,
-      "score": 6.5,
-      "what": "A player takes a putt on a mini-golf course. After the ball rolls, the camera follows it to reveal multiple holes and a frog statue.",
-      "special": null,
-      "payoff": "The ball rolls into a hole that wasn't visible, and the player reacts with confusion.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798642622
-    },
-    {
-      "id": "ThoughtfulFragileLorisPanicBasket-yeAVAmp8azSO3K6Q",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character is in a shower with a woman. They embrace and kiss passionately. The scene cuts to them in bed together, then to the character getting dressed.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, needs the full video, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798642756
-    },
-    {
       "id": "ShortAliveLapwingHassaanChop-U8nT0BWqstPZJf-b",
       "ok": false,
       "score": 0.0,
@@ -3257,6 +3180,17 @@
       "at_time": 1798750608
     },
     {
+      "id": "KawaiiPrettiestKiwiWholeWheat-oiySyWwfAr3kiUie",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is struggling to put a mattress cover on a bed frame in a small white room. He is visibly frustrated as he tries to maneuver the large, heavy cover.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798751457
+    },
+    {
       "id": "EphemeralSingleSaladBigBrother-ysvwaCVtQ-eMWwpc",
       "ok": false,
       "score": 8.5,
@@ -3266,6 +3200,17 @@
       "why_not": "no true title",
       "title": "",
       "at_time": 1798751559
+    },
+    {
+      "id": "FuriousCrepuscularParrotStinkyCheese-mZRED-xQpjllhNDh",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer sits on the floor holding a toilet paper roll, talking to chat about how no one is watching him. He then hides under a blanket after saying he has no clue what's happening.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798751675
     },
     {
       "id": "DullShinyDolphinFunRun-madvUMnrmlBlJ5S0",
@@ -3279,6 +3224,17 @@
       "at_time": 1798751725
     },
     {
+      "id": "CheerfulAmorphousGooseWow-va9szdgi0D5GGlP0",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is sitting on the floor, holding a small cup and a spoon, looking down at it. He then looks up and says 'Your death is next Donatello the deodorant'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798751853
+    },
+    {
       "id": "OutstandingFineCrabsHeyGuys-W3qMXXnkFWUZXsSZ",
       "ok": false,
       "score": 8.5,
@@ -3290,6 +3246,17 @@
       "at_time": 1798752018
     },
     {
+      "id": "JoyousRoughCarrotGrammarKing-UBMbPJh6nFxqPUBj",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is reacting with exaggerated shock and excitement to something he heard in chat. He repeatedly shouts 'Brenard!' and makes dramatic hand gestures while talking about being a 'grandmaster'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798752098
+    },
+    {
       "id": "NimbleCulturedSeahorseRickroll-s1PXFCwVH-fh5EmY",
       "ok": false,
       "score": 8.5,
@@ -3299,6 +3266,39 @@
       "why_not": "viewers have seen this a hundred times (-13.9)",
       "title": "",
       "at_time": 1798752313
+    },
+    {
+      "id": "SoftDeadCaterpillarCmonBruh-o-tLs-GRtUY0mekM",
+      "ok": true,
+      "score": 8.5,
+      "what": "Kai Cenat holds up a fake S.H.I.E.L.D. agent ID card. He laughs and reacts excitedly as he shows it to the camera.",
+      "special": null,
+      "payoff": "He reveals his fake S.H.I.E.L.D. agent ID card with his name and agency number.",
+      "why_not": "",
+      "title": "Kai Cenat reveals his fake S.H.I.E.L.D. agent ID",
+      "at_time": 1798752769
+    },
+    {
+      "id": "AverageFilthyCroquetteTBTacoLeft-0bCy_pVy6K1RssnO",
+      "ok": false,
+      "score": 5.5,
+      "what": "The streamer plays chess and makes a move that results in checkmate. He reacts with surprise and then cheers after the game ends.",
+      "special": null,
+      "payoff": "The streamer's face shows surprise and then joy as the game ends with a checkmate.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798753103
+    },
+    {
+      "id": "TastyExcitedGoatSmoocherZ-NzXsfEhfRVi1qaq0",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer makes a move in a chess game, then realizes he misclicked and accidentally moved his own king into checkmate. He reacts with shock and disbelief.",
+      "special": null,
+      "payoff": "The streamer's face shows extreme shock and disbelief after accidentally checkmating his own king.",
+      "why_not": "",
+      "title": "He accidentally checkmates his own king",
+      "at_time": 1798753677
     }
   ]
 }
