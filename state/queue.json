@@ -1,41 +1,5 @@
 [
   {
-    "id": "2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7",
-    "video_id": "2962715366",
-    "source": "https://www.twitch.tv/videos/2962715366",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 13486.0,
-    "end": 13501.0,
-    "kind": "Jump scare",
-    "score": 17,
-    "why": "Held: no payoff, ordinary play, too dark to follow, too weak",
-    "reason": {
-      "type": "scare",
-      "kind": "Jump scare",
-      "proof": "viewers titled it “Melissa's scary self scaring caseoh”; 17 views on the viewer clip",
-      "score": 1
-    },
-    "viral": 23,
-    "viral_why": "viewer title +10, views +8, payoff +4",
-    "caption": "Nobody expected that 😱\nSomething catches CaseOh completely off guard\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#MELISA #Twitch #Gaming",
-    "title": "Nobody expected that",
-    "desc": "Something catches CaseOh completely off guard",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-21",
-    "made_at": 1797813557,
-    "fresh": true,
-    "hook": "DON'T TURN AROUND",
-    "posted": {},
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "MELISA",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-21/2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7.mp4",
-    "held": true,
-    "remake": false
-  },
-  {
     "id": "2026-12-21_tw_caseoh__v2940013635_4303_630ea7",
     "video_id": "2940013635",
     "source": "https://www.twitch.tv/videos/2940013635",
@@ -8875,7 +8839,7 @@
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_Nixstah_GleamingObeseYogurtD_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_Nixstah_GleamingObeseYogurtD_out.mp4",
     "sha1": "6b09fe8786d0c5ed4d90e17424aec27440f35b71",
-    "held": false
+    "held": true
   },
   {
     "id": "2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi",
@@ -9997,5 +9961,40 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_Lacy_v2966152181_1617_fd5a88.mp4",
     "held": true,
     "remake": false
+  },
+  {
+    "id": "2026-12-31_tw_JazzyGuns_PiliableBelovedScorp",
+    "video_id": "2971679760",
+    "source": "https://www.twitch.tv/jazzyguns/clip/PiliableBelovedScorpionBrainSlug-LLysTtdKsubiTlnR",
+    "creator": "JazzyGuns",
+    "handle": "JazzyGuns",
+    "start": 13.5,
+    "end": 42.0,
+    "kind": "Highlight",
+    "score": 148,
+    "why": "The barber quits after the player gets too close and causes chaos. (7.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "The player is in a barbershop, trying to get a haircut. After a chaotic interaction with the barber, the player ends up on the floor, and the barber quits.",
+      "score": 7.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "special_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "Player’s bump makes barber quit for good\nOne bump, one quit. Barber’s career over\n🎥 Credit: JazzyGuns (twitch.tv/jazzyguns)\n#GTA6 #GTAVI #Gaming",
+    "title": "Player’s bump makes barber quit for good",
+    "desc": "One bump, one quit. Barber’s career over",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2026-12-31",
+    "made_at": 1798697494,
+    "fresh": true,
+    "hook": "PLAYER BUMPS INTO BARBER IN SHOP",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-31/2026-12-31_tw_JazzyGuns_PiliableBelovedScorp_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-31/2026-12-31_tw_JazzyGuns_PiliableBelovedScorp_out.mp4"
   }
 ]
