@@ -1,17 +1,6 @@
 {
   "moments": [
     {
-      "id": "WealthyGracefulChimpanzeeVoHiYo-8J25yQrwzejDyIu5",
-      "ok": false,
-      "score": 0.0,
-      "what": "You drive a golf cart toward a gas station. You get out and walk toward the store.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798621830
-    },
-    {
       "id": "RudeDependableWrenFeelsBadMan-luYT-1VBEaRrP3nJ",
       "ok": false,
       "score": 0.0,
@@ -3299,6 +3288,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798738806
+    },
+    {
+      "id": "IgnorantOnerousRaisinKreygasm-NOQbozPyozPmMytj",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is paused in a game and is adjusting settings. He is wearing headphones and looking at his screen.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798740504
     }
   ]
 }
