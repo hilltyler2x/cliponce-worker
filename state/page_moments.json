@@ -1,138 +1,6 @@
 {
   "moments": [
     {
-      "id": "FaintThirstyMeatloafPunchTrees-c51ubzEEGAYER0Xq",
-      "ok": false,
-      "score": 0.0,
-      "what": "The player is in the Photo Studio menu, looking at a blurry car. Chat messages scroll by, including one that says 'Take it to the gas station by him first' and another that says 'Free 10 seconds your game crash'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798602102
-    },
-    {
-      "id": "AlertRacyBeaverTTours-C32ui6AllVF_K86U",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is in a white room, pretending to be angry at someone off-screen, yelling 'come down' and 'I'm out'. He then laughs and says 'just kidding' while pretending to be upset about going on Twitter.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798602209
-    },
-    {
-      "id": "GleamingObeseYogurtDuDudu-ghF2urDQddfsmbGN",
-      "ok": true,
-      "score": 8.5,
-      "what": "The player drives a blue Bugatti through a parking lot. They then drive into a white car, but the white car doesn't get damaged.",
-      "special": -2.0,
-      "payoff": "The white car remains undamaged after the Bugatti hits it.",
-      "why_not": "",
-      "title": "The Bugatti hits a car but it doesn't get damaged",
-      "at_time": 1798602470
-    },
-    {
-      "id": "VivaciousSpikyBunnyPrimeMe-CDwBzNn2ExXds2eZ",
-      "ok": false,
-      "score": 7.5,
-      "what": "A man is sleeping in a white room on a bed. He suddenly wakes up and starts flailing, then appears to be having a heart attack.",
-      "special": null,
-      "payoff": "The man wakes up and begins flailing dramatically on the bed.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798602503
-    },
-    {
-      "id": "DarlingVibrantRhinocerosMrDestructoid-z7AoUvv8kntOevel",
-      "ok": false,
-      "score": 7.5,
-      "what": "The streamer is hiding under a bed, peeking out as the camera zooms in on his face. He reacts with confusion and disbelief as viewers comment on being watched.",
-      "special": null,
-      "payoff": "The streamer's face fills the screen as he stares directly into the camera, looking bewildered and asking if he's being ",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798602712
-    },
-    {
-      "id": "HedonisticArborealClipsdadJebaited-Fb9mJPEqsic0-Sq6",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a gold car to a gas station and parks it at a pump. The car then suddenly explodes in a fiery crash.",
-      "special": null,
-      "payoff": "The gold car explodes in a fiery crash after being parked at the gas station.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798602861
-    },
-    {
-      "id": "InspiringHeadstrongSrirachaCoolCat-VxQ3gvK9U00vkHWJ",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is lying on his back under a bed, pretending to be asleep. He slowly rolls onto his side and then back, adjusting his position.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798602865
-    },
-    {
-      "id": "CourageousKindSrirachaStrawBeary-HfG1xXR4mPd6ajzk",
-      "ok": false,
-      "score": 0.0,
-      "what": "A woman is sitting on a couch with a dog. She gets up and walks away.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798603003
-    },
-    {
-      "id": "QuaintLovelyWebPlanking-a1xITYbHc0CA9TSI",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer plays a chess game, making a move that he believes is a strong gambit. He reacts with excitement and confidence after the move.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798603023
-    },
-    {
-      "id": "RamshackleShinyFloofAMPEnergyCherry-C_KcSkAUyV2Bt2dj",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter down a road and crashes into a utility box. Another person is found under the box, and a train runs over them, killing them.",
-      "special": -6.7,
-      "payoff": "The player crashes into a utility box, then a train runs over the other person, killing them.",
-      "why_not": "viewers have seen this a hundred times (-6.7)",
-      "title": "",
-      "at_time": 1798603296
-    },
-    {
-      "id": "EnchantingAmazonianPlumagePogChamp-kPR7qhoDDNkaYx2z",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player character walks up to a large tree and gets stuck inside it. After a moment, the character is pulled out and falls to the ground, then gets up and walks away.",
-      "special": null,
-      "payoff": "The character gets stuck inside a tree and is pulled out, then falls to the ground.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798603456
-    },
-    {
-      "id": "AgileConcernedSquirrelOSkomodo-u6DBu1nUND2CmxiT",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character crawls through a dark tunnel while saying 'I love fecal matter'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798603570
-    },
-    {
       "id": "VainHandsomeChinchillaRlyTho-xXFiZ6x0LNrKr54n",
       "ok": false,
       "score": 8.5,
@@ -3279,6 +3147,17 @@
       "at_time": 1798720648
     },
     {
+      "id": "AssiduousAbstruseCatKappaPride-M2mCJH4ifiQKi94Q",
+      "ok": false,
+      "score": 8.5,
+      "what": "A man shows off a heavily customized car with anime-themed paint and glowing underglow lights. He then gets in the car and drives off to a race.",
+      "special": null,
+      "payoff": "The car has a vibrant, detailed anime-style wrap with glowing blue underglow lights.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798720803
+    },
+    {
       "id": "JoyousSourTurnipNotATK-DOy5e5J2lTmClhJ6",
       "ok": false,
       "score": 2.5,
@@ -3290,6 +3169,17 @@
       "at_time": 1798720815
     },
     {
+      "id": "ColorfulInventiveBadgerUncleNox-j8UdwCmQrkrRNYzM",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player shows off a custom anime-themed car with a roll cage. They then drive it down a street, passing cars and buildings.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798721084
+    },
+    {
       "id": "ConfidentKitschyButterKippa-5Ll-CHSm5McB2QEM",
       "ok": true,
       "score": 8.5,
@@ -3299,6 +3189,116 @@
       "why_not": "",
       "title": "He moves his pawn to d4, and the other guy loses it",
       "at_time": 1798721238
+    },
+    {
+      "id": "SmoggySwissManateeAMPEnergy-2gvuLqVoW4ln0gMt",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character sprays a can of paint on a car. The streamer comments on the situation.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798721270
+    },
+    {
+      "id": "CoyPeppyDonutPhilosoraptor-NcOQcv4mMha0sL79",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character is shot in the head, spraying blood. The player then runs around the area with a weapon, looking for more targets.",
+      "special": -16.9,
+      "payoff": "A character is shot in the head, spraying blood.",
+      "why_not": "viewers have seen this a hundred times (-16.9)",
+      "title": "",
+      "at_time": 1798721699
+    },
+    {
+      "id": "LachrymoseYummyKangarooWow-pAYXIyIstmqD_M9S",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player books a ride to a storage facility. They wait at a gas station for the driver, who never arrives. A cow walks into the station and the player is killed by it.",
+      "special": 1.9,
+      "payoff": "The player is killed by a cow.",
+      "why_not": "",
+      "title": "The player is killed by a cow that walks into the gas station",
+      "at_time": 1798722454
+    },
+    {
+      "id": "HungryBlushingTubersDancingBaby-gRJAbde1MdXQjQzT",
+      "ok": false,
+      "score": 5.5,
+      "what": "A streamer is in a photo studio, wearing a plaid bucket hat and posing. She then puts on a Kuromi hoodie and starts dancing, but the camera cuts to a view of her cat sitting on the desk.",
+      "special": null,
+      "payoff": "The streamer puts on a Kuromi hoodie and starts dancing, but the camera cuts to a view of her cat sitting on the desk.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798722839
+    },
+    {
+      "id": "BlushingLachrymoseBoarPermaSmug-VCOvzG1Z8RnHVQ_K",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a car and makes a sharp left turn, causing it to flip over and crash into a building. The player then drives away, and the streamer reacts with surprise and disbelief.",
+      "special": -9.1,
+      "payoff": "The car flips over and crashes into a building.",
+      "why_not": "viewers have seen this a hundred times (-9.1)",
+      "title": "",
+      "at_time": 1798723207
+    },
+    {
+      "id": "BashfulResoluteLobsterPanicBasket-UOxTwUqdJMCJ0u2p",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player is driving a truck down a road at sunset. They are screaming and masturbating while driving.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798723415
+    },
+    {
+      "id": "ArborealEnticingGrouseThunBeast-lIE_7PlAYQininUP",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player character in a construction vest runs across a highway, shoots at police, and steals a red car. The player then drives away with the car.",
+      "special": -12.9,
+      "payoff": "The player steals a red car after shooting police officers.",
+      "why_not": "viewers have seen this a hundred times (-12.9)",
+      "title": "",
+      "at_time": 1798723839
+    },
+    {
+      "id": "AggressiveSilkyClintJebaited-S4t66LOGioQoTUBN",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character runs across a bridge and jumps onto a yacht. He then falls off the yacht and lands in the water.",
+      "special": -8.0,
+      "payoff": "The character falls off the yacht and lands in the water.",
+      "why_not": "viewers have seen this a hundred times (-8.0)",
+      "title": "",
+      "at_time": 1798724237
+    },
+    {
+      "id": "AnnoyingMagnificentKuduRalpherZ-H8TrRUEi-Bl2elbj",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player character in a cowboy hat punches a pedestrian, knocking them down. The pedestrian gets up and walks away.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798724519
+    },
+    {
+      "id": "SavoryCharmingDugongKlappa-T8-cq3ojaT5q3h4m",
+      "ok": false,
+      "score": 8.5,
+      "what": "A man rides a scooter into traffic and gets hit by a bus. He is launched into the air and lands on a rooftop, then rides across it.",
+      "special": -0.6,
+      "payoff": "The man lands on a rooftop after being hit by a bus and rides across it.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798726322
     }
   ]
 }
