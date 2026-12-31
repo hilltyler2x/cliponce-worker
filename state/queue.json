@@ -8921,7 +8921,7 @@
     "end": 2049.1,
     "kind": "Highlight",
     "score": 221,
-    "why": "The white car remains undamaged after the Bugatti hits it. (8.5/10)",
+    "why": "Held: the title is not true, no crash is shown, only a parked Bugatti",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -8947,7 +8947,8 @@
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_Nixstah_GleamingObeseYogurtD_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_Nixstah_GleamingObeseYogurtD_out.mp4",
-    "sha1": "6b09fe8786d0c5ed4d90e17424aec27440f35b71"
+    "sha1": "6b09fe8786d0c5ed4d90e17424aec27440f35b71",
+    "held": true
   },
   {
     "id": "2026-12-19_tw_ZoReee_SpeedyDirtyHorseradi",
@@ -9928,7 +9929,7 @@
     "end": 1308.0,
     "kind": "Highlight",
     "score": 151,
-    "why": "The character drops the woman, who lands on the ground. (8.5/10)",
+    "why": "Held: the title is not true, he climbs up to her and never drops her",
     "reason": {
       "type": "judge",
       "kind": "Highlight",
@@ -9951,7 +9952,8 @@
     "hook": "HE CLIMBS UP AND DROPS HER",
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_MiltonTPike1_SpoopyWealthyBoarTBT_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_MiltonTPike1_SpoopyWealthyBoarTBT_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_MiltonTPike1_SpoopyWealthyBoarTBT_out.mp4",
+    "held": true
   },
   {
     "id": "2026-12-23_tw_KaiCenat_PoorMoralWatercressS_fd5a88",
