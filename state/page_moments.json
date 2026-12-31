@@ -1,116 +1,6 @@
 {
   "moments": [
     {
-      "id": "SucculentSeductiveCoyoteDatBoi-XVOt2ZH8x2SexG0Q",
-      "ok": true,
-      "score": 8.5,
-      "what": "A man is shown on a small screen mounted on a wall. He is talking and then suddenly starts laughing hysterically while looking up at the screen.",
-      "special": null,
-      "payoff": "The man laughs hysterically after seeing himself on the small screen.",
-      "why_not": "",
-      "title": "He laughs hysterically after seeing his own face on the screen",
-      "at_time": 1798633086
-    },
-    {
-      "id": "BrainyPoisedWebDAESuppy-AcoTSKgZijUPh8q2",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is DMing a popular YouTuber named Jason Smith-Nijjda on Discord. He sends a message asking if the YouTuber would be down to do a stream with him, then sends a follow-up message saying 'I'm shooting my shot for the stars, bro.'",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798633418
-    },
-    {
-      "id": "SaltyBloodyQueleaOMGScoots-ZwOpc4fTWEIsUcc3",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is in a chat room with a black screen, reacting to messages from viewers. He talks about a bet with a viewer named Cooper Flag and announces they are locked in to play golf together in 2027.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798633622
-    },
-    {
-      "id": "SpineyFaintDolphinNotLikeThis-0HGShMuez40MPDBj",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is talking to Drake in a DM, thanking him for saving his life and mentioning he's down $50,000. He then suggests doing a gambling stream with Drake.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798633843
-    },
-    {
-      "id": "FaintTenaciousGoblinCharlietheUnicorn-ad4Ilabs3pzuaZ9h",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is on a golf stream, talking to his community. He says he'll do a golf stream and that his community would love it.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798634035
-    },
-    {
-      "id": "PrettiestYummyBottleStrawBeary-OtERuxUK_g9w3Ead",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer plays a slot machine game, spinning reels and hitting multiple winning combinations with large payouts. He reacts with excitement and shouts as the wins accumulate.",
-      "special": null,
-      "payoff": "The screen flashes 'EPIC WIN' with a massive payout of 1,751.04 XRC.",
-      "why_not": "",
-      "title": "He tries to jump the gap, and the slot machine pays out a massive win",
-      "at_time": 1798634871
-    },
-    {
-      "id": "RenownedPricklyCobblerFutureMan-gvLJDUSmFL3NJNBh",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer plays a chess game, making a series of moves that he claims are a 'confusing' and 'jinxy' opening. He dramatically reacts with a huge scream when he makes a move that he says 'gives all of our pieces loofed'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798635202
-    },
-    {
-      "id": "DiligentPlayfulStinkbugSeemsGood-5HeLWvLodxsY7tcT",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer stands in a white room, screaming in surprise. He turns and walks toward a bed, still yelling.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798641289
-    },
-    {
-      "id": "AgitatedRudeCarrotMau5-IBoyD4isYPLf-sBH",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character is revealed to be both a rat and gay. The streamer reacts with shock and disbelief.",
-      "special": null,
-      "payoff": "The character is revealed to be both a rat and gay.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798641384
-    },
-    {
-      "id": "AgitatedAbstemiousFriseePermaSmug-uasqZLeGtX-Vaw4Y",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is playing a game where he must type a small-talk topic. He struggles to come up with something, then types 'how big is your penis' and submits it.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798641421
-    },
-    {
       "id": "AbstemiousAdorablePlumageKappaRoss-rt8puvaAhsEoKvqG",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3189,116 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798744856
+    },
+    {
+      "id": "BlightedSourDunlinMoreCowbell-AOCSv06JwEy5RQRe",
+      "ok": false,
+      "score": 8.5,
+      "what": "A man in a yellow cap punches another man in swim trunks. The punch sends the victim flying backward and crashing into a poolside lounge chair, knocking over a banana.",
+      "special": null,
+      "payoff": "The man is knocked backward and crashes into a lounge chair, knocking over a banana.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798747804
+    },
+    {
+      "id": "TacitTentativeTomatoSpicyBoy-vgx3LmWcsyrnITHr",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player is in the car customization menu, talking about how absurd it is to steal a bus. They then react with surprise and disbelief after seeing a notification about gifted subs.",
+      "special": null,
+      "payoff": "A green screen with '100 GIFTED SUBS' appears over the car, indicating a Twitch subscriber reward.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798747986
+    },
+    {
+      "id": "HedonisticClearWormPeanutButterJellyTime-l8FB9uxqPjPF6rUu",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character jumps off a ledge and falls into the water. They land awkwardly and sink, leaving blood on the ledge.",
+      "special": null,
+      "payoff": "The character lands in the water and sinks, leaving a bloody mess on the ledge.",
+      "why_not": "needs explaining",
+      "title": "",
+      "at_time": 1798748258
+    },
+    {
+      "id": "MoldyExuberantAmazonLitty-3eOsDvMi5O9P9UnM",
+      "ok": false,
+      "score": 7.0,
+      "what": "A player character stands next to a car with a man named Jason. The player tries to get Jason to drive, but Jason refuses. The player then opens the car's trunk and pulls out a weapon, which is revealed to be a hand grenade.",
+      "special": -1.3,
+      "payoff": "The player pulls out a hand grenade from the car's trunk.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798749319
+    },
+    {
+      "id": "MiniatureTenaciousShrewOSfrog-S_Le0vNbiimXOdzP",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a truck and reverses into a parked car, then accidentally hooks a truck in front of them while turning right. The player laughs and is surprised by the unexpected result.",
+      "special": 10.0,
+      "payoff": "The truck hooks and pulls the other vehicle forward as the player drives away.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798750438
+    },
+    {
+      "id": "CulturedSpoopyJellyfishKippa-WgEvT5lI-1LDJ_PK",
+      "ok": false,
+      "score": 1.0,
+      "what": "A streamer is talking to viewers while showing a clip of a character in GTA 6. The character performs a dance emote on a blue screen.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798750608
+    },
+    {
+      "id": "EphemeralSingleSaladBigBrother-ysvwaCVtQ-eMWwpc",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player uses an excavator to drop a person into a pool. The person is then eaten by a large alligator.",
+      "special": 1.6,
+      "payoff": "A person is eaten by a large alligator in a pool.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798751559
+    },
+    {
+      "id": "DullShinyDolphinFunRun-madvUMnrmlBlJ5S0",
+      "ok": false,
+      "score": 1.5,
+      "what": "Two men are sitting on a boat, talking about a fishing trip. One man asks the other if he thinks Andrew Beyer is a good fisherman.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798751725
+    },
+    {
+      "id": "OutstandingFineCrabsHeyGuys-W3qMXXnkFWUZXsSZ",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter and uses a phone to stream their ride. They then perform a stunt that causes a car to crash into a wall.",
+      "special": -6.0,
+      "payoff": "A car crashes into a wall after the player performs a stunt.",
+      "why_not": "viewers have seen this a hundred times (-6.0)",
+      "title": "",
+      "at_time": 1798752018
+    },
+    {
+      "id": "NimbleCulturedSeahorseRickroll-s1PXFCwVH-fh5EmY",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter toward a highway overpass. They attempt a jump but crash into the underpass and die.",
+      "special": -13.9,
+      "payoff": "The player crashes and dies, shown by the 'wasted' screen.",
+      "why_not": "viewers have seen this a hundred times (-13.9)",
+      "title": "",
+      "at_time": 1798752313
     }
   ]
 }
