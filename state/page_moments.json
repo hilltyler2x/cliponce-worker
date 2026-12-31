@@ -1,17 +1,6 @@
 {
   "moments": [
     {
-      "id": "HotTransparentAlfalfaNerfRedBlaster-82XWb674-C_SQ6Gu",
-      "ok": false,
-      "score": 5.5,
-      "what": "A character walks out of a building in a bikini and runs down a street. She gets into a car and drives away, then a large cat appears in the driver's seat.",
-      "special": null,
-      "payoff": "A large cat suddenly appears in the driver's seat of the car.",
-      "why_not": "nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798583158
-    },
-    {
       "id": "ArbitraryTangentialTurnipMrDestructoid-s-7HibisxSABYKD4",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3288,17 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798701773
+    },
+    {
+      "id": "SassyRudeSwordCclamChamp-pVh1dwpgD60Cnjqe",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is in a dark room and says 'dead He's right' after seeing 'Merry Christmas' on screen. He turns around and is suddenly confronted by a Santa Claus character.",
+      "special": null,
+      "payoff": "A Santa Claus character appears suddenly behind the streamer.",
+      "why_not": "",
+      "title": "Santa appears behind CaseOh in the room",
+      "at_time": 1798701996
     }
   ]
 }
