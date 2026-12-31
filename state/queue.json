@@ -9949,11 +9949,15 @@
     "made_at": 1798684457,
     "fresh": true,
     "hook": "HE THINKS HE'S CHECKMATED",
-    "posted": {},
+    "posted": {
+      "youtube": "https://youtube.com/shorts/-f6_SzNQMZg",
+      "instagram": "instagram media 17903355264683024"
+    },
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
     "game": "Chess",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-31/2026-12-31_tw_Jynxzi_BelovedKawaiiSparrow_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-31/2026-12-31_tw_Jynxzi_BelovedKawaiiSparrow_fd5a88_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-31/2026-12-31_tw_Jynxzi_BelovedKawaiiSparrow_fd5a88_out.mp4",
+    "sha1": "49e0b4c64d08742604839de2a88659e209782ddc"
   },
   {
     "id": "2026-12-23_tw_Lacy_v2966152181_1617_fd5a88",
