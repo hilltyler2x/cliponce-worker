@@ -1,41 +1,5 @@
 [
   {
-    "id": "2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88",
-    "video_id": "2965240304",
-    "source": "https://www.twitch.tv/videos/2965240304",
-    "creator": "stableronaldo",
-    "handle": "stableronaldo",
-    "start": 27800.82,
-    "end": 27821.04,
-    "kind": "Insane moment",
-    "score": 153,
-    "why": "Held: no payoff, only talked about, ordinary play, too weak",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "said “What the”; 153 views on the viewer clip",
-      "score": 6
-    },
-    "viral": 27,
-    "viral_why": "payoff +24, views +13, speed +5",
-    "caption": "Stable Ronaldo could not believe what just happened 🤯\nStable Ronaldo reacts to something nobody expected\n🎥 Credit: Stable Ronaldo (twitch.tv/stableronaldo)\n#Gaming #Twitch #Gaming",
-    "title": "Stable Ronaldo could not believe what just happened",
-    "desc": "Stable Ronaldo reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-23",
-    "made_at": 1797989639,
-    "fresh": true,
-    "hook": "HOW DID THIS HAPPEN?",
-    "posted": {},
-    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
-    "game": "Just Chatting",
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-23/2026-12-23_tw_stableronaldo_JoyousGentleChimpanz_fd5a88.mp4",
-    "held": true,
-    "remake": false
-  },
-  {
     "id": "2026-12-23_tw_Jynxzi_v2966105307_4782_fd5a88",
     "video_id": "2966105307",
     "source": "https://www.twitch.tv/videos/2966105307",
@@ -9987,5 +9951,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-31/2026-12-31_pc_Robbin-Rams_c1d37619e7_cover.jpg"
+  },
+  {
+    "id": "2026-12-31_pc_Ch0pper_dae04eb460",
+    "creator": "Ch0pper",
+    "handle": "@Ch0pper",
+    "kind": "Easter egg",
+    "source": "Unraveling the Biggest Mystery In GTA 6",
+    "caption": "What do you make of this GTA 6 find? 🥚 Found by Ch0pper 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "Ch0pper found what?",
+    "hook": "Ch0pper found what?",
+    "namehook": true,
+    "sha1": "dae04eb46093bf55b3999fd71a2d0aeafea0d56c",
+    "from_pc": true,
+    "created": "2026-12-31",
+    "needs_watch": true,
+    "made_at": 1798729015,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-31/2026-12-31_pc_Ch0pper_dae04eb460.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-31/2026-12-31_pc_Ch0pper_dae04eb460_cover.jpg"
   }
 ]
