@@ -1,105 +1,6 @@
 {
   "moments": [
     {
-      "id": "ShortAliveLapwingHassaanChop-U8nT0BWqstPZJf-b",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character rides a bicycle down a pier while people are sitting on benches. The character passes by a statue and then continues riding.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798642863
-    },
-    {
-      "id": "SingleModernCardGivePLZ-mdClRlLzBAZW_H9W",
-      "ok": false,
-      "score": 2.5,
-      "what": "Two women are dancing on top of a car at night. A crowd watches and records them.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798642965
-    },
-    {
-      "id": "AmorphousTrustworthyCrabCoolCat-5t-DZtChusWH3Cdn",
-      "ok": false,
-      "score": 2.5,
-      "what": "The player enters a club and talks to a bouncer. A woman walks past, and the bouncer says something to her. She storms off, and the player laughs.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798643088
-    },
-    {
-      "id": "ArbitrarySpoopyVanillaNotATK-DF9_u7eKV6l7Vyqy",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character walks toward a rocky area. They trip and fall into a shallow stream, then sink into the water.",
-      "special": -8.5,
-      "payoff": "The character is shown sinking underwater, then the screen turns red with 'wasted' appearing.",
-      "why_not": "viewers have seen this a hundred times (-8.5)",
-      "title": "",
-      "at_time": 1798643320
-    },
-    {
-      "id": "HelplessKathishDragonNotLikeThis-h-wUvKO-iVsM3BNo",
-      "ok": false,
-      "score": 7.5,
-      "what": "A character is in a shower, and their clothes slowly peel off as they move. The streamer reacts with laughter and comments on the mod that caused it.",
-      "special": null,
-      "payoff": "The character's clothes peel off completely, leaving them naked under the shower.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798643482
-    },
-    {
-      "id": "AssiduousTastyConsoleMoreCowbell-qUcb6AkiKsak6UwC",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player character changes clothes in a room, then walks to a kitchen and opens a fridge to grab a drink.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798643637
-    },
-    {
-      "id": "RelatedSlipperyTardigradeOSsloth-iiSUK98L_BnheszO",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player character enters a warehouse, picks up a large pipe, and swings it wildly. After a moment of chaos, the character is suddenly engulfed in a massive explosion of fire and debris.",
-      "special": -6.5,
-      "payoff": "The character is violently blown apart by a huge explosion after swinging a pipe.",
-      "why_not": "viewers have seen this a hundred times (-6.5)",
-      "title": "",
-      "at_time": 1798643899
-    },
-    {
-      "id": "TastyWildLEDYouDontSay-MHOdnYUPRE5FSn8K",
-      "ok": false,
-      "score": 8.5,
-      "what": "A pink car drives down a highway. A green car flips into the air and crashes behind it.",
-      "special": -5.6,
-      "payoff": "A green car flips into the air and crashes behind the pink car.",
-      "why_not": "viewers have seen this a hundred times (-5.6)",
-      "title": "",
-      "at_time": 1798644148
-    },
-    {
-      "id": "2026-12-30_pc_Hazardous_c26e0e9b96",
-      "ok": false,
-      "score": 2.5,
-      "what": "A player rides a scooter on a highway, following a large truck. They are trying to use the truck's back wheel to navigate traffic.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798644398
-    },
-    {
       "id": "2026-12-30_pc_Swagg_bf8ec7135d",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3200,105 @@
       "why_not": "",
       "title": "He accidentally checkmates his own king",
       "at_time": 1798753677
+    },
+    {
+      "id": "GrotesqueReliableMomNerfRedBlaster-BNmE3idJMRU7WJQM",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player prepares to jump from a helicopter pad but is interrupted by a female NPC. The player then attempts to save her, but she doesn't jump. The player is killed by a helicopter.",
+      "special": -3.7,
+      "payoff": "The player is killed by a helicopter after failing to save the NPC.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798756073
+    },
+    {
+      "id": "IronicLittleBoarFrankerZ-KiZ6XxX730xPlw8G",
+      "ok": false,
+      "score": 0.0,
+      "what": "A man browses shoes in a store while a streamer in a small inset video talks and gestures with a pink cup. The man in the store stands still, arms crossed, looking at the camera.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798756236
+    },
+    {
+      "id": "PatientArtsyPicklesOSfrog-CCvjGjr_uDBIfiLH",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player shoots at a car that is driving through a flooded area. The car flips over and crashes into the water, creating a large splash.",
+      "special": null,
+      "payoff": "The car flips over and crashes into the water, creating a large splash.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798756399
+    },
+    {
+      "id": "LivelyHonorableDunlinJKanStyle--9zDuUTgKF4P-oqh",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a car toward a custom shop and crashes into it, causing an explosion and debris. The player then drives away, confused and annoyed by the damage.",
+      "special": null,
+      "payoff": "The car crashes into the custom shop, causing an explosion and debris to fly everywhere.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798756724
+    },
+    {
+      "id": "EnticingSlickYamKappa-kevykFu9TWTlOVD1",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a red sports car to a gas station. The car suddenly spawns a repairable object on top of it, which the player then repairs.",
+      "special": 1.9,
+      "payoff": "A repairable object spawns on top of the player's car at the gas station.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798758459
+    },
+    {
+      "id": "DeafBreakableNostrilNotATK-D06-NtAx5eRKHXiJ",
+      "ok": false,
+      "score": 0.0,
+      "what": "Two players are on a rooftop basketball court. One player shoots a basketball toward the hoop.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798758627
+    },
+    {
+      "id": "SavoryTiredMagePanicVis-G-9cVFiNp_wium4p",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player rides a scooter with a barrel on it and crashes into a parked motorcycle. The player then gets up and rides away.",
+      "special": null,
+      "payoff": "The player crashes into a parked motorcycle while riding a scooter with a barrel on it.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798758795
+    },
+    {
+      "id": "AlluringIgnorantMeatloafMcaT-mWs7pURDwv9GuQTN",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is talking to chat about game lag and plans to stop streaming. The game's menu is visible, and a cartoon character is on screen.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798758937
+    },
+    {
+      "id": "ConfidentPlayfulDinosaurMVGame-rOSATEEGEB-NeSdC",
+      "ok": false,
+      "score": 8.5,
+      "what": "A stranger offers to give bad advice for a dollar. The player accepts and the stranger then gets violently attacked and killed by an unseen force.",
+      "special": -4.5,
+      "payoff": "A stranger is suddenly killed by an unseen force after offering bad advice.",
+      "why_not": "viewers have seen this a hundred times (-4.5)",
+      "title": "",
+      "at_time": 1798759265
     }
   ]
 }
