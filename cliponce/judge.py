@@ -72,9 +72,9 @@ def ask(content, schema, max_tokens=800):
     return json.loads(r.json()["choices"][0]["message"]["content"])
 
 
-def odds(question, a, b):
+def odds(question, a, b, timeout=300):
     """How much more likely the model is to answer a than b, as log odds. Far steadier than asking it for a 0 to 10 score."""
-    r = requests.post(f"http://127.0.0.1:{PORT}/v1/chat/completions", timeout=300, json={
+    r = requests.post(f"http://127.0.0.1:{PORT}/v1/chat/completions", timeout=timeout, json={
         "messages": [{"role": "user", "content": question}], "temperature": 0, "max_tokens": 1, "logprobs": True, "top_logprobs": 20})
     r.raise_for_status()
     top = r.json()["choices"][0]["logprobs"]["content"][0]["top_logprobs"]

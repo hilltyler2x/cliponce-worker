@@ -414,11 +414,14 @@ def manual(queue, counts, ledger, alerts, cid, edit, brands):
 
 
 def hold_listed_clips(queue):
-    """config hold_clips {id: why}: clips found wrong by eye before they posted. Held, not deleted; take the line out and
-    clear `held` to undo."""
+    """config hold_clips {id: why}: clips found wrong by eye before they posted. Held, not deleted. To undo, make why
+    empty ("") and the clip may post again."""
     listed = CONFIG.get("hold_clips") or {}
     for q in queue:
-        if q.get("id") in listed and not q.get("held"):
+        if q.get("id") in listed and not listed[q["id"]] and q.get("held"):
+            q["held"] = False  # False, not pop: sync_state.py merges keys, so a popped key comes back
+            log("released by hand:", q["id"])
+        elif listed.get(q.get("id")) and not q.get("held"):
             q.update(held=True, why=listed[q["id"]][:160])
             log("held by hand:", q["id"])
 
