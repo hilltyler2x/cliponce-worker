@@ -8431,9 +8431,12 @@
     "made_at": 1798591231,
     "fresh": true,
     "hook": "GATOR AMBUSH IN THE SWAMP",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17888967690527455"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_TallGlassOfBees_FaintBoringFoxDAESup_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_TallGlassOfBees_FaintBoringFoxDAESup_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-30/2026-12-30_tw_TallGlassOfBees_FaintBoringFoxDAESup_out.mp4",
+    "sha1": "f862bf9401e0bee5cdbf966d6b88117090f234e1"
   },
   {
     "id": "2026-11-20_tw_PENTA_SuperOilyTeaRickroll",
