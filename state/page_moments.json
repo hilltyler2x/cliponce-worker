@@ -1,39 +1,6 @@
 {
   "moments": [
     {
-      "id": "FrailBenevolentOkapiWOOP-JwAOE7rOAM_0yVP7",
-      "ok": false,
-      "score": 4.0,
-      "what": "Kai Cenat is unpacking Christmas decorations from a box. He pulls out a Spider-Man costume, then finds a package he thinks is a Spider-Man helmet, and later a Dr. Doom mask.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798593700
-    },
-    {
-      "id": "ResoluteBloodyPandaNomNom-85QvI3JxE2tK7DgM",
-      "ok": true,
-      "score": 7.0,
-      "what": "A character walks down a hallway and enters a room where several people in monster costumes are partying. The character reacts with shock and confusion.",
-      "special": 4.7,
-      "payoff": "The character enters a room where people in monster costumes are partying, causing a shocked reaction.",
-      "why_not": "",
-      "title": "Saiiren walks into a room full of people in monster costumes",
-      "at_time": 1798596805
-    },
-    {
-      "id": "ElegantDarlingDogeKreygasm-OY_nPuCdcs5M4lYS",
-      "ok": false,
-      "score": 1.5,
-      "what": "A man runs on a treadmill in a gym with a view of the ocean. He talks about how crazy it is that people live in places like Italy and Spain that he'd like to vacation in.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798597152
-    },
-    {
       "id": "EsteemedOutstandingOxOpieOP-w-IWWvjxpeEY_UTw",
       "ok": false,
       "score": 2.0,
@@ -3299,6 +3266,39 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798712560
+    },
+    {
+      "id": "EnergeticWealthyDogeGivePLZ-hNEu6zkUUFTDr9Wu",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is making a pizza and says 'is frying me' after a failed toss. He then looks up at the ceiling and pauses the game.",
+      "special": null,
+      "payoff": "The pizza dough is stuck to the ceiling.",
+      "why_not": "",
+      "title": "CaseOh's pizza dough ends up stuck to the ceiling",
+      "at_time": 1798712882
+    },
+    {
+      "id": "AbnegateToughKathyTheThing-Tia7jmDHfvd0uVAH",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player is making a pizza and accidentally throws the dough out the door. The streamer is confused and asks 'Like what?' while looking at the ceiling.",
+      "special": null,
+      "payoff": "The player throws the pizza dough out the door and it lands on the sidewalk.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798713329
+    },
+    {
+      "id": "EasyBelovedGarageTwitchRaid-7hVsSwrBTUyUxVYS",
+      "ok": false,
+      "score": 2.5,
+      "what": "A character named Kyle tells a story about finding a guy in the bathroom. The streamer reacts with confusion and disbelief.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798713573
     }
   ]
 }
