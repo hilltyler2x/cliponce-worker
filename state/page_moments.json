@@ -1,160 +1,6 @@
 {
   "moments": [
     {
-      "id": "EsteemedOutstandingOxOpieOP-w-IWWvjxpeEY_UTw",
-      "ok": false,
-      "score": 2.0,
-      "what": "A character sneaks through a mansion, then runs out into a courtyard. She approaches a black sports car and gets in.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798597395
-    },
-    {
-      "id": "SweetSmilingBaboonDendiFace-DKV23Wgr1dFk35xK",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer is debating which GTA 6 character to pick in a mission menu. She expresses strong preference for Jimmy, citing his story and social media appeal, and eventually decides to pick him.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798597653
-    },
-    {
-      "id": "CourteousCautiousTrollCorgiDerp-l-6vIi4f7C9FXVqp",
-      "ok": false,
-      "score": 8.5,
-      "what": "A woman shoots a police officer with a stun gun. She then gets into a police car and drives away.",
-      "special": -9.3,
-      "payoff": "The woman drives off in a police car after shooting an officer.",
-      "why_not": "viewers have seen this a hundred times (-9.3)",
-      "title": "",
-      "at_time": 1798598034
-    },
-    {
-      "id": "SpookyTacitCormorantFeelsBadMan-nix0xmJCJyz3PE0Z",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player lands a seaplane on a floating platform. A man in a boat approaches and the player gets out of the plane, then gets shot and killed.",
-      "special": -6.7,
-      "payoff": "The player is killed by a man in a boat after landing a seaplane.",
-      "why_not": "viewers have seen this a hundred times (-6.7)",
-      "title": "",
-      "at_time": 1798598463
-    },
-    {
-      "id": "PunchySleepyLapwingM4xHeh-eSBBBlWMm-s7sXwP",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character climbs down a metal structure and lands on a beach. The player then opens the photo studio menu.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798598700
-    },
-    {
-      "id": "AwkwardMoistCarabeefYee-oIVaRU9P_CZTo8c7",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player in a helmet runs into a room and starts fighting people with a knife. After a chaotic fight, the player is suddenly hit by a large metal object that knocks them down.",
-      "special": -4.7,
-      "payoff": "The player is violently knocked down by a falling metal object after a fight.",
-      "why_not": "viewers have seen this a hundred times (-4.7)",
-      "title": "",
-      "at_time": 1798599181
-    },
-    {
-      "id": "GrossDullKumquatPupper-JL62c_uhDFbn_JSH",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character is in a room with two people standing by a window. The scene cuts to a character in a boat, then to a phone call on a screen, then to a YouTube video playing on a computer screen showing an anime girl at a bar.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798599373
-    },
-    {
-      "id": "StormyAuspiciousCurryTheTarFu-fT0v9Fnpyhufb3i8",
-      "ok": false,
-      "score": 1.5,
-      "what": "Two men talk about marriage proposals and crazy friends. A young boy is shown watching them on a tablet while a woman watches him eat.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798599597
-    },
-    {
-      "id": "ResilientObeseKumquatANELE-AG5q6Da6XZ0rae_H",
-      "ok": false,
-      "score": 1.0,
-      "what": "A character in a bikini runs across a rooftop and down stairs, then walks toward a billboard. The player character walks up behind her and stands beside her.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798599891
-    },
-    {
-      "id": "HyperApatheticBatTTours-oC182EdLLRCsyVvt",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character is in a shower, scrubbing her hair. She then exits the shower and walks to a couch.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798600137
-    },
-    {
-      "id": "BoringGleamingWaffleSuperVinlin-gnout4HcQoWxXUkl",
-      "ok": false,
-      "score": 7.0,
-      "what": "A player drives a yellow pickup truck and crashes into a house, then drives away. The player says 'Oh my god' after the crash.",
-      "special": -8.6,
-      "payoff": "The truck crashes into the house and the player drives away.",
-      "why_not": "viewers have seen this a hundred times (-8.6)",
-      "title": "",
-      "at_time": 1798600603
-    },
-    {
-      "id": "RelatedRudeSpiderThunBeast-h39luDbmvLp9pY3p",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player character asks a female NPC if she's gay. She responds with confusion and then a male NPC appears and reacts angrily to the question.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798601628
-    },
-    {
-      "id": "BovineBeautifulPenguinBuddhaBar-v2-Giof6PYkP_iCM",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer types 'penis acid' into a game prompt asking to name an acid. The game accepts it and displays the text '4-Methylenecyclohexane acid' before triggering a dramatic 'DEEP CUT' effect.",
-      "special": null,
-      "payoff": "The game accepts 'penis acid' and displays '4-Methylenecyclohexane acid' with a 'DEEP CUT' visual effect.",
-      "why_not": "nudity or sexual, too dark to follow",
-      "title": "",
-      "at_time": 1798601668
-    },
-    {
-      "id": "EsteemedLightKoupreyCoolCat-MUqzGhqnrJVQeSsX",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player character in a yellow cap and tank top tries to get close to a woman in a bikini on a lounge chair. He ends up grabbing her, and she reacts with surprise and protest. The scene escalates with the player character continuing to interact with her while she resists, and another woman nearby reacts with shock.",
-      "special": null,
-      "payoff": "The player character grabs the bikini-clad woman, and she reacts with surprise and protest.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798601818
-    },
-    {
       "id": "SmoothPoliteAlmondHassaanChop-qwehT5WyYgyIlScC",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3145,160 @@
       "why_not": "no payoff, only talked about, too weak",
       "title": "",
       "at_time": 1798713573
+    },
+    {
+      "id": "QuaintArborealGarageDerp-7eJCA9TKuf1aURri",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a pickup truck toward a garage. They enter the garage and immediately drive into a pile of tires.",
+      "special": null,
+      "payoff": "The truck crashes into a pile of tires inside the garage.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798715625
+    },
+    {
+      "id": "UglyHelplessHyenaLeeroyJenkins-qQHG5ru-WgwPpzHq",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player asks a character what two plus seven is. The character answers 'blue'. The player then walks into a house, and the character follows, leading to a conversation about a hat the player found.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798715864
+    },
+    {
+      "id": "RichIgnorantStrawberryDancingBanana-nta8zGrT8wWj3uOx",
+      "ok": false,
+      "score": 1.0,
+      "what": "A character browses nightwear in a closet, then changes into a crop top and pants. They walk through a bedroom and into a kitchen, where they see a man sleeping in another room.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798716111
+    },
+    {
+      "id": "CrazyBlitheNeanderthalSoonerLater-EErOSLt_VdZ3y5ls",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter on a highway and crashes into a large truck. The player then gets out and stands next to the wrecked scooter.",
+      "special": -10.1,
+      "payoff": "The player crashes into a truck and is left lying on the road, then gets up and walks away.",
+      "why_not": "viewers have seen this a hundred times (-10.1)",
+      "title": "",
+      "at_time": 1798716518
+    },
+    {
+      "id": "CooperativeHedonisticChinchillaKeepo-BZtR8tY5s88fySrn",
+      "ok": false,
+      "score": 5.0,
+      "what": "A player races on a motorcycle and overtakes another rider. The player wins the race and says 'Easy!'",
+      "special": null,
+      "payoff": "The player wins the race and says 'Easy!'",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798716759
+    },
+    {
+      "id": "ColdMistyStarlingPeteZarollTie-AmWDxBevdhDurSIa",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a truck at night and then switches to piloting a small plane. The plane crashes into a road, causing the player to die.",
+      "special": -7.0,
+      "payoff": "The screen flashes 'wasted' after the plane crashes.",
+      "why_not": "viewers have seen this a hundred times (-7.0)",
+      "title": "",
+      "at_time": 1798717197
+    },
+    {
+      "id": "HardOilyEggplantSMOrc-7JxaJmFJsWBPV44I",
+      "ok": false,
+      "score": 7.5,
+      "what": "A player character enters a bank and starts robbing it. The robbery goes wildly wrong as staff and customers react chaotically, with one person falling over and another running away.",
+      "special": -4.1,
+      "payoff": "A bank employee falls over during the robbery chaos.",
+      "why_not": "viewers have seen this a hundred times (-4.1)",
+      "title": "",
+      "at_time": 1798717646
+    },
+    {
+      "id": "InexpensiveBlushingIcecreamDogFace-rrbkVmivgNo_ICCu",
+      "ok": false,
+      "score": 2.5,
+      "what": "A player character applies lotion to a woman lying on a lounge chair. The woman reacts with surprise and amusement as the player continues to rub lotion on her back.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798717890
+    },
+    {
+      "id": "DrabGrossScorpionHotPokket-WP1lbugi6k6A-kFC",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a car on a highway, talking to a streamer. They approach a red pickup truck and suddenly get rear-ended, causing sparks and smoke.",
+      "special": -7.7,
+      "payoff": "The player's car is rear-ended by a red pickup truck, causing sparks and smoke.",
+      "why_not": "viewers have seen this a hundred times (-7.7)",
+      "title": "",
+      "at_time": 1798718309
+    },
+    {
+      "id": "StupidAthleticChickpeaPanicVis-QGqqtLYI7F3mVvOO",
+      "ok": false,
+      "score": 8.5,
+      "what": "A woman enters a dirty bathroom and walks toward a toilet. She then gets her head stuck in the toilet bowl.",
+      "special": null,
+      "payoff": "Her head is stuck in the toilet bowl.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798718519
+    },
+    {
+      "id": "DelightfulBlatantStorkMcaT-dYHv9lEJPrelfJZ8",
+      "ok": false,
+      "score": 0.0,
+      "what": "A player rides a scooter on a highway, talking about 'little things' while driving. They continue riding without any incident.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798718731
+    },
+    {
+      "id": "FreezingCovertCardBudStar-hJwEvuyDnKF0iXr6",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman stands in a mall performance area while a streamer's video plays in a corner. She is talking and gesturing, with text overlays appearing on screen.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798718949
+    },
+    {
+      "id": "NeighborlyBrainySangSquadGoals-QYOw301dgZUZJ1qK",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player rides a scooter and performs a massive jump over a highway. The player crashes into a car, splashing water everywhere.",
+      "special": -3.8,
+      "payoff": "The player crashes into a car, splashing water everywhere.",
+      "why_not": "",
+      "title": "The player crashes into a car, splashing water everywhere",
+      "at_time": 1798719571
+    },
+    {
+      "id": "AlertTangibleShallotLitty-_O6f-pHAB2pASbKo",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player is racing a heavily modified car with glowing lights on a highway at night. They are in a close race with another car, and after a near-miss, they win by a very small margin.",
+      "special": null,
+      "payoff": "The player wins first place by an inch, as shown by the '1ST' on-screen text.",
+      "why_not": "too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798719889
     }
   ]
 }
