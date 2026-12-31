@@ -1,182 +1,6 @@
 {
   "moments": [
     {
-      "id": "FairAliveLobsterVoteNay-vVzoJZFWQ4Q6xVKf",
-      "ok": false,
-      "score": 5.5,
-      "what": "The streamer is playing chess online and offers a draw to his opponent. He then makes a move that results in checkmate, winning the game.",
-      "special": null,
-      "payoff": "The streamer wins the game with checkmate.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798562595
-    },
-    {
-      "id": "SpinelessSmallTireTebowing-7-cnmOZ9FJMiI3Q4",
-      "ok": false,
-      "score": 7.5,
-      "what": "A woman walks up to a parked truck, opens the door, and a man in the driver's seat falls out onto the ground. She then gets into the truck and drives off, leaving the man behind.",
-      "special": null,
-      "payoff": "The man falls out of the truck after the woman opens the door.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798562637
-    },
-    {
-      "id": "InventiveImpartialFriseePJSugar-PtOYrM4bNTF8Jlej",
-      "ok": false,
-      "score": 2.0,
-      "what": "A store clerk confronts the player, complaining about their behavior and saying it's too early to be playing. The player's streamer friend is visible in a small window, reacting to the situation.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798562934
-    },
-    {
-      "id": "PrettyDiligentMarrowSoonerLater-26gsxN96R1LV-xSg",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer plays chess and makes a move that puts the opponent in checkmate. He reacts with a huge, surprised scream when the game ends.",
-      "special": null,
-      "payoff": "The streamer screams in shock as the 'White Won' screen appears, showing he just checkmated his opponent.",
-      "why_not": "needs explaining",
-      "title": "",
-      "at_time": 1798563203
-    },
-    {
-      "id": "DeadYummyBadgerDatSheffy-j_z7-x1UbXVha9zl",
-      "ok": false,
-      "score": 8.5,
-      "what": "A man in a yellow cap punches a shirtless man in gold shorts. The punch knocks the shirtless man down, and he lies unconscious on the grass while others react.",
-      "special": null,
-      "payoff": "The shirtless man is knocked down and lies unconscious on the grass.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798563341
-    },
-    {
-      "id": "EnjoyablePrettiestCookieTheRinger-ta4_LcQf3SNk73ah",
-      "ok": false,
-      "score": 0.0,
-      "what": "The player is in the game's menu, hovering over 'Map'. The streamer is talking about needing lubricant for something. The chat is active with viewers commenting.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798563664
-    },
-    {
-      "id": "NastyLaconicWoodpeckerYouDontSay-xCxj8r2plJiH7g5L",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character in a control room says 'It's time for the cops' and then 'good night Oh'. The player character reacts with shock as a cop is seen falling from above, and the player is killed.",
-      "special": -0.6,
-      "payoff": "The player character is killed by a cop falling from above, shown by the 'wasted' screen.",
-      "why_not": "",
-      "title": "A cop falls from above and kills the player",
-      "at_time": 1798564406
-    },
-    {
-      "id": "FrozenRespectfulOrcaSmoocherZ-G4tBQcxajrVu3sY7",
-      "ok": false,
-      "score": 7.5,
-      "what": "A player throws a football for dogs on a riverbank. The dogs chase and retrieve the ball, with one dog successfully bringing it back.",
-      "special": null,
-      "payoff": "A dog retrieves the football and brings it back to the player.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798565184
-    },
-    {
-      "id": "AggressiveFrailLatteFloof-1KQgV8CxPWJcRDLq",
-      "ok": true,
-      "score": 8.5,
-      "what": "A player drives a yellow pickup truck into a large metal beam. The truck gets stuck under it, and then a man's head pops out from under the beam.",
-      "special": -1.2,
-      "payoff": "A man's head pops out from under the truck after it crashes into a beam.",
-      "why_not": "",
-      "title": "The truck gets stuck under a beam, then a man's head pops out",
-      "at_time": 1798566013
-    },
-    {
-      "id": "MuddyNurturingCrocodileDAESuppy-u4F1q5fiFtNcX_ie",
-      "ok": false,
-      "score": 8.5,
-      "what": "A shirtless man runs toward a colorful car under an overpass. He pushes the car, which flips over and lands on its roof, then he opens the door and stands beside it.",
-      "special": -7.4,
-      "payoff": "The car flips over completely after being pushed.",
-      "why_not": "viewers have seen this a hundred times (-7.4)",
-      "title": "",
-      "at_time": 1798566711
-    },
-    {
-      "id": "BoredPhilanthropicPlumageDBstyle-JLRAKT2cdewgFOUz",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player runs down a street toward a white car. They open the door and get in, then immediately fall out onto the road.",
-      "special": -6.5,
-      "payoff": "The player falls out of the car after getting in.",
-      "why_not": "viewers have seen this a hundred times (-6.5)",
-      "title": "",
-      "at_time": 1798567238
-    },
-    {
-      "id": "OriginalDarkSheepBIRB-M_AmHEHsuPUI1Jo7",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character jumps off a tall building and opens a parachute mid-air. He lands awkwardly on a sidewalk and falls over.",
-      "special": null,
-      "payoff": "The character lands on his back, shirtless, after a parachute jump.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798567543
-    },
-    {
-      "id": "VivaciousVastSalmonPeoplesChamp-3DJ3i5N4sC4Q0iBS",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character runs down a street, stops to talk to a green iguana, then picks it up and walks away holding it.",
-      "special": 10.9,
-      "payoff": "The character picks up the green iguana and walks away with it.",
-      "why_not": "",
-      "title": "She picks up the iguana and walks away with it",
-      "at_time": 1798568357
-    },
-    {
-      "id": "OptimisticSuavePastaUncleNox-Dta48FI4wshb_N8V",
-      "ok": false,
-      "score": 8.5,
-      "what": "A woman gives a necklace to a whale. The whale then jumps out of the water and flies through the air, crashing into the ocean.",
-      "special": 6.0,
-      "payoff": "A whale flies through the air and crashes into the ocean.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798569610
-    },
-    {
-      "id": "PlayfulDeadTortoiseGingerPower-JT7L6cxmuxn2sLIv",
-      "ok": false,
-      "score": 2.0,
-      "what": "A shirtless man walks into a house with a woman, then enters a bedroom. The woman asks when she is 'transitioning'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798569825
-    },
-    {
-      "id": "PiliableLittleCurryVoteYea-aGFuMhoDOx3-oXne",
-      "ok": false,
-      "score": 5.5,
-      "what": "The player rides a scooter at night and says they give up on 'this cat thing' because there are 'a lot of raccoons'. They then exit the vehicle and open the map.",
-      "special": null,
-      "payoff": "The player is overwhelmed by raccoons and gives up, then exits the vehicle and opens the map.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798569974
-    },
-    {
       "id": "GracefulHelplessSquidMau5-zuzMhfDQy61I4J7S",
       "ok": false,
       "score": 8.5,
@@ -3299,6 +3123,182 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798680220
+    },
+    {
+      "id": "RespectfulCharmingCocoaBatChest-XsjKc0Llx5U7-xi9",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer is reacting to viewer comments about his appearance. He says he's over it and shows his face, smiling at the end.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798681021
+    },
+    {
+      "id": "PoliteCrepuscularShieldPicoMause-NQZZg8peJs8SqJ9H",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character runs from police while carrying a large bag. They trip and fall into a ditch, then get tackled by another person.",
+      "special": -10.5,
+      "payoff": "The character is tackled to the ground by another person.",
+      "why_not": "viewers have seen this a hundred times (-10.5)",
+      "title": "",
+      "at_time": 1798681291
+    },
+    {
+      "id": "VenomousMuddyCattleRickroll-2tUoDBBrBCnLNQBJ",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player rides a scooter on a highway, then crashes into a car, flipping over and being killed. The player then flies over a city to a new location.",
+      "special": null,
+      "payoff": "The player crashes into a car and dies, shown by the 'wasted' screen.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798681436
+    },
+    {
+      "id": "TentativeTolerantZucchiniSwiftRage-8G_VxhMRnMlRiTM2",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a truck into a gas station. A guard approaches and shoots a woman on the ground, then the player is killed.",
+      "special": -9.7,
+      "payoff": "The player is killed and the screen says 'wasted'.",
+      "why_not": "viewers have seen this a hundred times (-9.7)",
+      "title": "",
+      "at_time": 1798681664
+    },
+    {
+      "id": "SpinelessAcceptableDumplingsAllenHuhu-lLwkIr-zlEH5wbBs",
+      "ok": false,
+      "score": 0.0,
+      "what": "A character is in a dimly lit room with a woman who is topless. The character is interacting with her, and the woman is moving her hands and body.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798681796
+    },
+    {
+      "id": "CorrectDeliciousRaisinFreakinStinkin-H3igIDD9TOl8Nr2E",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man is playing mini-golf and struggles to hit the ball. Another man watches and asks if it's regular-sized golf. The player panics and says he can't do it.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798681904
+    },
+    {
+      "id": "StupidVastThymeRitzMitz-W6PZQ8GioaKg9-2D",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character in a hoodie confronts another man. The man in the hoodie runs up stairs, then chases the other man through a building and into an outdoor area.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, needs the full video, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798682037
+    },
+    {
+      "id": "ResourcefulSourWombatDeIlluminati-w046d1AVe8BbscXl",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a pink sports car and crashes into a fire hydrant, launching the car into the air. The streamer reacts with shock and amusement as the car flips and lands on its side.",
+      "special": -9.0,
+      "payoff": "The pink sports car flips into the air after hitting a fire hydrant.",
+      "why_not": "viewers have seen this a hundred times (-9.0)",
+      "title": "",
+      "at_time": 1798682337
+    },
+    {
+      "id": "AssiduousCulturedMangetoutKappa-e2bJr8IjdZ_ShuIx",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is on a map screen, then she shows a tattoo on her arm. She reacts with shock and horror, covering her mouth and looking alarmed.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798682465
+    },
+    {
+      "id": "HonestTawdryWalrusChocolateRain-A01VTNXXTdLm3Mg0",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player equips a 'Creepy Woman Mask' and then uses a sticky grenade on a parked truck. The masked character is then killed by an explosion.",
+      "special": -6.2,
+      "payoff": "The player is killed by an explosion after using a sticky grenade on a truck while wearing a mask.",
+      "why_not": "viewers have seen this a hundred times (-6.2)",
+      "title": "",
+      "at_time": 1798682711
+    },
+    {
+      "id": "CorrectResourcefulWasabiAsianGlow-v_BOPSkUSXReDbPe",
+      "ok": false,
+      "score": 7.5,
+      "what": "The player is driving a boat at night, and characters in the game discuss a stolen car. The player then drives into a submerged object, causing the boat to take on water.",
+      "special": null,
+      "payoff": "The boat takes on water and sinks.",
+      "why_not": "not really visible, needs explaining",
+      "title": "",
+      "at_time": 1798682965
+    },
+    {
+      "id": "DistinctAmazingBurritoKeyboardCat-vXD1B2LFgmtJVBaw",
+      "ok": false,
+      "score": 2.5,
+      "what": "A player drives a truck with a whale in the back. The whale starts singing and the player says it's a nightmare.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798683124
+    },
+    {
+      "id": "NaiveSweetWaspWoofer-DWkfLj3oR-SQYhXF",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player drives a red sports car through city streets and onto a highway. They are navigating turns and traffic while the streamer comments on the car's handling.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798683263
+    },
+    {
+      "id": "SuperDiligentSashimiAliens-G4NiEIRsSQrQmInP",
+      "ok": false,
+      "score": 5.5,
+      "what": "A character walks along a bridge railing. He opens his inventory and selects a hidden item, then jumps off the railing.",
+      "special": null,
+      "payoff": "The character falls and dies, shown by the 'wasted' screen.",
+      "why_not": "nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798683396
+    },
+    {
+      "id": "DrabDeafMelonMoreCowbell-OPTwTuMEn2aHjjjO",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is ending their session, showing a peaceful night scene with a house in the distance. Chat messages appear on the left side of the screen as viewers say goodbye.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798683523
+    },
+    {
+      "id": "SmellyMoralNightingaleNinjaGrumpy-JMAosjCVUH7OMmX3",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a car into a police roadblock. The car is hit by police gunfire and explodes in a fiery crash.",
+      "special": null,
+      "payoff": "The car explodes in a fiery crash after being hit by police gunfire.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798683746
     }
   ]
 }
