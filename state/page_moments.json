@@ -1,28 +1,6 @@
 {
   "moments": [
     {
-      "id": "PleasantBloodyDragonflyBlargNaut-BmEX9RjBZLG3QuDj",
-      "ok": false,
-      "score": 0.0,
-      "what": "A streamer is driving and talking about using AI to make thumbnails for his videos.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798590047
-    },
-    {
-      "id": "WildStrongSwallowFeelsBadMan-mrEN0sHKAnXGNAsT",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player character walks out of a club and into a crowded outdoor party area. The player character is told to return to Andrés' table.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798590165
-    },
-    {
       "id": "PerfectAmusedGarageCmonBruh-H03gD6Ft1D5CuXk7",
       "ok": false,
       "score": 0.0,
@@ -3299,6 +3277,28 @@
       "why_not": "viewers have seen this a hundred times (-11.9)",
       "title": "",
       "at_time": 1798703641
+    },
+    {
+      "id": "SingleRoundMagpieMrDestructoid-MX67YasLwFZFdbic",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying in bed, looking pensive and speaking to himself. He talks about being lucky and having nothing to complain about.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798711656
+    },
+    {
+      "id": "GentleLaconicDragonflyAllenHuhu-HLNSzpXTn19ShUFQ",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is talking to his audience about posting clips and going live tomorrow. He gestures with his hands while speaking.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798711779
     }
   ]
 }
