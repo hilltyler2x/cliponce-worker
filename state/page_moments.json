@@ -1,17 +1,6 @@
 {
   "moments": [
     {
-      "id": "VainHandsomeChinchillaRlyTho-xXFiZ6x0LNrKr54n",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character enters a room with a glowing pool. A woman is already in the pool, and the character talks to her while another character enters and warns him.",
-      "special": null,
-      "payoff": "A woman is in a glowing pool, and the character is told to 'Lock it!'",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798603716
-    },
-    {
       "id": "SuccessfulRenownedCardSwiftRage-bwT5zfHygE9jNDkG",
       "ok": false,
       "score": 4.0,
@@ -3299,6 +3288,17 @@
       "why_not": "no true title",
       "title": "",
       "at_time": 1798726322
+    },
+    {
+      "id": "AthleticGoodGuanacoOptimizePrime-m1bJPnKmqIyD5CrH",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer covers his face in frustration, then lets out a loud, exaggerated scream while yelling 'I HATED MAN, A FATHER ONE!'",
+      "special": null,
+      "payoff": "A huge, over-the-top screaming reaction to something he just experienced.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798731632
     }
   ]
 }
