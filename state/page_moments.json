@@ -1,127 +1,6 @@
 {
   "moments": [
     {
-      "id": "PiliablePatientSrirachaDogFace-v0feYq65SXJ2LQud",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a truck with a whale in the back, following a request to sing a whale song. The whale then sings along with the player.",
-      "special": null,
-      "payoff": "The whale in the truck sings along with the player.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798578235
-    },
-    {
-      "id": "TolerantSneakyFerretDancingBaby-vXRwiCqs7YItu65I",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character walks down a path carrying a box, confused about joining a book club. She mutters to herself that she won't read the book, which surprises her.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798578583
-    },
-    {
-      "id": "LuckyOddFrogPanicBasket-m68wSWsIJ6PEHSAa",
-      "ok": false,
-      "score": 7.0,
-      "what": "A woman with red hair walks down a sidewalk. She gets into a physical altercation with a man, then knocks him down.",
-      "special": null,
-      "payoff": "The woman knocks a man to the ground after a scuffle.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798578891
-    },
-    {
-      "id": "TentativePricklyMuleStinkyCheese-899J4am_gKmgHZet",
-      "ok": false,
-      "score": 8.5,
-      "what": "A shirtless man in a hotel room reveals he's giving a gift to a woman. He then turns around and reveals he's naked, causing the woman to react with shock.",
-      "special": null,
-      "payoff": "The man reveals he's naked after saying his gift is from Annabelle.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798579253
-    },
-    {
-      "id": "RealBelovedCucumberEleGiggle-9DaceBhuoAvU_Z37",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player enters a futuristic club called 'The Vault'. They walk through a tunnel and enter a room with red lighting and a large 'V' sign, where they meet a stranger named Andrés.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798579563
-    },
-    {
-      "id": "ShortAgileRabbitStrawBeary-ked5FDGatak0Iua4",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player drives a buggy into a swamp and flips it over. The player then gets out and walks away as the vehicle sinks.",
-      "special": null,
-      "payoff": "The buggy flips over and sinks into the swamp water.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798579939
-    },
-    {
-      "id": "AgitatedEnchantingRabbit4Head-OxRlYmZb-8zLHTrv",
-      "ok": false,
-      "score": 8.5,
-      "what": "A red car drives into an auto parts shop and crashes into the wall. The driver gets out and the shop owner looks at the wrecked car.",
-      "special": -13.0,
-      "payoff": "The car is completely destroyed after crashing into the shop wall.",
-      "why_not": "viewers have seen this a hundred times (-13.0)",
-      "title": "",
-      "at_time": 1798580427
-    },
-    {
-      "id": "AdventurousPoorKleeYouDontSay-IkXTkq9uUJXRVePU",
-      "ok": false,
-      "score": 0.0,
-      "what": "A person rides a scooter across a grassy field and onto a highway. They continue riding down the road, passing cars and a train.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798580752
-    },
-    {
-      "id": "SlipperyFaintInternDogFace-yJ5hMgyBJ7vL-raX",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer reacts to a subscriber notification while wearing cat ears and a bikini top. She smiles and laughs as she interacts with the chat.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798581036
-    },
-    {
-      "id": "TrustworthyNeighborlyLatteRitzMitz-mbjoAzzEEr2cVUGP",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer stands in a white room, looking down and rubbing his head in frustration. He then looks up and throws his arms out in a dramatic gesture.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798582022
-    },
-    {
-      "id": "PopularTrappedCheddarRickroll-dfKz0zb2-qDsNHGc",
-      "ok": false,
-      "score": 5.5,
-      "what": "The player character punches a woman who is lying on the ground. The player then gets into a colorful orange convertible and drives away.",
-      "special": null,
-      "payoff": "The player gets a five-star wanted level after punching the woman.",
-      "why_not": "nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798582095
-    },
-    {
       "id": "CleanFaintRadicchioPogChamp-ImpUN1KPvKFHpXY8",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3178,127 @@
       "why_not": "no payoff, only talked about, needs the full video, too weak",
       "title": "",
       "at_time": 1798694014
+    },
+    {
+      "id": "ThirstyDoubtfulOkapiBibleThump-ZxvGpF0zYu_A6DG6",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player character is hiding behind bushes, pretending to be a plant while farting. A streamer in a split-screen reacts with disgust to the smell.",
+      "special": 0.4,
+      "payoff": "The streamer reacts with extreme disgust to the fart, covering her nose and exclaiming 'bad' and 'my goodness'.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798696090
+    },
+    {
+      "id": "ComfortableBlitheLardEleGiggle-d0_IXNwRmLLawYAG",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in the PlayStation home menu, then navigates to a game's main menu. They stand in a room with a woman, and the streamer says they would be a 'butt plug that's still in use' instead of a 'discarded butt plug'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798696345
+    },
+    {
+      "id": "PiliableBelovedScorpionBrainSlug-LLysTtdKsubiTlnR",
+      "ok": true,
+      "score": 7.5,
+      "what": "The player is in a barbershop, trying to get a haircut. After a chaotic interaction with the barber, the player ends up on the floor, and the barber quits.",
+      "special": 6.1,
+      "payoff": "The barber quits after the player gets too close and causes chaos.",
+      "why_not": "",
+      "title": "Player’s bump makes barber quit for good",
+      "at_time": 1798697416
+    },
+    {
+      "id": "CallousEagerChinchillaPMSTwin-eYncB6nzOcOH41RE",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player character stands at the water's edge as a large alligator approaches. He tries to punch it, but the alligator grabs him and drags him into the water.",
+      "special": -0.5,
+      "payoff": "The alligator grabs the player and drags him underwater, causing him to scream in pain.",
+      "why_not": "",
+      "title": "He punches the alligator, then gets dragged underwater",
+      "at_time": 1798698195
+    },
+    {
+      "id": "DistinctManlyCrocodileRickroll-pnrejjVEV96PLb9B",
+      "ok": false,
+      "score": 8.5,
+      "what": "A woman in a store confronts a man in a red shirt. She stabs him with a knife, killing him.",
+      "special": -10.5,
+      "payoff": "The man dies after being stabbed, with blood splattering on the floor.",
+      "why_not": "viewers have seen this a hundred times (-10.5)",
+      "title": "",
+      "at_time": 1798698774
+    },
+    {
+      "id": "SlickLachrymosePandaPlanking-YU9DY_ZhGluhIMUx",
+      "ok": false,
+      "score": 0.0,
+      "what": "A woman with long white hair holds up a can and laughs. She then leans forward and disappears from view.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798698972
+    },
+    {
+      "id": "JazzyLazyMageVoteNay-XC-mVxMceWprm5y_",
+      "ok": false,
+      "score": 0.0,
+      "what": "A woman watches a TV screen showing a GTA 6 gameplay clip. A man in a purple shirt is talking to another man near a boat. The woman’s dog sits at her feet, looking at the screen.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798699194
+    },
+    {
+      "id": "BlushingCrowdedHumanTakeNRG-xH6qS2-ytG8F893z",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer explains he has a replay file that's 3 minutes and 50 seconds long. He then says he thinks he can do it anyway, and later jokes that maybe the 'beanie bro' is why he's missing part of the video.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798699398
+    },
+    {
+      "id": "OnerousIntelligentClipzFloof-xfKq6RAEBMoLnrkM",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player is flying a small plane over water and is asked for the best way to evade an IAA dragnet. The answer given is 'full frontal nudity'. The player then jumps out of the plane and is immediately killed.",
+      "special": null,
+      "payoff": "The player jumps out of the plane and is killed, with the word 'wasted' appearing on screen.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798699625
+    },
+    {
+      "id": "MagnificentSassyMartenDansGame-_LbBq2ayd30J7HkY",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman is trying to eat with chopsticks while talking to viewers. She gets frustrated and accuses them of racism for telling her she's doing it wrong.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798699865
+    },
+    {
+      "id": "ResourcefulGiftedApeCclamChamp-45lnm7WHZqhxbMpL",
+      "ok": false,
+      "score": 4.0,
+      "what": "The player drives a heavily modified truck and hits a pedestrian on the highway. The player then drives away, pretending it was an accident.",
+      "special": null,
+      "payoff": "The player drives away after hitting a pedestrian, pretending it was an accident.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798700096
     }
   ]
 }
