@@ -1,28 +1,6 @@
 {
   "moments": [
     {
-      "id": "SuccessfulRenownedCardSwiftRage-bwT5zfHygE9jNDkG",
-      "ok": false,
-      "score": 4.0,
-      "what": "A character falls off a boat into the water. The player then enters the Photo Studio menu.",
-      "special": null,
-      "payoff": "The character is shown swimming away from the boat.",
-      "why_not": "needs the full video, too weak",
-      "title": "",
-      "at_time": 1798603847
-    },
-    {
-      "id": "RoughSmallGooseFloof-0x91iXhbAI85-ckW",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player is in a helicopter, looking down at a city. They fire a weapon, and the helicopter explodes mid-air.",
-      "special": -13.9,
-      "payoff": "The helicopter explodes in a fiery crash.",
-      "why_not": "viewers have seen this a hundred times (-13.9)",
-      "title": "",
-      "at_time": 1798604092
-    },
-    {
       "id": "ArborealGoldenAsteriskRitzMitz-lGQINz3sG7NKV5M-",
       "ok": false,
       "score": 1.5,
@@ -3290,6 +3268,17 @@
       "at_time": 1798726322
     },
     {
+      "id": "PreciousWanderingEndiveDansGame-BtPZv-0b6jFSr_p_",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying on the floor in a white room, seemingly unconscious or asleep. The streamer repeatedly says 'help me' while lying there.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798731453
+    },
+    {
       "id": "AthleticGoodGuanacoOptimizePrime-m1bJPnKmqIyD5CrH",
       "ok": false,
       "score": 8.5,
@@ -3299,6 +3288,17 @@
       "why_not": "too dark to follow",
       "title": "",
       "at_time": 1798731632
+    },
+    {
+      "id": "AcceptableQuaintClintTheTarFu-GVGv7sn9-HZ28m_t",
+      "ok": false,
+      "score": 7.0,
+      "what": "The streamer plays chess and makes a bad move, then his monitor breaks. He loses the game and reacts with shock and disbelief.",
+      "special": null,
+      "payoff": "The streamer's monitor breaks while he's playing chess.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798731694
     }
   ]
 }
