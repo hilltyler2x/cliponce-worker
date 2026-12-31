@@ -1,61 +1,6 @@
 {
   "moments": [
     {
-      "id": "ArborealGoldenAsteriskRitzMitz-lGQINz3sG7NKV5M-",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player drives a pink car down a road while talking about their hacked Reddit account posting sexting content. They continue driving, saying they'll get 'in the future' after a moment of confusion.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798604341
-    },
-    {
-      "id": "SleepyBlitheSquirrelBrainSlug-TT-U24o1ggGF0O7C",
-      "ok": false,
-      "score": 1.0,
-      "what": "A Christian VTuber is speaking directly to the camera in the GTA 6 Photo Studio menu. They are delivering a message about faith, salvation, and God's love, using phrases like 'he rose from the dead' and 'you'll be saved'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798604490
-    },
-    {
-      "id": "HelplessCheerfulGoblinKreygasm-IFUcckAwGsB7ruRg",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player flies a helicopter low over a bridge and crashes into a container. The player character is then killed.",
-      "special": -9.4,
-      "payoff": "The player crashes into a container and dies.",
-      "why_not": "viewers have seen this a hundred times (-9.4)",
-      "title": "",
-      "at_time": 1798609012
-    },
-    {
-      "id": "CloudyRoundScorpionMoreCowbell-XaneLroHCBC0Vpig",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a bus across a narrow, elevated bridge. The bus tips over and falls into the water below.",
-      "special": -8.7,
-      "payoff": "The bus crashes into the water, ending the stunt.",
-      "why_not": "viewers have seen this a hundred times (-8.7)",
-      "title": "",
-      "at_time": 1798609273
-    },
-    {
-      "id": "InspiringAbnegateTeaPermaSmug-FozvdvTvcLt-ptwZ",
-      "ok": false,
-      "score": 2.5,
-      "what": "A player character applies lotion to a woman lying on a lounge chair. The woman is wearing a blue bikini and has her back to the camera.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798609419
-    },
-    {
       "id": "VibrantStrongLarkLitFam-qbwR1lUp4M2GNEBR",
       "ok": false,
       "score": 8.5,
@@ -3268,6 +3213,28 @@
       "at_time": 1798726322
     },
     {
+      "id": "HungryProtectiveWitchDansGame-EH01C6CnoETXtn03",
+      "ok": false,
+      "score": 7.5,
+      "what": "A player character hits another person with a baton, then walks away as the victim lies on the ground. The player says 'Sorry' and later admits the action didn't go as planned.",
+      "special": -0.8,
+      "payoff": "The player accidentally knocks out the person instead of killing them, and then walks away laughing.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798730796
+    },
+    {
+      "id": "RamshackleSillyWallabyHassanChop-hdCBIdgtH3LOUwZi",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer is live chatting with viewers while sitting in her room. She reacts with amusement and confusion as her chat messages disappear from the screen.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798731168
+    },
+    {
       "id": "PreciousWanderingEndiveDansGame-BtPZv-0b6jFSr_p_",
       "ok": false,
       "score": 1.5,
@@ -3277,6 +3244,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798731453
+    },
+    {
+      "id": "PlayfulEnjoyableMarrowWTRuck-0A8dkKjUNH6rWKco",
+      "ok": false,
+      "score": 0.0,
+      "what": "A streamer is reacting to chat comments about learning Spanish. He gestures and speaks, then takes a drink from his microphone.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798731490
     },
     {
       "id": "AthleticGoodGuanacoOptimizePrime-m1bJPnKmqIyD5CrH",
@@ -3299,6 +3277,28 @@
       "why_not": "not really visible, needs explaining, not interesting",
       "title": "",
       "at_time": 1798731694
+    },
+    {
+      "id": "TemperedHardBulgogiTebowing-xlWyRAKjZ4dur5EJ",
+      "ok": false,
+      "score": 1.5,
+      "what": "Two men are walking down a sidewalk. One of them is trying to mimic a cat's mouth.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798731799
+    },
+    {
+      "id": "ArborealHandsomePheasantKAPOW-quXT3kiw2HKLULUz",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player character climbs onto a rooftop and uses a large pipe to hit a pedestrian below. The pedestrian is knocked down and then killed by the impact.",
+      "special": -9.9,
+      "payoff": "The pedestrian is killed by the pipe swing, and the screen flashes 'wasted'.",
+      "why_not": "viewers have seen this a hundred times (-9.9)",
+      "title": "",
+      "at_time": 1798732378
     }
   ]
 }
