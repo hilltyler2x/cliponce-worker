@@ -1,127 +1,6 @@
 {
   "moments": [
     {
-      "id": "RudeDependableWrenFeelsBadMan-luYT-1VBEaRrP3nJ",
-      "ok": false,
-      "score": 0.0,
-      "what": "A streamer is talking to his audience while wearing pink headphones. He reacts to chat messages, including one that says 'J fucking nine'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798622019
-    },
-    {
-      "id": "BelovedCrowdedSheepPeanutButterJellyTime-ZwamMR7V3LIY-gei",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer shows his gaming setup and explains his new massage chair setup. He gestures to the chair and talks about adding a mini fridge for snacks and drinks while gaming.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798622099
-    },
-    {
-      "id": "HealthyPricklyRhinocerosMau5-ZhIRT7vNfYarleVm",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player shoots at a distant target in a field. The target says 'I'm dinner!' and then 'I'm hit I'm dinner' as they are shot.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798622174
-    },
-    {
-      "id": "CooperativeNeighborlyOpossumRlyTho-EBDGhpUBhaLBtz84",
-      "ok": false,
-      "score": 1.5,
-      "what": "Lacy is reading his New Year's resolutions on screen while talking to his viewers. He expresses his desire to become smarter and learn about various topics.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798622297
-    },
-    {
-      "id": "OddCleverSangDoubleRainbow-pf1h6qOOu2gfbRup",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character shoots at a passing van, then walks over to a parked sports car. The player then opens their phone to check notifications before returning to the scene.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798622376
-    },
-    {
-      "id": "BoredPlumpFloofBudBlast-tENt959vb4fabWl2",
-      "ok": false,
-      "score": 1.5,
-      "what": "Lacy is playing a game and reacts with a big, dramatic gesture. He then looks down and talks to himself.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798622519
-    },
-    {
-      "id": "CleverRoughClintDoritosChip-SxIsi0qo4rbbiTFt",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player drives a green Lamborghini on a highway, then drifts into a collision with another car, causing a massive crash with debris flying.",
-      "special": -11.5,
-      "payoff": "The Lamborghini crashes into a barrier and explodes in a cloud of smoke and debris.",
-      "why_not": "viewers have seen this a hundred times (-11.5)",
-      "title": "",
-      "at_time": 1798622638
-    },
-    {
-      "id": "SmallEnthusiasticMonkeyRiPepperonis-HdJBvSuUYUlUoVFO",
-      "ok": true,
-      "score": 8.5,
-      "what": "The player sneaks into a van, opens the back, and gets trapped inside. The character inside panics and begs to be let out as the player tries to exit.",
-      "special": 2.1,
-      "payoff": "The player gets stuck inside the van after closing the door, with the trapped character yelling for help.",
-      "why_not": "",
-      "title": "The player gets stuck inside the van after closing the door",
-      "at_time": 1798623110
-    },
-    {
-      "id": "SaltyObeseCucumberSeemsGood-lkK5E1OvNh12xloU",
-      "ok": false,
-      "score": 4.0,
-      "what": "CaseOh is wearing a VR headset and reacts with laughter and disbelief to something he just experienced in VR. He covers his face with his hand while laughing.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798632377
-    },
-    {
-      "id": "MildBelovedTrollPrimeMe-vMV1L7GjF7bgoIwL",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is in a white room, talking to himself and reacting to the idea of being alone. He tries to climb a wall, falls, and then dramatically exclaims he's 'trippin' while making a sound he doesn't recognize.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798632485
-    },
-    {
-      "id": "SolidAthleticJackalPanicVis-xq-E05_5DbW8wPDl",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is saying goodbye to viewers after a stream. He mentions he'll see them tomorrow and says 'Peace out' as he ends the broadcast.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798632532
-    },
-    {
       "id": "SucculentSeductiveCoyoteDatBoi-XVOt2ZH8x2SexG0Q",
       "ok": true,
       "score": 8.5,
@@ -3299,6 +3178,127 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798740504
+    },
+    {
+      "id": "LaconicMuddyHumanLitty-5AvEX5d9zRJ7IoGL",
+      "ok": false,
+      "score": 1.0,
+      "what": "A player rides a scooter down a street. The streamer in the corner reacts with excitement and points at the screen.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798740670
+    },
+    {
+      "id": "LongPatientPigRlyTho-xkHDeFxGQcUuPcoE",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player drives up to a man sitting on a bench. The player gets out of their car and asks the man if the woman in the car is his daughter, then says she's going to her first dance.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798740929
+    },
+    {
+      "id": "RoundVenomousEggplantKappaRoss-z3K7G0JFMTfiu2S6",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player character walks out of a building and rides a scooter down a street. Later, they enter a dimly lit room and approach a person sitting at a table.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798741296
+    },
+    {
+      "id": "PlayfulPowerfulDurianDancingBaby-5GyMgXrx5Rba9kv6",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player rides a dirt bike on a muddy track, navigating bumps and turns. The rider is surrounded by spectators, some shirtless, who are watching the race.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798741696
+    },
+    {
+      "id": "DreamyEnthusiasticPepperoniTBTacoRight-1A2omhJLw1_mT4II",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a crane truck and crashes it into a barrier, flipping it over. The truck then falls onto a car and crashes into the water.",
+      "special": null,
+      "payoff": "The crane truck flips over and crashes into the water, damaging the car underneath.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798742328
+    },
+    {
+      "id": "ExcitedTangiblePicklesGrammarKing-Wwq279k9da4wRFwB",
+      "ok": false,
+      "score": 0.0,
+      "what": "A character enters a dimly lit strip club booth. A dancer performs a sensual routine while the player interacts with her.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798742665
+    },
+    {
+      "id": "ImpossibleAbstemiousLadiesThisIsSparta-9DAaUnKq_064qN99",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a car and crashes into a concrete barrier, causing it to explode and break apart. The player then drives away, leaving the wrecked car behind.",
+      "special": null,
+      "payoff": "The car explodes and breaks apart after hitting the barrier.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798743279
+    },
+    {
+      "id": "TrustworthyMoistHedgehogItsBoshyTime-IsXnjjNo0Gug561F",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player robs a gift shop, threatening the staff member with a weapon. After the robbery, the player walks away and approaches a helicopter.",
+      "special": null,
+      "payoff": "The player successfully robs the gift shop and walks away with money, then approaches a helicopter.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798743637
+    },
+    {
+      "id": "ScrumptiousGlamorousTardigradeCoolStoryBob-NZKoaMWb_jM8d6oh",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player flies a small plane over fields and roads. The plane's engine is destroyed, and it crashes into a roadside sign.",
+      "special": -8.9,
+      "payoff": "The plane crashes into a roadside sign, leaving it hanging upside down.",
+      "why_not": "viewers have seen this a hundred times (-8.9)",
+      "title": "",
+      "at_time": 1798744228
+    },
+    {
+      "id": "ProtectiveSwissGrousePraiseIt-ckZTrXFgOZCPvuTq",
+      "ok": false,
+      "score": 2.0,
+      "what": "The player enters a room and starts a confrontation with a clerk. The player then uses a weapon to threaten the clerk, who pleads for his life.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798744553
+    },
+    {
+      "id": "CuriousAmericanNostrilMVGame-E8o8eP45QNORvFWV",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer is playing GTA 6 and jokingly compares his gameplay to his mom's, calling it 'pickled eggs' and 'really mean'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798744856
     }
   ]
 }
