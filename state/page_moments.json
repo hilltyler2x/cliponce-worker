@@ -1,105 +1,6 @@
 {
   "moments": [
     {
-      "id": "CreativeBoldTofuKippa-OZBE5kBZpF2WpGDR",
-      "ok": false,
-      "score": 0.0,
-      "what": "A streamer is talking to her chat while eating a snack. She pauses to say she needs an intermission after five hours.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798572339
-    },
-    {
-      "id": "DarlingGorgeousShingleSuperVinlin-23As3eB1gCqzEQ6L",
-      "ok": false,
-      "score": 2.5,
-      "what": "A woman with red hair leans over a man sitting on a couch in a nightclub. She stands up and dances, then turns to face him while he watches her.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798572480
-    },
-    {
-      "id": "OddDullSpindleLeeroyJenkins-BTpFc5ZX3Ez0EeQy",
-      "ok": false,
-      "score": 2.5,
-      "what": "A streamer is joking about giving a 'nudie mag' to someone named Randy, calling him a pervert. He then mentions that he and Rob have 'cool stuff planned'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798572645
-    },
-    {
-      "id": "SnappyAttractiveWormBIRB-gBpvTFyXIE3mKK7r",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character arrives at a mansion in a red convertible and speaks to a security guard. The guard tells them they must be dressed up to enter.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798572776
-    },
-    {
-      "id": "SmallCoyPelicanFrankerZ-Rz6uYa5Hlh_3J6Eu",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is sitting on a fluffy white rug, holding a large water bottle. He repeatedly asks 'You good Mike?' while looking down at the bottle.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798572966
-    },
-    {
-      "id": "OptimisticAbstemiousStinkbugBuddhaBar-FA-P1JKWc4gEOSjp",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer enters a room and talks to a man on a TV screen who is selling a rare, old calculator. The man says he's been chasing this model for 11 years and will top any price.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798573071
-    },
-    {
-      "id": "PoliteSmilingLegResidentSleeper-tpTvZUVmrw7Ly0IQ",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is paused in a dark room, repeatedly saying 'The boss is gonna kill me' while the game screen shows a dark void. He then says 'it's me' as he reveals himself to the camera.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798573406
-    },
-    {
-      "id": "SuccessfulZanyLouseRaccAttack-dK20C7-Q0i43Qzqo",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is lying on the floor in a white room, covered in a white robe, with a blindfold on. He says he's 'jerking' and then laughs it off as a joke.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798573674
-    },
-    {
-      "id": "BenevolentShortCrocodileTooSpicy-ZQr_n2Q7x3Any2un",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is in a dimly lit room with a cash register. He talks about a calculator he sent, then lies about it being stolen while being shot by an unseen assailant.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798573732
-    },
-    {
       "id": "FaintZealousWasabiCorgiDerp-goFFambn6O8BXLX_",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3200,105 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798684879
+    },
+    {
+      "id": "ExquisiteTameSnakeOSfrog-BiRl1CI3Tj6tiOnh",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player rides a scooter down a street, talking to a stranger who says they're going to rob a bank. The player then says they'll put the brakes on, and continues riding.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798688404
+    },
+    {
+      "id": "StrangeInspiringCourgetteUWot-FF_OegccWVEkxdqy",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player gets into a yellow car and drives alongside a large truck. The player then slides into the truck's trailer, causing the car to get stuck inside.",
+      "special": -3.7,
+      "payoff": "The car gets stuck inside the truck's trailer.",
+      "why_not": "",
+      "title": "He slides his car into the truck's trailer and gets stuck",
+      "at_time": 1798689315
+    },
+    {
+      "id": "TransparentSparklyTurtleHassaanChop-rIPJYaK7Ctb52gtC",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter and crashes into a police car. The player is thrown off and lands on the ground.",
+      "special": -13.3,
+      "payoff": "The player crashes into a police car and is thrown off, landing on the ground.",
+      "why_not": "viewers have seen this a hundred times (-13.3)",
+      "title": "",
+      "at_time": 1798689957
+    },
+    {
+      "id": "FamousAcceptableCoffeeTwitchRPG-r-iNDmMSGK316HYn",
+      "ok": false,
+      "score": 5.5,
+      "what": "A player rides a scooter down a city street, weaving between traffic. At the end, they crash into a parked car, and a shirtless man walks out from behind it.",
+      "special": null,
+      "payoff": "The player crashes into a parked car, and a shirtless man walks out from behind it.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798690395
+    },
+    {
+      "id": "NastyMildRamenCurseLit-gql1l3VPrJYUc8mX",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player drives a white minivan on a highway, then parks it in a loading area. They enter a building and exit with a group of people.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798690783
+    },
+    {
+      "id": "AnnoyingUninterestedFinchOSfrog-Kd2B93eQVYkz5iUO",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a car through a horse ranch, crashing into fences and eventually hitting a building. The car is wrecked and smoking.",
+      "special": -9.0,
+      "payoff": "The car crashes into a building, leaving it completely destroyed and smoking.",
+      "why_not": "viewers have seen this a hundred times (-9.0)",
+      "title": "",
+      "at_time": 1798691368
+    },
+    {
+      "id": "BlitheAntsyGerbilGingerPower-0GRq6lZfkMQbiKHR",
+      "ok": false,
+      "score": 2.5,
+      "what": "A shirtless man and a woman are in a bedroom, talking and interacting intimately. The man then walks out into a hallway, and the scene cuts to an exterior shot of a tall building before returning to the bedroom.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, needs the full video, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798691747
+    },
+    {
+      "id": "FriendlyFancyLatteVoteNay-vRsvSLjtMxZ0lKj5",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player flies a seaplane low over the water. The plane suddenly crashes into the water, ending in a 'Wasted' screen.",
+      "special": -6.5,
+      "payoff": "The plane crashes and the screen turns red with 'Wasted'.",
+      "why_not": "viewers have seen this a hundred times (-6.5)",
+      "title": "",
+      "at_time": 1798692318
+    },
+    {
+      "id": "IronicInnocentMartenJKanStyle-8MuQrd0HKBVPaPHt",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a car with a colorful wrap off a road and crashes into a tree. The player character is ejected and lands on the ground.",
+      "special": -10.9,
+      "payoff": "The player character lands on the ground after the car crash.",
+      "why_not": "viewers have seen this a hundred times (-10.9)",
+      "title": "",
+      "at_time": 1798692856
     }
   ]
 }
