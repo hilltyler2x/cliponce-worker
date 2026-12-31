@@ -1,39 +1,6 @@
 {
   "moments": [
     {
-      "id": "SmoothPoliteAlmondHassaanChop-qwehT5WyYgyIlScC",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer walks into a white room, then turns to face the camera with a smirk. He then turns away and walks toward a curtain, leaving the room empty.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798601832
-    },
-    {
-      "id": "SmoothVainBillStoneLightning-AlOgnHH6eFE-J8MO",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player character runs toward a building, then falls down a staircase and dies. The player character then says 'I just died' as they lie on the ground.",
-      "special": null,
-      "payoff": "The player character dies after falling down a staircase.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798601964
-    },
-    {
-      "id": "TriumphantDoubtfulWrenchPrimeMe-s0mj3IZ7iiYbH2Q9",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is lying in bed, then sits up as he realizes he's getting morning wood. He panics, thinking it's too early, and tries to figure out the actual time based on his physical reaction.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798602026
-    },
-    {
       "id": "FaintThirstyMeatloafPunchTrees-c51ubzEEGAYER0Xq",
       "ok": false,
       "score": 0.0,
@@ -3299,6 +3266,39 @@
       "why_not": "too dark to follow, too weak",
       "title": "",
       "at_time": 1798719889
+    },
+    {
+      "id": "BlatantCallousHeronUnSane-fm6PjVLcIZUu7ZBc",
+      "ok": false,
+      "score": 1.0,
+      "what": "The streamer is lying in bed under white sheets. Chat messages scroll by on the right side of the screen.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798720648
+    },
+    {
+      "id": "JoyousSourTurnipNotATK-DOy5e5J2lTmClhJ6",
+      "ok": false,
+      "score": 2.5,
+      "what": "Lacy is explaining his 2027 New Year's resolutions to his viewers. He says three of them are realistic, but the chat interrupts him, making fun of him.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798720815
+    },
+    {
+      "id": "ConfidentKitschyButterKippa-5Ll-CHSm5McB2QEM",
+      "ok": true,
+      "score": 8.5,
+      "what": "Two streamers play chess online. One player makes a move that the other finds absurdly bad, causing a huge overreaction.",
+      "special": null,
+      "payoff": "The streamer on the right has a massive, exaggerated facial reaction to a bad chess move.",
+      "why_not": "",
+      "title": "He moves his pawn to d4, and the other guy loses it",
+      "at_time": 1798721238
     }
   ]
 }
