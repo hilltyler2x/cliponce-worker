@@ -9766,9 +9766,12 @@
     "made_at": 1798697494,
     "fresh": true,
     "hook": "PLAYER BUMPS INTO BARBER IN SHOP",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 17903315970411066"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-31/2026-12-31_tw_JazzyGuns_PiliableBelovedScorp_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-31/2026-12-31_tw_JazzyGuns_PiliableBelovedScorp_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-31/2026-12-31_tw_JazzyGuns_PiliableBelovedScorp_out.mp4",
+    "sha1": "308ed5e3affc30d17790be444cfa4c75fdb4bf77"
   },
   {
     "id": "2026-12-21_tw_caseoh__PuzzledPerfectHamste_630ea7",
