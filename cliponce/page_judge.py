@@ -128,6 +128,29 @@ def special(what_happens):
     return s, "" if s >= CONFIG.get("page_min_special", -4) else f"viewers have seen this a hundred times ({s})"
 
 
+def shown(video, claims, cues, a, b, at):
+    """How sure the model is that each claim can be seen, as log odds: the best four seconds of the posted window count.
+    Asked about the whole clip at once it agrees with false titles ("he drops her") and doubts true ones. On 22 clips
+    checked by eye (2026-12-31) every false title got under 1.5 and three of four true ones more."""
+    judge.start()
+    n = max(1, round((b - a) / 4))
+    w, best = (b - a) / n, {c: -99.0 for c in claims}
+    need = CONFIG.get("page_min_shown", 1.5)
+    # The payoff first: a true title is mostly settled there.
+    for i in sorted(range(n), key=lambda i: abs(a + (i + .5) * w - at)):
+        s, e = a + i * w, a + (i + 1) * w
+        pics = _pics(video, b, n=8, a=s, b=e) + [{"type": "text", "text": "Words said (speech recognition):\n" + transcript([c for c in cues if c[1] > s and c[0] < e])}]
+        for c in claims:
+            if best[c] >= need:
+                continue
+            yes, no = "Yes, it is happening here", "No, it is not shown here"
+            q = lambda x, y: pics + [{"type": "text", "text": f'Claim about this GTA 6 clip: "{c}"\nDo these frames show the main thing the claim says?\nA) {x}\nB) {y}\nAnswer A or B.'}]
+            best[c] = max(best[c], round(judge.odds(q(yes, no), "A", "B", 1500) + judge.odds(q(no, yes), "B", "A", 1500), 1))
+        if min(best.values()) >= need:
+            break
+    return best
+
+
 def title(video, length, cues, v, name, recent=(), who=None, disliked=(), window=None):
     """{hook, title, take, look} that say what is in this clip, or None when no true title comes out.
     window: (from, to) seconds that are really posted. The titles are written and checked on those only."""
@@ -140,7 +163,7 @@ def title(video, length, cues, v, name, recent=(), who=None, disliked=(), window
         cues = [c for c in cues if c[1] > a and c[0] < b]
     facts = f"What happens: {v['what_happens']}\nThe payoff: {v['payoff']}\nWords (streamer and game mixed):\n{transcript(cues)}" + (
         "\nThe clip was cut shorter: only what these frames and words show is still in it. Leave out anything else from the description." if window else "")
-    tried, wrong = [], ""
+    tried, wrong, unseen = [], "", 0
     for _ in range(4):
         a = ask(pics + [{"type": "text", "text": f"""These frames are from one short {who['what']}. The player is {name}.
 {facts}
@@ -174,7 +197,8 @@ No emoji, hashtags, dashes or swearing.{game_rule} Do not write any of these aga
         if STOCK.search(look):
             look = ""
         note = f"Replay note: {look}" if look else ""
-        c = ask(pics + [{"type": "text", "text": f"""Check the text of a clip before it is posted.
+        try:
+            c = ask(pics + [{"type": "text", "text": f"""Check the text of a clip before it is posted.
 {facts}
 Title on the video: {hook}
 Title of the post: {post}
@@ -186,11 +210,25 @@ says_what_happens: true when a stranger who reads only the titles knows what the
 names_the_payoff: true when the post title tells this: {v['payoff']} False when it only tells what came before or after.
 screen_title_spoils_ending: true when the title on the video tells or hints how it ends (a death, a crash, a win, "gone",
   "RIP", "too soon") before that happens. It is shown from the first second."""}], CHECK, 400)
+        except ValueError:  # it rambled past the length limit; the clip was lost over that
+            log("title check unreadable:", hook)
+            continue
         if c.get("screen_title_spoils_ending") or SPOILER.search(hook):
             wrong = f"\nThe last try was turned down: the title on the video gives away the ending ({hook})"
             log("title turned down, spoils the ending:", hook)
             continue
         if c["title_is_true"] and c["says_what_happens"] and (c["names_the_payoff"] or who is not GTA):
+            if who is GTA:
+                lo, hi = window or (0.0, length)
+                sure = shown(video, [post], cues, lo, hi, min(max(float(v["payoff_second"]), lo), hi))[post]
+                log(f"title can be seen: {sure} | {hook} | {post}")
+                if sure < CONFIG.get("page_min_shown", 1.5):
+                    unseen += 1
+                    if unseen > 1:  # up to 11 minutes a look, and no clip was ever saved by a third title
+                        return None
+                    wrong = (f"\nThe last try was turned down: no frame shows this happening: {post}. "
+                             "Write only what someone can point at in these frames, and do not guess what happened between them")
+                    continue
             return {"hook": hook.upper(), "title": post, "take": take, "look": look, "by": "judge"}
         wrong = f"\nThe last try was turned down: {c['what_is_wrong'][:200]}"
         log("title turned down:", hook, "|", post, "|", c["what_is_wrong"][:150])

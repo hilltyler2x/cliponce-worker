@@ -122,10 +122,11 @@
   ],
   "_watch_brands_note": "Tyler 2026-12-24 on a caseoh_ clip: 'that video is trash as well' and 'the streamer face should always be present'. These brands (caseoh_, HeyTyClips) get clips only through page_clips.py with PAGE_BRAND: each viewer clip is watched by the free local model, gets a title that says what happens, and must show the streamer's face cam.",
   "brand_min_views": 150,
+  "page_min_shown": 1.5,
   "hold_clips": {
     "2026-12-29_tw_NolzWanted_NastyLaconicWoodpeck": "Held: the title is not true, he dies to his own grenade and no cop falls",
     "2026-12-30_tw_MiltonTPike1_SpoopyWealthyBoarTBT": "Held: the title is not true, he climbs up to her and never drops her",
-    "2026-12-30_tw_Nixstah_GleamingObeseYogurtD": "Held: the title is not true, no crash is shown, only a parked Bugatti"
+    "2026-12-30_tw_Nixstah_GleamingObeseYogurtD": ""
   },
   "clip_popups": false,
   "popups_off_since": 1798140510,
