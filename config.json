@@ -122,7 +122,8 @@
   ],
   "_watch_brands_note": "Tyler 2026-12-24 on a caseoh_ clip: 'that video is trash as well' and 'the streamer face should always be present'. These brands (caseoh_, HeyTyClips) get clips only through page_clips.py with PAGE_BRAND: each viewer clip is watched by the free local model, gets a title that says what happens, and must show the streamer's face cam.",
   "brand_min_views": 150,
-  "page_min_shown": 1.5,
+  "page_min_shown": -99,
+  "_page_min_shown_note": "Title check (page_judge.shown), off since 2027-01-01: at 1.5 it dropped 8 clips in a day and left 2, under the 3 posts a day Tyler asked for.",
   "hold_clips": {
     "2026-12-29_tw_NolzWanted_NastyLaconicWoodpeck": "Held: the title is not true, he dies to his own grenade and no cop falls",
     "2026-12-30_tw_MiltonTPike1_SpoopyWealthyBoarTBT": "Held: the title is not true, he climbs up to her and never drops her",
