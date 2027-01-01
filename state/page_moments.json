@@ -1,105 +1,6 @@
 {
   "moments": [
     {
-      "id": "BlightedBrainyTitanMrDestructoid-KWuY-eoG1_6Hvj6G",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player character finds a woman with babies near a snake nest. The player then discovers a large, coiled snake in the nest.",
-      "special": null,
-      "payoff": "A large, coiled snake in a nest, revealed after finding a woman with babies.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798703404
-    },
-    {
-      "id": "EnticingIntelligentGrasshopperOptimizePrime-vTWPdaS2O9TrU2T0",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character in a suit stands in front of an elevator, raising his hands as if surrendering. Another character approaches and shoots him, causing him to fall backward. The shooter then turns and walks away.",
-      "special": -11.9,
-      "payoff": "The man in the suit falls backward after being shot.",
-      "why_not": "viewers have seen this a hundred times (-11.9)",
-      "title": "",
-      "at_time": 1798703641
-    },
-    {
-      "id": "SmokySarcasticTildeKreygasm-56tdDlu81Y5Zmu7_",
-      "ok": false,
-      "score": 1.5,
-      "what": "A man and a woman stand facing each other in a dimly lit room. They embrace in a hug.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798708186
-    },
-    {
-      "id": "AgitatedUnsightlyCheeseNotLikeThis--KkgJrp55Thc2yCF",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player drives a police SUV down a street, passing a truck and approaching a mod shop. The game then displays a message saying you can't enter a mod shop in a heat area while in a known vehicle.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798708389
-    },
-    {
-      "id": "NurturingVivaciousLettucePeteZaroll-9iLVlYJrMy-UfsKu",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player is browsing the wardrobe menu, selecting jewelry, then watches a watch item. The character is standing still in a short outfit.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798708579
-    },
-    {
-      "id": "DeterminedTriumphantMarjoramKeyboardCat-dFAGxzBDWyv81zlb",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character attempts a risky jump from a high ledge. They land awkwardly and fall into a dark, tiled area, then die.",
-      "special": -14.3,
-      "payoff": "The character dies with 'wasted' on screen after a clumsy jump.",
-      "why_not": "viewers have seen this a hundred times (-14.3)",
-      "title": "",
-      "at_time": 1798708946
-    },
-    {
-      "id": "CourteousMoistWolverineOSsloth-R-XD7eszLrEgAC63",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player shoots at enemies but misses, then checks their inventory to find their parachute is full. They jump off a roof and fall to their death.",
-      "special": -5.9,
-      "payoff": "The player dies after jumping off a roof with a full parachute.",
-      "why_not": "viewers have seen this a hundred times (-5.9)",
-      "title": "",
-      "at_time": 1798709408
-    },
-    {
-      "id": "LitigiousPiercingMeerkatPanicVis-FzB-QyQupUnOhIBz",
-      "ok": false,
-      "score": 2.5,
-      "what": "The player drives a truck down a dark road with a large crate in the bed. They are talking about a stunt involving 'swinging' and 'punching right through' something.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798709659
-    },
-    {
-      "id": "FuriousSparklingNarwhalKappaPride-0vwD8d2-sthQI9IZ",
-      "ok": false,
-      "score": 1.0,
-      "what": "A streamer thanks his viewers for watching and chatting. He blows a kiss to the camera as the chat continues to thank him.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798709903
-    },
-    {
       "id": "VictoriousBovineWolverinePraiseIt-pyPb4mP7BIudUHq9",
       "ok": false,
       "score": 5.0,
@@ -3299,6 +3200,105 @@
       "why_not": "",
       "title": "He lost because he missed a simple winning move",
       "at_time": 1798832037
+    },
+    {
+      "id": "AbnegateCharmingWrenFreakinStinkin-kX5YMRXM2FOoxWfW",
+      "ok": false,
+      "score": 7.5,
+      "what": "The player drives a red car at high speed on a highway, then crashes into a parked car. After the crash, the car is shown with visible engine damage.",
+      "special": -15.1,
+      "payoff": "The car crashes into a parked car, causing visible engine damage.",
+      "why_not": "viewers have seen this a hundred times (-15.1)",
+      "title": "",
+      "at_time": 1798834756
+    },
+    {
+      "id": "ExquisiteAwkwardGaurTooSpicy-87G4ee_WsZGCGGsA",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman in a tank top gets into a car and asks for a ride to a motel. The player character is told to find a 'single sober person' to drive them.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798834990
+    },
+    {
+      "id": "ManlyViscousWatermelonNerfRedBlaster-D3Ta6FEK9N6ERm8t",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player character climbs a tall industrial tower. After reaching the top, they trigger a massive explosion that destroys the structure and sends debris flying.",
+      "special": -9.8,
+      "payoff": "The tower explodes in a huge blast, sending the player character flying and debris raining down.",
+      "why_not": "viewers have seen this a hundred times (-9.8)",
+      "title": "",
+      "at_time": 1798835420
+    },
+    {
+      "id": "RespectfulDiligentThymeDeIlluminati-BsqYMrAhw6nNJLLD",
+      "ok": false,
+      "score": 0.0,
+      "what": "A streamer is writing down a guest list for a New Year's party. He writes 'Eric' as his own name on the list.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798835670
+    },
+    {
+      "id": "FuriousDirtySquidHeyGuys-1hekUzzaWsjs94-9",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a car on a highway, then intentionally crashes into a truck, causing the car to flip and break apart. The player continues driving after the crash.",
+      "special": null,
+      "payoff": "The car flips and breaks apart after hitting a truck.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798836142
+    },
+    {
+      "id": "CrypticSlickCougarCeilingCat-XUoWPof9hVd2NMdA",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter on a bridge, trying to jump onto a truck. The scooter flips and the player falls off, then dies.",
+      "special": null,
+      "payoff": "The player's scooter flips and they fall off, then die with 'wasted' on screen.",
+      "why_not": "needs explaining",
+      "title": "",
+      "at_time": 1798836576
+    },
+    {
+      "id": "ShyZealousNarwhalAliens-_7z_bYLuiBqPLeGa",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player parachutes down to an island. They land on a tall metal structure and immediately fall into the water.",
+      "special": -6.1,
+      "payoff": "The player is 'wasted' after landing in the water.",
+      "why_not": "viewers have seen this a hundred times (-6.1)",
+      "title": "",
+      "at_time": 1798837013
+    },
+    {
+      "id": "InterestingRespectfulAirGuitarWoofer-fhVGRXOK53i986Vl",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player is in the weapons menu, then exits to the street. They drive past a car and suddenly realize they are not in control of their own vehicle.",
+      "special": null,
+      "payoff": "The player is driving a car they didn't choose, not their own.",
+      "why_not": "needs the full video, too weak",
+      "title": "",
+      "at_time": 1798837266
+    },
+    {
+      "id": "FragileGleamingBeefJKanStyle-zfYJn_-NATM6djLo",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player drives a red sports car and gets shot. They then drive away and stop to talk to a man on a scooter.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798837478
     }
   ]
 }
