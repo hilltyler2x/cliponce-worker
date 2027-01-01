@@ -1,50 +1,6 @@
 {
   "moments": [
     {
-      "id": "EmpathicSpinelessCockroachMau5-zzQYzAYpxnMc6Bqu",
-      "ok": false,
-      "score": 1.0,
-      "what": "A character is showering in a dimly lit bathroom. A streamer in a small window talks about the game and volunteers to help with a warehouse task.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798645227
-    },
-    {
-      "id": "GiantLaconicGoatHeyGuys-yPAueHvswPfFtbo1",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer sits in a gaming chair and starts pulling its fabric cover off. She then sits down and adjusts herself in the chair.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798645345
-    },
-    {
-      "id": "SeductiveClumsyParrotBudStar-Wxd-3zB6k4r-xVYl",
-      "ok": false,
-      "score": 7.0,
-      "what": "A player character watches a bear attack a fallen NPC. The player tries to intervene, but the bear continues to attack and eventually kills the NPC.",
-      "special": -6.9,
-      "payoff": "The bear kills the NPC after the player tries to stop it.",
-      "why_not": "viewers have seen this a hundred times (-6.9)",
-      "title": "",
-      "at_time": 1798645586
-    },
-    {
-      "id": "SpicySparklingLobsterOSfrog-wZ_3f597t-yYq6o-",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character is attacked by a man in a dark room. The attacker grabs her and she fights back, leaving him covered in blood.",
-      "special": null,
-      "payoff": "The attacker is covered in blood after being attacked.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798645726
-    },
-    {
       "id": "ResilientCreativeWalrusStinkyCheese-isHmzfr2wR2I1A9H",
       "ok": true,
       "score": 8.5,
@@ -3268,6 +3224,17 @@
       "at_time": 1798760829
     },
     {
+      "id": "PeppyBlightedLapwingDeIlluminati-cq-fqKuC-26K8fnR",
+      "ok": true,
+      "score": 8.5,
+      "what": "A woman stands at a restaurant counter holding a drink. She walks toward a large hanging lamp and sits under it, causing the lamp to fall and cover her completely.",
+      "special": 3.9,
+      "payoff": "The woman is suddenly covered by a giant lamp that falls on her.",
+      "why_not": "",
+      "title": "She sits under a lamp, and it falls on her",
+      "at_time": 1798761171
+    },
+    {
       "id": "DarlingRockyPandaSoonerLater-vV9N6k7cOuVedjE4",
       "ok": false,
       "score": 8.5,
@@ -3299,6 +3266,39 @@
       "why_not": "",
       "title": "He just realized he's checkmated",
       "at_time": 1798763460
+    },
+    {
+      "id": "CoyHandsomeClintKevinTurtle-bQCJthWlN1oj-BCk",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character climbs a metal staircase while a stranger talks about guarding a kid. The character then jumps across a gap and lands on a lower platform, causing the stranger to react with surprise.",
+      "special": 4.8,
+      "payoff": "The character lands on a lower platform after jumping across a gap.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798763926
+    },
+    {
+      "id": "InventiveGrossIguanaRalpherZ-MuYntJzlW2ulC_Cr",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a red truck and crashes into a parked car. The truck explodes and the player dies.",
+      "special": -14.5,
+      "payoff": "The screen turns red and displays 'wasted' after the explosion.",
+      "why_not": "viewers have seen this a hundred times (-14.5)",
+      "title": "",
+      "at_time": 1798764509
+    },
+    {
+      "id": "EnergeticSlipperyWaspTheThing-hS4D_mYnRUOt_QUW",
+      "ok": false,
+      "score": 8.5,
+      "what": "A man is shot in a shop and his body explodes into a pile of meat. He runs naked through the streets, pursued by police.",
+      "special": null,
+      "payoff": "A man is shot and explodes into meat, then runs naked through the streets.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798764869
     }
   ]
 }
