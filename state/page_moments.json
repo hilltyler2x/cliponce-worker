@@ -1,94 +1,6 @@
 {
   "moments": [
     {
-      "id": "NeighborlyConfidentCookieDxAbomb-rl47hZBjcJ66mPjr",
-      "ok": false,
-      "score": 2.5,
-      "what": "A player shoots at a guard who is then hit by a second guard. The player then gets a mission failure screen.",
-      "special": null,
-      "payoff": "Mission failure screen",
-      "why_not": "needs the full video, too weak",
-      "title": "",
-      "at_time": 1798658511
-    },
-    {
-      "id": "HealthySecretiveCurryShadyLulu-odz0B0ZGpB1NElwU",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player character walks down a path and starts talking to a woman. He then accidentally bumps into her, causing her to fall and bleed. The player panics and runs away, then returns to talk to her again.",
-      "special": null,
-      "payoff": "The player accidentally bumps into a woman, causing her to fall and bleed.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798658671
-    },
-    {
-      "id": "EnthusiasticSleepyHamDeIlluminati-2MKaaSlAZ_EodLpJ",
-      "ok": false,
-      "score": 4.0,
-      "what": "A character is being carried by another. They are then placed into a car. The character is wearing a hat that looks like a ghost.",
-      "special": null,
-      "payoff": "A character is placed into a car while wearing a ghost hat.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798658777
-    },
-    {
-      "id": "BitterJazzyGullTooSpicy-pTGCAXZKgCsmPo1U",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player drives a car at night on a highway. They are talking to the camera, explaining how to drive.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798661248
-    },
-    {
-      "id": "CourageousRacyMomKeepo-iBXj5my_7tHvFZxz",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is hiding in a white room and asks viewers to find him. He then complains that his camera feed isn't showing up to his own view.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798661379
-    },
-    {
-      "id": "CoyDelightfulPoultryWholeWheat-Q_dErUAOSpSzlHot",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player rides a scooter across a bridge and through a town. The player is completing stunt jumps.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798661483
-    },
-    {
-      "id": "ProudNaiveChimpanzeeAsianGlow-Q3LnCY_WhtfVgvyL",
-      "ok": false,
-      "score": 5.0,
-      "what": "The streamer is editing a video and makes a joke about a character named Bernard. He asks Bernard to kiss his hand and then to lick his toe, which Bernard refuses. The streamer then laughs and says Bernard is not human.",
-      "special": null,
-      "payoff": "The streamer laughs and says Bernard is not human.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798661742
-    },
-    {
-      "id": "CrazyBrainyVelociraptorBrokeBack-FPLJq8IqBmGghBst",
-      "ok": false,
-      "score": 5.5,
-      "what": "A man with a nose injury talks to another man. A woman enters, then walks to a yellow sports car. She gets in and the player receives a $150,000 payment request from a law firm.",
-      "special": null,
-      "payoff": "The woman gets into the yellow sports car and the player receives a $150,000 payment request from a law firm.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798661754
-    },
-    {
       "id": "UninterestedSquareLyrebirdNononoCat-jv9QrinVa_MBnyzV",
       "ok": false,
       "score": 2.0,
@@ -3268,6 +3180,17 @@
       "at_time": 1798780499
     },
     {
+      "id": "OddTriumphantTrayTheTarFu-4Oj9C3IaY10gE1k7",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player is flying a helicopter over an airport runway. They fly too close to a tall structure, triggering a police chase and eventually crashing into it.",
+      "special": -8.5,
+      "payoff": "The player crashes into a tall structure and dies, shown by the 'wasted' screen.",
+      "why_not": "viewers have seen this a hundred times (-8.5)",
+      "title": "",
+      "at_time": 1798780665
+    },
+    {
       "id": "TenuousOriginalMartenBCWarrior--ngct6zyS9QTcZ6Q",
       "ok": false,
       "score": 8.5,
@@ -3277,6 +3200,17 @@
       "why_not": "no true title",
       "title": "",
       "at_time": 1798780836
+    },
+    {
+      "id": "RelievedAnnoyingBottleM4xHeh-sLWtAyRiHnm3hjtB",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a pickup truck under an overpass and crashes into a support pillar. The truck is then stuck and damaged.",
+      "special": -9.8,
+      "payoff": "The truck crashes into a pillar and gets stuck, with the player's character looking at the damage.",
+      "why_not": "viewers have seen this a hundred times (-9.8)",
+      "title": "",
+      "at_time": 1798781257
     },
     {
       "id": "TiredHumbleGrasshopperKappaRoss-y3Y0ks_Yj48PuuaI",
@@ -3299,6 +3233,72 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798781502
+    },
+    {
+      "id": "ProtectiveHealthyGrassOpieOP-oRbsW1Rppl0D0yAK",
+      "ok": false,
+      "score": 0.0,
+      "what": "A streamer talks about not attending a New Year's Eve party because it starts too late. He then discusses how some people don't want to spend the holiday with others and how that can be hurtful.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798781618
+    },
+    {
+      "id": "ManlyPhilanthropicNarwhalKappaClaus-tILUni2TvddoI2il",
+      "ok": false,
+      "score": 0.0,
+      "what": "A man is talking about his friend Emily having to clean his house after a party. He gestures with his hands while speaking.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798781857
+    },
+    {
+      "id": "SmellyLuckyQueleaTebowing-nFGBjqEBTKxafNTh",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player flies a small plane over water to avoid radar. The plane crashes and explodes, ending in a 'Failed' screen.",
+      "special": -11.3,
+      "payoff": "The plane crashes and explodes, with a 'Failed' screen showing 'THE 300-H WAS DESTROYED.'",
+      "why_not": "viewers have seen this a hundred times (-11.3)",
+      "title": "",
+      "at_time": 1798782444
+    },
+    {
+      "id": "IntelligentMushyShieldStinkyCheese-GH3blD5pOnhJBi4U",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives an orange Lamborghini at night and crashes into a parked SUV. The car then slides off the road and crashes into a wall.",
+      "special": null,
+      "payoff": "The Lamborghini crashes into a parked SUV and then slides off the road into a wall.",
+      "why_not": "needs explaining",
+      "title": "",
+      "at_time": 1798783058
+    },
+    {
+      "id": "ThoughtfulTsundereCockroachBudBlast-muMaSefWt8BjyI04",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player pushes a wheelchair down a steep ramp on a cargo ship. The wheelchair gains speed and launches off the edge, flipping through the air before the player falls into the water.",
+      "special": 3.3,
+      "payoff": "The player falls off the ramp and dies, with the word 'wasted' appearing on screen.",
+      "why_not": "",
+      "title": "He pushes down the ramp and dies in the water",
+      "at_time": 1798783990
+    },
+    {
+      "id": "HyperSilkyMagpieJebaited-BDlc9LJw6XXMDW6C",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player rides a motorcycle up a very tall, narrow, sunlit structure. They reach the top and then ride off the end, falling through the air before landing on the ground below.",
+      "special": 2.8,
+      "payoff": "The player rides off the end of the structure and falls through the air, landing safely on the ground.",
+      "why_not": "",
+      "title": "He rides off the edge and lands safely on the ground",
+      "at_time": 1798785473
     }
   ]
 }
