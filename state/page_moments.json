@@ -1,39 +1,6 @@
 {
   "moments": [
     {
-      "id": "PunchySuccessfulMuleTwitchRPG-RNPMRdo2h8XG7Vr3",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is talking to his audience about 'clippers' and how they react to his content. He explains that viewers will be a key part of his process.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798692442
-    },
-    {
-      "id": "SoftEnthusiasticArmadilloFutureMan-bF8EkulCi0LbfZY_",
-      "ok": false,
-      "score": 7.0,
-      "what": "The streamer is playing a trivia game where he answers a question about Alexander the Great's empire. He answers 'Romania' and the game immediately shows a visual effect of him being hit by a projectile.",
-      "special": null,
-      "payoff": "The game visually confirms the streamer's answer by showing a projectile hitting him.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798692594
-    },
-    {
-      "id": "IronicInnocentMartenJKanStyle-8MuQrd0HKBVPaPHt",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a car with a colorful wrap off a road and crashes into a tree. The player character is ejected and lands on the ground.",
-      "special": -10.9,
-      "payoff": "The player character lands on the ground after the car crash.",
-      "why_not": "viewers have seen this a hundred times (-10.9)",
-      "title": "",
-      "at_time": 1798692856
-    },
-    {
       "id": "LovelyWittyRadishBrainSlug-2_j-9OfRt29WwSpp",
       "ok": true,
       "score": 8.5,
@@ -3299,6 +3266,39 @@
       "why_not": "not really visible, needs explaining, not interesting",
       "title": "",
       "at_time": 1798809256
+    },
+    {
+      "id": "YummyClumsyOkapiDoubleRainbow-xD5QH6iUeHdvSU0a",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is talking confidently about his fitness goals for 2027, claiming he will have a six-pack and win a Nobel Peace Prize.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798810822
+    },
+    {
+      "id": "TsunderePatientBaconVoteNay-252QYktOKE7N9NQ6",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy is standing outside at night, wearing a party hat. He turns around and starts eating a burger while looking at the camera.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798810943
+    },
+    {
+      "id": "SmokyTubularCheddarCoolStoryBro-QmPTe36p0FKUO9_P",
+      "ok": false,
+      "score": 2.5,
+      "what": "Lacy is standing in a parking lot at night, looking down at his phone. He looks up suddenly, startled, and points at something off-screen.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798811043
     }
   ]
 }
