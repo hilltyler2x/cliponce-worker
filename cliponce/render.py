@@ -216,7 +216,11 @@ def face_shown(video, samples=8):
 
 def face_in_panel(video, samples=8) -> bool:
     """True when the face cam panel under the title (y TOP..TOP+CAM_H) shows a face in at least 3 of 4 sampled frames.
-    The face detector sometimes picks a gift box, a chess board or a crowd as the "cam" (Dec 24 clips): those fail here."""
+    The face detector sometimes picks a gift box, a chess board or a crowd as the "cam" (Dec 24 clips): those fail here.
+    Real-life clips have no panel: there the face is anywhere in the picture."""
+    from . import faces
+    if faces.ready():
+        return faces.share(video, TOP, CAM_H, 80) >= .6 or faces.share(video, TOP, GAME_H, 110) >= .6
     import cv2
     det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
     cap = cv2.VideoCapture(str(video))
@@ -236,14 +240,16 @@ def face_in_panel(video, samples=8) -> bool:
 
 
 def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", game="GTA 6", brand="DailyGTA6Info",
-           context="", seed=None, lines=None, peak=None, need_face=False):
+           context="", seed=None, lines=None, peak=None, need_face=False, real_life=False):
     """Gameplay zoomed to fill the middle (no blurred bands), dark hook band on top, credit band below,
     a thin progress bar, captions burned in. When the stream shows the creator's face, the facecam gets its own
     panel above the gameplay so viewers see the reaction. `lines` and `peak`: comments written for this very clip and the
-    second its payoff happens (cliponce/page_judge.py), instead of stock lines at the loudest second."""
+    second its payoff happens (cliponce/page_judge.py), instead of stock lines at the loudest second.
+    `real_life`: not a game, so the camera that films the streamer may be the whole picture."""
     fontsdir = str(FONTS) if FONTS.exists() else "/usr/share/fonts"
     sub = "subtitles='" + str(ass).replace("'", r"\'").replace(":", r"\:") + "':fontsdir='" + fontsdir + "'"
     L = f"{length:.2f}"
+    need_cam = need_face
     if cam == "auto":
         try:
             from .clean import find_cam  # the face detector plus a second look at the side columns (dark or red games)
@@ -253,7 +259,13 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", 
             cam = None
     from .common import CONFIG
     extras = CONFIG.get("clip_extras", False)  # progress bar (Tyler 2026-12-24: title and subtitles, nothing extra)
-    if need_face and not cam:
+    middle = "(iw-ow)/2"
+    if real_life and not cam:
+        from . import faces
+        x0 = faces.whole_picture(src, length, W / GAME_H) if faces.ready() else None
+        if x0 is not None:
+            middle, need_cam = str(x0), False
+    if need_cam and not cam:
         # Tyler, 2026-12-24: "the streamer face should always be present". No face cam found, no clip.
         raise NoFace("no streamer face cam in this moment")
     if cam:
@@ -279,8 +291,9 @@ def render(src: Path, ass: Path, out: Path, length: float, cam="auto", kind="", 
               f"[c1][ln]overlay=0:{TOP + CAM_H - 3}:shortest=1[c];"
               + (f"[c][pb]overlay=x='-w+w*t/{L}':y={TOP + GAME_H}:shortest=1,{sub}[v]" if extras else f"[c]{sub}[v]"))
     else:
+        # Cut first, in the source's own pixels, so `middle` is where the face is.
         fc = (f"color=c=0x0B0B10:s={W}x{H}:r=30:d={L}[bg];"
-              f"[0:v]scale={W}:{GAME_H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{GAME_H},"
+              f"[0:v]crop='min(iw,ih*{W}/{GAME_H})':ih:{middle}:0,scale={W}:{GAME_H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{GAME_H},"
               f"eq=contrast=1.06:saturation=1.15,setsar=1,fps=30[g];"
               + (f"color=c=0xFFD23D:s={W}x8:r=30:d={L}[pb];" if extras else "") +
               f"[bg][g]overlay=0:{TOP}:shortest=1[c];"
