@@ -1,39 +1,6 @@
 {
   "moments": [
     {
-      "id": "SassyRudeSwordCclamChamp-pVh1dwpgD60Cnjqe",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer is in a dark room and says 'dead He's right' after seeing 'Merry Christmas' on screen. He turns around and is suddenly confronted by a Santa Claus character.",
-      "special": null,
-      "payoff": "A Santa Claus character appears suddenly behind the streamer.",
-      "why_not": "",
-      "title": "Santa appears behind CaseOh in the room",
-      "at_time": 1798701996
-    },
-    {
-      "id": "EnticingCredulousLardMingLee-sjyiDNRCdTW5ftHR",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character spreads lotion on another character's back while they lie on a bench. The character applying lotion then moves to the front of the other person.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798702118
-    },
-    {
-      "id": "HealthyIronicWhaleKAPOW-zUQ_i5UawfrxNLiL",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player rides a scooter at night, performs a stunt jump over a fence, and then gets a DastyCoin reward. They check their phone to see the coin's value and percentage gain.",
-      "special": null,
-      "payoff": "The player gets a DastyCoin reward after performing a stunt jump.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798702265
-    },
-    {
       "id": "BumblingHealthyAlpacaDendiFace-HdXsiw7RtEFGCktZ",
       "ok": false,
       "score": 8.5,
@@ -3299,6 +3266,39 @@
       "why_not": "needs explaining, not interesting",
       "title": "",
       "at_time": 1798829625
+    },
+    {
+      "id": "RefinedCulturedHareBCWarrior-Pe8tipWh2VOmUIxp",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer tells a story about his childhood baseball experiences, including being called 'biscuit' by the announcer and hitting home runs. He reacts with exaggerated expressions of embarrassment and excitement.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798830929
+    },
+    {
+      "id": "PricklyApatheticLocustTebowing-gT2fmKxXG4Ah6XGQ",
+      "ok": false,
+      "score": 5.5,
+      "what": "The streamer selects a 'Fussy Baby' avatar in a game. After choosing, the game starts and he immediately pauses it.",
+      "special": null,
+      "payoff": "The streamer pauses the game after selecting a 'Fussy Baby' avatar.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798831274
+    },
+    {
+      "id": "BlushingAwkwardSnailSuperVinlin-7-4tuX8ou93PSGgr",
+      "ok": false,
+      "score": 2.5,
+      "what": "CaseOh is talking to his audience while wearing headphones and a black beanie. He reacts with exaggerated facial expressions and gestures, including a big laugh and holding up a drink.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798831604
     }
   ]
 }
