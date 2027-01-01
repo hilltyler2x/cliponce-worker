@@ -1,182 +1,6 @@
 {
   "moments": [
     {
-      "id": "ResilientCreativeWalrusStinkyCheese-isHmzfr2wR2I1A9H",
-      "ok": true,
-      "score": 8.5,
-      "what": "Two characters are trying to pull a mattress out of a pond. One character accidentally falls into the water, and a crocodile emerges to attack them.",
-      "special": 3.9,
-      "payoff": "A crocodile attacks a character who fell into the pond.",
-      "why_not": "",
-      "title": "A character falls in and a crocodile attacks them",
-      "at_time": 1798646128
-    },
-    {
-      "id": "BigJazzyPhoneAMPTropPunch-TeR9Zn-Ub_silX9I",
-      "ok": false,
-      "score": 1.0,
-      "what": "A man pulls his tank top up to reveal his abs, then pulls it down again. He talks about his mother and money, then says 'This ain't no jet ski!' and bends over.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798646400
-    },
-    {
-      "id": "RoundSoftWasabiFUNgineer-yPT_XIoajDclgKgR",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer talks about a childhood memory involving his dad, snoring like bears fighting, then a rhino and a meteor joining the chaos.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798646526
-    },
-    {
-      "id": "ComfortableLongCakeWutFace-wo114sN6M5hxEfjd",
-      "ok": false,
-      "score": 5.5,
-      "what": "The player gets into a car and tries to hail an Uber, but the driver is a stranger who gets out and starts yelling. The player then drives away, confused and frustrated.",
-      "special": null,
-      "payoff": "The player gets out of their car and sees the Uber driver is a stranger, not their intended ride.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798646667
-    },
-    {
-      "id": "EnjoyableBluePeppermintTooSpicy-HWYNwydkYeBwnxiq",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player enters a hair salon and interacts with the stylist. The player then physically pushes the stylist, causing her to fall and stumble out the door.",
-      "special": null,
-      "payoff": "The player pushes the stylist out the door, and she falls to the ground outside.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798646805
-    },
-    {
-      "id": "PlausibleProductiveDumplingsPanicVis-INp3UzB9y9BuIeX-",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player character is in a bar, looking at weapons. Another character is sitting on a stool. The player character throws a grenade, which explodes and kills them.",
-      "special": -13.0,
-      "payoff": "The player character is killed by their own grenade, shown by the 'Wasted' screen.",
-      "why_not": "viewers have seen this a hundred times (-13.0)",
-      "title": "",
-      "at_time": 1798647054
-    },
-    {
-      "id": "NiceCoweringLardOptimizePrime-GHuIKExIU9-wieao",
-      "ok": false,
-      "score": 2.5,
-      "what": "A player walks into a beachside bar and interacts with a bartender who gives him a drink. The player then talks to a man in sunglasses who delivers a bizarre, cryptic monologue about 'nodes' and 'decentralized fiscal webs'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798647234
-    },
-    {
-      "id": "SucculentArtisticSardineTTours-rtE6yo7ckaRBzz2m",
-      "ok": false,
-      "score": 4.0,
-      "what": "The player is driving a car on a highway at night, talking to a passenger who is insulting them. The passenger repeatedly says 'money bubble' while the player drives. The player eventually crashes into a barrier and the mission ends.",
-      "special": null,
-      "payoff": "The player crashes into a barrier and the mission ends.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798647380
-    },
-    {
-      "id": "OnerousModernIcecreamCoolStoryBro-aCaPYcNJ5_lWIizs",
-      "ok": false,
-      "score": 5.5,
-      "what": "A woman runs through a field toward a man. She picks up a hose and sprays him with water.",
-      "special": null,
-      "payoff": "The woman sprays the man with a hose.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798647525
-    },
-    {
-      "id": "DiligentHomelyPlumHeyGuys-v2WZLyDD48c-iCHa",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a bicycle on a long, narrow ramp, attempting stunts like wheelies and 360s. After a bounce, they crash and die.",
-      "special": -10.9,
-      "payoff": "The player crashes and dies after attempting a 360 stunt.",
-      "why_not": "viewers have seen this a hundred times (-10.9)",
-      "title": "",
-      "at_time": 1798648959
-    },
-    {
-      "id": "SoftOptimisticNeanderthalMrDestructoid-2ZPK_FXTIjvt-Zi4",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character talks about a sandwich made by a stranger on the beach. The streamer reacts with amusement as the character continues talking about the sandwich and his uncle.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798649226
-    },
-    {
-      "id": "SmilingRockyFrogThisIsSparta-l_sAZKkIgfkBk7Ke",
-      "ok": false,
-      "score": 0.0,
-      "what": "The player character walks through an alley and then enters a map view. The player character then walks back into an alley and approaches a stack of wooden pallets.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798649513
-    },
-    {
-      "id": "SnappyHedonisticAxePraiseIt-0fktFy4eoyWs_St0",
-      "ok": true,
-      "score": 8.5,
-      "what": "A man runs into a gas station. A bull runs out and knocks him down.",
-      "special": -2.0,
-      "payoff": "The man is 'wasted' after being run over by the bull.",
-      "why_not": "",
-      "title": "A bull ran into the gas station and knocked him down",
-      "at_time": 1798650132
-    },
-    {
-      "id": "RenownedTacitOilTwitchRaid-Gm61BJgmvo6OiTsv",
-      "ok": false,
-      "score": 1.5,
-      "what": "A man and a woman are in a pool. The woman walks away and looks at people exercising on stationary bikes. She then walks back to the pool where the man is now floating on his back.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798650436
-    },
-    {
-      "id": "GentleCoyAniseSpicyBoy-oQccjkO9kVmNyOHM",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player drives a car at high speed on a highway, then crashes and flips over. The player gets out and talks to a woman who was nearby.",
-      "special": -10.4,
-      "payoff": "The car flips over and lands upside down on the side of the road.",
-      "why_not": "viewers have seen this a hundred times (-10.4)",
-      "title": "",
-      "at_time": 1798650926
-    },
-    {
-      "id": "VibrantArtsyLemurUWot-1l7sfGjIMdkDr9xp",
-      "ok": false,
-      "score": 0.0,
-      "what": "You drive a colorful car on a highway at night. The car has a custom paint job with bright, swirling colors.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798651197
-    },
-    {
       "id": "TallFitPotOSkomodo-aP2zxbDyEojrgALR",
       "ok": false,
       "score": 0.0,
@@ -3299,6 +3123,182 @@
       "why_not": "nudity or sexual",
       "title": "",
       "at_time": 1798764869
+    },
+    {
+      "id": "ArborealUnsightlyPterodactylTakeNRG-WVlgc9Mzwyy2HROM",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter on a highway. They hit a guardrail and are launched into the air, flipping and crashing onto the ground.",
+      "special": -8.9,
+      "payoff": "The player is launched into the air and crashes, then dies with 'wasted' on screen.",
+      "why_not": "viewers have seen this a hundred times (-8.9)",
+      "title": "",
+      "at_time": 1798767802
+    },
+    {
+      "id": "SpoopyFitGoatAMPEnergyCherry-ZSi-kQCHblVfn_7b",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character is on a stationary bike in a gym. Another character is standing nearby, talking and gesturing.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798767966
+    },
+    {
+      "id": "PlainAbstemiousWaspKippa--lJdQ-E2eVH5T3gT",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man in a suit is doing a workout in a park. He punches a heavy bag and then walks away.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798768155
+    },
+    {
+      "id": "CovertLitigiousAntBCWarrior-9ILhyASpsT6cng0Q",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer talks about the game's controls, complaining that one button does everything. He then shows a character holding a sword and another holding a chain, both with the same button assigned.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798768313
+    },
+    {
+      "id": "AmericanPluckyNoodleKappa-vDjFdGpmJ-7ODVus",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter at high speed on a highway. The scooter crashes into a parked car, launching the rider into the air and causing a chaotic pile-up.",
+      "special": -7.8,
+      "payoff": "The rider is launched into the air and lands in a comical, twisted pose on the ground.",
+      "why_not": "viewers have seen this a hundred times (-7.8)",
+      "title": "",
+      "at_time": 1798768594
+    },
+    {
+      "id": "CheerfulPlainTeaDerp-m3NCmldRAkkg-5yR",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer is in the Photo Studio menu, talking to her audience about being comfortable in the game's environment. She says she's 'acclimated to this' and 'letting you know' she's at home.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798768751
+    },
+    {
+      "id": "StylishVivaciousPuppyPicoMause-NPnNtqcaQpWiXv3U",
+      "ok": false,
+      "score": 2.5,
+      "what": "A shirtless male character is showering while a female streamer watches. The streamer reacts with surprise and amusement as the character moves.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798768910
+    },
+    {
+      "id": "DrabInspiringCakeItsBoshyTime-ItHz3FTvPEO7bdc4",
+      "ok": false,
+      "score": 7.5,
+      "what": "A player enters a room and confronts a security guard. After a brief struggle, the player accidentally triggers an explosive device, causing a small explosion and forcing them to retreat.",
+      "special": -10.6,
+      "payoff": "The player accidentally triggers an explosive device, causing a small explosion and forcing them to retreat.",
+      "why_not": "viewers have seen this a hundred times (-10.6)",
+      "title": "",
+      "at_time": 1798769184
+    },
+    {
+      "id": "SecretiveToughHornetGivePLZ-9y861qvr2srKp_q2",
+      "ok": false,
+      "score": 2.5,
+      "what": "The player and a woman walk onto a yacht. They wander around the deck, looking for someone named Matiya.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798769373
+    },
+    {
+      "id": "HotKathishDogeNotLikeThis-k3DN19ZEbApqablu",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter down a road, then crashes into a car, launching himself into the air and landing on the ground.",
+      "special": -7.7,
+      "payoff": "The player is launched into the air after crashing into a car, then lands on the ground.",
+      "why_not": "viewers have seen this a hundred times (-7.7)",
+      "title": "",
+      "at_time": 1798769655
+    },
+    {
+      "id": "EagerComfortableDumplingsPanicVis-s5Wdx2HLQSlLlw0v",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a pink car on a highway and crashes into a barrier, causing it to catch fire and explode. The player is then killed and the screen turns red with 'wasted'.",
+      "special": -14.7,
+      "payoff": "The car explodes in a fiery crash and the player is killed with 'wasted' on screen.",
+      "why_not": "viewers have seen this a hundred times (-14.7)",
+      "title": "",
+      "at_time": 1798769984
+    },
+    {
+      "id": "CuriousHungryMeatloafBrainSlug-iDDVv7o0YPcO36cy",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player is driving a car on a highway at night. The car suddenly crashes into a large truck ahead.",
+      "special": -9.6,
+      "payoff": "The car crashes into the truck, causing a massive collision with debris flying everywhere.",
+      "why_not": "viewers have seen this a hundred times (-9.6)",
+      "title": "",
+      "at_time": 1798770242
+    },
+    {
+      "id": "CalmImpartialPeachResidentSleeper-axFr15Pob4XArfRC",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character gets into a golf cart and drives away. The player then gets out and walks into a bush, getting stuck and eventually killed.",
+      "special": null,
+      "payoff": "The player is killed by getting stuck in a bush.",
+      "why_not": "needs the full video, too dark to follow",
+      "title": "",
+      "at_time": 1798770415
+    },
+    {
+      "id": "DeafMiniatureSwallowCopyThis-0-H8CGsIJRr8qulD",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player walks to a car and opens the trunk to find a woman standing there. He interacts with her and begins loading items into the car.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798770623
+    },
+    {
+      "id": "ArtsyAliveCamelPanicVis-50CYOqH4YXOoP8tL",
+      "ok": false,
+      "score": 2.5,
+      "what": "A woman in a bikini walks out of a room and down a hallway. A man follows her, then stops and reacts with shock.",
+      "special": null,
+      "payoff": "The woman walks away in a bikini, and the man reacts with shock.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798770770
+    },
+    {
+      "id": "TacitTolerantQuailTBTacoLeft-TBbowVIoJKW4e0ql",
+      "ok": false,
+      "score": 5.0,
+      "what": "The player enters a cluttered cabin, walks through it, and then jumps out a window onto a wooden platform outside.",
+      "special": null,
+      "payoff": "The player lands on a wooden platform after jumping out a window.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798770940
     }
   ]
 }
