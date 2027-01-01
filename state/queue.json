@@ -9859,9 +9859,12 @@
     "made_at": 1798785713,
     "fresh": true,
     "hook": "HE RIDES OFF THE EDGE",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18143452609732583"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_NolzWanted_HyperSilkyMagpieJeba_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_NolzWanted_HyperSilkyMagpieJeba_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_NolzWanted_HyperSilkyMagpieJeba_out.mp4",
+    "sha1": "1e17c3972eaccf23d39ca3a5717e72b2cc76946d"
   },
   {
     "id": "2026-12-17_tw_hillty1er_v2938637190_7355_3e0e2f",
