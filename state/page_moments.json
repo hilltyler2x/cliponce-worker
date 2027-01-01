@@ -1,17 +1,6 @@
 {
   "moments": [
     {
-      "id": "OnerousIntelligentClipzFloof-xfKq6RAEBMoLnrkM",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player is flying a small plane over water and is asked for the best way to evade an IAA dragnet. The answer given is 'full frontal nudity'. The player then jumps out of the plane and is immediately killed.",
-      "special": null,
-      "payoff": "The player jumps out of the plane and is killed, with the word 'wasted' appearing on screen.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798699625
-    },
-    {
       "id": "MagnificentSassyMartenDansGame-_LbBq2ayd30J7HkY",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3288,17 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798818945
+    },
+    {
+      "id": "SpunkyRespectfulPistachioTebowing-chgr9nnC8lgC9-3s",
+      "ok": false,
+      "score": 2.5,
+      "what": "A streamer in an Iron Man suit is being adjusted by another person. The person adjusting him asks him to show which part is the right one.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798819900
     }
   ]
 }
