@@ -1,40 +1,5 @@
 [
   {
-    "id": "2026-12-17_tw_hillty1er_v2960463375_1127_3e0e2f",
-    "video_id": "2960463375",
-    "source": "https://www.twitch.tv/videos/2960463375",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 1121.0,
-    "end": 1159.0,
-    "kind": "Insane moment",
-    "score": 0,
-    "why": "Past stream, Insane moment: said “bro”; 3.48x louder than usual",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "said “bro”; 3.48x louder than usual",
-      "score": 3
-    },
-    "caption": "Hillty1er had to see this twice 🤯\nHillty1er reacts to something nobody expected\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "Hillty1er had to see this twice",
-    "desc": "Hillty1er reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-17",
-    "made_at": 1797468458,
-    "fresh": false,
-    "hook": "WAIT FOR IT",
-    "posted": {},
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_v2960463375_1127_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_v2960463375_1127_3e0e2f.mp4",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-17_tw_hillty1er_v2960463375_1548_3e0e2f",
     "video_id": "2960463375",
     "source": "https://www.twitch.tv/videos/2960463375",
@@ -9997,5 +9962,27 @@
       "youtube": "skip"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2027-01-01/2027-01-01_pc_TmarTn2_9f9e1ccf8d_cover.jpg"
+  },
+  {
+    "id": "2027-01-01_pc_Uber-Haxor-Nova_f0949271d4",
+    "creator": "Uber Haxor Nova",
+    "handle": "@UberHaxorNova",
+    "kind": "Funny",
+    "source": "i had some of the funniest flubs during this GTA 6 mission",
+    "caption": "Uber Haxor Nova wasn't ready for this 😭 🎥 Uber Haxor Nova #GTA6 #GTAVI",
+    "title": "Uber Haxor Nova can't believe this",
+    "hook": "Uber Haxor Nova can't believe this",
+    "namehook": true,
+    "sha1": "f0949271d4dd2c5c962263237be08dc469f830e8",
+    "from_pc": true,
+    "created": "2027-01-01",
+    "needs_watch": true,
+    "made_at": 1798815435,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2027-01-01/2027-01-01_pc_Uber-Haxor-Nova_f0949271d4.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2027-01-01/2027-01-01_pc_Uber-Haxor-Nova_f0949271d4_cover.jpg"
   }
 ]
