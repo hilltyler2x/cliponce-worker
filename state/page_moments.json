@@ -1,61 +1,6 @@
 {
   "moments": [
     {
-      "id": "ResourcefulSourWombatDeIlluminati-w046d1AVe8BbscXl",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player drives a pink sports car and crashes into a fire hydrant, launching the car into the air. The streamer reacts with shock and amusement as the car flips and lands on its side.",
-      "special": -9.0,
-      "payoff": "The pink sports car flips into the air after hitting a fire hydrant.",
-      "why_not": "viewers have seen this a hundred times (-9.0)",
-      "title": "",
-      "at_time": 1798682337
-    },
-    {
-      "id": "AssiduousCulturedMangetoutKappa-e2bJr8IjdZ_ShuIx",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is on a map screen, then she shows a tattoo on her arm. She reacts with shock and horror, covering her mouth and looking alarmed.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798682465
-    },
-    {
-      "id": "ThoughtfulHelplessDootWow-1JNSxXFSLFQCjPrb",
-      "ok": false,
-      "score": 1.5,
-      "what": "A man is sleeping in a white room. He wakes up, sits up, and begins writing on a tablet while muttering about killing someone named Barry.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798682506
-    },
-    {
-      "id": "HonestTawdryWalrusChocolateRain-A01VTNXXTdLm3Mg0",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player equips a 'Creepy Woman Mask' and then uses a sticky grenade on a parked truck. The masked character is then killed by an explosion.",
-      "special": -6.2,
-      "payoff": "The player is killed by an explosion after using a sticky grenade on a truck while wearing a mask.",
-      "why_not": "viewers have seen this a hundred times (-6.2)",
-      "title": "",
-      "at_time": 1798682711
-    },
-    {
-      "id": "SpotlessPrettiestAdminBIRB-UeO9CFP821gNyFqw",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is sleeping in bed with a sleep mask on. He stretches his arm up in the air and then lies back down.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798682783
-    },
-    {
       "id": "CorrectResourcefulWasabiAsianGlow-v_BOPSkUSXReDbPe",
       "ok": false,
       "score": 7.5,
@@ -3299,6 +3244,61 @@
       "why_not": "no payoff, only talked about, too weak",
       "title": "",
       "at_time": 1798799025
+    },
+    {
+      "id": "LovelyStrangeWolverineMoreCowbell-ak6_jkxA38DqQ9ns",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy is confused by a chat user repeatedly saying 'sauntamous' and asks the viewers for help. The viewers laugh at his confusion.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798800047
+    },
+    {
+      "id": "BloodyCarelessVultureTF2John-bh69_QjpYY0BLmQb",
+      "ok": true,
+      "score": 8.5,
+      "what": "A man in a white shirt peeks out from behind a large white door. He then emerges fully, holding a yellow balloon and smiling.",
+      "special": null,
+      "payoff": "The man in the white shirt emerges from behind the door holding a yellow balloon.",
+      "why_not": "",
+      "title": "He emerges from behind the door holding a yellow balloon",
+      "at_time": 1798800364
+    },
+    {
+      "id": "EntertainingTrappedStingrayBleedPurple-JOM7VIblNqNUazQQ",
+      "ok": false,
+      "score": 2.5,
+      "what": "Lacy walks into a gym and starts doing a dumbbell workout. He then gets on a stationary bike and rides it while talking to the camera.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798800642
+    },
+    {
+      "id": "CrypticFunnyToadAsianGlow-6IJF44XJJGVeUgm6",
+      "ok": true,
+      "score": 8.5,
+      "what": "A man in a party hat stands in a decorated kitchen. He throws a white streamer into the air, which explodes into confetti, surprising him.",
+      "special": null,
+      "payoff": "Confetti explodes from the thrown streamer, surprising the man.",
+      "why_not": "",
+      "title": "He throws a streamer that explodes into confetti, surprising him",
+      "at_time": 1798801036
+    },
+    {
+      "id": "GracefulAbstemiousPangolinRalpherZ-uTkiuUCbuqPAZV7R",
+      "ok": false,
+      "score": 2.5,
+      "what": "Kai Cenat checks his phone, then turns to walk away. He stops, turns back, and points at the camera with a shocked expression.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798801308
     }
   ]
 }
