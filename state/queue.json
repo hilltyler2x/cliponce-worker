@@ -9675,9 +9675,12 @@
     "made_at": 1798784159,
     "fresh": true,
     "hook": "HE PUSHES DOWN THE RAMP",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18514736743102414"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_NolzWanted_ThoughtfulTsundereCo_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_NolzWanted_ThoughtfulTsundereCo_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_NolzWanted_ThoughtfulTsundereCo_out.mp4",
+    "sha1": "2724496a0ba9bbe413e056422dd20d7310314a4a"
   },
   {
     "id": "2026-12-24_tw_Elina_AdorableOddDeerCclam",
