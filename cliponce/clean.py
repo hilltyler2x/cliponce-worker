@@ -51,6 +51,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 def find_cam(src, length, samples=14):
     """The webcam box (x, y, w, h), or None. detect_facecam misses it when the game is dark or red, so then look again
     at the side columns alone, enlarged and without its contrast step."""
+    from . import faces
+    if faces.ready():
+        return faces.webcam(src, length, W / 520)
     cam = detect_facecam(src, length)
     if cam:
         return cam

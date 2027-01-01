@@ -46,18 +46,19 @@ def viewer_moments(vod, user_id):
     return out
 
 
-def candidates(vod, user_id, work):
-    """[{start, end, at, viewer, heard}] worth watching in one broadcast."""
+def candidates(vod, user_id, work, known=()):
+    """[{start, end, at, viewer, heard}] worth watching in one broadcast. `known`: seconds that were watched before."""
     dur, vid = _secs(vod["duration"]), vod["id"]
-    out = viewer_moments(vod, user_id)
+    out = [] if known else viewer_moments(vod, user_id)
+    more = CONFIG.get("own_deep", 3) if known else 1  # second time around: the next best moments, not the same ones
     tmpl = work / f"{vid}_audio"
     run(ytdlp_base() + ["-f", "audio_only/Audio_Only/ba/worst", "-o", str(tmpl) + ".%(ext)s", f"https://www.twitch.tv/videos/{vid}"], timeout=2700)
     f = next(iter(work.glob(f"{vid}_audio.*")))
     try:
-        heard = reactions.shortlist(reactions.listen(f), CONFIG.get("own_listen_top", 8))
-        said = judge.skim(live.transcribe(f), CONFIG.get("own_skim_top", 10))
+        heard = reactions.shortlist(reactions.listen(f), CONFIG.get("own_listen_top", 8) * more)
+        said = judge.skim(live.transcribe(f), CONFIG.get("own_skim_top", 10) * more)
         for m in said + heard:
-            if not any(c["start"] - 10 < m["at"] < c["end"] + 10 for c in out):
+            if not any(c["start"] - 10 < m["at"] < c["end"] + 10 for c in out) and not any(abs(m["at"] - k) < 15 for k in known):
                 out.append({"start": max(0.0, m["at"] - 22), "end": min(dur, m["at"] + 14), "at": m["at"], "viewer": "", "heard": m})
     finally:
         f.unlink(missing_ok=True)
@@ -91,12 +92,15 @@ def free_mem():
         return "?"
 
 
-def scan(brand, user, vod, queue, report):
+def scan(brand, user, vod, queue, report, known=(), end=None):
     bid, who, vid = brand["id"], user["display_name"], vod["id"]
     work = OUT / today() / "own"
     work.mkdir(parents=True, exist_ok=True)
     good = []
-    for c in candidates(vod, user["id"], work):
+    for c in candidates(vod, user["id"], work, known):
+        if end and time.time() > end:  # the job is stopped after 350 minutes, and then nothing is saved
+            log("out of time, the rest of this stream is skipped")
+            break
         tag = f"{vid} {int(c['start'])}s"
         try:
             f = section(vid, c["start"], c["end"], work / f"{vid}_{int(c['start'])}.mp4", 480)
@@ -162,6 +166,7 @@ def scan(brand, user, vod, queue, report):
 def main():
     seen, queue, report = load("seen.json", {}), load("queue.json", []), load("own_moments.json", {"moments": []})
     had = {q.get("id") for q in queue}
+    t0 = time.time()
     try:
         for brand in load_brands():
             login = next((v for k, v in OWN.items() if not k.startswith("_") and str(brand.get("id") or "").startswith(k)), None)
@@ -175,18 +180,24 @@ def main():
             on_air = bool(twitch.get("/streams", user_id=user["id"]))
             vods = twitch.get("/videos", user_id=user["id"], type="archive", first=60)[1 if on_air else 0:]
             todo = [v for v in vods if "own:" + v["id"] not in seen and _secs(v.get("duration")) >= 600]
+            # Tyler, 2027-01-01: "if you dont post you must find an approved clip to post for every account". When every
+            # stream has been watched, go through them once more and look at three times as many moments. Same bar.
+            deep = not todo
+            if deep:
+                todo = [v for v in vods if "own2:" + v["id"] not in seen and _secs(v.get("duration")) >= 600]
             if not todo:
-                log(f"{brand['name']}: every saved stream has been watched")
+                log(f"{brand['name']}: every saved stream has been watched twice")
                 continue
             # Newest first, but take turns among the newest 3: if one stream keeps crashing the runner, it cannot block the rest.
             vod = todo[int(os.environ.get("GITHUB_RUN_NUMBER") or 0) % min(3, len(todo))]
             log(f"--- {brand['name']}: watching {vod['id']} ({vod['duration']}, {vod['created_at'][:10]})")
-            made = scan(brand, user, vod, queue, report["moments"])
-            seen["own:" + vod["id"]] = today()
+            known = [m["at"] for m in report["moments"] if m.get("vod") == vod["id"]] if deep else []
+            made = scan(brand, user, vod, queue, report["moments"], known or ([-99] if deep else []), t0 + 290 * 60)
+            seen[("own2:" if deep else "own:") + vod["id"]] = today()
             log(f"{brand['name']}: {made} clips from this stream, {len(todo) - 1} streams still to watch")
     finally:
         judge.stop()
-    report["moments"] = report["moments"][-200:]
+    report["moments"] = report["moments"][-1000:]
     save("own_moments.json", report)
     save("seen.json", seen)
     # This job runs for up to 2 hours: hand sync_state.py only the new clips, so it never puts back old copies of the rest.

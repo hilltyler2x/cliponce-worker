@@ -87,6 +87,12 @@ def caption(t, credit, game=""):
     return f"{t['title']}\n{t['take']}\n🎥 Credit: {credit}\n{tag}#Twitch #Gaming"
 
 
+def real_life(game):
+    """A streamer brand's clip that is not a game: the camera on the streamer can be the whole picture."""
+    from cliponce import headline
+    return bool(BRAND) and headline.non_game(game)
+
+
 def face_check(queue):
     """Tyler 2026-12-24: "the streamer face should always be present". Watched clips still waiting that do not show
     the streamer's face cam are held (never deleted)."""
@@ -232,6 +238,32 @@ def from_broadcast(c, f, dur, a, b, out):
         return None
 
 
+def key_moment(c):
+    return pre() + (f"page:{c.get('video_id')}:{int((c.get('vod_offset') or 0) // 60)}" if c.get("video_id") else "page:" + c["id"])
+
+
+def unseen(c, seen):
+    """Not watched yet. config rewatch_clips: clips turned down by a mistake of ours, watched once more."""
+    if c["id"] in (CONFIG.get("rewatch_clips") or []):
+        return pre() + "again:" + c["id"] not in seen
+    return not (pre() + "page:" + c["id"] in seen or key_moment(c) in seen or pre() + "tw:" + c["id"] in seen)
+
+
+def brand_clips(seen):
+    """Viewer clips of a streamer brand. Fresh ones first. Tyler, 2027-01-01: "if you dont post you must find an approved
+    clip to post for every account" and "if you cant find anything new then find something old", so when the last days are used up the search goes further back. The bar stays the same."""
+    out, have, again = [], set(), set(CONFIG.get("rewatch_clips") or [])
+    for hours in CONFIG.get("brand_hours", [72, 336, 720, 2160, 8760]):
+        got = [c for c in twitch.creator_clips(BRAND["creators"], hours, CONFIG.get("brand_min_views", 150)) if c["id"] not in have]
+        have |= {c["id"] for c in got}
+        left = [c for c in got if unseen(c, seen)]
+        out += left
+        log(f"last {hours} hours: {len(got)} more viewer clips, {len(left)} not watched yet")
+        if len(out) >= CONFIG.get("page_watch_per_run", 16) and (hours >= 336 or not again):  # those are up to two weeks old
+            break
+    return sorted(out, key=lambda c: c["id"] not in again)
+
+
 def new_clips(queue, seen, report, end):
     want = (cap() if BRAND else CONFIG.get("page_stock", 4)) - stock(queue)
     if want <= 0:
@@ -241,19 +273,21 @@ def new_clips(queue, seen, report, end):
     for q in queue:
         if main_page(q) and q.get("created") == today():
             per[q.get("creator")] = per.get(q.get("creator"), 0) + 1
-    clips = (twitch.top_clips(CONFIG.get("page_hours", 72), creators=BRAND["creators"]) if BRAND else twitch.top_clips(CONFIG.get("page_hours", 72), min_views=CONFIG.get("page_min_views", 100)))
+    clips = (brand_clips(seen) if BRAND else twitch.top_clips(CONFIG.get("page_hours", 72), min_views=CONFIG.get("page_min_views", 100)))
     log(len(clips), "viewer clips found")
     for c in clips:
         if made >= want or watched >= CONFIG.get("page_watch_per_run", 16) or time.time() > end:
             break
         cid, who, title = c["id"], c.get("broadcaster_name") or "", c.get("title") or ""
-        moment = pre() + (f"page:{c.get('video_id')}:{int((c.get('vod_offset') or 0) // 60)}" if c.get("video_id") else "page:" + cid)
-        if pre() + "page:" + cid in seen or moment in seen or pre() + "tw:" + cid in seen \
+        moment = key_moment(c)
+        if not unseen(c, seen) \
                 or (c.get("view_count") or 0) < CONFIG.get("brand_min_views" if BRAND else "page_min_views", 100):
             continue
         if (c.get("language") or "en").split("-")[0] != "en" or is_blocked(title) or RISKY.search(title) \
                 or who.lower() in SKIP_CHANNELS or is_secondhand(title, who) or per.get(who, 0) >= cap():
             continue
+        if cid in (CONFIG.get("rewatch_clips") or []):
+            seen[pre() + "again:" + cid] = today()
         seen[pre() + "page:" + cid] = seen[moment] = today()
         if c.get("vod_offset") is not None and dislikes.same_moment(BRAND["id"] if BRAND else "default", c.get("video_id"),
                                                                     float(c["vod_offset"]) - float(c.get("duration") or 30)):
@@ -279,7 +313,8 @@ def new_clips(queue, seen, report, end):
             render.build_ass(transcribe(src) if got else [], 0, length, t["hook"], f"{pname} on Twitch", ass)
             out = render.render(src, ass, work / (name + "_out.mp4"), length, kind="Highlight", game=cgame or "the game",
                                 brand=BRAND["name"] if BRAND else "DailyGTA6Info",
-                                seed=name, lines={"take": t["take"], "replay": t["look"], "question": random.Random(name).choice(ASK)}, peak=at, need_face=True)
+                                seed=name, lines={"take": t["take"], "replay": t["look"], "question": random.Random(name).choice(ASK)}, peak=at, need_face=True,
+                                real_life=real_life(cgame))
             out = Path(out).rename(work / (name + ".mp4")) if not (work / (name + ".mp4")).exists() else Path(out)
             cover = thumb.cover_for(src, work / (name + "_cover.jpg"), t["title"], "", "", f"{pname} on Twitch", length,
                                     around=min(max(at, 1), length - 1), hook=t["hook"])
@@ -329,7 +364,8 @@ def rerender_waiting(queue, end):
             ass = work / (name + ".ass")
             render.build_ass(transcribe(src), 0, length, q["hook"], f"{pname} on Twitch", ass)
             f = render.render(src, ass, work / (name + ".mp4"), length, kind="Highlight", game=q.get("game") or "GTA 6",
-                              brand=BRAND["name"] if BRAND else "DailyGTA6Info", seed=name, need_face=True)
+                              brand=BRAND["name"] if BRAND else "DailyGTA6Info", seed=name, need_face=True,
+                              real_life=real_life(q.get("game")))
             cover = thumb.cover_for(src, work / (name + "_cover.jpg"), q.get("title") or "", "", "", f"{pname} on Twitch", length,
                                     around=length / 2, hook=q["hook"])
             if os.environ.get("GITHUB_ACTIONS"):
@@ -378,7 +414,8 @@ def remake(queue, report, end):
             render.build_ass(transcribe(src), 0, length, t["hook"], f"{pname} on Twitch", ass)
             out = render.render(src, ass, work / (name + "_out.mp4"), length, kind="Highlight", game=q.get("game") or "the game",
                                 brand=BRAND["name"], seed=name, lines={"take": t["take"], "replay": t["look"],
-                                "question": random.Random(name).choice(ASK)}, peak=at, need_face=True)
+                                "question": random.Random(name).choice(ASK)}, peak=at, need_face=True,
+                                real_life=real_life(q.get("game")))
             cover = thumb.cover_for(src, work / (name + "_cover.jpg"), t["title"], "", "", f"{pname} on Twitch", length,
                                     around=min(max(at, 1), length - 1), hook=t["hook"])
         except Exception as e:
