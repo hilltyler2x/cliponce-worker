@@ -128,6 +128,9 @@ def post_one(item, plat, fn, ledger, by, alerts, brand=None, cr=None):
             # failed before anything was published: release the claim so it can be tried again
             ledger[key] = {**ledger[key], "ref": "released", "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
             save("posted_ledger.json", ledger)
+            # Push it too: the next platform re-reads the pushed ledger, which still said "pending", and the clip then
+            # counted as posted forever (48 HeyTyClips Threads posts, Dec 17 to Jan 1, that never went up).
+            persist(f"not posted {plat} {item['id'][:40]}")
             raise
         # It failed after the final publish call, so the post may be live. Record it and never retry it:
         # a missing post beats a duplicate (2026-11-30: retries after "failed" posts that were live made duplicates).
@@ -173,11 +176,41 @@ def brand_platforms(brand):
 PC_PLATFORMS = ("youtube", "tiktok")  # the owner's PC posts these through its own signed-in browser profiles
 
 
-def publish_pc_brands(brands):
+def posted_today(ledger, brand, plat, now=None):
+    """True when this account has a post since midnight New York time. Claims that never went up do not count."""
+    ny = ZoneInfo("America/New_York")
+    day = (now or dt.datetime.now(ny)).astimezone(ny).date()
+    suffix = f":{plat}{brand_key(brand)}"
+    for k, v in ledger.items():
+        if not (isinstance(v, dict) and k[k.find(":"):] == suffix) or str(v.get("ref") or "").startswith(("pending", "released", "skip")):
+            continue
+        try:
+            at = dt.datetime.strptime(v["at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+        except (KeyError, ValueError):
+            continue
+        if at.astimezone(ny).date() == day:
+            return True
+    return False
+
+
+def past_closing(brand, hour):
+    return hour >= int(brand.get("post_end", 24)) and hour >= int(brand.get("post_start", 0))
+
+
+def pc_end(brand, ledger):
+    """The closing hour the PC gets. Tyler, 2027-01-01: "if you dont post then ignore the stop posting": midnight while a
+    YouTube or TikTok account of this brand has nothing up today. The PC keeps the hour a clip was queued with."""
+    hour = dt.datetime.now(ZoneInfo("America/New_York")).hour
+    caps = brand.get("caps") or {}
+    dry = any(int(caps.get(p, 0) or 0) > 0 and not posted_today(ledger, brand, p) for p in PC_PLATFORMS)
+    return 24 if dry and past_closing(brand, hour) else brand.get("post_end", 24)
+
+
+def publish_pc_brands(brands, ledger):
     """state/pc_brands.json: the owner's extra brands, for the PC uploader (F:\\Apps\\Clipper\\brand_feed.py).
     Tyler 2026-12-08: every brand on his account goes to his PC automatically. Names, ids, caps and hours only, no tokens."""
     out = [{"id": b["id"], "name": b.get("name"), "caps": {p: int((b.get("caps") or {}).get(p, 0) or 0) for p in PC_PLATFORMS},
-            "post_start": b.get("post_start", 0), "post_end": b.get("post_end", 24), "paused": bool(b.get("paused"))}
+            "post_start": b.get("post_start", 0), "post_end": pc_end(b, ledger), "paused": bool(b.get("paused"))}
            for b in brands if not b.get("legacy") and is_owner(b)]
     if out != load("pc_brands.json", None):
         save("pc_brands.json", out)
@@ -267,7 +300,8 @@ def scheduled(queue, counts, ledger, alerts, brands):
         if brand.get("paused"):
             log(f"{name}: paused by the user")
             continue
-        if not in_window(brand, hour_ny):
+        late = past_closing(brand, hour_ny)  # only accounts with nothing up today still post (Tyler, 2027-01-01)
+        if not late and not in_window(brand, hour_ny):
             log(f"{name}: outside its posting hours ({brand.get('post_start')}:00 to {brand.get('post_end')}:00 New York)")
             continue
         caps = brand.get("caps") or {}
@@ -282,6 +316,9 @@ def scheduled(queue, counts, ledger, alerts, brands):
             cap = int(caps.get(plat, CONFIG.get("daily_caps", {}).get(plat, 0)) or 0)
             if cap <= 0:
                 continue  # this brand does not post here from the cloud (for the main brand the PC does)
+            if late and posted_today(ledger, brand, plat):
+                log(f"{name} {plat}: past its posting hours and already posted today")
+                continue
             # Tyler 2026-12-09: every brand, his own included, follows the daily caps set on the account page
             if owner and not brand.get("legacy") and plat in PC_PLATFORMS and not CONFIG.get("public_upload_approved", {}).get(plat):
                 # Tyler's PC posts YouTube/TikTok for his own extra brands (state/pc_brands.json) until Google/TikTok
@@ -462,7 +499,7 @@ def main(argv):
             counts.pop(k)
     rc = 0
     brands = load_brands()
-    publish_pc_brands(brands)
+    publish_pc_brands(brands, ledger)
     sync_pc_posts(queue, ledger)
     hold_popup_clips(queue)
     hold_listed_clips(queue)

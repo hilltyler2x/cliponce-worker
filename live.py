@@ -115,16 +115,23 @@ def transcribe(path):
     try:
         import numpy as np
         from faster_whisper import WhisperModel
-        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
-                             capture_output=True, check=True).stdout
-        audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
         if _model is None:
             _model = WhisperModel("base.en", device="cpu", compute_type="int8")
-        segs, _ = _model.transcribe(audio, vad_filter=True, word_timestamps=True)
-        out = []
-        for s in segs:
-            words = [(w.start, w.end, w.word.strip()) for w in (s.words or []) if w.word.strip()]
-            out.append((s.start, s.end, s.text.strip(), words))
+        # Twenty minutes at a time: a 7 to 8 hour stream in one piece filled the runner's memory, and every run of
+        # own_streams.py was killed there (Dec 27 to Jan 1, no Hillty1er clips).
+        piece, t0, out = 20 * 60, 0, []
+        p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", str(path), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], stdout=subprocess.PIPE)
+        while True:
+            raw = p.stdout.read(piece * 16000 * 2)
+            if not raw:
+                break
+            segs, _ = _model.transcribe(np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0, vad_filter=True, word_timestamps=True)
+            for s in segs:
+                words = [(w.start + t0, w.end + t0, w.word.strip()) for w in (s.words or []) if w.word.strip()]
+                out.append((s.start + t0, s.end + t0, s.text.strip(), words))
+            t0 += piece
+        if p.wait() != 0:
+            raise RuntimeError("could not read the audio")
         return out
     except Exception as e:
         log("captions skipped:", e)

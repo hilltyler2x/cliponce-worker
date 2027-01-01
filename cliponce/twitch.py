@@ -92,6 +92,16 @@ def top_clips(hours=36, first=100, games=None, creators=None, min_views=None):
     return out
 
 
+def creator_clips(creators, hours, min_views):
+    """Every clip of these creators down to min_views, most viewed first. One page of top_clips holds 50 per creator and
+    Twitch hands out fewer, so caseoh_'s list was the same 43 clips for days and ran dry (2026-12-29 to 2027-01-01)."""
+    since = (dt.datetime.utcnow() - dt.timedelta(hours=hours)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out = {}
+    for u in get("/users", login=[c.lower() for c in creators][:100]):
+        out.update({c["id"]: c for c in clips_down_to(min_views, broadcaster_id=u["id"], started_at=since)})
+    return sorted(out.values(), key=lambda c: -(c.get("view_count") or 0))
+
+
 def live_streams(n=3):
     """Top live GTA 6 streams by viewers."""
     out = []

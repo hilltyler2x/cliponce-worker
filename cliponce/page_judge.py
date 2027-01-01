@@ -64,6 +64,11 @@ STOCK = re.compile(r"\b(remember this|worth (knowing|remembering|watching)|wait 
                    r"this moment|this one|look closer|insane|crazy|epic|goes wrong|gone wrong|could not believe|couldn'?t believe|twice|reacts?|reaction|surprised?|edge of the screen|most players|right past|absurd|did(n'?t| not) work out)\b", re.I)
 
 
+# The examples in the title prompt. The small model sometimes hands one back: "He tries to jump the gap" went out on a
+# slot machine clip (Lacy, 2026-12-30).
+EXAMPLES = re.compile(r"jumps? the gap|pulls? up to the pump|meets? the new boss|trash can|slow motion|tases|tank of gas", re.I)
+
+
 # Instagram, Facebook and TikTok punish nudity, also when it is a game character (a test clip showed a naked man).
 NUDE = re.compile(r"\b(naked|nud(e|ity)|topless|bare (butt|chest|breasts?)|butt|genitals?|penis|dick|cock|breasts?|lingerie|underwear|shower(s|ing)?|"
                   r"sex(ual|y)?|strip(per|pers| club)?)\b", re.I)
@@ -188,6 +193,9 @@ No emoji, hashtags, dashes or swearing.{game_rule} Do not write any of these aga
         bad = [f"{k} was {'a stock line' if STOCK.search(a[k]) else f'too long, {len(a[k])} letters, use under {most}' if len(a[k]) > most else 'too short'}: {a[k]}"
                for k, text, most, least in (("screen_title", hook, 40, 1), ("post_title", post, 90, 12), ("our_take", take, 75, 1))
                if len(text) < least or STOCK.search(text)]
+        seen_it = f"{v['what_happens']} {v['payoff']} {transcript(cues)}".lower()
+        bad += [f"this is one of my examples, not this clip: {m.group(0)}" for text in (hook, post, take)
+                for m in [EXAMPLES.search(text)] if m and m.group(0).lower() not in seen_it]
         if len(hook.split()) == 1:
             bad.append("screen_title was only one word")
         if bad:
