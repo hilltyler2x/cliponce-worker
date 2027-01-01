@@ -1,61 +1,6 @@
 {
   "moments": [
     {
-      "id": "BumblingHealthyAlpacaDendiFace-HdXsiw7RtEFGCktZ",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player rides a scooter on a highway and crashes into a concrete barrier. The character dies and the screen shows 'wasted'.",
-      "special": -15.2,
-      "payoff": "The player crashes and dies after riding a scooter on a highway.",
-      "why_not": "viewers have seen this a hundred times (-15.2)",
-      "title": "",
-      "at_time": 1798702510
-    },
-    {
-      "id": "AlluringHonestOkapiUnSane-1FeCrOOxErz3HqAL",
-      "ok": false,
-      "score": 6.0,
-      "what": "The player looks at their phone, opens the photo gallery, and zooms in on a selfie of a shirtless man. The man in the photo has a serious expression.",
-      "special": null,
-      "payoff": "A shirtless man in a selfie, looking serious.",
-      "why_not": "nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798702620
-    },
-    {
-      "id": "EnchantingProductiveLaptopJKanStyle-XV65ToalxKTDcIrp",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a pink car on a highway. A black car crashes into the guardrail and flips over.",
-      "special": -9.2,
-      "payoff": "A black car flips over and crashes into the guardrail.",
-      "why_not": "viewers have seen this a hundred times (-9.2)",
-      "title": "",
-      "at_time": 1798702849
-    },
-    {
-      "id": "FilthySquareLasagnaSaltBae-NrqFV3TAlY7fGyQE",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player rides a scooter down a street and crashes into a building, killing the character.",
-      "special": -11.9,
-      "payoff": "The character is killed and the screen turns red with 'wasted'.",
-      "why_not": "viewers have seen this a hundred times (-11.9)",
-      "title": "",
-      "at_time": 1798703084
-    },
-    {
-      "id": "OpenPoliteCrabMVGame-AkEIzF9v2nC3aRo7",
-      "ok": false,
-      "score": 2.5,
-      "what": "The player and a companion are in a recording studio watching a band perform. The band members start talking about explicit song lyrics, with one member suggesting a particularly crude line.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798703239
-    },
-    {
       "id": "BlightedBrainyTitanMrDestructoid-KWuY-eoG1_6Hvj6G",
       "ok": false,
       "score": 8.5,
@@ -3268,6 +3213,17 @@
       "at_time": 1798829625
     },
     {
+      "id": "ColdbloodedBoredHippoYouWHY-it3TPLYymFsGMExy",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer lies down on a bed and covers himself with a pillow and blanket. He speaks while lying down, saying he is tired and that he must live longer until he awakes.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798830772
+    },
+    {
       "id": "RefinedCulturedHareBCWarrior-Pe8tipWh2VOmUIxp",
       "ok": false,
       "score": 2.5,
@@ -3277,6 +3233,28 @@
       "why_not": "no payoff, only talked about, too dark to follow, too weak",
       "title": "",
       "at_time": 1798830929
+    },
+    {
+      "id": "BrightBusyLegArgieB8-RfprNeqS4V8_jMYY",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying in bed, singing a song with lyrics appearing on screen. He gestures with his hands as he sings.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798830997
+    },
+    {
+      "id": "SavoryTiredFrogDoggo-j0vav3FBDl2j9Ln4",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying in bed, then puts a white cloth over his eyes. He says he wants a heart attack and asks his chat to give everyone in his chat one.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798831213
     },
     {
       "id": "PricklyApatheticLocustTebowing-gT2fmKxXG4Ah6XGQ",
@@ -3290,6 +3268,17 @@
       "at_time": 1798831274
     },
     {
+      "id": "AmazonianLivelyTardigradeYee-QIxCdF_B7MUG_e_f",
+      "ok": false,
+      "score": 0.0,
+      "what": "A person is lying in a white room, seemingly asleep or resting. The camera angle remains static, showing no movement or action.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798831395
+    },
+    {
       "id": "BlushingAwkwardSnailSuperVinlin-7-4tuX8ou93PSGgr",
       "ok": false,
       "score": 2.5,
@@ -3299,6 +3288,17 @@
       "why_not": "no payoff, ordinary play, too dark to follow, too weak",
       "title": "",
       "at_time": 1798831604
+    },
+    {
+      "id": "SavoryYawningFerretPicoMause-YdHbiZQZ3lFTxflT",
+      "ok": true,
+      "score": 8.0,
+      "what": "The streamer plays chess and makes a critical mistake, losing the game. After reviewing the game, he realizes he missed a tactical move that would have won him the game.",
+      "special": null,
+      "payoff": "The streamer's shocked reaction as he realizes he lost the game.",
+      "why_not": "",
+      "title": "He lost because he missed a simple winning move",
+      "at_time": 1798832037
     }
   ]
 }
