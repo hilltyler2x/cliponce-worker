@@ -1,116 +1,6 @@
 {
   "moments": [
     {
-      "id": "TransparentSparklyTurtleHassaanChop-rIPJYaK7Ctb52gtC",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter and crashes into a police car. The player is thrown off and lands on the ground.",
-      "special": -13.3,
-      "payoff": "The player crashes into a police car and is thrown off, landing on the ground.",
-      "why_not": "viewers have seen this a hundred times (-13.3)",
-      "title": "",
-      "at_time": 1798689957
-    },
-    {
-      "id": "FamousAcceptableCoffeeTwitchRPG-r-iNDmMSGK316HYn",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player rides a scooter down a city street, weaving between traffic. At the end, they crash into a parked car, and a shirtless man walks out from behind it.",
-      "special": null,
-      "payoff": "The player crashes into a parked car, and a shirtless man walks out from behind it.",
-      "why_not": "nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798690395
-    },
-    {
-      "id": "NastyMildRamenCurseLit-gql1l3VPrJYUc8mX",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player drives a white minivan on a highway, then parks it in a loading area. They enter a building and exit with a group of people.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798690783
-    },
-    {
-      "id": "AnnoyingUninterestedFinchOSfrog-Kd2B93eQVYkz5iUO",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a car through a horse ranch, crashing into fences and eventually hitting a building. The car is wrecked and smoking.",
-      "special": -9.0,
-      "payoff": "The car crashes into a building, leaving it completely destroyed and smoking.",
-      "why_not": "viewers have seen this a hundred times (-9.0)",
-      "title": "",
-      "at_time": 1798691368
-    },
-    {
-      "id": "BlitheAntsyGerbilGingerPower-0GRq6lZfkMQbiKHR",
-      "ok": false,
-      "score": 2.5,
-      "what": "A shirtless man and a woman are in a bedroom, talking and interacting intimately. The man then walks out into a hallway, and the scene cuts to an exterior shot of a tall building before returning to the bedroom.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, needs the full video, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798691747
-    },
-    {
-      "id": "ComfortableRacyDeerImGlitch-19glbJJ_MPltMizJ",
-      "ok": false,
-      "score": 1.0,
-      "what": "A man is lying in bed, covered in white sheets. He moves his hand slightly while resting.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798691842
-    },
-    {
-      "id": "BadSmilingShrimpPraiseIt-ysiJ-5mY5Kmvd6dd",
-      "ok": false,
-      "score": 1.5,
-      "what": "A man is lying on the floor in a white room, seemingly unconscious or asleep. He is then shown lying next to a bed, still motionless.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798691960
-    },
-    {
-      "id": "AssiduousSweetYamDatSheffy-39NehN5tSG3SAbtf",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is on his hands and knees in a white room, pushing himself forward. He then sits up, looking frustrated.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798692098
-    },
-    {
-      "id": "GenerousBitterHorseradishBleedPurple-x3LhI45-pBOT7eJ8",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is talking about his friend Marlon moving out of their shared house. He explains Marlon's decision to pursue Olympic swimming and how they relocated Marlon's belongings to make space for Yugi.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798692287
-    },
-    {
-      "id": "FriendlyFancyLatteVoteNay-vRsvSLjtMxZ0lKj5",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player flies a seaplane low over the water. The plane suddenly crashes into the water, ending in a 'Wasted' screen.",
-      "special": -6.5,
-      "payoff": "The plane crashes and the screen turns red with 'Wasted'.",
-      "why_not": "viewers have seen this a hundred times (-6.5)",
-      "title": "",
-      "at_time": 1798692318
-    },
-    {
       "id": "PunchySuccessfulMuleTwitchRPG-RNPMRdo2h8XG7Vr3",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3189,116 @@
       "why_not": "",
       "title": "He washes his hands then gets startled by a green mannequin",
       "at_time": 1798804476
+    },
+    {
+      "id": "ColdSpikySowPoooound-Kj-W08W2bXDKjo7v",
+      "ok": false,
+      "score": 0.0,
+      "what": "A player drives a red convertible on a highway at night. The driver is talking about a speedrun and not caring about their girlfriend.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798807252
+    },
+    {
+      "id": "JazzyDiligentPterodactylWOOP-ru8CTZMgTmwuQa_s",
+      "ok": false,
+      "score": 5.5,
+      "what": "A woman finishes her workout and tells a man to go ahead and do 'little chicken legs' on a leg press machine. He struggles with the machine, complains it's 'defective', and eventually walks away frustrated.",
+      "special": null,
+      "payoff": "The man angrily walks away from the gym machine after complaining it's defective.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798807458
+    },
+    {
+      "id": "ArbitraryStylishPuppyHumbleLife-in7YbjkoGDb_I8Zt",
+      "ok": false,
+      "score": 2.0,
+      "what": "A character rides a scooter down a street while wearing only green shorts and a hat. He passes a gas station and continues through the city, with the streamer commenting on the word 'conch'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798807626
+    },
+    {
+      "id": "CourteousRespectfulDelicata4Head-Z2thiYMRw6x_EVF7",
+      "ok": false,
+      "score": 5.5,
+      "what": "A character removes his shirt in a dressing room while a streamer comments on his physique. The streamer then jokes about him getting a boner.",
+      "special": null,
+      "payoff": "The character is shown in green underwear, and the streamer says he's going to get a boner.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798807763
+    },
+    {
+      "id": "UnsightlyTangibleCobblerArgieB8-VdsaEqxNXht46TfA",
+      "ok": false,
+      "score": 2.0,
+      "what": "The streamer is looking at a phone screen showing a social media post with three men in a club. She says 'I don't get it they're gonna shoot him' and then 'I see trade'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798807923
+    },
+    {
+      "id": "TransparentSweetEggBlargNaut-cBkaU1D09BjMVVkb",
+      "ok": true,
+      "score": 8.5,
+      "what": "A character in a red suit jumps from a height. They fall through the air while the game prompts them to pull a cord to avoid being sued.",
+      "special": 1.2,
+      "payoff": "The character crashes into a city street and dies, with 'wasted' appearing on screen.",
+      "why_not": "",
+      "title": "He jumps from a great height and crashes into the street",
+      "at_time": 1798808337
+    },
+    {
+      "id": "StrangeBombasticDinosaurTTours-N_tfC4dzaOPCE3SB",
+      "ok": false,
+      "score": 0.0,
+      "what": "An anime-style girl avatar is shown on a PS5 game menu. She speaks while a male character is visible behind her. The dialogue is about being a 'buff guy' and then shifts to a dark, disturbing narrative about rape and prison bars.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798808686
+    },
+    {
+      "id": "AcceptablePrettiestHornetKevinTurtle-JzGVha9ZVWhLv7An",
+      "ok": false,
+      "score": 1.5,
+      "what": "A pink-haired anime character with angel wings is in the corner of the screen. She smiles and says 'that's his fetish' while looking at a red pickup truck.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798808811
+    },
+    {
+      "id": "ExpensiveTangibleMomTheThing-g4P7B53pzBlNNCyD",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer unboxes a My Melody x Skullpanda plush toy. She comments on its appearance and begins to open the box.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798808968
+    },
+    {
+      "id": "HelpfulPoisedCroquetteAsianGlow-Hk98S3sFlIYjre5b",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player gets into a seaplane and takes off. The plane's engine immediately starts smoking and sputtering.",
+      "special": null,
+      "payoff": "The plane's engine explodes mid-air, sending the aircraft into a nosedive.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798809256
     }
   ]
 }
