@@ -1,94 +1,6 @@
 {
   "moments": [
     {
-      "id": "LovelyWittyRadishBrainSlug-2_j-9OfRt29WwSpp",
-      "ok": true,
-      "score": 8.5,
-      "what": "Lacy is looking at his phone, reacting with surprise and amusement to something on the screen. He laughs and covers his face, clearly entertained by what he's seeing.",
-      "special": null,
-      "payoff": "Lacy's exaggerated facial reaction of shock and amusement while looking at his phone.",
-      "why_not": "",
-      "title": "Lacy laughs after seeing something funny on his phone",
-      "at_time": 1798693018
-    },
-    {
-      "id": "TenuousCrepuscularMomStinkyCheese-GdX60PtK8kaNqgCn",
-      "ok": false,
-      "score": 1.5,
-      "what": "Lacy is holding a phone and looking at it intently. He then smiles broadly and laughs.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798693253
-    },
-    {
-      "id": "ExquisiteJollyGorillaCharlieBitMe-VgsxShGt8DwBqwHg",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer reads a list of New Year's resolutions, including running a marathon, having a kid, hitting 2 million YouTube subs, getting a max win, and winning the Nobel Peace Prize. He confidently declares he will achieve each one, even jokingly claiming he's 'due' for a max win and can win the Nobel Peace Prize for his community impact.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798693430
-    },
-    {
-      "id": "AbrasiveLazyLampKappaWealth-fwVJGTGI4W3NhEnB",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer is playing chess online and makes a surprising move that captures the opponent's rook. He reacts with extreme excitement and disbelief.",
-      "special": null,
-      "payoff": "The streamer's face shows a huge, ecstatic reaction as he captures the rook.",
-      "why_not": "",
-      "title": "He captures the opponent's rook with a surprising move",
-      "at_time": 1798693812
-    },
-    {
-      "id": "YawningScaryPanPunchTrees-oe7CFWigQ2frg5ew",
-      "ok": false,
-      "score": 2.5,
-      "what": "Lacy is talking about a past controversy with someone named Saunty, expressing frustration that the person brought up something he publicly regretted. He then shifts to a new topic, asking what it means to have a kid as impossible.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798694014
-    },
-    {
-      "id": "ThirstyDoubtfulOkapiBibleThump-ZxvGpF0zYu_A6DG6",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player character is hiding behind bushes, pretending to be a plant while farting. A streamer in a split-screen reacts with disgust to the smell.",
-      "special": 0.4,
-      "payoff": "The streamer reacts with extreme disgust to the fart, covering her nose and exclaiming 'bad' and 'my goodness'.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798696090
-    },
-    {
-      "id": "ComfortableBlitheLardEleGiggle-d0_IXNwRmLLawYAG",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is in the PlayStation home menu, then navigates to a game's main menu. They stand in a room with a woman, and the streamer says they would be a 'butt plug that's still in use' instead of a 'discarded butt plug'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798696345
-    },
-    {
-      "id": "PiliableBelovedScorpionBrainSlug-LLysTtdKsubiTlnR",
-      "ok": true,
-      "score": 7.5,
-      "what": "The player is in a barbershop, trying to get a haircut. After a chaotic interaction with the barber, the player ends up on the floor, and the barber quits.",
-      "special": 6.1,
-      "payoff": "The barber quits after the player gets too close and causes chaos.",
-      "why_not": "",
-      "title": "Player’s bump makes barber quit for good",
-      "at_time": 1798697416
-    },
-    {
       "id": "CallousEagerChinchillaPMSTwin-eYncB6nzOcOH41RE",
       "ok": true,
       "score": 8.5,
@@ -3299,6 +3211,94 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798811043
+    },
+    {
+      "id": "TangentialSweetEggWTRuck-Ici28wdtcRwqhDnf",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player drives a car through a city at night, turning left at an intersection. The car continues driving on a highway.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798814655
+    },
+    {
+      "id": "DependableEntertainingKleeChocolateRain-sO3uiKELVn8gA4Ua",
+      "ok": false,
+      "score": 2.5,
+      "what": "A person is live-streaming with a pink and black outfit and cat ears. They suddenly realize they are muted and react with shock and confusion.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798814932
+    },
+    {
+      "id": "YummyAuspiciousTildeBCWarrior-VmUQbMsIUTyPaEnF",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player is flying a small plane over a rural area. The streamer warns that locals in Big Pine shoot at planes for target practice, but they have bad aim.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798815241
+    },
+    {
+      "id": "VenomousSparklyWombatWow-8_C_qT1GNi9nRFnA",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a convertible car while a truck follows closely. The player then drives off a curb, causing the car to flip and land on its side.",
+      "special": -10.6,
+      "payoff": "The car flips and lands on its side after driving off a curb.",
+      "why_not": "viewers have seen this a hundred times (-10.6)",
+      "title": "",
+      "at_time": 1798815836
+    },
+    {
+      "id": "AnnoyingPiercingGarageCclamChamp-KWM5AIys5buvcVLu",
+      "ok": false,
+      "score": 8.5,
+      "what": "A police officer arrests a woman for a traffic violation. After she's handcuffed, she suddenly dies on the ground next to her car, leaving a bloody mess.",
+      "special": null,
+      "payoff": "The woman dies instantly after being arrested, leaving a bloody corpse on the street.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798816179
+    },
+    {
+      "id": "MotionlessArtsyPancakeVoteYea-5or9AlNr9nOUSmqO",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player shoots a car, causing it to burst into flames. The player then walks away as dogs chase them.",
+      "special": null,
+      "payoff": "A car explodes into flames after being shot.",
+      "why_not": "needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798816758
+    },
+    {
+      "id": "IronicWiseCurlewThisIsSparta-GBdDIqW8LBj_Wc7v",
+      "ok": false,
+      "score": 1.0,
+      "what": "A player character walks up to a group of people near a dock. After a brief interaction, the player runs away and then grabs a scooter.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798817132
+    },
+    {
+      "id": "RamshacklePluckyDunlinBudStar-wNdRlZn6Tz--fvRO",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is saving his game at 74% completion. He talks to his viewers, joking about his progress and asking if they are 'Vanessa'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798817424
     }
   ]
 }
