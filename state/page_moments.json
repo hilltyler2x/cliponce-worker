@@ -1,105 +1,6 @@
 {
   "moments": [
     {
-      "id": "SingleRoundMagpieMrDestructoid-MX67YasLwFZFdbic",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is lying in bed, looking pensive and speaking to himself. He talks about being lucky and having nothing to complain about.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798711656
-    },
-    {
-      "id": "GentleLaconicDragonflyAllenHuhu-HLNSzpXTn19ShUFQ",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is talking to his audience about posting clips and going live tomorrow. He gestures with his hands while speaking.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798711779
-    },
-    {
-      "id": "AnnoyingFrailFungusSpicyBoy-agx4ZeXWcHbeU7Xl",
-      "ok": false,
-      "score": 1.0,
-      "what": "The player is standing in a flooded underpass at night, surrounded by floating red and black balls. They are talking to the camera about taking creatine and their ADHD meds, while chat messages scroll by.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798711862
-    },
-    {
-      "id": "InterestingPlainPeafowlKlappa-ZGu0xbopd1xfvWTP",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player drives a car down a street while a streamer in a giant chicken head costume reacts to the driving. The car hits multiple objects and pedestrians, triggering a 'NEW CRIME' notification.",
-      "special": null,
-      "payoff": "The car crashes into a pedestrian, triggering a 'NEW CRIME' notification.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798712126
-    },
-    {
-      "id": "VivaciousTacitAniseOSfrog-s8BU6mKFQInYB6U1",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is in the game's menu, discussing her plans for a tier list stream. She mentions she will return later to do a tier list of games she played in 2026.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798712362
-    },
-    {
-      "id": "VainOilySeahorseTakeNRG-q51_rfCp3RpTi8wO",
-      "ok": false,
-      "score": 0.0,
-      "what": "A person sits at a desk with a cat sleeping nearby, typing on a keyboard. The computer screen displays the word 'ENDING'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798712560
-    },
-    {
-      "id": "EnergeticWealthyDogeGivePLZ-hNEu6zkUUFTDr9Wu",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer is making a pizza and says 'is frying me' after a failed toss. He then looks up at the ceiling and pauses the game.",
-      "special": null,
-      "payoff": "The pizza dough is stuck to the ceiling.",
-      "why_not": "",
-      "title": "CaseOh's pizza dough ends up stuck to the ceiling",
-      "at_time": 1798712882
-    },
-    {
-      "id": "AbnegateToughKathyTheThing-Tia7jmDHfvd0uVAH",
-      "ok": false,
-      "score": 5.5,
-      "what": "The player is making a pizza and accidentally throws the dough out the door. The streamer is confused and asks 'Like what?' while looking at the ceiling.",
-      "special": null,
-      "payoff": "The player throws the pizza dough out the door and it lands on the sidewalk.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798713329
-    },
-    {
-      "id": "EasyBelovedGarageTwitchRaid-7hVsSwrBTUyUxVYS",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character named Kyle tells a story about finding a guy in the bathroom. The streamer reacts with confusion and disbelief.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798713573
-    },
-    {
       "id": "QuaintArborealGarageDerp-7eJCA9TKuf1aURri",
       "ok": false,
       "score": 8.5,
@@ -3257,6 +3158,17 @@
       "at_time": 1798837478
     },
     {
+      "id": "SarcasticPiliableGoblinRlyTho-ex1k8J_AFVO-n7o1",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is talking to the camera about how he can't see his own face. He slowly moves his head and arm to try to get a better view.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798839720
+    },
+    {
       "id": "RepleteBenevolentYogurtOSfrog-GVunAiPFupKqWwDY",
       "ok": false,
       "score": 1.5,
@@ -3279,6 +3191,28 @@
       "at_time": 1798839744
     },
     {
+      "id": "AcceptableDoubtfulBillFeelsBadMan-9-kHiSk2csJVNViM",
+      "ok": false,
+      "score": 1.0,
+      "what": "The streamer is lying on a bed, covered with a white sheet and wearing a sleep mask. He is completely still, appearing to be asleep or resting.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798839848
+    },
+    {
+      "id": "TriumphantProductiveRavenEleGiggle-uJSrixgdavyVaQE3",
+      "ok": false,
+      "score": 6.5,
+      "what": "The streamer is lying in bed, covered by white sheets. He suddenly lets out a loud, dramatic scream while still in bed.",
+      "special": null,
+      "payoff": "The streamer lets out a loud, dramatic scream while still in bed.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798839979
+    },
+    {
       "id": "RoughSavoryMangetoutChocolateRain-IRwJkGnud0AbMPfI",
       "ok": false,
       "score": 8.5,
@@ -3299,6 +3233,72 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798840157
+    },
+    {
+      "id": "HotSaltyCroquetteDBstyle-BPvvKB6KWmqQUTQl",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer is driving a boat through murky water. He suddenly shouts as he spots a large, dark object in the water ahead.",
+      "special": null,
+      "payoff": "The streamer's face shows a sudden, wide-eyed scream of surprise as he sees the object.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798840267
+    },
+    {
+      "id": "BreakableOriginalDragonfruitImGlitch-fAa1I9su3B22iBoq",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy talks about a water bottle that costs $6, then explains that its value doesn't change based on location or life circumstances.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798840429
+    },
+    {
+      "id": "AuspiciousSpikyCiderDendiFace-3iJUHGTFJ1yDm5aR",
+      "ok": false,
+      "score": 2.5,
+      "what": "Kai Cenat and a friend are talking and joking around in a room with a large wall of monitors. They hug, joke about going to Japan or South Korea, and the friend says he misses Kai.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, too weak",
+      "title": "",
+      "at_time": 1798840647
+    },
+    {
+      "id": "AmorphousImpartialCockroachOneHand-9T26zlHjRA3BZhfF",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy is in a car at night, reacting to a text message from a friend named Kayson. He asks if anyone is coming to a party, sounding confused and slightly disappointed.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798840807
+    },
+    {
+      "id": "CuriousInterestingLaptopBudStar-9_piSa6wwnjAFd-X",
+      "ok": false,
+      "score": 5.5,
+      "what": "The streamer reads comments from viewers, including one that says 'My son is also gay and autistic. We love watching your videos.' He reacts with surprise and amusement to the repeated comment and other bizarre viewer messages.",
+      "special": null,
+      "payoff": "The streamer's exaggerated facial expressions of shock and amusement while reading the comments.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798840989
+    },
+    {
+      "id": "ExquisiteAwkwardGaurTooSpicy-87G4ee_WsZGCGGsA",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character in GTA V asks if there's a single sober person in a car. The streamer reacts with exaggerated shock and disbelief.",
+      "special": null,
+      "payoff": "The streamer's over-the-top reaction to the character's question about sober people.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798841684
     }
   ]
 }
