@@ -1,83 +1,6 @@
 {
   "moments": [
     {
-      "id": "QuaintArborealGarageDerp-7eJCA9TKuf1aURri",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a pickup truck toward a garage. They enter the garage and immediately drive into a pile of tires.",
-      "special": null,
-      "payoff": "The truck crashes into a pile of tires inside the garage.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798715625
-    },
-    {
-      "id": "UglyHelplessHyenaLeeroyJenkins-qQHG5ru-WgwPpzHq",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player asks a character what two plus seven is. The character answers 'blue'. The player then walks into a house, and the character follows, leading to a conversation about a hat the player found.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798715864
-    },
-    {
-      "id": "RichIgnorantStrawberryDancingBanana-nta8zGrT8wWj3uOx",
-      "ok": false,
-      "score": 1.0,
-      "what": "A character browses nightwear in a closet, then changes into a crop top and pants. They walk through a bedroom and into a kitchen, where they see a man sleeping in another room.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798716111
-    },
-    {
-      "id": "CrazyBlitheNeanderthalSoonerLater-EErOSLt_VdZ3y5ls",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter on a highway and crashes into a large truck. The player then gets out and stands next to the wrecked scooter.",
-      "special": -10.1,
-      "payoff": "The player crashes into a truck and is left lying on the road, then gets up and walks away.",
-      "why_not": "viewers have seen this a hundred times (-10.1)",
-      "title": "",
-      "at_time": 1798716518
-    },
-    {
-      "id": "CooperativeHedonisticChinchillaKeepo-BZtR8tY5s88fySrn",
-      "ok": false,
-      "score": 5.0,
-      "what": "A player races on a motorcycle and overtakes another rider. The player wins the race and says 'Easy!'",
-      "special": null,
-      "payoff": "The player wins the race and says 'Easy!'",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798716759
-    },
-    {
-      "id": "ColdMistyStarlingPeteZarollTie-AmWDxBevdhDurSIa",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a truck at night and then switches to piloting a small plane. The plane crashes into a road, causing the player to die.",
-      "special": -7.0,
-      "payoff": "The screen flashes 'wasted' after the plane crashes.",
-      "why_not": "viewers have seen this a hundred times (-7.0)",
-      "title": "",
-      "at_time": 1798717197
-    },
-    {
-      "id": "HardOilyEggplantSMOrc-7JxaJmFJsWBPV44I",
-      "ok": false,
-      "score": 7.5,
-      "what": "A player character enters a bank and starts robbing it. The robbery goes wildly wrong as staff and customers react chaotically, with one person falling over and another running away.",
-      "special": -4.1,
-      "payoff": "A bank employee falls over during the robbery chaos.",
-      "why_not": "viewers have seen this a hundred times (-4.1)",
-      "title": "",
-      "at_time": 1798717646
-    },
-    {
       "id": "InexpensiveBlushingIcecreamDogFace-rrbkVmivgNo_ICCu",
       "ok": false,
       "score": 2.5,
@@ -3299,6 +3222,83 @@
       "why_not": "no true title",
       "title": "",
       "at_time": 1798841684
+    },
+    {
+      "id": "MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn",
+      "ok": true,
+      "score": 7.0,
+      "what": "The streamer is playing chess online and makes a move that appears to be a blunder. He then realizes he has lost the game and reacts with shock and disbelief.",
+      "special": null,
+      "payoff": "The streamer's shocked reaction as he realizes he lost the game.",
+      "why_not": "",
+      "title": "He just made a move that lost him the game",
+      "at_time": 1798843254
+    },
+    {
+      "id": "BovineSecretiveWoodpeckerResidentSleeper-wONu-9xccsvozPyX",
+      "ok": true,
+      "score": 8.5,
+      "what": "A person is lying in a white room. They get up, open a door, and walk out into a bright light, smiling and cheering.",
+      "special": null,
+      "payoff": "The person bursts out of the door into bright light, arms raised, smiling and cheering.",
+      "why_not": "",
+      "title": "He bursts out into bright light, arms raised, smiling and cheering",
+      "at_time": 1798843953
+    },
+    {
+      "id": "SoftDeadCaterpillarCmonBruh-o-tLs-GRtUY0mekM",
+      "ok": true,
+      "score": 8.5,
+      "what": "Kai Cenat holds up a fake S.H.I.E.L.D. agent ID card. He laughs and reacts excitedly as he shows it to the camera.",
+      "special": null,
+      "payoff": "He reveals his fake S.H.I.E.L.D. agent ID card with his name and agent number.",
+      "why_not": "",
+      "title": "Kai Cenat reveals his fake S.H.I.E.L.D. agent ID",
+      "at_time": 1798844767
+    },
+    {
+      "id": "BillowingInquisitiveFriesOhMyDog-2LekKd7x-lbiPX8t",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is making a bed with white sheets. He then suddenly grabs his chest and starts laughing hysterically.",
+      "special": null,
+      "payoff": "The streamer laughs hysterically after making the bed.",
+      "why_not": "",
+      "title": "He makes the bed, then laughs hysterically",
+      "at_time": 1798845395
+    },
+    {
+      "id": "AbrasiveLazyLampKappaWealth-fwVJGTGI4W3NhEnB",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer is playing chess online and makes a surprising, high-risk move that captures the opponent's rook. He reacts with extreme excitement and disbelief at his own play.",
+      "special": null,
+      "payoff": "The streamer's face shows a huge, ecstatic reaction as he captures the rook.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798846119
+    },
+    {
+      "id": "BloodyCarelessVultureTF2John-bh69_QjpYY0BLmQb",
+      "ok": true,
+      "score": 8.5,
+      "what": "A person in a white shirt peeks out from behind a large white door. The streamer reacts with a loud scream and covers his face.",
+      "special": null,
+      "payoff": "The streamer screams and covers his face in shock.",
+      "why_not": "",
+      "title": "The streamer screams and covers his face as someone peeks out from behind the door",
+      "at_time": 1798846690
+    },
+    {
+      "id": "LovelyWittyRadishBrainSlug-2_j-9OfRt29WwSpp",
+      "ok": true,
+      "score": 8.5,
+      "what": "Lacy is on his phone, looking at a video. He laughs, then his face suddenly goes wide-eyed and shocked. He covers his face and laughs again.",
+      "special": null,
+      "payoff": "Lacy's face suddenly goes wide-eyed and shocked.",
+      "why_not": "",
+      "title": "Lacy's face goes wide-eyed with shock after seeing something on his phone",
+      "at_time": 1798847453
     }
   ]
 }
