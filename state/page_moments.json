@@ -1,138 +1,6 @@
 {
   "moments": [
     {
-      "id": "InexpensiveBlushingIcecreamDogFace-rrbkVmivgNo_ICCu",
-      "ok": false,
-      "score": 2.5,
-      "what": "A player character applies lotion to a woman lying on a lounge chair. The woman reacts with surprise and amusement as the player continues to rub lotion on her back.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798717890
-    },
-    {
-      "id": "DrabGrossScorpionHotPokket-WP1lbugi6k6A-kFC",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a car on a highway, talking to a streamer. They approach a red pickup truck and suddenly get rear-ended, causing sparks and smoke.",
-      "special": -7.7,
-      "payoff": "The player's car is rear-ended by a red pickup truck, causing sparks and smoke.",
-      "why_not": "viewers have seen this a hundred times (-7.7)",
-      "title": "",
-      "at_time": 1798718309
-    },
-    {
-      "id": "StupidAthleticChickpeaPanicVis-QGqqtLYI7F3mVvOO",
-      "ok": false,
-      "score": 8.5,
-      "what": "A woman enters a dirty bathroom and walks toward a toilet. She then gets her head stuck in the toilet bowl.",
-      "special": null,
-      "payoff": "Her head is stuck in the toilet bowl.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798718519
-    },
-    {
-      "id": "DelightfulBlatantStorkMcaT-dYHv9lEJPrelfJZ8",
-      "ok": false,
-      "score": 0.0,
-      "what": "A player rides a scooter on a highway, talking about 'little things' while driving. They continue riding without any incident.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798718731
-    },
-    {
-      "id": "FreezingCovertCardBudStar-hJwEvuyDnKF0iXr6",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman stands in a mall performance area while a streamer's video plays in a corner. She is talking and gesturing, with text overlays appearing on screen.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798718949
-    },
-    {
-      "id": "NeighborlyBrainySangSquadGoals-QYOw301dgZUZJ1qK",
-      "ok": true,
-      "score": 8.5,
-      "what": "A player rides a scooter and performs a massive jump over a highway. The player crashes into a car, splashing water everywhere.",
-      "special": -3.8,
-      "payoff": "The player crashes into a car, splashing water everywhere.",
-      "why_not": "",
-      "title": "The player crashes into a car, splashing water everywhere",
-      "at_time": 1798719571
-    },
-    {
-      "id": "AlertTangibleShallotLitty-_O6f-pHAB2pASbKo",
-      "ok": false,
-      "score": 5.5,
-      "what": "The player is racing a heavily modified car with glowing lights on a highway at night. They are in a close race with another car, and after a near-miss, they win by a very small margin.",
-      "special": null,
-      "payoff": "The player wins first place by an inch, as shown by the '1ST' on-screen text.",
-      "why_not": "too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798719889
-    },
-    {
-      "id": "BlatantCallousHeronUnSane-fm6PjVLcIZUu7ZBc",
-      "ok": false,
-      "score": 1.0,
-      "what": "The streamer is lying in bed under white sheets. Chat messages scroll by on the right side of the screen.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798720648
-    },
-    {
-      "id": "AssiduousAbstruseCatKappaPride-M2mCJH4ifiQKi94Q",
-      "ok": false,
-      "score": 8.5,
-      "what": "A man shows off a heavily customized car with anime-themed paint and glowing underglow lights. He then gets in the car and drives off to a race.",
-      "special": null,
-      "payoff": "The car has a vibrant, detailed anime-style wrap with glowing blue underglow lights.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798720803
-    },
-    {
-      "id": "JoyousSourTurnipNotATK-DOy5e5J2lTmClhJ6",
-      "ok": false,
-      "score": 2.5,
-      "what": "Lacy is explaining his 2027 New Year's resolutions to his viewers. He says three of them are realistic, but the chat interrupts him, making fun of him.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798720815
-    },
-    {
-      "id": "ColorfulInventiveBadgerUncleNox-j8UdwCmQrkrRNYzM",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player shows off a custom anime-themed car with a roll cage. They then drive it down a street, passing cars and buildings.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798721084
-    },
-    {
-      "id": "ConfidentKitschyButterKippa-5Ll-CHSm5McB2QEM",
-      "ok": true,
-      "score": 8.5,
-      "what": "Two streamers play chess online. One player makes a move that the other finds absurdly bad, causing a huge overreaction.",
-      "special": null,
-      "payoff": "The streamer on the right has a massive, exaggerated facial reaction to a bad chess move.",
-      "why_not": "",
-      "title": "He moves his pawn to d4, and the other guy loses it",
-      "at_time": 1798721238
-    },
-    {
       "id": "SmoggySwissManateeAMPEnergy-2gvuLqVoW4ln0gMt",
       "ok": false,
       "score": 1.5,
@@ -3235,6 +3103,17 @@
       "at_time": 1798843254
     },
     {
+      "id": "YawningProductiveWallabyCopyThis-jmhGID1E0B2JQvOu",
+      "ok": true,
+      "score": 7.0,
+      "what": "The streamer is in a horror game, waiting for an elevator. He gets stuck on floor 19 and sees a worker in a yellow hard hat looking at him through the door. He panics and runs away, eventually getting to floor 18, but the elevator is still stuck.",
+      "special": null,
+      "payoff": "The worker in the yellow hard hat looks at the streamer through the elevator door.",
+      "why_not": "",
+      "title": "The streamer panics after seeing a worker in a yellow hard hat through the elevator door",
+      "at_time": 1798843325
+    },
+    {
       "id": "BovineSecretiveWoodpeckerResidentSleeper-wONu-9xccsvozPyX",
       "ok": true,
       "score": 8.5,
@@ -3244,6 +3123,39 @@
       "why_not": "",
       "title": "He bursts out into bright light, arms raised, smiling and cheering",
       "at_time": 1798843953
+    },
+    {
+      "id": "SassyRudeSwordCclamChamp-pVh1dwpgD60Cnjqe",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is in a dark room and says 'dead He's right'. A character says 'Merry Christmas'. The streamer says 'Oh there's no one there' and then 'Don't speak too soon'.",
+      "special": null,
+      "payoff": "A Santa Claus character appears suddenly behind the streamer.",
+      "why_not": "",
+      "title": "Santa appears behind CaseOh after he says 'Don't speak too soon'",
+      "at_time": 1798844024
+    },
+    {
+      "id": "ScrumptiousVainMarjoramLitty-nUZ5w70BSNGZlZLV",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is driving a vehicle at night, talking to a character named Chris Redfield. He makes a series of increasingly absurd and sexually suggestive demands, including asking Chris to beat him up or stab him with a knife.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798844376
+    },
+    {
+      "id": "BusyPopularWrenchMcaT-EX1qLGp4vz-h8X5v",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man stands in the street in front of a car, taunting the driver. The driver repeatedly asks him to jump out, but the man doesn't move. The driver then drives away, and the man gets into his own car.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798844631
     },
     {
       "id": "SoftDeadCaterpillarCmonBruh-o-tLs-GRtUY0mekM",
@@ -3257,6 +3169,17 @@
       "at_time": 1798844767
     },
     {
+      "id": "BlazingMagnificentJellyfishPMSTwin-o5r9OeDFoPtGsXDa",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is driving a vehicle at night with rain on the windshield. He is singing and reacting to the music, then suddenly stops and looks confused as the music changes.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798844876
+    },
+    {
       "id": "BillowingInquisitiveFriesOhMyDog-2LekKd7x-lbiPX8t",
       "ok": true,
       "score": 8.5,
@@ -3266,6 +3189,39 @@
       "why_not": "",
       "title": "He makes the bed, then laughs hysterically",
       "at_time": 1798845395
+    },
+    {
+      "id": "BrainyAmazingSnakeTheThing-ho7SpomOLfU5lg_B",
+      "ok": true,
+      "score": 7.0,
+      "what": "The streamer is playing a game called 'Do Goo Gaga Christmas' where two Santa-like figures are standing in a snowy area. One figure moves toward the other and then falls over, appearing to be knocked down.",
+      "special": null,
+      "payoff": "A Santa-like figure falls over after being knocked down by another Santa-like figure.",
+      "why_not": "",
+      "title": "One Santa knocks the other down with a cane",
+      "at_time": 1798845501
+    },
+    {
+      "id": "SeductiveCarelessMoonArsonNoSexy-Nhj6ByS2keTEf1DY",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer walks down a dark hallway and enters a room where a woman in a dress stands. The streamer then exits the game and opens the menu, visibly frustrated and confused by the game's content.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798845872
+    },
+    {
+      "id": "PoorRudeWormWoofer-3AUHY37FyL6rcy0T",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in the settings menu of a horror game called 'DO GOO GAGA HRISTMAS'. He adjusts microphone sensitivity and then starts the game, driving a car through a snowy forest at night.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798846112
     },
     {
       "id": "AbrasiveLazyLampKappaWealth-fwVJGTGI4W3NhEnB",
@@ -3279,6 +3235,28 @@
       "at_time": 1798846119
     },
     {
+      "id": "CreativeColdbloodedFerretThisIsSparta-w_56iWvyZDdm-Y00",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer enters a dark room and walks toward a dining table. A woman suddenly appears standing behind the table, startling him.",
+      "special": null,
+      "payoff": "The woman appears suddenly behind the table, startling the streamer.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798846331
+    },
+    {
+      "id": "DifficultBillowingWaffleLitFam-rUdzW3WWSFgx1dxx",
+      "ok": false,
+      "score": 4.0,
+      "what": "The streamer is in a dark, candle-lit room in a horror game, visibly terrified and describing the game as the most scary thing he's ever played. He's sweating and says his stomach hurts from the fear.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798846557
+    },
+    {
       "id": "BloodyCarelessVultureTF2John-bh69_QjpYY0BLmQb",
       "ok": true,
       "score": 8.5,
@@ -3290,6 +3268,17 @@
       "at_time": 1798846690
     },
     {
+      "id": "SnappyLovelyEggnogDatBoi-Ibb-KVhrwvM7hx69",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player enters a dark room and approaches a woman. The player then moves to a phone and picks up the receiver, which triggers a jump scare as a man appears in the doorway.",
+      "special": null,
+      "payoff": "The player picks up the phone receiver, triggering a jump scare as a man appears in the doorway.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798846970
+    },
+    {
       "id": "LovelyWittyRadishBrainSlug-2_j-9OfRt29WwSpp",
       "ok": true,
       "score": 8.5,
@@ -3299,6 +3288,17 @@
       "why_not": "",
       "title": "Lacy's face goes wide-eyed with shock after seeing something on his phone",
       "at_time": 1798847453
+    },
+    {
+      "id": "SavageNastyMagePeoplesChamp-Y3lnvfQMrbolp07U",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer asks 'up Melissa?' and then sees a distorted, scary face on screen. He reacts with a scream and falls back in his chair.",
+      "special": null,
+      "payoff": "The streamer screams and falls back in his chair after seeing a scary face.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798847701
     }
   ]
 }
