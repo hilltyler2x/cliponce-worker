@@ -1,17 +1,6 @@
 {
   "moments": [
     {
-      "id": "VictoriousBovineWolverinePraiseIt-pyPb4mP7BIudUHq9",
-      "ok": false,
-      "score": 5.0,
-      "what": "A player enters a building and searches for items. They find a weapon and then a sticky bomb.",
-      "special": null,
-      "payoff": "The player finds a sticky bomb.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798710129
-    },
-    {
       "id": "IncredulousArbitrarySowKappaClaus-zBwwzDUwHgIzghB7",
       "ok": false,
       "score": 2.5,
@@ -3299,6 +3288,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798837478
+    },
+    {
+      "id": "RepleteBenevolentYogurtOSfrog-GVunAiPFupKqWwDY",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is paused in a game and then resumes to play a quiz show where a character named Theodore answers a music question.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798839729
     }
   ]
 }
