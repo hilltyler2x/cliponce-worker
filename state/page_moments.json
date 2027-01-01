@@ -1,160 +1,6 @@
 {
   "moments": [
     {
-      "id": "BoldDoubtfulRhinocerosStoneLightning-OEluryMFpduBpMFr",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player character shoots a guard in a building lobby. The guard falls, and the player then looks at the body in shock.",
-      "special": -8.2,
-      "payoff": "The player character reacts with shock and horror at the body of the guard they just killed.",
-      "why_not": "viewers have seen this a hundred times (-8.2)",
-      "title": "",
-      "at_time": 1798669654
-    },
-    {
-      "id": "SullenBoldPeanutUncleNox-nXZTiRr8suJ_3pn6",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player character is in a photo studio menu. The streamer is talking about 'smacking' a follow button, referencing a trick or action in the game.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798669922
-    },
-    {
-      "id": "CoweringThirstyClipzUncleNox-e9nkTx_KbgC_VmFB",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character browses masks in the wardrobe menu and applies a 'Creepy Woman Mask' that gives her a wide, unsettling grin. She then tries on a colorful ski mask and a bandana, looking at the results.",
-      "special": 9.7,
-      "payoff": "The character's face is replaced with a creepy, wide-grinning mask.",
-      "why_not": "",
-      "title": "She puts on a creepy, wide-grinning mask",
-      "at_time": 1798670606
-    },
-    {
-      "id": "ConfidentRamshackleNightingalePeteZarollTie-SjV5dVKgLs43q3Qf",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer is playing GTA 6 and says he knows his viewers aren't watching his gameplay. He then thanks his subscribers while standing up and looking around his room.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798670934
-    },
-    {
-      "id": "HeadstrongHelplessAxeCharlieBitMe-ik8VLxrTXVVljkep",
-      "ok": false,
-      "score": 8.5,
-      "what": "A shirtless man walks toward a building, then runs down a dirt path. He trips and falls into a non-lethal anti-personnel mine, which explodes and knocks him into the air.",
-      "special": -10.5,
-      "payoff": "The man is violently launched into the air after stepping into an exploding mine.",
-      "why_not": "viewers have seen this a hundred times (-10.5)",
-      "title": "",
-      "at_time": 1798671469
-    },
-    {
-      "id": "PatientFairWolverineStrawBeary-YWRbNPOmoKcwdAD0",
-      "ok": false,
-      "score": 1.5,
-      "what": "Lacy is talking to someone named Deji on a video call. He says 'Happy Hanukkah' and then 'Also Lacey Yeah'. The other person, who is on camera, reacts with a confused and annoyed expression.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798671949
-    },
-    {
-      "id": "SpoopyWealthyBoarTBTacoRight-bxAasSggdHnyV1ta",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character in red shorts climbs a wall and grabs a woman on the roof. He then drops her back down.",
-      "special": -1.5,
-      "payoff": "The character drops the woman, who lands on the ground.",
-      "why_not": "",
-      "title": "A man climbs a wall and drops a woman onto the street",
-      "at_time": 1798672138
-    },
-    {
-      "id": "IronicElegantPandaPanicBasket-5m5hOqRlgr1-SgYq",
-      "ok": true,
-      "score": 7.5,
-      "what": "The player drives a truck carrying a giant peach down a road. They stop suddenly when they realize they're about to hit a van.",
-      "special": 1.5,
-      "payoff": "The player stops the truck just in time to avoid a collision with a van.",
-      "why_not": "",
-      "title": "The truck stops just in time to avoid hitting a van",
-      "at_time": 1798672984
-    },
-    {
-      "id": "OddRacyAlmondUnSane-ZHRY7ri8RCkNme9q",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character walks up to a man on a highway, shoots him, and then walks away. The man falls dead on the road.",
-      "special": -15.1,
-      "payoff": "A man is shot and killed on a highway, then the shooter walks away.",
-      "why_not": "viewers have seen this a hundred times (-15.1)",
-      "title": "",
-      "at_time": 1798676199
-    },
-    {
-      "id": "SilkySpinelessCroquetteDancingBanana-NUd-A6VzHCDUHf7m",
-      "ok": false,
-      "score": 7.5,
-      "what": "The player shoots a person through a doorway. The player then runs outside, shoots another person, and drives away in a blue convertible.",
-      "special": null,
-      "payoff": "The player drives away in a blue convertible with a large metal beam stuck on the roof.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798676790
-    },
-    {
-      "id": "SuccessfulOddCheddarHumbleLife-b6XMKuXs7wwBDehW",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer reacts to viewer comments, laughing and correcting a mispronunciation of 'Ligma' as 'Lingma'. She then thanks viewers for their gifts and mentions it's 'currently New Easy'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798677110
-    },
-    {
-      "id": "QuaintLitigiousDelicataBIRB-gOdbg54SPwT_pqAw",
-      "ok": false,
-      "score": 0.0,
-      "what": "A woman at a bar asks for a drink. She thanks the player after getting it.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798677347
-    },
-    {
-      "id": "ArtsyCrackyShrewPoooound-GQB4t1RnUvFPrIk2",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character throws a heavy object at a wooden structure. The object bounces off and explodes, killing the character.",
-      "special": -9.4,
-      "payoff": "The character is killed by an explosion after throwing an object.",
-      "why_not": "viewers have seen this a hundred times (-9.4)",
-      "title": "",
-      "at_time": 1798677935
-    },
-    {
-      "id": "SpineyWealthyUdonTinyFace-ap0Y27V4KfOg5Zzf",
-      "ok": false,
-      "score": 0.0,
-      "what": "A man stands by a pool while another person walks away. The camera pans to show a construction site with heavy machinery.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798678258
-    },
-    {
       "id": "DifferentExpensiveOrangePicoMause-_jTH2WOaOZMbfl0-",
       "ok": false,
       "score": 2.5,
@@ -3299,6 +3145,160 @@
       "why_not": "too weak",
       "title": "",
       "at_time": 1798790131
+    },
+    {
+      "id": "BovineSecretiveWoodpeckerResidentSleeper-wONu-9xccsvozPyX",
+      "ok": true,
+      "score": 8.5,
+      "what": "A person is lying in a white room. They get up, open a door, and reveal a bright light and a TV showing '2027 Kia Happy New Year'.",
+      "special": null,
+      "payoff": "The person bursts through the door into bright light, arms raised, smiling widely.",
+      "why_not": "",
+      "title": "He bursts out into bright light, arms raised, smiling",
+      "at_time": 1798791404
+    },
+    {
+      "id": "CallousRoundBottleHotPokket-gCLV7J16gxD8uZzG",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is lying in bed, eyes covered with a white bandage, seemingly asleep or resting. He remains completely still throughout the frames.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798791682
+    },
+    {
+      "id": "KawaiiLazyStrawberryKippa-jHz30GZ205ewxjGK",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is in a white room, holding a long pole and talking to the camera. He says he must sacrifice the camera to open a door, then claims he's not dumb.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798791863
+    },
+    {
+      "id": "PleasantRespectfulTardigradeSMOrc-JWgEACbNKi0u1w7I",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is lying under a bed, covered in a white sheet. A chat message appears saying 'Who wants to fuck my ass?'",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798792015
+    },
+    {
+      "id": "SingleVibrantBorkKeepo-6JT_nO4rgUm2gzAJ",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is sleeping in a white room. He is suddenly woken up by a loud noise.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798792185
+    },
+    {
+      "id": "BillowingInquisitiveFriesOhMyDog-2LekKd7x-lbiPX8t",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is making a bed in a white room. He then suddenly grabs his chest and starts laughing hysterically.",
+      "special": null,
+      "payoff": "The streamer bursts into a laughing fit after making the bed.",
+      "why_not": "",
+      "title": "He finishes making the bed and bursts into laughter",
+      "at_time": 1798792559
+    },
+    {
+      "id": "ArborealWrongLasagnaUWot-DcFgirbfbIQ7cPFH",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy announces his New Year's resolution to get fit, mentioning gym, lifting, healthy eating, and a six-pack by 2027. He gestures with his hands while speaking.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798792852
+    },
+    {
+      "id": "TrappedAmusedGullShadyLulu-RSJ8ebr1Sp_ku4y3",
+      "ok": false,
+      "score": 2.5,
+      "what": "Lacy pretends to be a DoorDash driver and calls a customer to place an order. The customer refuses to take the order over the phone.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798793041
+    },
+    {
+      "id": "GloriousVenomousMarjoramLeeroyJenkins-1mp0GK4DWxkbQEb3",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy is driving a car at night and asks if there is a curb in front of him. He looks around, turns his head, and continues driving without stopping.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798793203
+    },
+    {
+      "id": "FineRespectfulDeerNerfRedBlaster-6ZRhr6RaocELBhoJ",
+      "ok": false,
+      "score": 2.5,
+      "what": "A streamer orders an absurdly large, specific combo at a fast-food restaurant. He asks for five double doubles, then adds more items including animal-style fries and multiple milkshakes.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798793451
+    },
+    {
+      "id": "EvilSweetButterCeilingCat-um2mE6ihWBPcTxqH",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy is in his kitchen, surrounded by New Year's decorations, eating a burger while looking at his phone. He then walks into another room and continues eating.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798793651
+    },
+    {
+      "id": "SavageAmusedManateeRickroll-Z-oxmTGochH04zxY",
+      "ok": false,
+      "score": 2.5,
+      "what": "Streamer Jynxzi is talking to his audience, reacting to a viewer's comment about his facial expression. The viewer, Lacey, is reacting with surprise and amusement to Jynxzi's comment about his son being gay and autistic.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798793864
+    },
+    {
+      "id": "StupidGeniusBaboonGOWSkull-YVKxg-GeEwBuIeKV",
+      "ok": false,
+      "score": 2.5,
+      "what": "Lacy is talking about making a surprise New Year's party for his friend Ron. He says he'll go to the store, get decorations, and set it up.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798794057
+    },
+    {
+      "id": "NaiveLachrymoseSquirrelPoooound-t_8oJeu_zPEYHFOi",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is talking excitedly about a community achievement. He makes exaggerated facial expressions while speaking.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798794224
     }
   ]
 }
