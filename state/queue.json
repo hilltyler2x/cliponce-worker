@@ -1,47 +1,5 @@
 [
   {
-    "id": "2026-12-24_tw_Elina_AdorableOddDeerCclam",
-    "video_id": "2966057578",
-    "source": "https://www.twitch.tv/videos/2966057578",
-    "creator": "Elina",
-    "handle": "Elina",
-    "start": 17787.7,
-    "end": 17799.7,
-    "kind": "Highlight",
-    "score": 494,
-    "why": "Held: viewers have seen this a hundred times (-6.9)",
-    "reason": {
-      "type": "judge",
-      "kind": "Highlight",
-      "proof": "Two women are walking near a truck at night. One woman tries to open a portable toilet, causing it to tip over and crash.",
-      "score": 7.5
-    },
-    "picked_by": "judge",
-    "watch_checked": true,
-    "face_checked": true,
-    "caption": "A portable toilet crashes after being bumped by a character\nThat was the most dramatic toilet collapse ever\n🎥 Credit: Elina (twitch.tv/elina)\n#GTA6 #GTAVI #Gaming",
-    "title": "A portable toilet crashes after being bumped by a character",
-    "desc": "That was the most dramatic toilet collapse ever",
-    "headline_by": "judge",
-    "namehook": true,
-    "created": "2026-12-24",
-    "made_at": 1798153474,
-    "fresh": true,
-    "hook": "TOILET CRASHES AFTER BUMP",
-    "posted": {
-      "threads": "threads post 18148212637611034",
-      "facebook": "https://www.facebook.com/reel/1672877573837887",
-      "instagram": "instagram media 18081042599468351"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Elina_AdorableOddDeerCclam_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-24/2026-12-24_tw_Elina_AdorableOddDeerCclam_out.mp4",
-    "air_checked": true,
-    "panel_checked": true,
-    "sha1": "782c132f94a8b3430048bdbf69c5fc6c92e09a69",
-    "special_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-17_tw_hillty1er_v2938637190_7355_3e0e2f",
     "video_id": "2938637190",
     "source": "https://www.twitch.tv/videos/2938637190",
@@ -10007,5 +9965,40 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_BelovedAlluringPassi_3e0e2f.mp4",
     "own_checked": true,
     "held": true
+  },
+  {
+    "id": "2027-01-01_tw_NolzWanted_ThoughtfulTsundereCo",
+    "video_id": "2974475612",
+    "source": "https://www.twitch.tv/videos/2974475612",
+    "creator": "NolzWanted",
+    "handle": "NolzWanted",
+    "start": 2684.4,
+    "end": 2701.9,
+    "kind": "Highlight",
+    "score": 115,
+    "why": "The player falls off the ramp and dies, with the word 'wasted' appearing on screen. (8.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A player pushes a wheelchair down a steep ramp on a cargo ship. The wheelchair gains speed and launches off the edge, flipping through the air before the player falls into the water.",
+      "score": 8.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "special_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "He pushes down the ramp and dies in the water\nWasted by a ramp, not by a bullet\n🎥 Credit: NolzWanted (twitch.tv/nolzwanted)\n#GTA6 #GTAVI #Gaming",
+    "title": "He pushes down the ramp and dies in the water",
+    "desc": "Wasted by a ramp, not by a bullet",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2027-01-01",
+    "made_at": 1798784159,
+    "fresh": true,
+    "hook": "HE PUSHES DOWN THE RAMP",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_NolzWanted_ThoughtfulTsundereCo_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_NolzWanted_ThoughtfulTsundereCo_out.mp4"
   }
 ]
