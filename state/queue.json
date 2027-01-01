@@ -1,32 +1,5 @@
 [
   {
-    "id": "2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe",
-    "video_id": "2938310833",
-    "source": "https://www.twitch.tv/cohhcarnage/clip/ArtsyGenerousAniseDendiFace-NxwfD1GOBiYOHbfx",
-    "creator": "CohhCarnage",
-    "handle": "CohhCarnage",
-    "start": 0,
-    "end": 58,
-    "kind": "Easter egg",
-    "score": 787,
-    "why": "787 views in 1.0 h on the Twitch clip of this moment: Cohh realized something about the UFO Easter Egg he found in GTA 6",
-    "caption": "CohhCarnage found what? 🥚\n“She's too heavy for the aliens to suck into the ship.”\n🎥 Credit: CohhCarnage (twitch.tv/cohhcarnage)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "CohhCarnage found what?",
-    "created": "2026-11-23",
-    "made_at": 1795460559,
-    "fresh": true,
-    "hook": "CohhCarnage found what?",
-    "posted": {
-      "threads": "threads post 17920936794499959"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-11-23/2026-11-23_tw_CohhCarnage_ArtsyGenerousAniseDe.mp4",
-    "namehook": true,
-    "sha1": "7c632f2015c90bfdd6890699e5cbf52c0ba4c6b5",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-21_tw_KaiCenat_v2964358650_4553_fd5a88",
     "video_id": "2964358650",
     "source": "https://www.twitch.tv/videos/2964358650",
@@ -9997,5 +9970,42 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2960051141_10995_630ea7.mp4",
     "held": true,
     "popups_held": true
+  },
+  {
+    "id": "2027-01-01_tw_caseoh__YawningProductiveWal_630ea7",
+    "video_id": "2972785726",
+    "source": "https://www.twitch.tv/videos/2972785726",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 11790.4,
+    "end": 11802.4,
+    "kind": "Highlight",
+    "score": 8709,
+    "why": "The worker in the yellow hard hat looks at the streamer through the elevator door. (7.0/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "The streamer is in a horror game, waiting for an elevator. He gets stuck on floor 19 and sees a worker in a yellow hard hat looking at him through the door. He panics and runs away, eventually getting to floor 18, but the elevator is still stuck.",
+      "score": 7.0
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "special_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "The streamer panics after seeing a worker in a yellow hard hat through the elevator door\nStuck on 19, he saw a worker and ran like his pants were on fire\n🎥 Credit: CaseOh (twitch.tv/caseoh_)\n#ROBLOX #Twitch #Gaming",
+    "title": "The streamer panics after seeing a worker in a yellow hard hat through the elevator door",
+    "desc": "Stuck on 19, he saw a worker and ran like his pants were on fire",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2027-01-01",
+    "made_at": 1798843443,
+    "fresh": true,
+    "hook": "WORKER IN YELLOW HAT STARES THROUGH DOOR",
+    "posted": {},
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "ROBLOX",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_caseoh__YawningProductiveWal_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_caseoh__YawningProductiveWal_630ea7_out.mp4"
   }
 ]
