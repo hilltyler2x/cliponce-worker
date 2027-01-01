@@ -1,160 +1,6 @@
 {
   "moments": [
     {
-      "id": "DifferentExpensiveOrangePicoMause-_jTH2WOaOZMbfl0-",
-      "ok": false,
-      "score": 2.5,
-      "what": "The player is driving a small airport tug truck and attempts to hook up a large cargo container to it. The driver struggles to maneuver and connect the two vehicles, with dialogue expressing frustration and disbelief.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798678594
-    },
-    {
-      "id": "SmilingCrunchyPassionfruitHumbleLife-P0TSASKYDxRSdChP",
-      "ok": false,
-      "score": 7.5,
-      "what": "A player is in a car, shooting at a police car that is driving toward them. The player's car continues to move forward as the police car approaches. The player then shoots at the police car, causing it to crash into a barrier.",
-      "special": -11.5,
-      "payoff": "The police car crashes into a barrier after being shot at by the player.",
-      "why_not": "viewers have seen this a hundred times (-11.5)",
-      "title": "",
-      "at_time": 1798679248
-    },
-    {
-      "id": "AbrasiveSwissPicklesMrDestructoid-JLjYN_AnH8Jx4tAH",
-      "ok": false,
-      "score": 0.0,
-      "what": "The player drives a red monster truck toward an intersection. The truck stops at a red light, waiting for it to turn green.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798679554
-    },
-    {
-      "id": "TameCarefulFlamingoBlargNaut-g3DESP1XMcs7qx17",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character walks down a hallway and enters a room. He then uses a 'FRESHEN UP' interaction on a sink, which causes him to get a drink.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798679916
-    },
-    {
-      "id": "FunnySuccessfulCoffeeEagleEye-ZjO4AOMD5sUYnZnF",
-      "ok": false,
-      "score": 5.5,
-      "what": "A woman in a black top grabs and pushes another woman down. The woman in the white top gets up and starts arguing with the man who pushed her.",
-      "special": null,
-      "payoff": "A woman in a black top grabs and pushes another woman down.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798680220
-    },
-    {
-      "id": "RespectfulCharmingCocoaBatChest-XsjKc0Llx5U7-xi9",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer is reacting to viewer comments about his appearance. He says he's over it and shows his face, smiling at the end.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798681021
-    },
-    {
-      "id": "MildBoldWaterTwitchRaid-lIsc2eSKMNvbdWU_",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer, dressed in white and wearing a towel on his head, uses a long stick to draw on a white wall. He then turns to face the camera, looking frustrated and yelling for help.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798681252
-    },
-    {
-      "id": "PoliteCrepuscularShieldPicoMause-NQZZg8peJs8SqJ9H",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character runs from police while carrying a large bag. They trip and fall into a ditch, then get tackled by another person.",
-      "special": -10.5,
-      "payoff": "The character is tackled to the ground by another person.",
-      "why_not": "viewers have seen this a hundred times (-10.5)",
-      "title": "",
-      "at_time": 1798681291
-    },
-    {
-      "id": "VenomousMuddyCattleRickroll-2tUoDBBrBCnLNQBJ",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player rides a scooter on a highway, then crashes into a car, flipping over and being killed. The player then flies over a city to a new location.",
-      "special": null,
-      "payoff": "The player crashes into a car and dies, shown by the 'wasted' screen.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798681436
-    },
-    {
-      "id": "TentativeTolerantZucchiniSwiftRage-8G_VxhMRnMlRiTM2",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player drives a truck into a gas station. A guard approaches and shoots a woman on the ground, then the player is killed.",
-      "special": -9.7,
-      "payoff": "The player is killed and the screen says 'wasted'.",
-      "why_not": "viewers have seen this a hundred times (-9.7)",
-      "title": "",
-      "at_time": 1798681664
-    },
-    {
-      "id": "SpinelessAcceptableDumplingsAllenHuhu-lLwkIr-zlEH5wbBs",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character is in a dimly lit room with a woman who is topless. The character is interacting with her, and the woman is moving her hands and body.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798681796
-    },
-    {
-      "id": "CorrectDeliciousRaisinFreakinStinkin-H3igIDD9TOl8Nr2E",
-      "ok": false,
-      "score": 1.5,
-      "what": "A man is playing mini-golf and struggles to hit the ball. Another man watches and asks if it's regular-sized golf. The player panics and says he can't do it.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798681904
-    },
-    {
-      "id": "StupidVastThymeRitzMitz-W6PZQ8GioaKg9-2D",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character in a hoodie confronts another man. The man in the hoodie runs up stairs, then chases the other man through a building and into an outdoor area.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, needs the full video, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798682037
-    },
-    {
-      "id": "MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn",
-      "ok": true,
-      "score": 7.5,
-      "what": "The streamer is playing chess online and makes a move that appears to be a blunder. He then realizes his opponent has just won the game, and he reacts with shock and disbelief.",
-      "special": null,
-      "payoff": "The streamer's shocked reaction as he sees his opponent's winning move.",
-      "why_not": "",
-      "title": "He just walked into a trap and lost the game instantly",
-      "at_time": 1798682099
-    },
-    {
       "id": "ResourcefulSourWombatDeIlluminati-w046d1AVe8BbscXl",
       "ok": false,
       "score": 8.5,
@@ -3299,6 +3145,160 @@
       "why_not": "no payoff, only talked about, too weak",
       "title": "",
       "at_time": 1798794224
+    },
+    {
+      "id": "PowerfulEphemeralYakinikuDoggo-0NOMINi2myfyCp9g",
+      "ok": false,
+      "score": 2.5,
+      "what": "The player is in the Photo Studio menu, looking at a distorted, glitched image of a person. The streamer reacts with shock and laughter as the image glitches and changes.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798794817
+    },
+    {
+      "id": "BusyThirstyElephantHeyGuys-dyLTPPW3im7WA4Um",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player walks through a nightclub, talking to a man who is flirting with women. The player then walks into a hallway and talks to another man about a bike.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798795094
+    },
+    {
+      "id": "WonderfulProductiveOctopusWTRuck-uw2fN8s4xoPTEG-q",
+      "ok": false,
+      "score": 0.0,
+      "what": "A woman in a tiger-print outfit sits on a bed holding a green box. She opens it and pulls out a small, green, rectangular object.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798795326
+    },
+    {
+      "id": "MoldyCrazyLocustGrammarKing-p-h8opXuvvl1MHNz",
+      "ok": false,
+      "score": 5.5,
+      "what": "A character tries to wear a dress in-game but ends up naked because of an account restriction. They then try to wear another outfit, which also fails to appear properly.",
+      "special": null,
+      "payoff": "The character is naked after trying to wear a dress due to an account restriction.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798795569
+    },
+    {
+      "id": "PleasantWittyAnacondaArsonNoSexy-Hy7w3oEqYoqyFmKy",
+      "ok": false,
+      "score": 8.0,
+      "what": "A player drives a truck and parks it on top of a classic car. A shirtless NPC watches, then a nude woman walks into view.",
+      "special": null,
+      "payoff": "A truck is parked on top of a classic car, with a nude woman walking nearby.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798795882
+    },
+    {
+      "id": "WrongAgitatedSamosaVoteYea-9-E7Dl_ZUZJFEZmq",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player drives a car at night, stops, and gets out. They then get back in and drive away after a confrontation with a character named 'Jason's Jugular'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798796173
+    },
+    {
+      "id": "DarkKindLatteOneHand--1vSojhFH3FtmfGd",
+      "ok": false,
+      "score": 5.0,
+      "what": "A character in a yellow cap applies lotion to a woman in a bikini lying on a sun lounger. The woman reacts with exaggerated pleasure and then complains about the lotion being too much.",
+      "special": null,
+      "payoff": "The woman dramatically complains that the lotion is 'too much' and 'squirtation' after the character applies it.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798796506
+    },
+    {
+      "id": "SleepyHomelyLarkPlanking-fuD4GPhwzzocIoyy",
+      "ok": false,
+      "score": 1.5,
+      "what": "A group of characters are given a heist mission involving a truck and a wine expert. One character, Jason, is told to get to the roof. The player then follows a woman named Janice through an airport terminal, asking for a large latte.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798796786
+    },
+    {
+      "id": "FragileDignifiedFlyTF2John-Ua9WT8nuIzB4fX5_",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player is in the GTA 6 character customization menu, looking at headwear options. The streamer reacts with surprise and confusion while talking about a 'new card' or 'cable' for the game.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798797022
+    },
+    {
+      "id": "TalentedImpossibleFriseeTwitchRaid-0RVjKd9ZUiXwtxwZ",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player lands a seaplane on a muddy field. A man in a leopard-print shirt approaches the plane and gets into the cockpit.",
+      "special": null,
+      "payoff": "The player is 'wasted' after getting into the plane.",
+      "why_not": "needs the full video",
+      "title": "",
+      "at_time": 1798797385
+    },
+    {
+      "id": "PeppyLivelyHerringDancingBaby-1n7Cm9HFIJFkcTnM",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a red sports car down a city street. They turn into an oncoming van, causing a crash.",
+      "special": -13.6,
+      "payoff": "The red car flips over and crashes into a building after hitting the van.",
+      "why_not": "viewers have seen this a hundred times (-13.6)",
+      "title": "",
+      "at_time": 1798797880
+    },
+    {
+      "id": "CoweringStupidReubenMikeHogu-JalcNEhyzmmb6rBb",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a truck at night and crashes into a tree on a highway. The truck flips over and lands upside down on the road.",
+      "special": -13.1,
+      "payoff": "The truck flips completely over and comes to rest upside down on the highway.",
+      "why_not": "viewers have seen this a hundred times (-13.1)",
+      "title": "",
+      "at_time": 1798798379
+    },
+    {
+      "id": "TawdryHealthyTruffleUWot-XiWFq-OzZKV2E-N8",
+      "ok": false,
+      "score": 5.5,
+      "what": "A woman in a bikini tries to buy cigarettes at a store. A shirtless, muscular man suddenly appears and starts talking to her.",
+      "special": null,
+      "payoff": "The shirtless man appears and starts talking to the woman in the store.",
+      "why_not": "nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798798666
+    },
+    {
+      "id": "PolishedThankfulPanRaccAttack-W2pIJQr_G-lCI_I9",
+      "ok": false,
+      "score": 2.5,
+      "what": "A streamer shows off a custom t-shirt with many community members' names on it. They praise the shirt and thank the community for the gift.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798799025
     }
   ]
 }
