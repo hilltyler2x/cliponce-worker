@@ -1,149 +1,6 @@
 {
   "moments": [
     {
-      "id": "ResourcefulGiftedApeCclamChamp-45lnm7WHZqhxbMpL",
-      "ok": false,
-      "score": 4.0,
-      "what": "The player drives a heavily modified truck and hits a pedestrian on the highway. The player then drives away, pretending it was an accident.",
-      "special": null,
-      "payoff": "The player drives away after hitting a pedestrian, pretending it was an accident.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798700096
-    },
-    {
-      "id": "RacyBigHorseradishCharlietheUnicorn-qwyLjqBhA_hgh8l6",
-      "ok": false,
-      "score": 4.0,
-      "what": "A man and a woman are walking at night. The woman drops her hat, and the man picks it up and puts it on.",
-      "special": null,
-      "payoff": "The man puts on the hat he just picked up.",
-      "why_not": "too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798700871
-    },
-    {
-      "id": "InventiveArborealBibimbapKreygasm-1jbiORzN9wd82Ciw",
-      "ok": false,
-      "score": 2.5,
-      "what": "A man lies on the floor of a white room. He gets up, grabs a jug, and begins to speak dramatically about sacrificing 'Carlos the Chug-Jug' and being hung in a main area.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798700933
-    },
-    {
-      "id": "TrappedSavoryVanillaPermaSmug-Cj6sjqY1QaqO4pn0",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a car at night on a highway. The car hits a barrier and flips over, crashing into another vehicle.",
-      "special": null,
-      "payoff": "The car flips over and crashes into another vehicle.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798701029
-    },
-    {
-      "id": "ToughFragilePlumHeyGuys-0eh-BSrIPE5m7o9D",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is lying on the floor in a white room, covering his head with his arms. He is talking to the camera, complaining about his baby mama not posting anything.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798701124
-    },
-    {
-      "id": "ToughRefinedStarDatBoi-CNa318lIfP_xcwsP",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character shoots at a heavy door, causing sparks and damage. They then enter a vault filled with stacks of cash.",
-      "special": -8.6,
-      "payoff": "The character breaks through the door and enters the vault to grab the money.",
-      "why_not": "viewers have seen this a hundred times (-8.6)",
-      "title": "",
-      "at_time": 1798701258
-    },
-    {
-      "id": "CoySassyPidgeonKappa-f_VNttPHmdOG9Z6_",
-      "ok": false,
-      "score": 1.5,
-      "what": "Lacy is showing his TikTok profile, which has 1.3 million followers, and talking about how his TikToks rarely get under a million views.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798701350
-    },
-    {
-      "id": "BrightDreamyCrocodileWoofer-CQFpwoxTEWiAdnvh",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a car down a dirt road, stops to get out, and then gets back in. After driving away, the car flips over and lands on its roof.",
-      "special": -6.3,
-      "payoff": "The car flips over and lands on its roof.",
-      "why_not": "viewers have seen this a hundred times (-6.3)",
-      "title": "",
-      "at_time": 1798701533
-    },
-    {
-      "id": "ShortCrackyPoxFunRun-u_JNt782ly4XAYh3",
-      "ok": false,
-      "score": 1.5,
-      "what": "Lacy is on a video call, reacting to someone on the other end. He makes a face, then blows a kiss, then looks surprised and confused.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798701580
-    },
-    {
-      "id": "OptimisticFurryFlyM4xHeh-N8LlEpq3vHgwGf9S",
-      "ok": false,
-      "score": 1.0,
-      "what": "A woman asks if her mother is okay after a man with a bloody arm enters. The woman then tells the man he can take the house, and later says she knew it was the perfect house for him.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798701704
-    },
-    {
-      "id": "AmusedTallTofuM4xHeh-8aH2RdjuArAQwjCp",
-      "ok": false,
-      "score": 1.5,
-      "what": "Lacy is sitting on a couch, intensely focused on his phone. He reacts with confusion and frustration as he reads text messages.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798701773
-    },
-    {
-      "id": "AttractiveTameSageCurseLit-gunkuoNvM7MEvTt_",
-      "ok": false,
-      "score": 2.5,
-      "what": "A streamer excitedly shows off a new vintage Nike sweater he just unlocked in-game. He gestures and talks about how cool it is.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, too weak",
-      "title": "",
-      "at_time": 1798701820
-    },
-    {
-      "id": "HappyAdventurousGnatBCouch-ovkhFZOFTfOfJOJh",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player drives a quad bike across a wooden bridge. The bike hits a bump and flips over, throwing the rider into the water.",
-      "special": null,
-      "payoff": "The rider is thrown into the water after the quad bike flips over on the bridge.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798701956
-    },
-    {
       "id": "SassyRudeSwordCclamChamp-pVh1dwpgD60Cnjqe",
       "ok": true,
       "score": 8.5,
@@ -3299,6 +3156,149 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798820049
+    },
+    {
+      "id": "DeterminedResolutePterodactylStoneLightning-bIKzudagWu7nHxJS",
+      "ok": false,
+      "score": 0.0,
+      "what": "A character walks down a dimly lit hallway. They reach a door and open it to reveal a dark, empty space.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798827185
+    },
+    {
+      "id": "ZanyBlushingPhoneTBCheesePull-j4i0WBPZ7ELUTtdH",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman in a towel uses a sink to freshen up. She then walks into a bedroom where a man is sleeping.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798827332
+    },
+    {
+      "id": "NurturingOutstandingBatteryOneHand-XMA8WloypvW9XtQk",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is in the Photo Studio menu, talking to someone off-screen about robbing a bank. He says he'll show them how to do it, and then says 'Run that shit' as he starts the action.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798827507
+    },
+    {
+      "id": "HotSaltyCroquetteDBstyle-BPvvKB6KWmqQUTQl",
+      "ok": false,
+      "score": 2.0,
+      "what": "The player is driving a boat through murky water. They pass a large, dark, winged object stuck in the mud.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798827657
+    },
+    {
+      "id": "HilariousJoyousReubenMcaT-hQUqlaf8jHo2OGEh",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player drives a purple sports car through city streets and then pulls up to a gas station. The car is shown to have engine damage.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798827825
+    },
+    {
+      "id": "SincereKawaiiMomCoolStoryBob-h8LnTuRGXHqH9ghl",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is talking about a character named Lucia being a clone. The player character then approaches a group of NPCs on a sidewalk, and one of them starts talking about 'cooking' her, which the streamer reacts to.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798827990
+    },
+    {
+      "id": "UnsightlyPunchyCurryDatBoi-8FkLKsxz5L4NDMr8",
+      "ok": false,
+      "score": 0.0,
+      "what": "A character enters a convenience store, then goes to a gas station and gets into a white car. The character then drives away.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798828149
+    },
+    {
+      "id": "PhilanthropicMushyPuffinANELE-6gpH-Yq3Pb0aKHOo",
+      "ok": false,
+      "score": 0.0,
+      "what": "A woman walks down a city sidewalk at night. A man walks past her, then stops and looks at her.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798828273
+    },
+    {
+      "id": "GiantLaconicClamRlyTho-K5_CpT_NgErRBK4b",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character enters a doorway and sees a cat outside. She bends down to pet it, and the cat suddenly stands up on its hind legs, looking at her.",
+      "special": null,
+      "payoff": "The cat stands up on its hind legs and stares at the character.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798828566
+    },
+    {
+      "id": "CleverTalentedPotatoCorgiDerp-fYcI3sK4tFZFTrkF",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a motorcycle down a dirt road toward a race registration area. They approach a large, stationary tractor and crash into it, sending them flying off the bike.",
+      "special": null,
+      "payoff": "The player crashes into a stationary tractor, flying off the motorcycle.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798828872
+    },
+    {
+      "id": "NurturingVainClintRaccAttack-2ZOzflHsDmXPsdwb",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a car into a police cruiser, causing it to flip over. The player then gets out and taunts the driver, Jason, who is inside the wrecked car.",
+      "special": -9.2,
+      "payoff": "The police car flips over and lands on its side after being hit by the player's car.",
+      "why_not": "viewers have seen this a hundred times (-9.2)",
+      "title": "",
+      "at_time": 1798829203
+    },
+    {
+      "id": "GrotesqueSpicyTrayKappaPride-Mb7OMyeupYP9YUuQ",
+      "ok": false,
+      "score": 1.0,
+      "what": "A person in a pink room opens a box and pulls out a small, black, gnome-like figurine. They examine it, comment on its 'gnomey' appearance, and show it to the camera.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798829372
+    },
+    {
+      "id": "HelplessNimbleAlligatorArgieB8-t-qLODp-28_f5HkU",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player approaches a small plane and enters it. After collecting cocaine, the plane explodes and the player dies.",
+      "special": null,
+      "payoff": "The player dies after the plane explodes.",
+      "why_not": "needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798829625
     }
   ]
 }
