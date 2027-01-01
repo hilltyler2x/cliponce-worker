@@ -1,43 +1,5 @@
 [
   {
-    "id": "2026-12-17_tw_caseoh__v2951684585_2857_630ea7",
-    "video_id": "2951684585",
-    "source": "https://www.twitch.tv/videos/2951684585",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 2851.0,
-    "end": 2893.0,
-    "kind": "Insane moment",
-    "score": 416,
-    "why": "Past stream, Insane moment: said “Dude”; 416 views on the viewer clip",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "said “Dude”; 416 views on the viewer clip",
-      "score": 3
-    },
-    "caption": "CaseOh was not ready for this 🤯\nCaseOh reacts to something nobody expected\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "CaseOh was not ready for this",
-    "desc": "CaseOh reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-17",
-    "made_at": 1797467406,
-    "fresh": false,
-    "hook": "IT ONLY GOT WORSE",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2951684585_2857_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2951684585_2857_630ea7.mp4",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-17_tw_Jerma985_TsundereBoringEagleK",
     "video_id": "2960443448",
     "source": "https://www.twitch.tv/videos/2960443448",
@@ -10000,5 +9962,43 @@
     "posted": {},
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_KittyRawr_StormyTrustworthyAlp_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_KittyRawr_StormyTrustworthyAlp_out.mp4"
+  },
+  {
+    "id": "2026-12-17_tw_caseoh__v2951684585_9044_630ea7",
+    "video_id": "2951684585",
+    "source": "https://www.twitch.tv/videos/2951684585",
+    "creator": "caseoh_",
+    "handle": "caseoh_",
+    "start": 9038.0,
+    "end": 9096.0,
+    "kind": "Rage moment",
+    "score": 1244,
+    "why": "Past stream, Rage moment: said “What is this”; 1244 views on the viewer clip",
+    "reason": {
+      "type": "rage",
+      "kind": "Rage moment",
+      "proof": "said “What is this”; 1244 views on the viewer clip",
+      "score": 4
+    },
+    "caption": "“This is creepy bro” 😤\nCaseOh is pushed right to the edge\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
+    "title": "“This is creepy bro”",
+    "desc": "CaseOh is pushed right to the edge",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-17",
+    "made_at": 1797467307,
+    "fresh": false,
+    "hook": "THIS IS CREEPY BRO",
+    "posted": {
+      "tiktok": "submitted (unconfirmed)",
+      "youtube": "submitted (unconfirmed)"
+    },
+    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2951684585_9044_630ea7_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2951684585_9044_630ea7.mp4",
+    "held": true,
+    "popups_held": true
   }
 ]

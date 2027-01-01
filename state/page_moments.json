@@ -1,149 +1,6 @@
 {
   "moments": [
     {
-      "id": "CorrectResourcefulWasabiAsianGlow-v_BOPSkUSXReDbPe",
-      "ok": false,
-      "score": 7.5,
-      "what": "The player is driving a boat at night, and characters in the game discuss a stolen car. The player then drives into a submerged object, causing the boat to take on water.",
-      "special": null,
-      "payoff": "The boat takes on water and sinks.",
-      "why_not": "not really visible, needs explaining",
-      "title": "",
-      "at_time": 1798682965
-    },
-    {
-      "id": "OriginalFuriousArtichokePicoMause-uI4jrNTla_Se9eGn",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is sitting on a bed, holding a white tube and trying to stretch it. He looks up and reacts with surprise as he pulls it taut.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798683048
-    },
-    {
-      "id": "DistinctAmazingBurritoKeyboardCat-vXD1B2LFgmtJVBaw",
-      "ok": false,
-      "score": 2.5,
-      "what": "A player drives a truck with a whale in the back. The whale starts singing and the player says it's a nightmare.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798683124
-    },
-    {
-      "id": "NaiveSweetWaspWoofer-DWkfLj3oR-SQYhXF",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player drives a red sports car through city streets and onto a highway. They are navigating turns and traffic while the streamer comments on the car's handling.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798683263
-    },
-    {
-      "id": "HelplessCrepuscularAlligatorDancingBanana-Caxv9TBiHYRfVokU",
-      "ok": false,
-      "score": 1.5,
-      "what": "A person throws an object at the streamer. The streamer reacts with shock and confusion.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798683341
-    },
-    {
-      "id": "SuperDiligentSashimiAliens-G4NiEIRsSQrQmInP",
-      "ok": false,
-      "score": 5.5,
-      "what": "A character walks along a bridge railing. He opens his inventory and selects a hidden item, then jumps off the railing.",
-      "special": null,
-      "payoff": "The character falls and dies, shown by the 'wasted' screen.",
-      "why_not": "nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798683396
-    },
-    {
-      "id": "DrabDeafMelonMoreCowbell-OPTwTuMEn2aHjjjO",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is ending their session, showing a peaceful night scene with a house in the distance. Chat messages appear on the left side of the screen as viewers say goodbye.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798683523
-    },
-    {
-      "id": "BoxyPiliableShrewTinyFace-NJ_qqG-94JwqfhB0",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is playing chess online and makes a move that he calls 'prophylaxing' or 'prolaxing'. He then says 'prophylaxing not prolapse prophylaxing' as he continues playing.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798683644
-    },
-    {
-      "id": "SmellyMoralNightingaleNinjaGrumpy-JMAosjCVUH7OMmX3",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player drives a car into a police roadblock. The car is hit by police gunfire and explodes in a fiery crash.",
-      "special": null,
-      "payoff": "The car explodes in a fiery crash after being hit by police gunfire.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798683746
-    },
-    {
-      "id": "BelovedKawaiiSparrowDancingBaby-b88tN_7HD0i69jpe",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer is playing chess online. They make a move that appears to be a checkmate, but then realize it's not, and react with shock and disbelief.",
-      "special": null,
-      "payoff": "The streamer's shocked reaction as they realize their move doesn't checkmate.",
-      "why_not": "",
-      "title": "He moves the queen, thinking it's checkmate, but it's not",
-      "at_time": 1798684384
-    },
-    {
-      "id": "ClearPuzzledAlpacaYee-6QpaPB6ewQ9UxjW5",
-      "ok": false,
-      "score": 5.5,
-      "what": "The streamer is playing chess online and makes a move that seems to be a checkmate. He then reacts with surprise and excitement, saying 'That was a good move' and 'That is how you play chess'.",
-      "special": null,
-      "payoff": "The streamer's excited reaction to his own checkmate move.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798684879
-    },
-    {
-      "id": "ExquisiteTameSnakeOSfrog-BiRl1CI3Tj6tiOnh",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player rides a scooter down a street, talking to a stranger who says they're going to rob a bank. The player then says they'll put the brakes on, and continues riding.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798688404
-    },
-    {
-      "id": "StrangeInspiringCourgetteUWot-FF_OegccWVEkxdqy",
-      "ok": true,
-      "score": 8.5,
-      "what": "A player gets into a yellow car and drives alongside a large truck. The player then slides into the truck's trailer, causing the car to get stuck inside.",
-      "special": -3.7,
-      "payoff": "The car gets stuck inside the truck's trailer.",
-      "why_not": "",
-      "title": "He slides his car into the truck's trailer and gets stuck",
-      "at_time": 1798689315
-    },
-    {
       "id": "TransparentSparklyTurtleHassaanChop-rIPJYaK7Ctb52gtC",
       "ok": false,
       "score": 8.5,
@@ -3257,6 +3114,28 @@
       "at_time": 1798800047
     },
     {
+      "id": "InterestingAlertBeaverFunRun-3OApmjx4VBDcnbg1",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman gets out of a car and walks toward a man. The man reacts with anger and insults her.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798800115
+    },
+    {
+      "id": "PoliteTenuousHerbsM4xHeh-cXzSTay8EToG2LJ6",
+      "ok": false,
+      "score": 0.0,
+      "what": "A woman with red hair and headphones is holding a baby in a pink shirt. She speaks to the camera while smiling and looking at the baby.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798800317
+    },
+    {
       "id": "BloodyCarelessVultureTF2John-bh69_QjpYY0BLmQb",
       "ok": true,
       "score": 8.5,
@@ -3279,6 +3158,17 @@
       "at_time": 1798800642
     },
     {
+      "id": "EndearingExpensiveGarageTheThing-wzHIzGZ8TpIMIY_5",
+      "ok": true,
+      "score": 8.5,
+      "what": "A streamer is in a room with a large bubble. She walks toward it and then pops it with her hand, causing a loud noise and a burst of air. She reacts with surprise and amusement.",
+      "special": 12.8,
+      "payoff": "The streamer pops a large bubble, causing a loud noise and a burst of air.",
+      "why_not": "",
+      "title": "She pops the giant bubble with her hand",
+      "at_time": 1798801008
+    },
+    {
       "id": "CrypticFunnyToadAsianGlow-6IJF44XJJGVeUgm6",
       "ok": true,
       "score": 8.5,
@@ -3299,6 +3189,116 @@
       "why_not": "no payoff, needs the full video, too weak",
       "title": "",
       "at_time": 1798801308
+    },
+    {
+      "id": "StupidObservantClipzSpicyBoy-CoY2Lx84WLu6MZJW",
+      "ok": false,
+      "score": 5.5,
+      "what": "A man gets out of a car and punches another man who is lying on the ground. The driver then gets in and drives away. The driver then gets out and is attacked by a dog.",
+      "special": null,
+      "payoff": "The driver is attacked by a dog while driving.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798801337
+    },
+    {
+      "id": "BashfulYawningFloofRaccAttack-NTD6T9SSwH1lJ0Ob",
+      "ok": false,
+      "score": 2.0,
+      "what": "A woman is playing a video game with a controller. She laughs and smiles while playing.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798801604
+    },
+    {
+      "id": "StormyTrustworthyAlpacaRalpherZ-NCxiDKowvDOkoGHl",
+      "ok": true,
+      "score": 7.5,
+      "what": "A character rides a scooter down a sidewalk, then jumps onto a street and rides through traffic. The streamer reacts with surprise and excitement.",
+      "special": 0.5,
+      "payoff": "The character successfully rides a scooter through traffic after jumping from the sidewalk.",
+      "why_not": "",
+      "title": "She jumps from the sidewalk onto the street and rides through traffic",
+      "at_time": 1798802210
+    },
+    {
+      "id": "ThankfulPreciousTriangleUWot-lQk1wjx8IupcqwqR",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player drives a red car through a city at night. They are talking about guns and saving money while driving.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798802606
+    },
+    {
+      "id": "ProtectiveHonestDunlinChocolateRain-WmA-FAr2mHICAtEV",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player character drives a car into a parked van, causing an explosion. The player then gets out and walks away as the car burns.",
+      "special": -16.9,
+      "payoff": "The car explodes and the player character is killed, shown by the 'wasted' screen.",
+      "why_not": "viewers have seen this a hundred times (-16.9)",
+      "title": "",
+      "at_time": 1798803022
+    },
+    {
+      "id": "PlumpDullMarrowKappaRoss-yZRuxB3zoQsWqJsZ",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player drives a yellow pickup truck toward a toll booth. They are talking about a 'pregnant chick' and her 'loaded' boyfriend.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798803225
+    },
+    {
+      "id": "LuckyStormySoybeanHotPokket-j8YNKNt5LBprJ18j",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is playing a game while watching a spinning wheel on screen. A pop-up appears announcing '5 winners!' with names listed.",
+      "special": null,
+      "payoff": "A pop-up appears announcing '5 winners!' with names listed.",
+      "why_not": "ordinary play, too weak",
+      "title": "",
+      "at_time": 1798803401
+    },
+    {
+      "id": "PoorTallTrayNinjaGrumpy-IQa_xYG-OHU_WqFZ",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player is flying a seaplane and crashes into the water. The plane explodes and the player fails the mission.",
+      "special": null,
+      "payoff": "The plane explodes and the screen shows 'Failed' with the text 'THE PLANE WAS DESTROYED.'",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798803667
+    },
+    {
+      "id": "BovineDeadCougarLitFam-Ne4_RpP4zCtSn0Nl",
+      "ok": false,
+      "score": 2.5,
+      "what": "Two characters stand on a balcony overlooking a beach. The player character reacts with surprise and amusement to something off-screen.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798803884
+    },
+    {
+      "id": "MistySwissSashimiSwiftRage-qYvvJa3me-DjcM5w",
+      "ok": true,
+      "score": 7.5,
+      "what": "A character washes their hands in a bathroom. They are startled by a green mannequin in the room.",
+      "special": 4.1,
+      "payoff": "The character is startled by a green mannequin in the bathroom.",
+      "why_not": "",
+      "title": "He washes his hands then gets startled by a green mannequin",
+      "at_time": 1798804476
     }
   ]
 }
