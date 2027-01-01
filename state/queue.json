@@ -9960,9 +9960,12 @@
     "made_at": 1798802352,
     "fresh": true,
     "hook": "SHE JUMPS FROM SIDEWALK TO STREET",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18085267976742492"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_KittyRawr_StormyTrustworthyAlp_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_KittyRawr_StormyTrustworthyAlp_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_KittyRawr_StormyTrustworthyAlp_out.mp4",
+    "sha1": "3a53bbbce45967d02988dd5c01f70d870b46a2b6"
   },
   {
     "id": "2026-12-17_tw_caseoh__v2951684585_9044_630ea7",
