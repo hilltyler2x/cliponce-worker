@@ -1,42 +1,5 @@
 [
   {
-    "id": "2026-12-17_tw_Jerma985_TsundereBoringEagleK",
-    "video_id": "2960443448",
-    "source": "https://www.twitch.tv/videos/2960443448",
-    "creator": "Jerma985",
-    "handle": "Jerma985",
-    "start": 23492.0,
-    "end": 23540.0,
-    "kind": "Rage moment",
-    "score": 175,
-    "why": "Rage moment: said “this game”; 175 views on the viewer clip (1.6 h old)",
-    "reason": {
-      "type": "rage",
-      "kind": "Rage moment",
-      "proof": "said “this game”; 175 views on the viewer clip",
-      "score": 2
-    },
-    "caption": "This made Jerma985 so mad 😤\nJerma985 is pushed right to the edge\n🎥 Credit: Jerma985 (twitch.tv/jerma985)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "This made Jerma985 so mad",
-    "desc": "Jerma985 is pushed right to the edge",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-17",
-    "made_at": 1797468085,
-    "fresh": true,
-    "hook": "ARE YOU SERIOUS?",
-    "posted": {
-      "threads": "threads post 18298041850292377",
-      "instagram": "instagram media 18115075532618452",
-      "facebook": "https://www.facebook.com/reel/1537332504879135"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_TsundereBoringEagleK_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_TsundereBoringEagleK.mp4",
-    "sha1": "0d292d59f7e6a81fcaf339a5b12f436ce3d54b59",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-17_tw_hillty1er_v2960463375_1127_3e0e2f",
     "video_id": "2960463375",
     "source": "https://www.twitch.tv/videos/2960463375",
@@ -10012,5 +9975,27 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2951684585_9044_630ea7.mp4",
     "held": true,
     "popups_held": true
+  },
+  {
+    "id": "2027-01-01_pc_TmarTn2_9f9e1ccf8d",
+    "creator": "TmarTn2",
+    "handle": "@TmarTn2",
+    "kind": "First ever",
+    "source": "GTA 6 - Wyman's Secret Project Car Collection (5 New Cars & Garages!)",
+    "caption": "What do you make of this GTA 6 detail? 👀 Found by TmarTn2 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
+    "title": "TmarTn2 can't believe this",
+    "hook": "TmarTn2 can't believe this",
+    "namehook": true,
+    "sha1": "9f9e1ccf8d7b40e601b4d7a5fb188fe8c683569f",
+    "from_pc": true,
+    "created": "2027-01-01",
+    "needs_watch": true,
+    "made_at": 1798815426,
+    "why": "Picked on the PC",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2027-01-01/2027-01-01_pc_TmarTn2_9f9e1ccf8d.mp4",
+    "posted": {
+      "youtube": "skip"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2027-01-01/2027-01-01_pc_TmarTn2_9f9e1ccf8d_cover.jpg"
   }
 ]
