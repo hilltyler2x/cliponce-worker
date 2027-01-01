@@ -1,39 +1,6 @@
 {
   "moments": [
     {
-      "id": "IncredulousArbitrarySowKappaClaus-zBwwzDUwHgIzghB7",
-      "ok": false,
-      "score": 2.5,
-      "what": "A man in a club is singing and dancing while people watch. The streamer is reacting to the scene.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798710355
-    },
-    {
-      "id": "PlausibleSolidToadSeemsGood-5fqhfu0H5wvkqd2-",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter down a street, then crashes into a large truck. The player gets up, and a woman helps them back on the scooter. The player then rides away, laughing.",
-      "special": -0.4,
-      "payoff": "The player crashes into a truck and gets up, then a woman helps them back on the scooter.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798711353
-    },
-    {
-      "id": "ElegantTenuousLapwingPeanutButterJellyTime-zeVlLavDhn34jv99",
-      "ok": false,
-      "score": 5.5,
-      "what": "A woman in a red top is being held by another woman while a third woman in a white top aims a gun at her. The woman in red is then thrown to the ground, and the woman in white stands over her. The woman in red gets up and walks away.",
-      "special": null,
-      "payoff": "The woman in red is thrown to the ground and stands up, looking annoyed.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798711606
-    },
-    {
       "id": "SingleRoundMagpieMrDestructoid-MX67YasLwFZFdbic",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3266,39 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798839729
+    },
+    {
+      "id": "ThirstyCrackySpaghettiPoooound-58UzRw1G-HBT8AM0",
+      "ok": false,
+      "score": 1.5,
+      "what": "The player character walks through a dimly lit, blue-lit room toward a doorway. They are talking to a streamer who is thanking viewers for donations and mentioning a character named 'Chop'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798839744
+    },
+    {
+      "id": "RoughSavoryMangetoutChocolateRain-IRwJkGnud0AbMPfI",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a green car on a highway and intentionally crashes it into an overpass support pillar. The car flips upside down and lands on its roof.",
+      "special": -10.2,
+      "payoff": "The car flips completely upside down and lands on its roof after hitting the pillar.",
+      "why_not": "viewers have seen this a hundred times (-10.2)",
+      "title": "",
+      "at_time": 1798840008
+    },
+    {
+      "id": "InterestingCleverPizzaOSsloth-Ma8XVZmOqH9pOe-t",
+      "ok": false,
+      "score": 0.0,
+      "what": "Two men stand in a hospital room as a woman lies on a bed. One man talks to her, then they leave. The woman is left alone, looking sad.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798840157
     }
   ]
 }
