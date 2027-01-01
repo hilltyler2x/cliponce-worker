@@ -1,43 +1,5 @@
 [
   {
-    "id": "2026-12-17_tw_caseoh__v2951684585_9044_630ea7",
-    "video_id": "2951684585",
-    "source": "https://www.twitch.tv/videos/2951684585",
-    "creator": "caseoh_",
-    "handle": "caseoh_",
-    "start": 9038.0,
-    "end": 9096.0,
-    "kind": "Rage moment",
-    "score": 1244,
-    "why": "Past stream, Rage moment: said “What is this”; 1244 views on the viewer clip",
-    "reason": {
-      "type": "rage",
-      "kind": "Rage moment",
-      "proof": "said “What is this”; 1244 views on the viewer clip",
-      "score": 4
-    },
-    "caption": "“This is creepy bro” 😤\nCaseOh is pushed right to the edge\n🎥 CaseOh (twitch.tv/caseoh_)\n#Gaming #Twitch #Gaming",
-    "title": "“This is creepy bro”",
-    "desc": "CaseOh is pushed right to the edge",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-17",
-    "made_at": 1797467307,
-    "fresh": false,
-    "hook": "THIS IS CREEPY BRO",
-    "posted": {
-      "tiktok": "submitted (unconfirmed)",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "630ea7df-a90e-4c28-a057-7222c094c13d",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2951684585_9044_630ea7_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_caseoh__v2951684585_9044_630ea7.mp4",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-17_tw_caseoh__v2951684585_2857_630ea7",
     "video_id": "2951684585",
     "source": "https://www.twitch.tv/videos/2951684585",
@@ -10003,5 +9965,40 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_hillty1er_v2938637190_6828_3e0e2f.mp4",
     "own_checked": true,
     "held": true
+  },
+  {
+    "id": "2027-01-01_tw_KittyRawr_StormyTrustworthyAlp",
+    "video_id": "2972508428",
+    "source": "https://www.twitch.tv/videos/2972508428",
+    "creator": "KittyRawr",
+    "handle": "KittyRawr",
+    "start": 14394.4,
+    "end": 14409.8,
+    "kind": "Highlight",
+    "score": 106,
+    "why": "The character successfully rides a scooter through traffic after jumping from the sidewalk. (7.5/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "A character rides a scooter down a sidewalk, then jumps onto a street and rides through traffic. The streamer reacts with surprise and excitement.",
+      "score": 7.5
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "special_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "She jumps from the sidewalk onto the street and rides through traffic\nThat jump was basically a free pass through traffic\n🎥 Credit: KittyRawr (twitch.tv/kittyrawr)\n#GTA6 #GTAVI #Gaming",
+    "title": "She jumps from the sidewalk onto the street and rides through traffic",
+    "desc": "That jump was basically a free pass through traffic",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2027-01-01",
+    "made_at": 1798802352,
+    "fresh": true,
+    "hook": "SHE JUMPS FROM SIDEWALK TO STREET",
+    "posted": {},
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_KittyRawr_StormyTrustworthyAlp_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_KittyRawr_StormyTrustworthyAlp_out.mp4"
   }
 ]
