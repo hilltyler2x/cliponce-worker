@@ -1,42 +1,5 @@
 [
   {
-    "id": "2026-12-17_tw_Jerma985_DelightfulPreciousWe",
-    "video_id": "2960443448",
-    "source": "https://www.twitch.tv/videos/2960443448",
-    "creator": "Jerma985",
-    "handle": "Jerma985",
-    "start": 22336.0,
-    "end": 22371.0,
-    "kind": "Insane moment",
-    "score": 178,
-    "why": "Insane moment: said “insane”; 178 views on the viewer clip (1.4 h old)",
-    "reason": {
-      "type": "shock",
-      "kind": "Insane moment",
-      "proof": "said “insane”; 178 views on the viewer clip",
-      "score": 2
-    },
-    "caption": "Jerma985's reaction says it all 🤯\nJerma985 reacts to something nobody expected\n🎥 Credit: Jerma985 (twitch.tv/jerma985)\n#GTA6 #GTAVI #Twitch #Gaming",
-    "title": "Jerma985's reaction says it all",
-    "desc": "Jerma985 reacts to something nobody expected",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-17",
-    "made_at": 1797466188,
-    "fresh": true,
-    "hook": "DID THAT HAPPEN?",
-    "posted": {
-      "threads": "threads post 18137265040765197",
-      "facebook": "https://www.facebook.com/reel/2214156026161093",
-      "instagram": "instagram media 18198658954396917"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_DelightfulPreciousWe_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-17/2026-12-17_tw_Jerma985_DelightfulPreciousWe.mp4",
-    "sha1": "1ca7518a57b1a490fe6e91f10baee8023f871bc0",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-17_tw_hillty1er_BelovedAlluringPassi_3e0e2f",
     "video_id": "2960463375",
     "source": "https://www.twitch.tv/videos/2960463375",
@@ -9997,5 +9960,42 @@
     "sha1": "37f3e21ba0a857cb8e13fff498635ccf4b14aa8a",
     "held": true,
     "popups_held": true
+  },
+  {
+    "id": "2027-01-01_tw_Jynxzi_OriginalPiliableChee_fd5a88",
+    "video_id": "2972459424",
+    "source": "https://www.twitch.tv/videos/2972459424",
+    "creator": "Jynxzi",
+    "handle": "Jynxzi",
+    "start": 6964.0,
+    "end": 6976.0,
+    "kind": "Highlight",
+    "score": 150,
+    "why": "The streamer's shocked facial reaction as he realizes he's checkmated. (7.0/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Highlight",
+      "proof": "The streamer is playing chess and realizes he's in checkmate. He reacts with shock and disbelief, calling it 'mate' and then jokingly saying the queen 'has jumped and shrunk'.",
+      "score": 7.0
+    },
+    "picked_by": "judge",
+    "watch_checked": true,
+    "special_checked": true,
+    "face_checked": true,
+    "panel_checked": true,
+    "caption": "He just realized he's checkmated\nHe didn't see the queen coming\n🎥 Credit: Jynxzi (twitch.tv/jynxzi)\n#Twitch #Gaming",
+    "title": "He just realized he's checkmated",
+    "desc": "He didn't see the queen coming",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2027-01-01",
+    "made_at": 1798763531,
+    "fresh": true,
+    "hook": "HE THINKS HE'S OUT OF CHECK",
+    "posted": {},
+    "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
+    "game": "Just Chatting",
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_Jynxzi_OriginalPiliableChee_fd5a88_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_Jynxzi_OriginalPiliableChee_fd5a88_out.mp4"
   }
 ]
