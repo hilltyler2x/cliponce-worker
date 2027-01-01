@@ -9866,14 +9866,18 @@
     "sha1": "9ee13d6e2ea69d83f15ad232c328840ed71de238",
     "from_pc": true,
     "created": "2027-01-01",
-    "needs_watch": true,
+    "needs_watch": false,
     "made_at": 1798815423,
-    "why": "Picked on the PC",
+    "why": "Held: nudity or sexual, too dark to follow",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2027-01-01/2027-01-01_pc_Mr-Boss-FTW_9ee13d6e2e.mp4",
     "posted": {
       "youtube": "skip"
     },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2027-01-01/2027-01-01_pc_Mr-Boss-FTW_9ee13d6e2e_cover.jpg"
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2027-01-01/2027-01-01_pc_Mr-Boss-FTW_9ee13d6e2e_cover.jpg",
+    "watch_checked": true,
+    "special_checked": true,
+    "picked_by": "judge",
+    "held": true
   },
   {
     "id": "2026-12-17_tw_Jerma985_TsundereBoringEagleK",
