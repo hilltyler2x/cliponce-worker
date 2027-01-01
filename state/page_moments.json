@@ -1,72 +1,6 @@
 {
   "moments": [
     {
-      "id": "KathishLuckyAntBudBlast-hqq31WhxYBwmLdnv",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter under an overpass, then gets launched into the air and crashes onto the road. The player stands up and mutters about a civilian.",
-      "special": -7.8,
-      "payoff": "The player is launched into the air and crashes onto the road.",
-      "why_not": "viewers have seen this a hundred times (-7.8)",
-      "title": "",
-      "at_time": 1798657391
-    },
-    {
-      "id": "ConfidentBlatantPlumageTwitchRaid-tGGknqlUNeModukd",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player parachutes down a skyscraper at night. They land in a pool and get killed.",
-      "special": -9.5,
-      "payoff": "The player lands in a pool and gets killed, with the word 'wasted' appearing on screen.",
-      "why_not": "viewers have seen this a hundred times (-9.5)",
-      "title": "",
-      "at_time": 1798657633
-    },
-    {
-      "id": "FreezingCrepuscularTermiteHoneyBadger-QupYfPuiT02WPmXJ",
-      "ok": false,
-      "score": 0.0,
-      "what": "A streamer talks about a past experience in America where people opened doors for him, which he didn't like. He explains he felt it was unnecessary movement and that he preferred not to be accommodated that way.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798657776
-    },
-    {
-      "id": "KnottyCallousAnacondaBCWarrior-AeRDgLD1rzef9jr4",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a heavily modified car on a bridge, then crashes into a barrier and spins out. The car is wrecked and eventually ends up in a grassy area.",
-      "special": -14.2,
-      "payoff": "The car crashes into a barrier, spins out, and ends up wrecked in a grassy area.",
-      "why_not": "viewers have seen this a hundred times (-14.2)",
-      "title": "",
-      "at_time": 1798658059
-    },
-    {
-      "id": "RenownedExcitedReindeerPastaThat-yVToWENjnSgVoBBN",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player drives a red car on a highway while a streamer's anime character is on screen. The player's dog is being trained to be a 'pompadog' named Elvis Pupsley.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798658239
-    },
-    {
-      "id": "FurtiveCuteCoyoteHassaanChop-JAtUZWu1VLJuNk-e",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman asks a man to eat a taco. He reluctantly agrees and takes a bite.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798658365
-    },
-    {
       "id": "NeighborlyConfidentCookieDxAbomb-rl47hZBjcJ66mPjr",
       "ok": false,
       "score": 2.5,
@@ -3299,6 +3233,72 @@
       "why_not": "no payoff, only talked about, too weak",
       "title": "",
       "at_time": 1798779346
+    },
+    {
+      "id": "BumblingAliveFlyBlargNaut-QqSiRfciVSvGg1v-",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a white room, looking down and rubbing his hands together. He then looks up and around the room with a serious expression.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798780205
+    },
+    {
+      "id": "CaringUnsightlyCheesecakeBleedPurple-dspqn3Kt9VKTTF_l",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man in a white outfit stands in a white room, looking around and muttering questions like 'What if it's a Keck weight?' and 'What if it's an L-O-L?' He seems confused and contemplative.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798780369
+    },
+    {
+      "id": "SourConfidentDugongNononoCat-8yLB6jwfhEG2ZIYl",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is assembling a white metal bed frame. He struggles to connect the legs and adjust the mattress.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798780499
+    },
+    {
+      "id": "TenuousOriginalMartenBCWarrior--ngct6zyS9QTcZ6Q",
+      "ok": false,
+      "score": 8.5,
+      "what": "Lacy is reacting to something in chat with exaggerated facial expressions. He then dramatically flops backward onto his bed, kicking his legs up in the air while laughing.",
+      "special": null,
+      "payoff": "Lacy flops backward onto his bed and kicks his legs up in the air while laughing.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798780836
+    },
+    {
+      "id": "TiredHumbleGrasshopperKappaRoss-y3Y0ks_Yj48PuuaI",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer is playing chess online and makes a move that wins the game. He reacts with a huge, joyful scream and laughter.",
+      "special": null,
+      "payoff": "The streamer screams and laughs in delight after winning the chess game.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798781346
+    },
+    {
+      "id": "SmokyAnimatedGrasshopperPeteZaroll-V7t25t_Q8qXU-J1n",
+      "ok": false,
+      "score": 1.5,
+      "what": "Lacy walks down a hallway holding his phone. He enters his bedroom, sits on the bed, and then gets up to walk around while talking.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798781502
     }
   ]
 }
