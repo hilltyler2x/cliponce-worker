@@ -9953,9 +9953,12 @@
     "made_at": 1798818765,
     "fresh": true,
     "hook": "HE CLIMBS DOWN A METAL GRATE",
-    "posted": {},
+    "posted": {
+      "threads": "threads post 18003013074028764"
+    },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_Kruzadar_AggressiveHelpfulToa_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_Kruzadar_AggressiveHelpfulToa_out.mp4"
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_Kruzadar_AggressiveHelpfulToa_out.mp4",
+    "sha1": "0bf445b4eb9d750b9471a901cb3c48482e225e81"
   },
   {
     "id": "2026-12-17_tw_caseoh__v2960051141_10995_630ea7",
