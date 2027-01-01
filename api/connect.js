@@ -172,12 +172,22 @@ async function finish(req, res, p, b, code) {
   if (p === 'threads') {
     const t = await form('https://graph.threads.net/oauth/access_token', { client_id: brands.THREADS_APP_ID, client_secret: e.THREADS_APP_SECRET, grant_type: 'authorization_code', redirect_uri: REDIRECT, code });
     if (!t.access_token) return back(res, 'Threads did not accept the sign-in. Try again.');
-    const ll = await getJ('https://graph.threads.net/access_token?' + new URLSearchParams({ grant_type: 'th_exchange_token', client_secret: e.THREADS_APP_SECRET, access_token: t.access_token }));
-    const tok = ll.access_token || t.access_token;
+    // The first token lasts an hour, this trade makes it last 60 days. It used to fail without a word and the 1-hour token
+    // was saved (HeyTyClips, 2026-12-12): every Threads post after that hour failed. Try again, and never save the short one.
+    let ll = {};
+    for (let i = 0; i < 3 && !ll.access_token; i++) {
+      if (i) await new Promise(r => setTimeout(r, 1500));
+      ll = await getJ('https://graph.threads.net/access_token?' + new URLSearchParams({ grant_type: 'th_exchange_token', client_secret: e.THREADS_APP_SECRET, access_token: t.access_token }));
+    }
+    if (!ll.access_token) {
+      console.error('threads long-lived exchange failed', JSON.stringify((ll && ll.error) || {}).slice(0, 300));
+      return back(res, 'Threads did not give ClipOnce a lasting sign-in, so nothing was saved. Try again in a few minutes.');
+    }
+    const tok = ll.access_token;
     const me = await getJ('https://graph.threads.net/v1.0/me?' + new URLSearchParams({ fields: 'id,username', access_token: tok }));
     const thUsed = await usedBy(b, 'threads', { user_id: me.id || t.user_id, handle: me.username ? '@' + me.username : '' });
     if (thUsed) return taken(res, 'threads', me.username ? '@' + me.username : '', thUsed);
-    await brands.saveLink(q, b.id, 'threads', { handle: me.username ? '@' + me.username : 'Threads', token: tok, expiresIn: ll.expires_in || 3600, meta: { user_id: me.id || t.user_id } });
+    await brands.saveLink(q, b.id, 'threads', { handle: me.username ? '@' + me.username : 'Threads', token: tok, expiresIn: ll.expires_in || 5184000, meta: { user_id: me.id || t.user_id } });
     return back(res, 'Threads', true);
   }
   if (p === 'x') {
