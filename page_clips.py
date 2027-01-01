@@ -252,16 +252,15 @@ def unseen(c, seen):
 def brand_clips(seen):
     """Viewer clips of a streamer brand. Fresh ones first. Tyler, 2027-01-01: "if you dont post you must find an approved
     clip to post for every account" and "if you cant find anything new then find something old", so when the last days are used up the search goes further back. The bar stays the same."""
-    out, have = [], set()
+    out, have, again = [], set(), set(CONFIG.get("rewatch_clips") or [])
     for hours in CONFIG.get("brand_hours", [72, 336, 720, 2160, 8760]):
         got = [c for c in twitch.creator_clips(BRAND["creators"], hours, CONFIG.get("brand_min_views", 150)) if c["id"] not in have]
         have |= {c["id"] for c in got}
         left = [c for c in got if unseen(c, seen)]
         out += left
         log(f"last {hours} hours: {len(got)} more viewer clips, {len(left)} not watched yet")
-        if len(out) >= CONFIG.get("page_watch_per_run", 16):
+        if len(out) >= CONFIG.get("page_watch_per_run", 16) and (hours >= 336 or not again):  # those are up to two weeks old
             break
-    again = set(CONFIG.get("rewatch_clips") or [])
     return sorted(out, key=lambda c: c["id"] not in again)
 
 
