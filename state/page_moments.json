@@ -1,182 +1,6 @@
 {
   "moments": [
     {
-      "id": "FineSpotlessPangolinGivePLZ-0oPz3KzYy2ZfN7E0",
-      "ok": false,
-      "score": 7.0,
-      "what": "A car bursts into flames while driving. A character runs to the burning car, gets inside, and drives it into a shop.",
-      "special": null,
-      "payoff": "The character drives the flaming car into a gun shop, crashing through the front door.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798738005
-    },
-    {
-      "id": "DependableRockyLatteDancingBanana-WoptllW5iKr_fWVT",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player character runs through a forest and gets ambushed by a large, aggressive animal. The player is killed and the screen shows 'wasted'.",
-      "special": null,
-      "payoff": "The player is killed by a large animal after running through the forest.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798738196
-    },
-    {
-      "id": "ShinyBrightAyeayePlanking-4hB3Z0IwQf-iQAYl",
-      "ok": false,
-      "score": 1.0,
-      "what": "The streamer is in the Photo Studio menu. The camera then shows a woman in a gym lifting weights, then a close-up of her hand on the barbell.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798738329
-    },
-    {
-      "id": "CheerfulLivelyBatTwitchRaid-V2GNdgf1_lJ3i08w",
-      "ok": false,
-      "score": 1.0,
-      "what": "A man named Gustavo is talking to the player character, insulting a woman named Petra. The player then kills Gustavo. Later, the player walks past a man and a child, and the man says 'You shouldn't have taken the kid.'",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798738464
-    },
-    {
-      "id": "DeterminedMiniaturePidgeonGingerPower-_lxsmQWsxrJLpesO",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character showers and then gets into bed with another character. The streamer reacts with surprise and frustration.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798738627
-    },
-    {
-      "id": "OddSlipperyFrogOneHand-6jawtS14oRivN5Wx",
-      "ok": false,
-      "score": 1.5,
-      "what": "Two characters walk down a road with a fox. One character talks about how proud he would be of the other.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798738806
-    },
-    {
-      "id": "IgnorantOnerousRaisinKreygasm-NOQbozPyozPmMytj",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is paused in a game and is adjusting settings. He is wearing headphones and looking at his screen.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798740504
-    },
-    {
-      "id": "LaconicMuddyHumanLitty-5AvEX5d9zRJ7IoGL",
-      "ok": false,
-      "score": 1.0,
-      "what": "A player rides a scooter down a street. The streamer in the corner reacts with excitement and points at the screen.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798740670
-    },
-    {
-      "id": "LongPatientPigRlyTho-xkHDeFxGQcUuPcoE",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player drives up to a man sitting on a bench. The player gets out of their car and asks the man if the woman in the car is his daughter, then says she's going to her first dance.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798740929
-    },
-    {
-      "id": "RoundVenomousEggplantKappaRoss-z3K7G0JFMTfiu2S6",
-      "ok": false,
-      "score": 0.0,
-      "what": "The player character walks out of a building and rides a scooter down a street. Later, they enter a dimly lit room and approach a person sitting at a table.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798741296
-    },
-    {
-      "id": "PlayfulPowerfulDurianDancingBaby-5GyMgXrx5Rba9kv6",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player rides a dirt bike on a muddy track, navigating bumps and turns. The rider is surrounded by spectators, some shirtless, who are watching the race.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798741696
-    },
-    {
-      "id": "DreamyEnthusiasticPepperoniTBTacoRight-1A2omhJLw1_mT4II",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player drives a crane truck and crashes it into a barrier, flipping it over. The truck then falls onto a car and crashes into the water.",
-      "special": null,
-      "payoff": "The crane truck flips over and crashes into the water, damaging the car underneath.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798742328
-    },
-    {
-      "id": "ExcitedTangiblePicklesGrammarKing-Wwq279k9da4wRFwB",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character enters a dimly lit strip club booth. A dancer performs a sensual routine while the player interacts with her.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798742665
-    },
-    {
-      "id": "ImpossibleAbstemiousLadiesThisIsSparta-9DAaUnKq_064qN99",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a car and crashes into a concrete barrier, causing it to explode and break apart. The player then drives away, leaving the wrecked car behind.",
-      "special": null,
-      "payoff": "The car explodes and breaks apart after hitting the barrier.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798743279
-    },
-    {
-      "id": "TrustworthyMoistHedgehogItsBoshyTime-IsXnjjNo0Gug561F",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player robs a gift shop, threatening the staff member with a weapon. After the robbery, the player walks away and approaches a helicopter.",
-      "special": null,
-      "payoff": "The player successfully robs the gift shop and walks away with money, then approaches a helicopter.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798743637
-    },
-    {
-      "id": "ScrumptiousGlamorousTardigradeCoolStoryBob-NZKoaMWb_jM8d6oh",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player flies a small plane over fields and roads. The plane's engine is destroyed, and it crashes into a roadside sign.",
-      "special": -8.9,
-      "payoff": "The plane crashes into a roadside sign, leaving it hanging upside down.",
-      "why_not": "viewers have seen this a hundred times (-8.9)",
-      "title": "",
-      "at_time": 1798744228
-    },
-    {
       "id": "ProtectiveSwissGrousePraiseIt-ckZTrXFgOZCPvuTq",
       "ok": false,
       "score": 2.0,
@@ -3299,6 +3123,182 @@
       "why_not": "",
       "title": "The truck flips and crashes into the dirt after landing",
       "at_time": 1798858959
+    },
+    {
+      "id": "CooperativeAverageEmuPeteZaroll-BKot3ZFIGQbSV_gl",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is editing a video in OBS Studio, talking to his chat, and reacting to a message from a viewer named Ron. He gets nostalgic and asks for a clip from Ron.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798859584
+    },
+    {
+      "id": "KathishLuckyJuiceSSSsss-nmwgya3Gg5DfMpU0",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying in a white room on a bed. He moves his arms and legs slightly while lying down.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798859805
+    },
+    {
+      "id": "FaintStrangeCakeMikeHogu-dvM05pzQicZ_yBX3",
+      "ok": false,
+      "score": 0.0,
+      "what": "A man lies still on a bed in a white room. The camera remains fixed on him.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798859985
+    },
+    {
+      "id": "CalmImpossibleCroquetteCoolStoryBob-_y5F_gzIeGk0x_dX",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a white room, talking about a toilet he's just used. He checks if it smells, then discovers it smells like toothpaste.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798860210
+    },
+    {
+      "id": "LaconicSullenKleeTBCheesePull-L9GvUsnvAkbaFQFb",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is sitting on a white bed, looking down and then up as he speaks. He's talking about a situation with 10 minutes left.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798860407
+    },
+    {
+      "id": "ChillySourKleeThisIsSparta-XSX6KRnbuQeRMBZi",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is in a white room, reacting with panic to sounds he hears. He checks the bed, then opens a door to find nothing, then pulls back a curtain to reveal a hidden space.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798860661
+    },
+    {
+      "id": "CogentMoldyDumplingsCharlietheUnicorn-vgUL5mmZ2kpUdTrM",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying in bed, talking about being almost done with something. He mentions he should be done by day two.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798860867
+    },
+    {
+      "id": "ShinyKindPistachioFailFish-YP5vCzcLNYjA1Ubo",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is lying in bed, stretching and moving his arms. He is not reacting to anything visible on screen.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798861071
+    },
+    {
+      "id": "LachrymoseFaithfulAirGuitarSpicyBoy-9BIbdVhHm1T5Ninl",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a small white room, looking around nervously. He pulls at his shirt, then looks down and says 'Hold on Should' while holding a small object.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798861297
+    },
+    {
+      "id": "NiceMoldyMulePeanutButterJellyTime-q9eOXEYyKOtuwhNX",
+      "ok": false,
+      "score": 5.5,
+      "what": "The streamer sits on the floor in a white room, talking about ranking metal objects by the funniest sound they make. He gestures and reacts with exaggerated expressions as he declares 'number two' the winner repeatedly.",
+      "special": null,
+      "payoff": "The streamer laughs and reacts with exaggerated disbelief as he declares 'number two' the winner again.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798861548
+    },
+    {
+      "id": "SpineyFrailManateeKippa-UhMTXj8ynQYeo-CG",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer walks into a white room, then collapses to his knees and buries his head in his hands.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798861741
+    },
+    {
+      "id": "BoldBlightedCourgetteKappaWealth-0NoCP81HC1Re4O2a",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is sitting on a bed in a white room, talking about needing to empty a piss bottle everywhere. He then looks down and leans his head on his arms.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798861917
+    },
+    {
+      "id": "FreezingRudeTubersWutFace-ujeG-SYHFb_E24Wt",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying on the floor in a white room, groaning and asking for help. He moves slightly, clutching his stomach and looking confused.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798862114
+    },
+    {
+      "id": "LittleRelatedMushroomEagleEye-tYChCl_NZHeFT8cY",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man in a white room gets into bed and lies down. He then lies still, looking at the camera.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798862302
+    },
+    {
+      "id": "BrightSneakyStarSoBayed-tYtYOYXJlRBdnruZ",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying in bed, then suddenly grabs a white blanket and holds it up like a sword while talking about replaying a fight and forgetting his 'Bev'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798862514
+    },
+    {
+      "id": "CreativeQuaintThymeGingerPower-OVKp4uHp3R33Qray",
+      "ok": false,
+      "score": 1.0,
+      "what": "The streamer is lying in bed, awake but still, with his hand on his stomach. He remains still as the chat scrolls by.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798862681
     }
   ]
 }

@@ -1,31 +1,5 @@
 [
   {
-    "id": "2026-12-15_pc_TJRH_87a0779370",
-    "creator": "TJRH",
-    "handle": "@TJRH",
-    "kind": "Easter egg",
-    "source": "5 RARE Clothing Items You Can PERMANENTLY Miss in GTA 6!",
-    "caption": "Rockstar hid this in GTA 6 🥚 Found by TJRH 🎥 Follow for a GTA 6 tip every day #GTA6 #GTAVI #GTA6Tips",
-    "title": "TJRH found what?",
-    "hook": "TJRH found what?",
-    "namehook": true,
-    "sha1": "87a0779370553f36a093671e0baa538e1f426c0d",
-    "from_pc": true,
-    "created": "2026-12-15",
-    "made_at": 1797346004,
-    "why": "Picked on the PC",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-15/2026-12-15_pc_TJRH_87a0779370.mp4",
-    "posted": {
-      "youtube": "skip",
-      "threads": "threads post 18432927934155956",
-      "facebook": "https://www.facebook.com/reel/2025044408469721",
-      "instagram": "instagram media 18085987538726220"
-    },
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/pc-2026-12-15/2026-12-15_pc_TJRH_87a0779370_cover.jpg",
-    "held": true,
-    "popups_held": true
-  },
-  {
     "id": "2026-12-26_tw_Emm3D_CrowdedEndearingYaki",
     "video_id": "2968071202",
     "source": "https://www.twitch.tv/videos/2968071202",
@@ -10115,5 +10089,36 @@
     "game": "ROBLOX",
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-02/2027-01-02_tw_caseoh__CalmVenomousFalconGO_630ea7_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-02/2027-01-02_tw_caseoh__CalmVenomousFalconGO_630ea7_out.mp4"
+  },
+  {
+    "id": "2026-12-15_tw_fuslie_OutstandingLazyBasen",
+    "video_id": "2958953589",
+    "source": "https://www.twitch.tv/videos/2958953589",
+    "creator": "fuslie",
+    "handle": "fuslie",
+    "start": 2176.0,
+    "end": 2234.0,
+    "kind": "Insane moment",
+    "score": 366,
+    "why": "366 views in 3.0 h on the Twitch clip of this moment: ignite",
+    "caption": "The easiest money in GTA 6? 🎮\nFuslie goes after some quick cash in GTA 6\n🎥 Credit: Fuslie (twitch.tv/fuslie)\n#GTA6 #GTAVI #Twitch #Gaming",
+    "title": "The easiest money in GTA 6?",
+    "desc": "Fuslie goes after some quick cash in GTA 6",
+    "headline_by": "local",
+    "namehook": true,
+    "created": "2026-12-15",
+    "made_at": 1797302095,
+    "fresh": true,
+    "hook": "WRONG STORE TO ROB",
+    "posted": {
+      "instagram": "instagram media 17959812606282663",
+      "threads": "threads post 17917323453577686",
+      "facebook": "https://www.facebook.com/reel/1682875139975774"
+    },
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_fuslie_OutstandingLazyBasen_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-15/2026-12-15_tw_fuslie_OutstandingLazyBasen.mp4",
+    "sha1": "18c9b36eb0e4f320cecd42afc0d3661bbdeb1e93",
+    "held": true,
+    "popups_held": true
   }
 ]
