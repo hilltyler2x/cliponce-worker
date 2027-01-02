@@ -10130,7 +10130,7 @@
     "at": "2027-01-02T02:41:49Z"
   },
   "2a31e82e51d1efc9c8c931c381f4b9a0ceb6c37f:facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": {
-    "ref": "pending",
+    "ref": "https://www.facebook.com/reel/1172098688792177",
     "by": "cloud schedule",
     "id": "2027-01-01_tw_Lacy_BloodyCarelessVultur_fd5a88",
     "brand": "fd5a8834-74c2-4ee2-ab08-67979715dcfc",
@@ -10138,6 +10138,6 @@
       "2974413243",
       24049.7
     ],
-    "at": "2027-01-02T02:41:54Z"
+    "at": "2027-01-02T02:42:22Z"
   }
 }
