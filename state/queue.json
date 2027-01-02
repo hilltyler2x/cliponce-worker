@@ -1,38 +1,5 @@
 [
   {
-    "id": "2026-12-09_tw_hillty1er_v2952089658_900_3e0e2f",
-    "video_id": "2952089658",
-    "source": "https://www.twitch.tv/videos/2952089658",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 894.0,
-    "end": 932.0,
-    "kind": "Funny moment",
-    "score": 0,
-    "why": "Past stream: big reaction (5.51x louder than usual)",
-    "caption": "Hillty1er found the best guns in GTA 6 😂\nHillty1er gears up with some serious firepower in GTA 6\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "Hillty1er found the best guns in GTA 6",
-    "desc": "Hillty1er gears up with some serious firepower in GTA 6",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-09",
-    "made_at": 1796777358,
-    "fresh": false,
-    "hook": "FULLY LOADED",
-    "posted": {
-      "tiktok": "pending",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_900_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_900_3e0e2f.mp4",
-    "sha1": "af7b1846d750c9482972981ea47a6d54eaa5dd7a",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-09_tw_caseoh__v2952581724_6881_630ea7",
     "video_id": "2952581724",
     "source": "https://www.twitch.tv/videos/2952581724",
@@ -10148,5 +10115,39 @@
     "special_checked": true,
     "picked_by": "judge",
     "held": true
+  },
+  {
+    "id": "2027-01-02_tw_hillty1er_o2935179423_11291_3e0e2f",
+    "video_id": "2935179423",
+    "source": "https://www.twitch.tv/videos/2935179423",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 11291.0,
+    "end": 11303.0,
+    "kind": "Stream moment",
+    "score": 9.8,
+    "why": "The streamer is naked in the shower, scrubbing his back while laughing. (judge 9.8/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Stream moment",
+      "proof": "The streamer walks into a bathroom and enters a shower. He stands there naked, scrubbing his back while laughing.",
+      "score": 9.8
+    },
+    "picked_by": "judge",
+    "caption": "I walked into the shower and started scrubbing my back while laughing\nI stood there naked, scrubbing my back while laughing\n🎥 twitch.tv/hillty1er\n#Twitch #Gaming #Streamer",
+    "title": "I walked into the shower and started scrubbing my back while laughing",
+    "desc": "I stood there naked, scrubbing my back while laughing",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2027-01-02",
+    "made_at": 1798883280,
+    "fresh": false,
+    "hook": "I'M TRYING TO DO THAT",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-02/2027-01-02_tw_hillty1er_o2935179423_11291_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-02/2027-01-02_tw_hillty1er_o2935179423_11291_3e0e2f.mp4"
   }
 ]
