@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
-  "taken_at": "2027-01-01T13:00:30Z",
+  "date": "2027-01-02",
+  "taken_at": "2027-01-02T13:00:54Z",
   "platforms": {
     "instagram": {
       "handle": "@dailygta6info",
       "followers": 0,
-      "posts": 159
+      "posts": 162
     },
     "facebook": {
       "handle": "Dailygta6Info",
@@ -19,7 +19,7 @@
       "likes_24h": 0,
       "post_views_7d": 0,
       "post_likes_7d": 0,
-      "posts_7d": 24
+      "posts_7d": 23
     },
     "youtube": {
       "note": "no sign-in saved in the cloud"
@@ -28,7 +28,7 @@
       "handle": "@dailygta6info6",
       "followers": 0,
       "likes": 12,
-      "posts": 154
+      "posts": 158
     },
     "x": {
       "handle": "@DailyGTA6Info",
@@ -267,8 +267,15 @@
       "facebook": 3
     },
     "2027-01-01": {
-      "instagram:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 1,
-      "facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 1
+      "instagram:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 3,
+      "facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 3,
+      "instagram": 3,
+      "threads": 4,
+      "facebook": 3
+    },
+    "2027-01-02": {
+      "instagram:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 2,
+      "facebook:fd5a8834-74c2-4ee2-ab08-67979715dcfc": 2
     }
   }
 }

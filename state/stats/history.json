@@ -853,5 +853,30 @@
       "posts": 154
     },
     "x": {}
+  },
+  "2027-01-02": {
+    "instagram": {
+      "followers": 0,
+      "posts": 162
+    },
+    "facebook": {
+      "followers": 8,
+      "likes": 8
+    },
+    "threads": {
+      "followers": 0,
+      "profile_views_24h": 0,
+      "likes_24h": 0,
+      "post_views_7d": 0,
+      "post_likes_7d": 0,
+      "posts_7d": 23
+    },
+    "youtube": {},
+    "tiktok": {
+      "followers": 0,
+      "likes": 12,
+      "posts": 158
+    },
+    "x": {}
   }
 }
