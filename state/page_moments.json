@@ -1,116 +1,6 @@
 {
   "moments": [
     {
-      "id": "HandsomeIgnorantCoyoteEagleEye-XNz35qJLlmkWJcBZ",
-      "ok": false,
-      "score": 6.0,
-      "what": "The player drives a red sports car and crashes into a tree. The car then drives under an overpass and crashes into a parked car.",
-      "special": null,
-      "payoff": "The car crashes into a parked car, spraying water and debris.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798736136
-    },
-    {
-      "id": "BusyFreezingVelociraptorDancingBaby-cxPOqDPdo5ohXwst",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter on a highway, talking about fast travel. They suddenly crash into a truck, killing them.",
-      "special": -6.5,
-      "payoff": "The player crashes into a truck and dies, shown by the 'wasted' screen.",
-      "why_not": "viewers have seen this a hundred times (-6.5)",
-      "title": "",
-      "at_time": 1798736379
-    },
-    {
-      "id": "NeighborlyFancyMallardSSSsss-f1jCSeezjwQFaFjI",
-      "ok": false,
-      "score": 2.5,
-      "what": "A man in a bikini walks past a group of men near motorcycles. One man says 'It's something that rhymes with flashlight' and another corrects him, saying 'It's just like a misspell.'",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798736517
-    },
-    {
-      "id": "RelievedNiceJaguarDancingBaby-ztgbZuTPp8S7wJAU",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer announces he won't be able to stream until 2027 and then starts his GTA 6 playthrough. He excitedly says he's ready to dive in and begins the game.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798736668
-    },
-    {
-      "id": "BlueResolutePineappleNononoCat-2zSiE8NkJvAj4k6v",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character on a scooter is pushed into a ramp. He crashes and explodes. The player walks away.",
-      "special": null,
-      "payoff": "The character explodes after crashing into the ramp.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798736910
-    },
-    {
-      "id": "SavoryGoldenTrayDAESuppy-Z_pKLmJ-YFWhjKJD",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character is inside a bank, shirtless and holding a weapon. He runs around the lobby, trying to get somewhere.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798737057
-    },
-    {
-      "id": "EmpathicHumbleLlamaDBstyle-NEf6NkLUP_Io3q95",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character in a hot tub shouts as a plane flies low overhead. He then runs to a railing and fires a weapon, causing explosions on a nearby penthouse.",
-      "special": -8.3,
-      "payoff": "A massive explosion erupts on the penthouse balcony.",
-      "why_not": "viewers have seen this a hundred times (-8.3)",
-      "title": "",
-      "at_time": 1798737340
-    },
-    {
-      "id": "ConfidentAbstemiousKalePJSugar-_66xlMCmQts27U1J",
-      "ok": false,
-      "score": 0.0,
-      "what": "The player drives a car under an overpass. The car is dark and has purple underglow lights.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798737475
-    },
-    {
-      "id": "CrunchyWiseBunnyEleGiggle-h-F5-y5xo6eieXCp",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a bike on a rooftop and falls off, hitting the ground and dying.",
-      "special": null,
-      "payoff": "The player falls and dies, with 'wasted' appearing on screen.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798737617
-    },
-    {
-      "id": "ShakingBlatantWoodpeckerHeyGuys-t33MSx2tZsHKlVTe",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character enters a bank, walks through several rooms, and ends up in front of a vault door. He then walks out of a different door into the bank's lobby.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798737761
-    },
-    {
       "id": "FineSpotlessPangolinGivePLZ-0oPz3KzYy2ZfN7E0",
       "ok": false,
       "score": 7.0,
@@ -3257,6 +3147,17 @@
       "at_time": 1798854291
     },
     {
+      "id": "BigColdQueleaPeteZarollTie-O0A17VVAPjHibBO2",
+      "ok": false,
+      "score": 0.0,
+      "what": "Two people are sitting on a scooter parked on the street. A woman walks past them on the sidewalk.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798854365
+    },
+    {
       "id": "HomelyCheerfulCaribouUncleNox-SapM7S9Rzmr3I5ED",
       "ok": false,
       "score": 2.5,
@@ -3266,6 +3167,17 @@
       "why_not": "no payoff, needs the full video, too weak",
       "title": "",
       "at_time": 1798854572
+    },
+    {
+      "id": "FrailZealousPangolinDancingBaby-qYIbk0mUPODjGBk-",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter up a long ramp, launches into the air, and crashes into a building, resulting in a 'wasted' screen.",
+      "special": -6.3,
+      "payoff": "The player crashes into a building and dies.",
+      "why_not": "viewers have seen this a hundred times (-6.3)",
+      "title": "",
+      "at_time": 1798854789
     },
     {
       "id": "PatientAwkwardPeppermint4Head-RwwZQZJeT5ctzHLf",
@@ -3299,6 +3211,94 @@
       "why_not": "no true title",
       "title": "",
       "at_time": 1798855160
+    },
+    {
+      "id": "TardySneakyPepperoniANELE-cUHAjbaWTuAzY_ig",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player activates cheats and tries to take off in a helicopter inside a tunnel. The helicopter crashes violently into the tunnel wall, breaking apart.",
+      "special": -8.1,
+      "payoff": "The helicopter crashes and explodes in a tunnel, leaving debris everywhere.",
+      "why_not": "viewers have seen this a hundred times (-8.1)",
+      "title": "",
+      "at_time": 1798855220
+    },
+    {
+      "id": "EmpathicPunchyAsteriskArsonNoSexy-ghI1l47maTaOy8VK",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a bicycle along a narrow rooftop ledge. They attempt to jump onto a tall, narrow structure but fall off and plummet to their death.",
+      "special": -10.7,
+      "payoff": "The player falls off the structure and dies, shown by the 'wasted' screen.",
+      "why_not": "viewers have seen this a hundred times (-10.7)",
+      "title": "",
+      "at_time": 1798855651
+    },
+    {
+      "id": "SpineyStylishPeppermintArgieB8-MTjCKLoMMU0hMDId",
+      "ok": false,
+      "score": 8.5,
+      "what": "A character is launched high into the air. He lands and stares at the camera with a terrified expression.",
+      "special": -0.4,
+      "payoff": "The character lands and stares at the camera with a terrified, wide-eyed expression.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798856314
+    },
+    {
+      "id": "CautiousTenaciousAniseCoolStoryBro-qrFLhXHFbqP869Dy",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player rides a scooter off a tall building and attempts to fly through the air. The player crashes into trees and dies.",
+      "special": -12.1,
+      "payoff": "The player crashes into trees and dies, shown by the 'wasted' screen.",
+      "why_not": "viewers have seen this a hundred times (-12.1)",
+      "title": "",
+      "at_time": 1798856752
+    },
+    {
+      "id": "FriendlyKathishLemurTheTarFu-Ty_jJFn1iASSvD0L",
+      "ok": true,
+      "score": 8.5,
+      "what": "The player drives toward a parked car and a man named Jason. Jason gets out and opens the car door for them.",
+      "special": -3.1,
+      "payoff": "Jason opens the car door for the player.",
+      "why_not": "",
+      "title": "Jason opens the car door for the player",
+      "at_time": 1798857448
+    },
+    {
+      "id": "CleverOptimisticVanillaArsonNoSexy-bHX9YBX4Uw0zMNNb",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player rides a scooter down a street, then attempts a wheelie. The scooter flips over and crashes into a parked car.",
+      "special": -8.6,
+      "payoff": "The scooter flips over and crashes into a parked car.",
+      "why_not": "viewers have seen this a hundred times (-8.6)",
+      "title": "",
+      "at_time": 1798858067
+    },
+    {
+      "id": "FuriousAthleticPigeonSwiftRage-W_w3OIaN02boZsHT",
+      "ok": false,
+      "score": 0.0,
+      "what": "A streamer is talking while wearing headphones and makeup. She suddenly reacts with shock and anger, yelling at her audience.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798858315
+    },
+    {
+      "id": "SparklingFlirtyTortoiseBCouch-BzCEzMyEwaWsb9za",
+      "ok": true,
+      "score": 8.5,
+      "what": "A player on a motorcycle races a pickup truck on a dirt track. The truck jumps over a hill and lands on the track ahead.",
+      "special": -2.9,
+      "payoff": "The truck flips over and crashes into the dirt after landing.",
+      "why_not": "",
+      "title": "The truck flips and crashes into the dirt after landing",
+      "at_time": 1798858959
     }
   ]
 }
