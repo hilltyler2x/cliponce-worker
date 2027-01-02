@@ -1,116 +1,6 @@
 {
   "moments": [
     {
-      "id": "CrackyGoodTofuDuDudu-HdJymKNtEeX_b03k",
-      "ok": false,
-      "score": 1.5,
-      "what": "A person with heavy makeup and a pink tiger-print top looks at the camera and moves their head slightly.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798774961
-    },
-    {
-      "id": "GeniusFunFiddleheadsAliens-f6yJrFQ6Giv3B_sT",
-      "ok": true,
-      "score": 8.5,
-      "what": "A player drives a quad bike across a long, narrow platform over water. They jump off the end and perform multiple backflips before landing in a swimming pool.",
-      "special": 8.4,
-      "payoff": "The quad bike lands in the swimming pool after multiple backflips.",
-      "why_not": "",
-      "title": "The player does backflips off a ramp and lands in a pool",
-      "at_time": 1798775600
-    },
-    {
-      "id": "SlipperyHonestBadgerEagleEye--RDx-CKDQ5n3YabD",
-      "ok": true,
-      "score": 8.5,
-      "what": "A character sits in a kayak on a rooftop and attempts a backflip. The kayak flips and the character falls into the water, resulting in a 'wasted' screen.",
-      "special": 0.4,
-      "payoff": "The character falls into the water and dies, shown by the 'wasted' screen.",
-      "why_not": "",
-      "title": "He attempts a backflip from a kayak and dies",
-      "at_time": 1798776301
-    },
-    {
-      "id": "ThoughtfulConsiderateTomatoWoofer-CwY9itYKInZ1Hwnk",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman in a tiger-print outfit enters a pink-themed room and sits on a bed, holding a green box. She poses for the camera while holding the box.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798776577
-    },
-    {
-      "id": "TardyBitterCookieBudBlast-kXgNCrmDRlKJ3zJI",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman in a red top and grey joggers stands up and adjusts her clothing. She then turns around to show her backside, revealing a stain on her pants.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798776794
-    },
-    {
-      "id": "SmallPhilanthropicCodEleGiggle-3jy7e5RyqmS2yZcE",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character jumps into the ocean near a truck. A whale jumps out of the water and flies into the air, splattering water.",
-      "special": null,
-      "payoff": "A whale flies into the air after jumping out of the water.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798777037
-    },
-    {
-      "id": "GeniusRoughMooseMoreCowbell-QEbVs369ka4MrIhg",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player character is on a boat at night. A large tiger suddenly appears and attacks them, knocking them over. The player dies and the screen shows 'wasted'.",
-      "special": -8.3,
-      "payoff": "A tiger attacks and kills the player character.",
-      "why_not": "viewers have seen this a hundred times (-8.3)",
-      "title": "",
-      "at_time": 1798777447
-    },
-    {
-      "id": "TalentedKindPrariedogOptimizePrime-VxhInhWLC0TrTYhS",
-      "ok": false,
-      "score": 0.0,
-      "what": "A woman in a red bikini walks with a man on a beach. She then runs toward a photo studio and enters it.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798777692
-    },
-    {
-      "id": "OriginalAgitatedPepperBibleThump-l74mWP1HcIn4AzcK",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer is singing and talking to her audience while playing a game. She sings a song about New Year's wishes and safety tips.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798777883
-    },
-    {
-      "id": "ZanyRefinedPenguinRedCoat-MtIzXF7-KxG2LA-I",
-      "ok": false,
-      "score": 5.5,
-      "what": "A shirtless man talks to a woman in a room. She turns around and reacts with disgust to his smell.",
-      "special": null,
-      "payoff": "The woman reacts with disgust after smelling the man.",
-      "why_not": "nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798778079
-    },
-    {
       "id": "IgnorantSoftMeatloafCoolStoryBob-lLZEgEv-jhlcuam2",
       "ok": false,
       "score": 8.5,
@@ -3015,6 +2905,17 @@
       "at_time": 1798866871
     },
     {
+      "id": "HelpfulMushyGooseDancingBaby-Z_3i5hGIsjOaQqvN",
+      "ok": false,
+      "score": 1.5,
+      "what": "CaseOh is talking to his mom and brother about playing Nintendo. He tries to convince them to let him go, but they refuse. He gets frustrated and eventually says 'Go play' to them.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798866960
+    },
+    {
       "id": "AffluentAliveSwallowKippa-vK8i_xkVlwn1lVf7",
       "ok": true,
       "score": 8.5,
@@ -3037,6 +2938,17 @@
       "at_time": 1798867153
     },
     {
+      "id": "PrettiestNimbleSproutKappa-J_ilvIoqghS0W0Nj",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer is in a horror game, showing a hand with chains and blood. He then reacts with a huge, over-the-top scream and gesture in his face cam.",
+      "special": null,
+      "payoff": "The streamer's face cam reaction: a huge, over-the-top scream and gesture.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798867285
+    },
+    {
       "id": "LittleHumbleBarracudaPeanutButterJellyTime-GQ2KulLAT1dwhEuF",
       "ok": false,
       "score": 0.0,
@@ -3046,6 +2958,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798867477
+    },
+    {
+      "id": "InventiveGorgeousShieldPanicBasket-QK77aUXEqUIPevEO",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer explores a creepy house, interacting with furniture and a toilet. He finds a pipe and tries to use it to open a door, but it doesn't work.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798867631
     },
     {
       "id": "SuspiciousAltruisticKathyBrokeBack-peI80kWlf8z8ENPe",
@@ -3079,6 +3002,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798867901
+    },
+    {
+      "id": "BovineObeseIcecreamFloof-RLn503cf0yon9yTd",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is talking to his audience, asking them to give him his game back. He then says he almost ended his stream by accident and could have gotten bad, before saying 'There we go.'",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798867929
     },
     {
       "id": "ColdDarkDragonfruitStinkyCheese-dj9V9i38R7hfYxrZ",
@@ -3125,6 +3059,17 @@
       "at_time": 1798868679
     },
     {
+      "id": "EvilRenownedPorpoiseGivePLZ-7pf9m1IK7Immw51m",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer explains a complex in-game maneuver involving positioning a character on a curved surface. The character is shown lying horizontally on a pipe, then the streamer reacts with a loud scream as the character dies.",
+      "special": null,
+      "payoff": "The character dies after being positioned horizontally on a pipe.",
+      "why_not": "",
+      "title": "CaseOh positions character on pipe, then dies",
+      "at_time": 1798868734
+    },
+    {
       "id": "BillowingLitigiousCheddarDeIlluminati-e1TCnGQYoqcQPMSn",
       "ok": false,
       "score": 8.5,
@@ -3145,6 +3090,17 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798869061
+    },
+    {
+      "id": "CrunchyHomelySproutPeteZaroll-ECm1HZSFCRhWdJxL",
+      "ok": false,
+      "score": 2.5,
+      "what": "CaseOhh and friends are playing a Roblox game where they must match sounds to a microphone. CaseOhh is the first to go, then Poet takes his turn.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798869128
     },
     {
       "id": "ShortDeliciousPassionfruitVoteYea-rp6B_bmtsxV0Sykq",
@@ -3224,6 +3180,17 @@
       "at_time": 1798869911
     },
     {
+      "id": "SpineyPeacefulScorpionDuDudu-wlDnNGJlQgkjbVmr",
+      "ok": true,
+      "score": 7.0,
+      "what": "The streamer drives a truck at night through a town and then into a dark, wooded area. He crashes into a bright, glowing object, causing the screen to flash white.",
+      "special": null,
+      "payoff": "The truck crashes into a glowing object, causing a bright flash that overwhelms the screen.",
+      "why_not": "",
+      "title": "The truck crashes into a glowing object, causing a bright flash",
+      "at_time": 1798870064
+    },
+    {
       "id": "FlirtyCogentGiraffeDansGame-O8iZwfpiM_2J4URF",
       "ok": false,
       "score": 1.5,
@@ -3268,6 +3235,17 @@
       "at_time": 1798870630
     },
     {
+      "id": "EnticingColdSalsifySoonerLater-8hlNCPdDZfNKPmzM",
+      "ok": false,
+      "score": 5.5,
+      "what": "CaseOh is watching a clip of the game show 'Family Feud'. The host asks a question, and the contestant on the right answers. The host reacts with a shocked expression as the contestant's answer is revealed.",
+      "special": null,
+      "payoff": "The host's shocked facial expression after the contestant answers.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798870631
+    },
+    {
       "id": "HyperCrunchyTubersStinkyCheese-YGu1YY8LFGvABo3S",
       "ok": false,
       "score": 7.5,
@@ -3277,6 +3255,17 @@
       "why_not": "viewers have seen this a hundred times (-10.9)",
       "title": "",
       "at_time": 1798870729
+    },
+    {
+      "id": "StupidHandsomeSandstormWOOP-e6ryjP4nVHex3jj5",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a dark room, asking what a ghost is. Someone shouts to show where a character gets down to the door.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798870897
     },
     {
       "id": "LivelyDiligentGullCoolStoryBob-PUed8WtGmO2L4SrT",
@@ -3299,6 +3288,17 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798871214
+    },
+    {
+      "id": "CallousLitigiousNeanderthalTwitchRaid-1uvUmtBM9wL1qM8h",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer drives down a road and sees a car approaching. He then switches to a security camera view showing a car crashing into a barrier at night.",
+      "special": null,
+      "payoff": "A car crashes into a barrier at night, with sparks and smoke visible.",
+      "why_not": "",
+      "title": "CaseOh switches to a security camera showing a car crash at night",
+      "at_time": 1798871706
     }
   ]
 }
