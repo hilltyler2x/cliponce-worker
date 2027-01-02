@@ -3064,7 +3064,8 @@
     "hook": "SHE JUMPS FROM SIDEWALK TO STREET",
     "posted": {
       "threads": "threads post 18085267976742492",
-      "facebook": "https://www.facebook.com/reel/4734177940239513"
+      "facebook": "https://www.facebook.com/reel/4734177940239513",
+      "instagram": "instagram media 17997305720861903"
     },
     "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_KittyRawr_StormyTrustworthyAlp_cover.jpg",
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-01/2027-01-01_tw_KittyRawr_StormyTrustworthyAlp_out.mp4",
@@ -9095,7 +9096,9 @@
     "made_at": 1798870020,
     "fresh": false,
     "hook": "HE POINTED A GUN AT PEACHES",
-    "posted": {},
+    "posted": {
+      "youtube": "https://youtube.com/shorts/nmOb0CsgS5A"
+    },
     "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
     "game": "",
     "past": true,
