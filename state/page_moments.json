@@ -1,160 +1,6 @@
 {
   "moments": [
     {
-      "id": "PeppyBlightedLapwingDeIlluminati-cq-fqKuC-26K8fnR",
-      "ok": true,
-      "score": 8.5,
-      "what": "A woman stands at a restaurant counter holding a drink. She walks toward a large hanging lamp and sits under it, causing the lamp to fall and cover her completely.",
-      "special": 3.9,
-      "payoff": "The woman is suddenly covered by a giant lamp that falls on her.",
-      "why_not": "",
-      "title": "She sits under a lamp, and it falls on her",
-      "at_time": 1798761171
-    },
-    {
-      "id": "DarlingRockyPandaSoonerLater-vV9N6k7cOuVedjE4",
-      "ok": false,
-      "score": 8.5,
-      "what": "Jynxzi is filming himself on a phone. He reacts with exaggerated excitement and surprise to something he sees on the phone screen.",
-      "special": null,
-      "payoff": "He makes a huge, over-the-top facial expression of surprise and delight while looking at his phone.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798761698
-    },
-    {
-      "id": "SpineyPeacefulDogeChefFrank-VhKE_scRbY4G35nF",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer is playing a chess game and makes a move that he believes Magnus Carlsen would play. He then realizes the move was a 'stream snipe' — a move that wins the game without the opponent having a chance to respond.",
-      "special": null,
-      "payoff": "The game ends with a 'Black Won' screen showing the streamer's victory and a message saying 'You played well and had the",
-      "why_not": "",
-      "title": "The streamer’s move wins instantly, leaving his opponent no chance to respond",
-      "at_time": 1798762564
-    },
-    {
-      "id": "OriginalPiliableCheetahDatBoi-dQt_dSzg8BYJ4B4y",
-      "ok": true,
-      "score": 7.0,
-      "what": "The streamer is playing chess and realizes he's in checkmate. He reacts with shock and disbelief, calling it 'mate' and then jokingly saying the queen 'has jumped and shrunk'.",
-      "special": null,
-      "payoff": "The streamer's shocked facial reaction as he realizes he's checkmated.",
-      "why_not": "",
-      "title": "He just realized he's checkmated",
-      "at_time": 1798763460
-    },
-    {
-      "id": "CoyHandsomeClintKevinTurtle-bQCJthWlN1oj-BCk",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character climbs a metal staircase while a stranger talks about guarding a kid. The character then jumps across a gap and lands on a lower platform, causing the stranger to react with surprise.",
-      "special": 4.8,
-      "payoff": "The character lands on a lower platform after jumping across a gap.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798763926
-    },
-    {
-      "id": "InventiveGrossIguanaRalpherZ-MuYntJzlW2ulC_Cr",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a red truck and crashes into a parked car. The truck explodes and the player dies.",
-      "special": -14.5,
-      "payoff": "The screen turns red and displays 'wasted' after the explosion.",
-      "why_not": "viewers have seen this a hundred times (-14.5)",
-      "title": "",
-      "at_time": 1798764509
-    },
-    {
-      "id": "EnergeticSlipperyWaspTheThing-hS4D_mYnRUOt_QUW",
-      "ok": false,
-      "score": 8.5,
-      "what": "A man is shot in a shop and his body explodes into a pile of meat. He runs naked through the streets, pursued by police.",
-      "special": null,
-      "payoff": "A man is shot and explodes into meat, then runs naked through the streets.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798764869
-    },
-    {
-      "id": "ArborealUnsightlyPterodactylTakeNRG-WVlgc9Mzwyy2HROM",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter on a highway. They hit a guardrail and are launched into the air, flipping and crashing onto the ground.",
-      "special": -8.9,
-      "payoff": "The player is launched into the air and crashes, then dies with 'wasted' on screen.",
-      "why_not": "viewers have seen this a hundred times (-8.9)",
-      "title": "",
-      "at_time": 1798767802
-    },
-    {
-      "id": "SpoopyFitGoatAMPEnergyCherry-ZSi-kQCHblVfn_7b",
-      "ok": false,
-      "score": 1.5,
-      "what": "A character is on a stationary bike in a gym. Another character is standing nearby, talking and gesturing.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798767966
-    },
-    {
-      "id": "PlainAbstemiousWaspKippa--lJdQ-E2eVH5T3gT",
-      "ok": false,
-      "score": 1.5,
-      "what": "A man in a suit is doing a workout in a park. He punches a heavy bag and then walks away.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798768155
-    },
-    {
-      "id": "CovertLitigiousAntBCWarrior-9ILhyASpsT6cng0Q",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer talks about the game's controls, complaining that one button does everything. He then shows a character holding a sword and another holding a chain, both with the same button assigned.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798768313
-    },
-    {
-      "id": "AmericanPluckyNoodleKappa-vDjFdGpmJ-7ODVus",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter at high speed on a highway. The scooter crashes into a parked car, launching the rider into the air and causing a chaotic pile-up.",
-      "special": -7.8,
-      "payoff": "The rider is launched into the air and lands in a comical, twisted pose on the ground.",
-      "why_not": "viewers have seen this a hundred times (-7.8)",
-      "title": "",
-      "at_time": 1798768594
-    },
-    {
-      "id": "CheerfulPlainTeaDerp-m3NCmldRAkkg-5yR",
-      "ok": false,
-      "score": 1.5,
-      "what": "A streamer is in the Photo Studio menu, talking to her audience about being comfortable in the game's environment. She says she's 'acclimated to this' and 'letting you know' she's at home.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798768751
-    },
-    {
-      "id": "StylishVivaciousPuppyPicoMause-NPnNtqcaQpWiXv3U",
-      "ok": false,
-      "score": 2.5,
-      "what": "A shirtless male character is showering while a female streamer watches. The streamer reacts with surprise and amusement as the character moves.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798768910
-    },
-    {
       "id": "DrabInspiringCakeItsBoshyTime-ItHz3FTvPEO7bdc4",
       "ok": false,
       "score": 7.5,
@@ -3299,6 +3145,160 @@
       "why_not": "",
       "title": "The character is stabbed and bleeds heavily",
       "at_time": 1798864215
+    },
+    {
+      "id": "AffluentAliveSwallowKippa-vK8i_xkVlwn1lVf7",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is laughing hysterically while talking to someone named 'psycho'. He asks for a 'normal face' and then sarcastically questions what his stream is.",
+      "special": null,
+      "payoff": "The streamer's exaggerated, uncontrollable laughter and facial expressions.",
+      "why_not": "",
+      "title": "He asks for a normal face and then questions his stream",
+      "at_time": 1798867153
+    },
+    {
+      "id": "LittleHumbleBarracudaPeanutButterJellyTime-GQ2KulLAT1dwhEuF",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is asleep in bed. The camera shows a static shot of the bed and blankets for the entire duration.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798867477
+    },
+    {
+      "id": "PluckyBoxyWallabyPJSalt-gkN_iFvy7xcmPwCA",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man wakes up in a white room with a bed and a ladder. He gets up, looks around, and walks toward the door.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798867694
+    },
+    {
+      "id": "BlindingCrazySheepNotATK-0WCZNcfMcY_PDDzD",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer stands on a bed in a white room, trying to hang a white sheet or towel from a high point on the ceiling. He struggles to reach it, then steps down and looks around confused.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798867901
+    },
+    {
+      "id": "FrozenFrigidPresidentSoBayed-53ZahK11yKXh2ZlP",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer wakes up in a white room, complaining he smells like shit. He gets up, finds a bottle, and starts drinking from it.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798868145
+    },
+    {
+      "id": "HeadstrongSlickRadishCmonBruh-NxjL1G58MwrHFCt5",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer picks up a spoon and holds it up. He then accidentally pokes himself in the eye with it and reacts in pain.",
+      "special": null,
+      "payoff": "He pokes himself in the eye with the spoon and screams in pain.",
+      "why_not": "",
+      "title": "He pokes his eye with a spoon and screams in pain",
+      "at_time": 1798868679
+    },
+    {
+      "id": "AdorableFineTermiteHeyGuys-kKSJMfSLE4HV_Ln6",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man lies in a white room, talking while the camera angle shifts slightly. He gestures with his hands as he speaks.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798869061
+    },
+    {
+      "id": "ShortDeliciousPassionfruitVoteYea-rp6B_bmtsxV0Sykq",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer sits on the floor, mixing something in a bowl, then eats it and reacts with shock and confusion. He then picks up a bottle and drinks from it, looking puzzled.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798869263
+    },
+    {
+      "id": "SneakyLivelyKimchiPJSalt-wew5MPVZ7WbvAC0V",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying face-down on a bed in a white room, apparently asleep for over two hours. The camera remains still, showing only the bed and the streamer’s unmoving form.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798869479
+    },
+    {
+      "id": "AmazingAntsyGoblinDatBoi-vdNwaIj6fXspi_H_",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man sits on the floor, holding a long white stick. He slowly moves it across the carpet, creating a straight line.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798869681
+    },
+    {
+      "id": "JollyJoyousMelonHassaanChop-9mUmkygAOKPDIxPd",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is in his Twitch Creator Dashboard, reacting to chat messages that celebrate hitting 500,000 viewers. He then sarcastically complains about Twitch's monetization system, comparing it to YouTube's, and expresses confusion about why such a large viewer count doesn't translate to similar revenue on Twitch.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798869911
+    },
+    {
+      "id": "FlirtyCogentGiraffeDansGame-O8iZwfpiM_2J4URF",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a white room, sitting up in bed, talking about the time and how much time he has left. He then lies down, pulls the covers over his head, and starts to sleep.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798870174
+    },
+    {
+      "id": "FlaccidHardBaguetteBrainSlug-4IJAQQUsNIuHUihh",
+      "ok": false,
+      "score": 2.5,
+      "what": "Lacy shows his phone with a TikTok video that has 20 million views. He says it's on pace to be the most viewed TikTok.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798870405
+    },
+    {
+      "id": "JollyEndearingRamenDuDudu-A6HOAOlmlBsaQemP",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer plays a chess game, making a move called 'The Jinxy Gambit' that involves sacrificing his own king. He then explains his strategy to the chat, saying he's 'tempoing' his opponent.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too weak",
+      "title": "",
+      "at_time": 1798870630
     }
   ]
 }
