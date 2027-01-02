@@ -1,94 +1,6 @@
 {
   "moments": [
     {
-      "id": "EmpathicBillowingDogeSSSsss-7GEfP3Vwaum3a6Ux",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player rides a scooter into a parking garage. The scooter hits a low clearance bar and crashes into the wall.",
-      "special": null,
-      "payoff": "The scooter crashes into the wall after hitting a low clearance bar.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798788705
-    },
-    {
-      "id": "FantasticDoubtfulRamenHeyGuys-4uCvKzcxEALABCgP",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player stands on a rooftop overlooking a hideout area. They describe having successfully cleared a hideout using only melee weapons and stealth, without being shot or getting the cops called.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798788859
-    },
-    {
-      "id": "RenownedBeautifulAubergineDogFace-b0ohk2NvyoWonc5h",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player equips a grenade and throws it at a construction worker. The worker is hit and falls over, but the player then walks away without any visible reaction or consequence.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798788980
-    },
-    {
-      "id": "AffluentAffluentMooseTF2John-He_CBaxhFEdkfBQp",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is in the game's Photo Studio menu. He talks about his sister throwing iguanas and then mentions throwing a dead body off a building.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798789094
-    },
-    {
-      "id": "FlaccidEsteemedPieKappa-JfoSFQnfA9hFUryZ",
-      "ok": false,
-      "score": 2.5,
-      "what": "A person in a tiger-print top sits in a brightly lit, pink-themed room. They make exaggerated facial expressions and gestures while talking.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798789222
-    },
-    {
-      "id": "RenownedEnchantingQuailDBstyle-h2-RZZreOaCT5Rfl",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a car with two people in the backseat. The car is forced to stop at a traffic light. A large SUV suddenly drives into the car from the side, causing a crash.",
-      "special": null,
-      "payoff": "The car is crushed by the SUV, and the driver is thrown out.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798789483
-    },
-    {
-      "id": "DeadDignifiedPorcupineStrawBeary-N_kTjxTfO0QWtjva",
-      "ok": false,
-      "score": 5.5,
-      "what": "A character in underwear climbs onto a large truck. He then stands on the cargo and walks across it.",
-      "special": null,
-      "payoff": "The character walks across the truck's cargo like a tightrope, standing on the wooden planks.",
-      "why_not": "nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798789629
-    },
-    {
-      "id": "AgreeableLovelyOkapiNotLikeThis-6wA68k91I8HHr6pV",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player shoots at a parked electric car. The car explodes and the player is killed.",
-      "special": -13.2,
-      "payoff": "The player is killed after shooting the car.",
-      "why_not": "viewers have seen this a hundred times (-13.2)",
-      "title": "",
-      "at_time": 1798789865
-    },
-    {
       "id": "LittlePluckyDinosaurFrankerZ-yhXbQLtSnQZWOKI4",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3211,94 @@
       "why_not": "",
       "title": "The streamer yells it's New Year's 2027, then reveals the screen shows 2027",
       "at_time": 1798877379
+    },
+    {
+      "id": "ToughSquareCoffeeOpieOP-Vs0GJJP61WbnIA4-",
+      "ok": false,
+      "score": 0.0,
+      "what": "A streamer is in the GTA 6 main menu, talking to her audience while showing the game's options. She expresses gratitude to her viewers for watching.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798879463
+    },
+    {
+      "id": "InspiringImpartialOwlAMPTropPunch-m3ZLu1YdigPWY2N1",
+      "ok": false,
+      "score": 1.5,
+      "what": "A man and a woman are in a shop. The man buys boots and tries to leave, but the woman blocks his path. He shouts 'Get out of my way!' and she pushes him.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798879695
+    },
+    {
+      "id": "RudeColdPancakeThisIsSparta-hM98LPfbD3JmuN4u",
+      "ok": false,
+      "score": 2.5,
+      "what": "A woman with a gun confronts a man in an office, then chases him down a hallway and up a staircase. She continues to pursue him, yelling and firing her weapon.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798879987
+    },
+    {
+      "id": "CuteAmazingHippoPJSalt-9uo0vlehKkdoL7p1",
+      "ok": false,
+      "score": 1.5,
+      "what": "A stranger talks to the player about being left with nothing, then reveals he has lots of money. The player asks him to get in the car, and he walks away.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798880251
+    },
+    {
+      "id": "CoyFineCiderRalpherZ-CtL8W5H3TNxs9fg-",
+      "ok": false,
+      "score": 5.5,
+      "what": "The player is in a car, and after a failed robbery, they are shown a message saying their 'stashed bags were lost'. They then check their inventory and see they have a 'Double Action Revolver' with stats.",
+      "special": null,
+      "payoff": "The player gets a 'Double Action Revolver' after a failed robbery, which is shown in the inventory.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798880684
+    },
+    {
+      "id": "FreezingSilkyMangoPeoplesChamp-zlSFkj6epUKR-rQ8",
+      "ok": false,
+      "score": 0.0,
+      "what": "A player character approaches a parked car at night and gets into the driver's seat. The character then drives away, leaving the car behind.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798880942
+    },
+    {
+      "id": "CrackySpikyTrayYee-Mv1cA0FCwa501_-r",
+      "ok": false,
+      "score": 0.0,
+      "what": "A woman with heavy makeup and a pink tiger-print top looks at the camera and moves her head slightly.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798881174
+    },
+    {
+      "id": "FaintPatientGullMingLee-Hxq30SD4JBf7K7YF",
+      "ok": false,
+      "score": 8.5,
+      "what": "A man in a suit walks toward a white car. He gets hit by a truck and dies.",
+      "special": -12.5,
+      "payoff": "wasted",
+      "why_not": "viewers have seen this a hundred times (-12.5)",
+      "title": "",
+      "at_time": 1798881586
     }
   ]
 }
