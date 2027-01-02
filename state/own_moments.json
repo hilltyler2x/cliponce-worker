@@ -2606,15 +2606,15 @@
     },
     {
       "vod": "2935179423",
-      "at": 9824,
-      "start": 9802,
-      "score": 0.6,
+      "at": 28110,
+      "start": 28088,
+      "score": 7.8,
       "viewer": "",
-      "what": "The streamer walks toward a man in a tank top. The man walks toward him, then stops and stands still as the streamer approaches.",
-      "payoff": "none",
+      "what": "The streamer is in a dark, gritty room with a character holding a gun. He talks about the character being dead for years. The character suddenly wakes up, and the streamer reacts with panic, shouting ",
+      "payoff": "The character suddenly wakes up and lunges forward, forcing the streamer to shout 'Shoot him!' repeatedly in panic.",
       "second_look": false,
-      "why_not": "",
-      "at_time": 1798879251
+      "why_not": "not really there, story scene, not interesting",
+      "at_time": 1798892551
     },
     {
       "vod": "2935179423",
@@ -2626,91 +2626,79 @@
       "payoff": "none",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798879473
+      "at_time": 1798892790
     },
     {
       "vod": "2935179423",
-      "at": 19014,
-      "start": 18992,
-      "score": 2.0,
+      "at": 7764,
+      "start": 7742,
+      "score": 0.6,
       "viewer": "",
-      "what": "The streamer's character climbs over a fence and sneaks down an alley. He approaches a police car and begins interacting with it.",
+      "what": "The streamer is sitting calmly in his room while playing a game. He is interacting with a female NPC at a bar, and then another male NPC appears and says something in Italian.",
       "payoff": "none",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798879689
+      "at_time": 1798893009
     },
     {
       "vod": "2935179423",
-      "at": 10393,
-      "start": 10371,
-      "score": 6.6,
+      "at": 7386,
+      "start": 7364,
+      "score": 0.6,
       "viewer": "",
-      "what": "The streamer drives an airboat across water, unaware a player character is nearby. He crashes into the character, killing him.",
-      "payoff": "He crashes into a player character and kills him, then calmly says 'You killed him' and 'It's all good.'",
-      "second_look": false,
-      "why_not": "",
-      "at_time": 1798879915
-    },
-    {
-      "vod": "2935179423",
-      "at": 13040,
-      "start": 13018,
-      "score": 2.0,
-      "viewer": "",
-      "what": "He flies a plane low over water and lands it on a boat. He then says 'See that? Just went right in!' as he looks down at the boat.",
+      "what": "The streamer is in a bar with NPCs, listening to their conversation. He reacts with increasing frustration as they talk about 'Lucia crashing at the house' and 'cohabitation'.",
       "payoff": "none",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798880134
+      "at_time": 1798893256
     },
     {
       "vod": "2935179423",
-      "at": 11289,
-      "start": 11267,
-      "score": 9.8,
+      "at": 2041,
+      "start": 2019,
+      "score": 0.6,
       "viewer": "",
-      "what": "The streamer walks into a bathroom and enters a shower. He stands there naked, scrubbing his back while laughing.",
-      "payoff": "The streamer is naked in the shower, scrubbing his back while laughing.",
+      "what": "He drives a boat across a river. He stops to look at an alligator, then continues driving.",
+      "payoff": "none",
+      "second_look": false,
+      "why_not": "",
+      "at_time": 1798893481
+    },
+    {
+      "vod": "2935179423",
+      "at": 30350,
+      "start": 30328,
+      "score": 7.8,
+      "viewer": "",
+      "what": "He drives his car on a highway at dusk. He takes an exit ramp and crashes into a concrete barrier, flipping the car over.",
+      "payoff": "He crashes his car into a barrier after taking an exit ramp.",
       "second_look": true,
       "why_not": "",
-      "at_time": 1798880601
+      "at_time": 1798893941
     },
     {
       "vod": "2935179423",
-      "at": 11099,
-      "start": 11077,
-      "score": 1.4,
+      "at": 20705,
+      "start": 20683,
+      "score": 7.8,
       "viewer": "",
-      "what": "The streamer is sitting in his room, watching his character in a game. His character sits down on a couch next to a woman and begins talking to her about banks and late fees. The streamer remains calm",
-      "payoff": "none",
+      "what": "The streamer encounters a mysterious, scary creature in a dark, rural area. The creature, which he initially thinks is Bigfoot, turns out to be a 'skunk a sane genus, different species' named Mr. Mang",
+      "payoff": "The creature reveals itself as 'Mr. Mangrove' and tells the streamer to 'educate yourself on your own time' after he mis",
       "second_look": false,
-      "why_not": "",
-      "at_time": 1798880849
+      "why_not": "too dark to follow",
+      "at_time": 1798894201
     },
     {
       "vod": "2935179423",
-      "at": 11350,
-      "start": 11328,
-      "score": 2.0,
+      "at": 8372,
+      "start": 8350,
+      "score": 0.6,
       "viewer": "",
-      "what": "The streamer walks into a dark room, opens a wardrobe, and removes his shirt. He then walks to a bed and begins to search under it, eventually pulling out a safe and opening it to reveal stacks of cas",
+      "what": "Two men are talking in a bar. One man asks if he can pet a woman, then repeatedly calls her 'Katarina' while the woman looks at him.",
       "payoff": "none",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798881083
-    },
-    {
-      "vod": "2935179423",
-      "at": 8228,
-      "start": 8206,
-      "score": 2.0,
-      "viewer": "",
-      "what": "The streamer is talking to two NPCs in a game. One NPC says something about 'minimum height requirements' and then makes a joke about family relationships. The streamer reacts with a neutral expressio",
-      "payoff": "none",
-      "second_look": false,
-      "why_not": "",
-      "at_time": 1798881304
+      "at_time": 1798894443
     },
     {
       "vod": "2935179423",
@@ -2722,7 +2710,19 @@
       "payoff": "The woman confronts the man, saying 'There you are! What the fuck?'",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798881527
+      "at_time": 1798894668
+    },
+    {
+      "vod": "2935179423",
+      "at": 11290,
+      "start": 11268,
+      "score": 2.0,
+      "viewer": "",
+      "what": "The streamer walks into a room where a woman is standing. He enters a bathroom and starts showering.",
+      "payoff": "none",
+      "second_look": false,
+      "why_not": "",
+      "at_time": 1798894883
     },
     {
       "vod": "2935179423",
@@ -2734,7 +2734,7 @@
       "payoff": "The streamer's character is knocked unconscious and wakes up to find his partner lying next to him, then gets up and wal",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798881746
+      "at_time": 1798895104
     },
     {
       "vod": "2935179423",
@@ -2746,7 +2746,7 @@
       "payoff": "none",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798881972
+      "at_time": 1798895335
     },
     {
       "vod": "2935179423",
@@ -2758,7 +2758,7 @@
       "payoff": "none",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798882197
+      "at_time": 1798895563
     },
     {
       "vod": "2935179423",
@@ -2770,7 +2770,7 @@
       "payoff": "none",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798882411
+      "at_time": 1798895781
     },
     {
       "vod": "2935179423",
@@ -2782,7 +2782,7 @@
       "payoff": "none",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798882637
+      "at_time": 1798896007
     },
     {
       "vod": "2935179423",
@@ -2794,7 +2794,7 @@
       "payoff": "none",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798882870
+      "at_time": 1798896242
     },
     {
       "vod": "2935179423",
@@ -2806,7 +2806,7 @@
       "payoff": "none",
       "second_look": false,
       "why_not": "",
-      "at_time": 1798883096
+      "at_time": 1798896473
     }
   ]
 }

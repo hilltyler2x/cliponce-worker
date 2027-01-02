@@ -1,38 +1,5 @@
 [
   {
-    "id": "2026-12-09_tw_hillty1er_v2952089658_2120_3e0e2f",
-    "video_id": "2952089658",
-    "source": "https://www.twitch.tv/videos/2952089658",
-    "creator": "hillty1er",
-    "handle": "hillty1er",
-    "start": 2114.0,
-    "end": 2152.0,
-    "kind": "Funny moment",
-    "score": 0,
-    "why": "Past stream: big reaction (5.32x louder than usual)",
-    "caption": "GTA 6 completely broke here 😂\nGTA 6 does something it definitely should not do\n🎥 Hillty1er (twitch.tv/hillty1er)\n#Gaming #Twitch #Gaming",
-    "title": "GTA 6 completely broke here",
-    "desc": "GTA 6 does something it definitely should not do",
-    "headline_by": "local",
-    "namehook": true,
-    "created": "2026-12-09",
-    "made_at": 1796778978,
-    "fresh": false,
-    "hook": "STUCK FOREVER?",
-    "posted": {
-      "tiktok": "pending",
-      "youtube": "submitted (unconfirmed)"
-    },
-    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
-    "game": "",
-    "past": true,
-    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_2120_3e0e2f_cover.jpg",
-    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_hillty1er_v2952089658_2120_3e0e2f.mp4",
-    "sha1": "b904485a35e2b9e4a6ee27fdaec8bf9a5d919199",
-    "own_checked": true,
-    "held": true
-  },
-  {
     "id": "2026-12-09_tw_hillty1er_v2952089658_6926_3e0e2f",
     "video_id": "2952089658",
     "source": "https://www.twitch.tv/videos/2952089658",
@@ -10167,5 +10134,39 @@
     "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2026-12-09/2026-12-09_tw_caseoh__v2952581724_6881_630ea7.mp4",
     "held": true,
     "remake": false
+  },
+  {
+    "id": "2027-01-02_tw_hillty1er_o2935179423_30342_3e0e2f",
+    "video_id": "2935179423",
+    "source": "https://www.twitch.tv/videos/2935179423",
+    "creator": "hillty1er",
+    "handle": "hillty1er",
+    "start": 30342.0,
+    "end": 30354.0,
+    "kind": "Stream moment",
+    "score": 7.8,
+    "why": "He crashes his car into a barrier after taking an exit ramp. (judge 7.8/10)",
+    "reason": {
+      "type": "judge",
+      "kind": "Stream moment",
+      "proof": "He drives his car on a highway at dusk. He takes an exit ramp and crashes into a concrete barrier, flipping the car over.",
+      "score": 7.8
+    },
+    "picked_by": "judge",
+    "caption": "I took an exit ramp and flipped my car over the barrier\nI took an exit ramp and flipped my car over the barrier\n🎥 twitch.tv/hillty1er\n#Twitch #Gaming #Streamer",
+    "title": "I took an exit ramp and flipped my car over the barrier",
+    "desc": "I took an exit ramp and flipped my car over the barrier",
+    "headline_by": "judge",
+    "namehook": true,
+    "created": "2027-01-02",
+    "made_at": 1798896670,
+    "fresh": false,
+    "hook": "I TOOK AN EXIT RAMP AND FLIPPED MY CAR",
+    "posted": {},
+    "brand": "3e0e2f87-44e7-4793-8b84-90ee9b0d4698",
+    "game": "",
+    "past": true,
+    "thumb": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-02/2027-01-02_tw_hillty1er_o2935179423_30342_3e0e2f_cover.jpg",
+    "url": "https://github.com/hilltyler2x/cliponce-worker/releases/download/clips-2027-01-02/2027-01-02_tw_hillty1er_o2935179423_30342_3e0e2f.mp4"
   }
 ]
