@@ -1,94 +1,6 @@
 {
   "moments": [
     {
-      "id": "ConfidentBashfulJamDendiFace-Bmwty9eehiF0L0CG",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player drives an orange convertible and stops to talk to a pedestrian. The player then drives away, and the streamer says they were going for 'her exclusively'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798778954
-    },
-    {
-      "id": "PoorRelatedToadDatSheffy-iASHohIdHdO4IJjv",
-      "ok": false,
-      "score": 2.5,
-      "what": "A character is being attacked by a large, pink, phallic object. The attacker is a man with tattoos and grey hair. The victim pleads for help and says 'Finish me off, daddy.'",
-      "special": null,
-      "payoff": "A man is attacked by a giant, pink, phallic object that is clearly not a normal weapon.",
-      "why_not": "nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798779172
-    },
-    {
-      "id": "AbstruseShinySwordNinjaGrumpy-WjWsL2TUpJkc6IBy",
-      "ok": false,
-      "score": 2.5,
-      "what": "You examine a framed note that says 'From my collection. She reminded me of someone.' The note is cut off, and the streamer's voice says 'It's got a but they drew the but'.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798779346
-    },
-    {
-      "id": "BumblingAliveFlyBlargNaut-QqSiRfciVSvGg1v-",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is in a white room, looking down and rubbing his hands together. He then looks up and around the room with a serious expression.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798780205
-    },
-    {
-      "id": "CaringUnsightlyCheesecakeBleedPurple-dspqn3Kt9VKTTF_l",
-      "ok": false,
-      "score": 1.5,
-      "what": "A man in a white outfit stands in a white room, looking around and muttering questions like 'What if it's a Keck weight?' and 'What if it's an L-O-L?' He seems confused and contemplative.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798780369
-    },
-    {
-      "id": "SourConfidentDugongNononoCat-8yLB6jwfhEG2ZIYl",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is assembling a white metal bed frame. He struggles to connect the legs and adjust the mattress.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798780499
-    },
-    {
-      "id": "OddTriumphantTrayTheTarFu-4Oj9C3IaY10gE1k7",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player is flying a helicopter over an airport runway. They fly too close to a tall structure, triggering a police chase and eventually crashing into it.",
-      "special": -8.5,
-      "payoff": "The player crashes into a tall structure and dies, shown by the 'wasted' screen.",
-      "why_not": "viewers have seen this a hundred times (-8.5)",
-      "title": "",
-      "at_time": 1798780665
-    },
-    {
-      "id": "TenuousOriginalMartenBCWarrior--ngct6zyS9QTcZ6Q",
-      "ok": false,
-      "score": 8.5,
-      "what": "Lacy is reacting to something in chat with exaggerated facial expressions. He then dramatically flops backward onto his bed, kicking his legs up in the air while laughing.",
-      "special": null,
-      "payoff": "Lacy flops backward onto his bed and kicks his legs up in the air while laughing.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798780836
-    },
-    {
       "id": "RelievedAnnoyingBottleM4xHeh-sLWtAyRiHnm3hjtB",
       "ok": false,
       "score": 8.5,
@@ -3299,6 +3211,94 @@
       "why_not": "",
       "title": "CaseOh screams as his score breaks his personal best",
       "at_time": 1798874266
+    },
+    {
+      "id": "LazyAverageWaterOSsloth-LgkpCAM_713p3TUW",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player drives a car on a highway. The car crashes into a barrier and flips over, then the player drives away.",
+      "special": -17.4,
+      "payoff": "The car flips over and crashes into the barrier.",
+      "why_not": "viewers have seen this a hundred times (-17.4)",
+      "title": "",
+      "at_time": 1798874376
+    },
+    {
+      "id": "StylishYummyOxUWot-416zRy2GMV9ck-7B",
+      "ok": false,
+      "score": 8.5,
+      "what": "A woman runs away from a man in a field. The man runs after her, then suddenly flips into the air and lands on his back.",
+      "special": null,
+      "payoff": "The man flips into the air and lands on his back.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798874987
+    },
+    {
+      "id": "TawdryToughFoxPartyTime-f65-yeZYS_lw0_4I",
+      "ok": false,
+      "score": 5.5,
+      "what": "A woman in a bikini walks into a gym and talks to a man lifting weights. The man, after being insulted, lifts a barbell and drops it, then says 'This fucking guy's mommy.'",
+      "special": null,
+      "payoff": "The man drops the barbell after being insulted and says 'This fucking guy's mommy.'",
+      "why_not": "nudity or sexual, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798875342
+    },
+    {
+      "id": "HumbleGentleClipsdadDancingBanana-WYx5BUBwEftAcToY",
+      "ok": false,
+      "score": 8.5,
+      "what": "The player flies a drone over a lake and crashes it into the water. The player then gets out of a van and walks away.",
+      "special": -15.2,
+      "payoff": "The drone crashes into the water and the player gets a 'PAR TIME BEATEN' reward.",
+      "why_not": "viewers have seen this a hundred times (-15.2)",
+      "title": "",
+      "at_time": 1798875919
+    },
+    {
+      "id": "CrowdedQuaintCrowRalpherZ-Bvwtf-VDrg6g3CG3",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player drives a purple supercar down a rural road. They enter the game's Photo Studio menu and then return to the main menu to view the game's main character art.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798876256
+    },
+    {
+      "id": "DepressedCooperativePeppermintBloodTrail-PX-6PRYO4AqaW46Q",
+      "ok": false,
+      "score": 1.0,
+      "what": "A woman sits in a decorated room, reacting to a stream chat. She smiles, then looks thoughtful, and finally laughs while covering her mouth.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798876553
+    },
+    {
+      "id": "SpookyFunnyPieDAESuppy-LSyAkag_NOV52Ygb",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman wakes a shirtless man in bed. She then leaves the room, saying she's going to work on 'highway cleanup'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798876845
+    },
+    {
+      "id": "BillowingDarkManateeNotLikeThis-UMbBPD3tme6uwiVt",
+      "ok": false,
+      "score": 0.0,
+      "what": "The player is driving a car with a roof rack through a neighborhood. They drive past a house where a car is parked.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798877128
     }
   ]
 }
