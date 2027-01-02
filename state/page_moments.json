@@ -1,105 +1,6 @@
 {
   "moments": [
     {
-      "id": "LittlePluckyDinosaurFrankerZ-yhXbQLtSnQZWOKI4",
-      "ok": false,
-      "score": 1.5,
-      "what": "The player walks toward a house while a streamer reacts with shock. The streamer says the player thought someone would steal their money but they were wrong.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798789978
-    },
-    {
-      "id": "SmoothGracefulHedgehogCoolCat-bNLd0jGcUFzBXv9j",
-      "ok": false,
-      "score": 5.0,
-      "what": "The player drives a car and crashes into a street pole, then gets out and walks away. The player returns to the scene and finds two women arguing over the wreckage.",
-      "special": null,
-      "payoff": "The player crashes into a street pole, then gets out and walks away.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798790131
-    },
-    {
-      "id": "BovineSecretiveWoodpeckerResidentSleeper-wONu-9xccsvozPyX",
-      "ok": true,
-      "score": 8.5,
-      "what": "A person is lying in a white room. They get up, open a door, and reveal a bright light and a TV showing '2027 Kia Happy New Year'.",
-      "special": null,
-      "payoff": "The person bursts through the door into bright light, arms raised, smiling widely.",
-      "why_not": "",
-      "title": "He bursts out into bright light, arms raised, smiling",
-      "at_time": 1798791404
-    },
-    {
-      "id": "CallousRoundBottleHotPokket-gCLV7J16gxD8uZzG",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is lying in bed, eyes covered with a white bandage, seemingly asleep or resting. He remains completely still throughout the frames.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798791682
-    },
-    {
-      "id": "KawaiiLazyStrawberryKippa-jHz30GZ205ewxjGK",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is in a white room, holding a long pole and talking to the camera. He says he must sacrifice the camera to open a door, then claims he's not dumb.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798791863
-    },
-    {
-      "id": "PleasantRespectfulTardigradeSMOrc-JWgEACbNKi0u1w7I",
-      "ok": false,
-      "score": 2.5,
-      "what": "The streamer is lying under a bed, covered in a white sheet. A chat message appears saying 'Who wants to fuck my ass?'",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798792015
-    },
-    {
-      "id": "SingleVibrantBorkKeepo-6JT_nO4rgUm2gzAJ",
-      "ok": false,
-      "score": 1.5,
-      "what": "The streamer is sleeping in a white room. He is suddenly woken up by a loud noise.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798792185
-    },
-    {
-      "id": "BillowingInquisitiveFriesOhMyDog-2LekKd7x-lbiPX8t",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer is making a bed in a white room. He then suddenly grabs his chest and starts laughing hysterically.",
-      "special": null,
-      "payoff": "The streamer bursts into a laughing fit after making the bed.",
-      "why_not": "",
-      "title": "He finishes making the bed and bursts into laughter",
-      "at_time": 1798792559
-    },
-    {
-      "id": "ArborealWrongLasagnaUWot-DcFgirbfbIQ7cPFH",
-      "ok": false,
-      "score": 1.5,
-      "what": "Lacy announces his New Year's resolution to get fit, mentioning gym, lifting, healthy eating, and a six-pack by 2027. He gestures with his hands while speaking.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798792852
-    },
-    {
       "id": "TrappedAmusedGullShadyLulu-RSJ8ebr1Sp_ku4y3",
       "ok": false,
       "score": 2.5,
@@ -3299,6 +3200,105 @@
       "why_not": "viewers have seen this a hundred times (-12.5)",
       "title": "",
       "at_time": 1798881586
+    },
+    {
+      "id": "ElegantSpikyGiraffeJonCarnage-llCBle65SmWSXAKb",
+      "ok": true,
+      "score": 8.5,
+      "what": "A streamer reads a letter from a viewer named Edna, who mentions her grandson William and a peanut allergy. The streamer reacts with shock and disgust as they realize Edna is sending foot pictures to her grandson.",
+      "special": 2.3,
+      "payoff": "The streamer's horrified reaction to realizing Edna is tricking her grandson into sending foot pictures.",
+      "why_not": "",
+      "title": "A grandma tricks her grandson into sending foot pictures",
+      "at_time": 1798887382
+    },
+    {
+      "id": "SleepyHandsomeYakinikuDAESuppy-r21ozkFRdE_GCwRu",
+      "ok": false,
+      "score": 1.0,
+      "what": "A player character walks up to a woman in a tropical enclosure. She says something in Spanish, and he responds with 'Que cute'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798887879
+    },
+    {
+      "id": "VivaciousJazzyLaptopItsBoshyTime-8zvPjCy5SLKdV6F3",
+      "ok": false,
+      "score": 1.5,
+      "what": "A woman holds a small dog while sitting in a chair. She laughs and smiles as she interacts with the dog.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798888177
+    },
+    {
+      "id": "CheerfulArborealGiraffeImGlitch-tVF9YC-b15iJRm_C",
+      "ok": false,
+      "score": 8.5,
+      "what": "A player drives a yellow car down a dark road. The car veers off the road and crashes into a body of water.",
+      "special": null,
+      "payoff": "The car crashes into the water, submerging the vehicle.",
+      "why_not": "too dark to follow",
+      "title": "",
+      "at_time": 1798888501
+    },
+    {
+      "id": "CourageousAgitatedDootTakeNRG-v0vSkV1ZbUpW8_bq",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character is in a room with a woman who is then shown walking away. The character follows her to a door, and after she opens it, a woman in a white suit appears and speaks to them.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798888886
+    },
+    {
+      "id": "RichPoliteKangarooSoonerLater-ssmnvrz-EvMmZLjr",
+      "ok": false,
+      "score": 2.0,
+      "what": "A man in a suit talks to another man about a kid watching a video game stream. The man in the hat says he'll be gone for an hour. The kid asks for a snack, and the man in the suit says no.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798889175
+    },
+    {
+      "id": "SaltyPhilanthropicCougarTwitchRaid-GZbzOlB4YAbo_gBP",
+      "ok": false,
+      "score": 1.5,
+      "what": "A player drives a purple supercar on a highway, passing cars and navigating turns. The car drifts around orange traffic cones on the road.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798889541
+    },
+    {
+      "id": "OilyEnticingZucchini4Head-oM9rb6LBSbDrxHOg",
+      "ok": false,
+      "score": 1.5,
+      "what": "A streamer is talking about his second playthrough of GTA 6, jokingly predicting that a 'Spanish white boy' character will be the 'most fatherless child of all time'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798889878
+    },
+    {
+      "id": "BumblingRoundPastaBlargNaut-JBO7qN0KOhHuiNLG",
+      "ok": false,
+      "score": 1.0,
+      "what": "The player drives a purple supercar down a city street. They approach an intersection and a black van suddenly appears, forcing them to swerve.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798890186
     }
   ]
 }
