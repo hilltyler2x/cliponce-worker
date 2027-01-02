@@ -1,138 +1,6 @@
 {
   "moments": [
     {
-      "id": "BenevolentPatientCheesePanicVis-GGL3e4R9IGMHWGmA",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character runs down a street. The player character runs after them.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798733647
-    },
-    {
-      "id": "HealthyArborealSalamanderBrainSlug-7TXIxPzkrTcCSYfE",
-      "ok": false,
-      "score": 2.5,
-      "what": "The player reads a text message from a character named Yvonne. The player then looks out a doorway to see a man in the nude walking away. The player reacts with confusion and anger to the message's content.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798733818
-    },
-    {
-      "id": "RepleteJollyGoshawkPJSugar-yGQkzDzt5NqTvOyD",
-      "ok": false,
-      "score": 6.0,
-      "what": "A player rides a scooter down a busy street. They crash into a parked SUV and fall off the scooter.",
-      "special": null,
-      "payoff": "The player crashes into a parked SUV and falls off the scooter.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798733956
-    },
-    {
-      "id": "AuspiciousBlatantBeaverVoteYea-T1NZnpJ2UtGplU4I",
-      "ok": false,
-      "score": 7.0,
-      "what": "A character is thrown into a car, then the car is driven away while another character is left on the ground. The driver is chased by police.",
-      "special": -5.7,
-      "payoff": "The car is driven away with a passenger inside, leaving the other person on the ground.",
-      "why_not": "viewers have seen this a hundred times (-5.7)",
-      "title": "",
-      "at_time": 1798734301
-    },
-    {
-      "id": "SavoryPoorPandaPanicBasket-qw74NVZqpl00AGr0",
-      "ok": false,
-      "score": 8.5,
-      "what": "A rider attempts a jump on a dirt bike. The bike launches into the air and the rider is thrown clear, disappearing from view.",
-      "special": null,
-      "payoff": "The rider is launched into the sky and vanishes from the screen.",
-      "why_not": "not really visible, needs explaining, not interesting, nudity or sexual",
-      "title": "",
-      "at_time": 1798734545
-    },
-    {
-      "id": "AmazingCoyEggFUNgineer-qLk5vn9VIqs_AB5U",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character looks at photos on his phone, then suspects his phone was hacked. He walks to the fridge, opens it, and looks inside.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798734693
-    },
-    {
-      "id": "CleanGracefulBarracudaDendiFace-I419h4dtLu-mBAnf",
-      "ok": false,
-      "score": 0.0,
-      "what": "A character walks toward a parked motorcycle. He gets on it and rides away.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798734856
-    },
-    {
-      "id": "CrunchyMoldyStorkCorgiDerp-UkPsWO6M8XmPajmg",
-      "ok": false,
-      "score": 8.5,
-      "what": "A diver swims underwater near a boat and a school of fish. They are startled by a large shark that swims close to them.",
-      "special": null,
-      "payoff": "A large shark swims directly toward the diver, creating a scary moment.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798735190
-    },
-    {
-      "id": "FragileKitschyMouseM4xHeh-PGC4V2gWwrVdxjsF",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player rides a scooter at night, trying to hit a guard with a long pole. The guard is startled and reacts.",
-      "special": null,
-      "payoff": "The guard is hit by the scooter and falls over, then gets up and runs away.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798735361
-    },
-    {
-      "id": "TrustworthyFantasticTortoiseLitty-8xHvQWfTmKaT7cbC",
-      "ok": false,
-      "score": 8.5,
-      "what": "A character walks up to a green screen setup and shoots a man lying on it. The man is then stabbed with a weight plate, causing blood to spray. The character then walks away.",
-      "special": null,
-      "payoff": "A man is stabbed with a weight plate, spraying blood on a green screen.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798735563
-    },
-    {
-      "id": "CrazyAggressivePorpoiseOSfrog-ui2YPgomP7vZeS93",
-      "ok": false,
-      "score": 8.0,
-      "what": "A woman is attacked by a man on a beach. The player character is then killed and the screen turns red with 'wasted'.",
-      "special": null,
-      "payoff": "The player character is killed and the screen turns red with 'wasted'.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798735754
-    },
-    {
-      "id": "SuaveAmazingTigerCoolCat-Dh9fwhjtPyWpUP1p",
-      "ok": false,
-      "score": 1.5,
-      "what": "A player is in a character's bedroom, browsing saved outfits. They change clothes, including a pink tank top and shorts, and then a black jacket and jeans. A streamer in a chat window suggests putting the character in the shower to get a free pink car, but the player ignores this and continues dressing.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
-      "title": "",
-      "at_time": 1798735916
-    },
-    {
       "id": "HandsomeIgnorantCoyoteEagleEye-XNz35qJLlmkWJcBZ",
       "ok": false,
       "score": 6.0,
@@ -3147,6 +3015,17 @@
       "at_time": 1798850579
     },
     {
+      "id": "DependableSavoryWalletYouDontSay-HqRfRiwVnxWWgfc1",
+      "ok": false,
+      "score": 5.0,
+      "what": "The streamer answers a trivia question about the Gulf Stream's origin, selecting 'Gulf of Mexico'. He then moves on to a new game round, choosing 'Animal Sciences' as his category and jokingly warning against fighting over the question.",
+      "special": null,
+      "payoff": "The streamer correctly answers the trivia question and wins 150 points.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798850735
+    },
+    {
       "id": "CrypticFunnyToadAsianGlow-6IJF44XJJGVeUgm6",
       "ok": false,
       "score": 8.5,
@@ -3169,6 +3048,17 @@
       "at_time": 1798850888
     },
     {
+      "id": "RoundSuccessfulFloofGivePLZ-AX7T9vj9EyGnrAbn",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is asked to wish his friend Lucian a happy 21st birthday. The streamer reacts with surprise and amusement when told Lucian's name was inspired by a League of Legends character.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798851010
+    },
+    {
       "id": "FurryCheerfulMetalShazBotstix-qmon23nVA_W31OZf",
       "ok": false,
       "score": 1.5,
@@ -3178,6 +3068,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798851161
+    },
+    {
+      "id": "OriginalAgreeableCaribouBuddhaBar-4EftaGYutqi1XWeG",
+      "ok": false,
+      "score": 1.5,
+      "what": "CaseOh is talking to the camera while wearing a white hoodie. He leans forward and moves his head around, then says 'You get up' and 'you walk outside'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798851256
     },
     {
       "id": "SuaveAgreeableTaroSSSsss-a7IIBmyVWecMHJFl",
@@ -3191,6 +3092,17 @@
       "at_time": 1798851460
     },
     {
+      "id": "ScrumptiousNurturingDragonKappaRoss-8vkHFo7aX-ZXdfHk",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a dark room with text on screen saying 'Everything I need to know about the investigation is here'. He looks around and then says 'Bet that. Yeah.'",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798851519
+    },
+    {
       "id": "SpineyPeacefulDogeChefFrank-VhKE_scRbY4G35nF",
       "ok": true,
       "score": 8.5,
@@ -3200,6 +3112,28 @@
       "why_not": "",
       "title": "He thought Magnus would play this, but he got stream sniped",
       "at_time": 1798851626
+    },
+    {
+      "id": "AmazonianFuriousOilPartyTime-IEtAszCH4pfpDq5k",
+      "ok": false,
+      "score": 8.5,
+      "what": "CaseOh submits a manuscript in a game and wins an award. He then gets a level-up screen showing he unlocked the ability to climb ladders.",
+      "special": null,
+      "payoff": "Level five reached! Ability unlocked: CLIMBING LADDERS",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798852365
+    },
+    {
+      "id": "RichBlushingBorkTriHard-ofJjjiTmWN2O0dL-",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer enters a room and pauses the game. He reacts with shock and says 'Oh my god.'",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798852677
     },
     {
       "id": "SavoryYawningFerretPicoMause-YdHbiZQZ3lFTxflT",
@@ -3213,6 +3147,17 @@
       "at_time": 1798852804
     },
     {
+      "id": "ComfortableAmazonianHornetSoBayed-qduFhAPZXYKhN49e",
+      "ok": false,
+      "score": 1.5,
+      "what": "CaseOh holds up a yellow shaker bottle and smiles at the camera. He says 'Four.'",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798852967
+    },
+    {
       "id": "BlightedCreativeShrimpRitzMitz-L1fQr87pTtmX6mbP",
       "ok": false,
       "score": 1.5,
@@ -3222,6 +3167,17 @@
       "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798853215
+    },
+    {
+      "id": "EnthusiasticSassyPoultryDansGame-UEXfo8yhWr1X1JoG",
+      "ok": false,
+      "score": 5.5,
+      "what": "CaseOhh starts a game of 'Make That Sound!' where players guess songs by listening to a short audio clip. He then proceeds to perform a loud, exaggerated vocalization while holding a microphone.",
+      "special": null,
+      "payoff": "CaseOhh performs a loud, exaggerated vocalization while holding a microphone.",
+      "why_not": "too weak",
+      "title": "",
+      "at_time": 1798853282
     },
     {
       "id": "SneakyAnimatedCockroachMoreCowbell-do745FJvjIuSD6iV",
@@ -3235,6 +3191,17 @@
       "at_time": 1798853489
     },
     {
+      "id": "PluckySuperRutabagaOSfrog-VWC6T1_TQLVYwmgu",
+      "ok": false,
+      "score": 1.5,
+      "what": "Players take turns performing in a Roblox game called 'Make That Sound!' where they mimic sounds to score points. The streamer CaseOhh is one of the players, and the game involves characters standing at a microphone and performing actions.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798853605
+    },
+    {
       "id": "NurturingEndearingEndiveTBTacoRight-rOZP8ZH28moEMCa4",
       "ok": false,
       "score": 0.0,
@@ -3246,6 +3213,17 @@
       "at_time": 1798853739
     },
     {
+      "id": "DarkRudeGoldfishHumbleLife-7rb4ULLUHmozWn2c",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer drives down a street, then suddenly stops at a crosswalk. He looks at the camera with a shocked expression as he realizes he's stopped.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798853884
+    },
+    {
       "id": "DeliciousHumbleApeOSfrog-pgjN_Lm51ZnHyawF",
       "ok": false,
       "score": 2.5,
@@ -3255,6 +3233,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798854019
+    },
+    {
+      "id": "ComfortablePopularPicklesSmoocherZ-xtLhmPWNdgPlFS7Y",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer reacts with surprise and amusement to his Spotify 'Top Songs 2026' playlist. He expresses disbelief that his own music, including 'Twilight Serenade' and 'Aquatic Ambe', appears on the list.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798854231
     },
     {
       "id": "PlacidAbstruseDoveHassanChop-Y128I2UOloJgAqck",
@@ -3299,6 +3288,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798855114
+    },
+    {
+      "id": "ShortTemperedSushiTTours-4eU5zNROk1fntfjH",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer is in a game where a character named Sam is standing in a hallway. The character says 'You scared the hell out of me!' after the streamer's character enters the room. The streamer reacts with shock and covers his face.",
+      "special": null,
+      "payoff": "The game character Sam says 'You scared the hell out of me!' after the streamer's character enters the room.",
+      "why_not": "no true title",
+      "title": "",
+      "at_time": 1798855160
     }
   ]
 }
