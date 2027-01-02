@@ -1,28 +1,6 @@
 {
   "moments": [
     {
-      "id": "IgnorantSoftMeatloafCoolStoryBob-lLZEgEv-jhlcuam2",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player walks up to a small plane and enters it. After a moment, the plane suddenly crashes into the hangar.",
-      "special": null,
-      "payoff": "The plane crashes into the hangar, causing a large explosion and debris.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798778482
-    },
-    {
-      "id": "ResilientSpikyArmadilloPermaSmug-LzlRWKPqMFQk7lhp",
-      "ok": false,
-      "score": 1.0,
-      "what": "The player is in a dark tunnel, trying to navigate using a targeting reticle. They attempt to move right but are blocked by a wall, and the streamer reacts with frustration and confusion.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798778719
-    },
-    {
       "id": "ConfidentBashfulJamDendiFace-Bmwty9eehiF0L0CG",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3277,28 @@
       "why_not": "",
       "title": "CaseOh switches to a security camera showing a car crash at night",
       "at_time": 1798871706
+    },
+    {
+      "id": "CautiousDeafSmoothieYouDontSay-3q185_foHz0XcVvb",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is talking to his chat, thanking viewers for supporting him and wishing them a good night. He announces he'll see them again on Sunday.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798873920
+    },
+    {
+      "id": "RockyAffluentPizzaPrimeMe-tCsOX2jsAT3x-82Q",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is playing a rhythm game, singing along to 'Daisy Daisy' while the score climbs. He gets excited and shouts at the screen as his score surpasses his previous best.",
+      "special": null,
+      "payoff": "The streamer's over-the-top facial reaction of screaming and yelling in excitement as his score climbs.",
+      "why_not": "",
+      "title": "CaseOh screams as his score breaks his personal best",
+      "at_time": 1798874266
     }
   ]
 }
