@@ -1,17 +1,6 @@
 {
   "moments": [
     {
-      "id": "TrappedAmusedGullShadyLulu-RSJ8ebr1Sp_ku4y3",
-      "ok": false,
-      "score": 2.5,
-      "what": "Lacy pretends to be a DoorDash driver and calls a customer to place an order. The customer refuses to take the order over the phone.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, too weak",
-      "title": "",
-      "at_time": 1798793041
-    },
-    {
       "id": "GloriousVenomousMarjoramLeeroyJenkins-1mp0GK4DWxkbQEb3",
       "ok": false,
       "score": 1.5,
@@ -3299,6 +3288,17 @@
       "why_not": "no payoff, ordinary play, too weak",
       "title": "",
       "at_time": 1798890186
+    },
+    {
+      "id": "ChillyWonderfulPlumTriHard-KDD6P3AMN6EmZJYi",
+      "ok": false,
+      "score": 1.5,
+      "what": "A character enters a tanning salon and walks around. A streamer reacts with shock and laughter while talking to her.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798893941
     }
   ]
 }
