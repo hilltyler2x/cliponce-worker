@@ -1,127 +1,6 @@
 {
   "moments": [
     {
-      "id": "PlayfulEnjoyableMarrowWTRuck-0A8dkKjUNH6rWKco",
-      "ok": false,
-      "score": 0.0,
-      "what": "A streamer is reacting to chat comments about learning Spanish. He gestures and speaks, then takes a drink from his microphone.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798731490
-    },
-    {
-      "id": "AthleticGoodGuanacoOptimizePrime-m1bJPnKmqIyD5CrH",
-      "ok": false,
-      "score": 8.5,
-      "what": "The streamer covers his face in frustration, then lets out a loud, exaggerated scream while yelling 'I HATED MAN, A FATHER ONE!'",
-      "special": null,
-      "payoff": "A huge, over-the-top screaming reaction to something he just experienced.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798731632
-    },
-    {
-      "id": "AcceptableQuaintClintTheTarFu-GVGv7sn9-HZ28m_t",
-      "ok": false,
-      "score": 7.0,
-      "what": "The streamer plays chess and makes a bad move, then his monitor breaks. He loses the game and reacts with shock and disbelief.",
-      "special": null,
-      "payoff": "The streamer's monitor breaks while he's playing chess.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798731694
-    },
-    {
-      "id": "TemperedHardBulgogiTebowing-xlWyRAKjZ4dur5EJ",
-      "ok": false,
-      "score": 1.5,
-      "what": "Two men are walking down a sidewalk. One of them is trying to mimic a cat's mouth.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798731799
-    },
-    {
-      "id": "ArborealHandsomePheasantKAPOW-quXT3kiw2HKLULUz",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player character climbs onto a rooftop and uses a large pipe to hit a pedestrian below. The pedestrian is knocked down and then killed by the impact.",
-      "special": -9.9,
-      "payoff": "The pedestrian is killed by the pipe swing, and the screen flashes 'wasted'.",
-      "why_not": "viewers have seen this a hundred times (-9.9)",
-      "title": "",
-      "at_time": 1798732378
-    },
-    {
-      "id": "2026-12-31_pc_Robbin-Rams_c1d37619e7",
-      "ok": false,
-      "score": 1.0,
-      "what": "A character walks through a dark, abandoned industrial area. The camera follows them as they explore under a structure, revealing a distant construction site with heavy machinery.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798732650
-    },
-    {
-      "id": "2026-12-31_pc_Ch0pper_dae04eb460",
-      "ok": false,
-      "score": 0.0,
-      "what": "A car drives on a bridge during the day, then continues at night. Text overlays hint at a hidden message in the radio signal.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798732823
-    },
-    {
-      "id": "2026-12-31_pc_Hazardous-HDTV_ef0e26ce88",
-      "ok": false,
-      "score": 2.5,
-      "what": "A player checks a phone for a Snapmatic post about a collaboration. The post reveals hidden murals in Vice City that can be photographed to win a rare '10-10 mural cheetah' car.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, needs the full video, too weak",
-      "title": "",
-      "at_time": 1798733008
-    },
-    {
-      "id": "BusyBusyBaconBCWarrior-C3U0gbaRAFuJ0gQJ",
-      "ok": false,
-      "score": 1.0,
-      "what": "A woman is in a hotel lobby, then walks down a hallway. She is talking about being vulnerable while playing the game.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, nudity or sexual, too dark to follow, too weak",
-      "title": "",
-      "at_time": 1798733163
-    },
-    {
-      "id": "SucculentAdorableGorillaFUNgineer-_bZTQtYIJBUm2bps",
-      "ok": false,
-      "score": 1.5,
-      "what": "A woman plays GTA 6 on a TV, talking to her stream viewers. She pretends to do squats while holding a controller, then says she's sore after doing them.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, only talked about, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798733337
-    },
-    {
-      "id": "ReliableSuccessfulTaroCharlietheUnicorn-4obVUA6AaTWEUmX9",
-      "ok": false,
-      "score": 8.5,
-      "what": "A man in a hotel room is holding a pillow and talking to two people. He then drops the pillow and starts dancing naked while holding a phone.",
-      "special": null,
-      "payoff": "A man dances naked in a hotel room while holding a phone.",
-      "why_not": "nudity or sexual",
-      "title": "",
-      "at_time": 1798733524
-    },
-    {
       "id": "BenevolentPatientCheesePanicVis-GGL3e4R9IGMHWGmA",
       "ok": false,
       "score": 0.0,
@@ -3268,6 +3147,17 @@
       "at_time": 1798850579
     },
     {
+      "id": "CrypticFunnyToadAsianGlow-6IJF44XJJGVeUgm6",
+      "ok": false,
+      "score": 8.5,
+      "what": "Lacy is celebrating New Year's Eve in his kitchen with party decorations. He throws a pinata, which explodes and sends confetti everywhere.",
+      "special": null,
+      "payoff": "The pinata explodes, showering the kitchen in confetti.",
+      "why_not": "nudity or sexual",
+      "title": "",
+      "at_time": 1798850742
+    },
+    {
       "id": "AgitatedRenownedYamFloof-Rg8_MO-4WaWR650P",
       "ok": false,
       "score": 1.0,
@@ -3299,6 +3189,116 @@
       "why_not": "no payoff, only talked about, needs the full video, too dark to follow, too weak",
       "title": "",
       "at_time": 1798851460
+    },
+    {
+      "id": "SpineyPeacefulDogeChefFrank-VhKE_scRbY4G35nF",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is playing a chess game and makes a move that he believes Magnus Carlsen would play. He then realizes the move was a 'stream snipe' — a tactic where the opponent wins by playing a move that was already shown in a video or stream. The streamer is shocked and reacts with disbelief.",
+      "special": null,
+      "payoff": "The streamer's shocked reaction to realizing he was 'stream sniped' and lost the game.",
+      "why_not": "",
+      "title": "He thought Magnus would play this, but he got stream sniped",
+      "at_time": 1798851626
+    },
+    {
+      "id": "SavoryYawningFerretPicoMause-YdHbiZQZ3lFTxflT",
+      "ok": true,
+      "score": 8.0,
+      "what": "The streamer plays chess and makes a critical mistake, losing the game. He then reviews the game and realizes he missed a tactical move that would have won.",
+      "special": null,
+      "payoff": "The streamer's shocked reaction as he realizes his mistake and the game-ending loss.",
+      "why_not": "",
+      "title": "He lost because he missed a simple winning move",
+      "at_time": 1798852804
+    },
+    {
+      "id": "BlightedCreativeShrimpRitzMitz-L1fQr87pTtmX6mbP",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a white room, talking about pulling his pants down to reveal a stain on his underwear. He repeatedly says he's 'so close' to showing his butt.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, nudity or sexual, too weak",
+      "title": "",
+      "at_time": 1798853215
+    },
+    {
+      "id": "SneakyAnimatedCockroachMoreCowbell-do745FJvjIuSD6iV",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is lying on the floor under a bed, completely still. The camera remains fixed on him for the entire duration.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798853489
+    },
+    {
+      "id": "NurturingEndearingEndiveTBTacoRight-rOZP8ZH28moEMCa4",
+      "ok": false,
+      "score": 0.0,
+      "what": "The streamer is sleeping in a white room with a bed. Chat messages appear in the corner.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798853739
+    },
+    {
+      "id": "DeliciousHumbleApeOSfrog-pgjN_Lm51ZnHyawF",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is sleeping in a white room, then suddenly wakes up and starts flailing wildly, grabbing at the bed and the air as if something is chasing him.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798854019
+    },
+    {
+      "id": "PlacidAbstruseDoveHassanChop-Y128I2UOloJgAqck",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is lying in a white room, pretending to be asleep. He remains still while chat messages scroll by.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798854291
+    },
+    {
+      "id": "HomelyCheerfulCaribouUncleNox-SapM7S9Rzmr3I5ED",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer is in a small white room, talking about being intimidated by someone. He then bends down and starts climbing up the wall.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798854572
+    },
+    {
+      "id": "PatientAwkwardPeppermint4Head-RwwZQZJeT5ctzHLf",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer sits on the floor, holding a water bottle, and begins to open it. He smiles and laughs while doing so.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798854832
+    },
+    {
+      "id": "SavoryAbstemiousWheelNomNom-hH40IrDgxWr0FWds",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer stands in a white room, checking a wall and then the bed, muttering about no sunlight or daylight. He seems to be inspecting the bed for something.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798855114
     }
   ]
 }
