@@ -1,160 +1,6 @@
 {
   "moments": [
     {
-      "id": "SoftDeadCaterpillarCmonBruh-o-tLs-GRtUY0mekM",
-      "ok": true,
-      "score": 8.5,
-      "what": "Kai Cenat holds up a fake S.H.I.E.L.D. agent ID card. He laughs and reacts excitedly as he shows it to the camera.",
-      "special": null,
-      "payoff": "He reveals his fake S.H.I.E.L.D. agent ID card with his name and agency number.",
-      "why_not": "",
-      "title": "Kai Cenat reveals his fake S.H.I.E.L.D. agent ID",
-      "at_time": 1798752769
-    },
-    {
-      "id": "AverageFilthyCroquetteTBTacoLeft-0bCy_pVy6K1RssnO",
-      "ok": false,
-      "score": 5.5,
-      "what": "The streamer plays chess and makes a move that results in checkmate. He reacts with surprise and then cheers after the game ends.",
-      "special": null,
-      "payoff": "The streamer's face shows surprise and then joy as the game ends with a checkmate.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798753103
-    },
-    {
-      "id": "TastyExcitedGoatSmoocherZ-NzXsfEhfRVi1qaq0",
-      "ok": true,
-      "score": 8.5,
-      "what": "The streamer makes a move in a chess game, then realizes he misclicked and accidentally moved his own king into checkmate. He reacts with shock and disbelief.",
-      "special": null,
-      "payoff": "The streamer's face shows extreme shock and disbelief after accidentally checkmating his own king.",
-      "why_not": "",
-      "title": "He accidentally checkmates his own king",
-      "at_time": 1798753677
-    },
-    {
-      "id": "GrotesqueReliableMomNerfRedBlaster-BNmE3idJMRU7WJQM",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player prepares to jump from a helicopter pad but is interrupted by a female NPC. The player then attempts to save her, but she doesn't jump. The player is killed by a helicopter.",
-      "special": -3.7,
-      "payoff": "The player is killed by a helicopter after failing to save the NPC.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798756073
-    },
-    {
-      "id": "IronicLittleBoarFrankerZ-KiZ6XxX730xPlw8G",
-      "ok": false,
-      "score": 0.0,
-      "what": "A man browses shoes in a store while a streamer in a small inset video talks and gestures with a pink cup. The man in the store stands still, arms crossed, looking at the camera.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798756236
-    },
-    {
-      "id": "PatientArtsyPicklesOSfrog-CCvjGjr_uDBIfiLH",
-      "ok": false,
-      "score": 8.5,
-      "what": "A player shoots at a car that is driving through a flooded area. The car flips over and crashes into the water, creating a large splash.",
-      "special": null,
-      "payoff": "The car flips over and crashes into the water, creating a large splash.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798756399
-    },
-    {
-      "id": "LivelyHonorableDunlinJKanStyle--9zDuUTgKF4P-oqh",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a car toward a custom shop and crashes into it, causing an explosion and debris. The player then drives away, confused and annoyed by the damage.",
-      "special": null,
-      "payoff": "The car crashes into the custom shop, causing an explosion and debris to fly everywhere.",
-      "why_not": "not really visible, needs explaining, not interesting",
-      "title": "",
-      "at_time": 1798756724
-    },
-    {
-      "id": "EnticingSlickYamKappa-kevykFu9TWTlOVD1",
-      "ok": false,
-      "score": 8.5,
-      "what": "The player drives a red sports car to a gas station. The car suddenly spawns a repairable object on top of it, which the player then repairs.",
-      "special": 1.9,
-      "payoff": "A repairable object spawns on top of the player's car at the gas station.",
-      "why_not": "no true title",
-      "title": "",
-      "at_time": 1798758459
-    },
-    {
-      "id": "DeafBreakableNostrilNotATK-D06-NtAx5eRKHXiJ",
-      "ok": false,
-      "score": 0.0,
-      "what": "Two players are on a rooftop basketball court. One player shoots a basketball toward the hoop.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798758627
-    },
-    {
-      "id": "SavoryTiredMagePanicVis-G-9cVFiNp_wium4p",
-      "ok": false,
-      "score": 5.5,
-      "what": "A player rides a scooter with a barrel on it and crashes into a parked motorcycle. The player then gets up and rides away.",
-      "special": null,
-      "payoff": "The player crashes into a parked motorcycle while riding a scooter with a barrel on it.",
-      "why_not": "too weak",
-      "title": "",
-      "at_time": 1798758795
-    },
-    {
-      "id": "AlluringIgnorantMeatloafMcaT-mWs7pURDwv9GuQTN",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is talking to chat about game lag and plans to stop streaming. The game's menu is visible, and a cartoon character is on screen.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798758937
-    },
-    {
-      "id": "ConfidentPlayfulDinosaurMVGame-rOSATEEGEB-NeSdC",
-      "ok": false,
-      "score": 8.5,
-      "what": "A stranger offers to give bad advice for a dollar. The player accepts and the stranger then gets violently attacked and killed by an unseen force.",
-      "special": -4.5,
-      "payoff": "A stranger is suddenly killed by an unseen force after offering bad advice.",
-      "why_not": "viewers have seen this a hundred times (-4.5)",
-      "title": "",
-      "at_time": 1798759265
-    },
-    {
-      "id": "AggressiveSnappyHabaneroDogFace-YBCCBsd8MBX2EvNi",
-      "ok": false,
-      "score": 0.0,
-      "what": "The streamer is asleep in bed. The camera shows a static shot of the bed and blankets.",
-      "special": null,
-      "payoff": "none",
-      "why_not": "no payoff, ordinary play, too weak",
-      "title": "",
-      "at_time": 1798760505
-    },
-    {
-      "id": "ExuberantFitBaconDancingBanana-WRJZ6xiE2sOoiYwD",
-      "ok": false,
-      "score": 8.5,
-      "what": "Lacy is live streaming and accidentally deletes his TikTok account. He panics and realizes he just deleted his most important video.",
-      "special": null,
-      "payoff": "Lacy's horrified face as he realizes he deleted his TikTok account.",
-      "why_not": "too dark to follow",
-      "title": "",
-      "at_time": 1798760829
-    },
-    {
       "id": "PeppyBlightedLapwingDeIlluminati-cq-fqKuC-26K8fnR",
       "ok": true,
       "score": 8.5,
@@ -2971,6 +2817,17 @@
       "at_time": 1798859584
     },
     {
+      "id": "LazySpineyPuddingBabyRage-RmnuPo9l5ThlGM7J",
+      "ok": false,
+      "score": 2.5,
+      "what": "The streamer enters a dark room, then walks through a series of corridors and rooms with glowing green arrows and doors. He becomes confused about which room he's in and repeatedly says 'Not that one' while navigating.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798859671
+    },
+    {
       "id": "KathishLuckyJuiceSSSsss-nmwgya3Gg5DfMpU0",
       "ok": false,
       "score": 1.5,
@@ -2991,6 +2848,17 @@
       "why_not": "viewers have seen this a hundred times (-6.7)",
       "title": "",
       "at_time": 1798859841
+    },
+    {
+      "id": "SpunkyBoldDaikonTriHard-2Ae46_6_ajCEvtdk",
+      "ok": false,
+      "score": 2.0,
+      "what": "The streamer is playing a game where a character is stuck in a blue mailbox. The streamer says 'Just stick your leg out one time' and then 'Leg out one' as the character is clearly stuck. The streamer reacts with shock and laughter as the character remains stuck.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, needs the full video, too weak",
+      "title": "",
+      "at_time": 1798859906
     },
     {
       "id": "FaintStrangeCakeMikeHogu-dvM05pzQicZ_yBX3",
@@ -3059,6 +2927,17 @@
       "at_time": 1798860453
     },
     {
+      "id": "CalmVenomousFalconGOWSkull-ZVbmKYMJFWG6PXXw",
+      "ok": true,
+      "score": 7.0,
+      "what": "CaseOhh is playing a Roblox game where players make sounds. He gets a low score on an 'Exploding Toilet' sound challenge. He reacts with disbelief and frustration.",
+      "special": null,
+      "payoff": "CaseOhh screams in disbelief after getting a low score on the 'Exploding Toilet' challenge.",
+      "why_not": "",
+      "title": "CaseOhh gets a low score on the exploding toilet sound challenge",
+      "at_time": 1798860473
+    },
+    {
       "id": "TenderCrispyBulgogiRuleFive-xl9iHj9C2hIZA1q1",
       "ok": false,
       "score": 5.0,
@@ -3081,6 +2960,17 @@
       "at_time": 1798860661
     },
     {
+      "id": "FreezingObliviousTapirKeyboardCat-PjXLN3G8sXAD0etD",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer browses a Spotify playlist titled 'Your Top Songs 2026'. He scrolls through tracks, commenting on their titles and his personal memories associated with them.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798860811
+    },
+    {
       "id": "ArtisticSullenShrimpMikeHogu-yqkISJU9fhu6XIr8",
       "ok": false,
       "score": 6.0,
@@ -3101,6 +2991,17 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798860867
+    },
+    {
+      "id": "PuzzledFragileBatteryYee-VFSdWdEG3RKY4ToX",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer walks through a dark house, describing rooms and objects. He points out a closet, a kitchen, and a bathroom, then moves upstairs.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798861065
     },
     {
       "id": "ShinyKindPistachioFailFish-YP5vCzcLNYjA1Ubo",
@@ -3134,6 +3035,17 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798861297
+    },
+    {
+      "id": "CrackyCogentDoveFeelsBadMan-eWa8hjPzC9WQsPGo",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer drives behind a car and vents angrily about drivers honking and being annoying. He then switches to a night drive and makes a crude joke about a driver being dead.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798861306
     },
     {
       "id": "PlayfulEagerHawkMcaT-TWdBJHtO4OTpzOSP",
@@ -3180,6 +3092,17 @@
       "at_time": 1798861741
     },
     {
+      "id": "ShakingBrightEmuNotATK-6HVArVavg0iEdgmP",
+      "ok": true,
+      "score": 8.5,
+      "what": "A woman is lying motionless on the ground. The camera slowly zooms in on her face as she slowly opens her eyes, revealing a bloody wound on her forehead.",
+      "special": null,
+      "payoff": "The woman wakes up with a bloody wound on her forehead.",
+      "why_not": "",
+      "title": "The woman wakes up with a bloody wound on her forehead",
+      "at_time": 1798861888
+    },
+    {
       "id": "BoldBlightedCourgetteKappaWealth-0NoCP81HC1Re4O2a",
       "ok": false,
       "score": 1.5,
@@ -3224,6 +3147,17 @@
       "at_time": 1798862157
     },
     {
+      "id": "AnnoyingHappyKangarooOptimizePrime-M7bBerHApvou7rO4",
+      "ok": false,
+      "score": 2.5,
+      "what": "CaseOh and his friend Mango join a car race in a game. CaseOh drives and shouts instructions to Mango as they race through a dark, rainy environment.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798862238
+    },
+    {
       "id": "LittleRelatedMushroomEagleEye-tYChCl_NZHeFT8cY",
       "ok": false,
       "score": 1.5,
@@ -3233,6 +3167,17 @@
       "why_not": "no payoff, only talked about, ordinary play, too weak",
       "title": "",
       "at_time": 1798862302
+    },
+    {
+      "id": "CogentSpikyTapirDatBoi-ogtBAZ7uWop47r9W",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a dimly lit room with coffee machines. He says he's about to cut the stream off after mentioning 'Gojo's dirty undies' and a 'five-gift'.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798862425
     },
     {
       "id": "ObeseTriumphantPhoneFailFish-Xy09tNfax79akZe-",
@@ -3257,6 +3202,17 @@
       "at_time": 1798862514
     },
     {
+      "id": "SpookyDullFriseeMikeHogu-eu3CUjfJkj13-wSy",
+      "ok": false,
+      "score": 1.5,
+      "what": "The streamer is in a game where a delivery guy appears holding a pizza box. He stands still, shirtless, in front of the player's house while the streamer talks about being 'clean' and 'chill' and jokingly compares himself to a movie extra.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798862663
+    },
+    {
       "id": "CreativeQuaintThymeGingerPower-OVKp4uHp3R33Qray",
       "ok": false,
       "score": 1.0,
@@ -3279,6 +3235,17 @@
       "at_time": 1798862742
     },
     {
+      "id": "FurryRealSandwichPunchTrees-fr9dLW-Pasx5C7BZ",
+      "ok": false,
+      "score": 2.0,
+      "what": "The streamer is in a game where a delivery guy stands holding a giant pizza box. The streamer comments on the absurdity of the scene and the pizza's size.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, only talked about, ordinary play, too weak",
+      "title": "",
+      "at_time": 1798862899
+    },
+    {
       "id": "InnocentCuteJayBibleThump-DOEK8X066_DPY49A",
       "ok": false,
       "score": 8.5,
@@ -3290,6 +3257,17 @@
       "at_time": 1798863025
     },
     {
+      "id": "CrackyBlindingMageJebaited-dnov0YiHhvmlWeu0",
+      "ok": false,
+      "score": 2.0,
+      "what": "The streamer is browsing a Spotify playlist titled 'Your Top Songs 2020'. He reacts with surprise and amusement as he scrolls through songs, repeatedly exclaiming about finding 'Blink-182' and other artists.",
+      "special": null,
+      "payoff": "none",
+      "why_not": "no payoff, ordinary play, too dark to follow, too weak",
+      "title": "",
+      "at_time": 1798863186
+    },
+    {
       "id": "PerfectCaringWombatFeelsBadMan-Du6nm7lFoTHANDGd",
       "ok": false,
       "score": 2.0,
@@ -3299,6 +3277,28 @@
       "why_not": "no payoff, ordinary play, nudity or sexual, too weak",
       "title": "",
       "at_time": 1798863199
+    },
+    {
+      "id": "SolidVainClamDoggo-01ERSB8tEQdrJfgz",
+      "ok": false,
+      "score": 8.5,
+      "what": "The streamer drives a red car down a rural road. He says 'Bless America' as he drives, then reacts with shock and disbelief when a black pickup truck suddenly appears in front of him.",
+      "special": null,
+      "payoff": "The black pickup truck suddenly appears directly in front of the red car, forcing an abrupt stop.",
+      "why_not": "not really visible, needs explaining, not interesting",
+      "title": "",
+      "at_time": 1798863602
+    },
+    {
+      "id": "NaiveImportantDumplingsRiPepperonis-UwOogaeK2JmSN0NZ",
+      "ok": true,
+      "score": 8.5,
+      "what": "The streamer is playing a horror game where a character is attacked and injured. The character is shown with blood on their hand and face, reacting in shock and pain.",
+      "special": null,
+      "payoff": "The character's hand is shown covered in blood after being injured.",
+      "why_not": "",
+      "title": "The character is stabbed and bleeds heavily",
+      "at_time": 1798864215
     }
   ]
 }
